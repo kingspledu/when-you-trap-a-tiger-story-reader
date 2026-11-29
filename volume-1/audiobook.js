@@ -25,6 +25,24 @@
   }
  }
  function clear(){activeWord?.classList.remove('audio-word-active');activeWord=null;for(const s of activeSentences)s.classList.remove('audio-sentence-active');activeSentences=[];}
+
+ // Keep the active word inside the actual unobscured viewport, including zoom.
+ window.tigerEnsureReadingVisible=function(sentence,word,pane=null){
+  const target=word||sentence;if(!target)return;
+  const viewport=window.visualViewport,viewTop=viewport?.offsetTop||0,viewBottom=viewTop+(viewport?.height||innerHeight);
+  const region=pane?.getBoundingClientRect();let top=Math.max(viewTop,region?.top||viewTop)+14,bottom=Math.min(viewBottom,region?.bottom||viewBottom)-18;
+  for(const selector of ['#floating-reader','.audiobook']){const node=document.querySelector(selector);if(!node||getComputedStyle(node).display==='none')continue;const r=node.getBoundingClientRect();if(selector==='#floating-reader')top=Math.max(top,r.bottom+12);else bottom=Math.min(bottom,r.top-14);}
+  if(bottom<=top)return;
+  const rects=[...target.getClientRects()].filter(r=>r.width&&r.height);if(!rects.length)return;
+  // An untimed sentence can be taller than the pane; reveal its first line only.
+  const box=word?target.getBoundingClientRect():rects[0];
+  if(box.top>=top&&box.bottom<=bottom)return;
+  const height=bottom-top,anchor=top+Math.max(0,(height-Math.min(box.height,height))*.3),delta=box.top-anchor;
+  if(Math.abs(delta)<1)return;
+  if(pane)pane.scrollTo({top:Math.max(0,pane.scrollTop+delta),behavior:'instant'});
+  else window.scrollBy({top:delta,behavior:'instant'});
+ };
+
  function mark(){
   if(!track)return;const absolute=audio.currentTime||0;let found=track.segments.findIndex(s=>s.offset+s.duration>absolute);if(found<0)found=track.segments.length-1;index=found;const seg=track.segments[index];const t=absolute-seg.offset;
   const refs=seg.words.filter(w=>w.start!==null&&t+seg.trim_start>=w.start&&t+seg.trim_start<w.end);const ref=refs[0];
@@ -35,7 +53,7 @@
   if(next.map(s=>s.dataset.sentence).join()!==activeSentences.map(s=>s.dataset.sentence).join()){
    for(const s of activeSentences)s.classList.remove('audio-sentence-active');activeSentences=next;for(const s of next)s.classList.add('audio-sentence-active');
   }
-  const current=next[0];dispatchEvent(new CustomEvent('tiger-active-sentence',{detail:{sentence:current,follow:follow.checked,chapter:track.chapter,index,time:absolute}}));if(!root.classList.contains('reader-landscape')&&follow.checked&&current&&current!==lastFollow){lastFollow=current;const box=current.getBoundingClientRect();if(box.top<100||box.bottom>innerHeight-panel.offsetHeight-30)current.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})}
+  const current=next[0];dispatchEvent(new CustomEvent('tiger-active-sentence',{detail:{sentence:current,word:el,follow:follow.checked,chapter:track.chapter,index,time:absolute}}));if(!root.classList.contains('reader-landscape')&&follow.checked)window.tigerEnsureReadingVisible(current,el);
   seek.value=String(absolute);output.textContent=`${clock(absolute)} / ${clock(track.duration)}`;if(navigator.mediaSession?.setPositionState&&track.duration>0)try{navigator.mediaSession.setPositionState({duration:track.duration,playbackRate:audio.playbackRate,position:Math.min(absolute,track.duration)})}catch{}
   const label=`${track.chapter}장 · ${index+1}/${track.segments.length} · ${seg.speaker}${seg.review_required?' · 원본 오디오 확인 필요':seg.timing_coverage<1?' · 일부 단어는 문장 강조만 적용':''}`;if(status.textContent!==label)status.textContent=label;
   if(Date.now()-saveAt>1500){saveAt=Date.now();try{localStorage.setItem(storage,JSON.stringify({chapter:track.chapter,index,time:t,rate:audio.playbackRate}))}catch{}}
