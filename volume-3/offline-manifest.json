@@ -1769,9 +1769,9 @@
     "assets/new20261205-G-15.webp",
     "assets/new20261205-G-16.webp"
   ],
-  "bytes": 156863431,
+  "bytes": 156906465,
   "sha256": {
-    "./": "2e10472252ce39cf20bb5566209378ab57afb3f99eaecfbb266d7bbb780b8017",
+    "./": "baaa1c013528b8aa17ac9e0c2baad1b1fbbe47fa0b9cc33a4ab18d18b58999c5",
     "app.js": "fe1c262bb9434b4a5c22d18e8d97690fdee654664c31bb22009d5cfb0e58d625",
     "assets/app-icon-180.png": "5ee93db8cb7292d514ee8b307367c15b9eb6a94a1a9fc9bc4361289b1d8278bc",
     "assets/app-icon-192.png": "9ca5de86669c8f3aac22650c6a4ab5c96cff4da92ff9525488a4679d785b244e",
@@ -2933,7 +2933,7 @@
     "audiobook.css": "6a99a5a4c3990eea25115fbfd3edefd98fd15661d595e7ab08c6ebb1454a2366",
     "audiobook.js": "f7f8a3b9fe641ee0fab7bf303f58da090842d75fd0292dfabe6ab2d8dbbdf61a",
     "clip-player.js": "c872373704a10c16105930a53560b0a77dc0f4d9f2a3585eca3167be73a7d1ab",
-    "index.html": "2e10472252ce39cf20bb5566209378ab57afb3f99eaecfbb266d7bbb780b8017",
+    "index.html": "baaa1c013528b8aa17ac9e0c2baad1b1fbbe47fa0b9cc33a4ab18d18b58999c5",
     "manifest.webmanifest": "c1c4fdf11ed2f7ade2379c0e9b0adf8a7f30eec80bfebae9f2c8045b9711bfe5",
     "media-player.js": "3bcc6477e0138910a42fdbae5e696b3b7c93b4aad1b9690b97d6a0cb6c5d415b",
     "offline.js": "4995da1e39e4d54b8e71571cdac92848f1bc5833343c765bb11e091136749554",
