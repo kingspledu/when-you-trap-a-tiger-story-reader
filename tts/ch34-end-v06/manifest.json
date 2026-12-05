@@ -4,7 +4,7 @@
     "title": "Chapter 34",
     "filename": "WYTT_C34_V06_GEMINI_CANVAS_TTS.html",
     "bytes": 1067397,
-    "sha256": "a2d67f47b42ee5c64be310b5956e6df2ed18f5f5b910f0fb815187dea0d27aa4"
+    "sha256": "9ae644884ecbe65bb974879fe2862f43fedac958e0f80fa614fee967db775c67"
   },
   {
     "chapter": 35,
@@ -25,21 +25,21 @@
     "title": "Chapter 37",
     "filename": "WYTT_C37_V06_GEMINI_CANVAS_TTS.html",
     "bytes": 147998,
-    "sha256": "92e319c54872f281d2d065b910fb2a57e6f9e920239adb0b95d952d2d93a954f"
+    "sha256": "ef30bcb209f3ea1921c66cc5d3e341586273400e1cdd37308479abe4a2f46593"
   },
   {
     "chapter": 38,
     "title": "Chapter 38",
     "filename": "WYTT_C38_V06_GEMINI_CANVAS_TTS.html",
-    "bytes": 358042,
-    "sha256": "433797bf3dc37877f99d197b181cdef20ae2cd548c361f25ac0f49047c9bf5e9"
+    "bytes": 358041,
+    "sha256": "5d9f7fe8c614e8157f8b0a5578b9f1954e7db6b6ac9e41cc3d7c255f9f8bc7d2"
   },
   {
     "chapter": 39,
     "title": "Chapter 39",
     "filename": "WYTT_C39_V06_GEMINI_CANVAS_TTS.html",
     "bytes": 356182,
-    "sha256": "7654d8d41c82ebb42d3a5ceba1e386985830ab4d2a992dc88d178228c50fc922"
+    "sha256": "17663442328a8e1cdfd1108a01f884a930e4016c70ab550c8ee9d96c6e82be51"
   },
   {
     "chapter": 40,
@@ -52,29 +52,29 @@
     "chapter": 41,
     "title": "Chapter 41",
     "filename": "WYTT_C41_V06_GEMINI_CANVAS_TTS.html",
-    "bytes": 460521,
-    "sha256": "596bee6f5d28da8352d94c55716c11ee332066185980895ad21ef12355a3cb79"
+    "bytes": 463938,
+    "sha256": "d1b74a0a17bf80ebe0696b70753b42eb9ba0261a50a4f9482d8dea5d3e20853d"
   },
   {
     "chapter": 42,
     "title": "Chapter 42",
     "filename": "WYTT_C42_V06_GEMINI_CANVAS_TTS.html",
-    "bytes": 305656,
-    "sha256": "807932f84a5e5b715c34b4579c9221fd3cb541802aeed208e1fd4540c70e67f6"
+    "bytes": 305654,
+    "sha256": "53948446d8c017b61199613163130eee1966e25c92d32519cec047dc5a191fd8"
   },
   {
     "chapter": 43,
     "title": "Chapter 43",
     "filename": "WYTT_C43_V06_GEMINI_CANVAS_TTS.html",
-    "bytes": 241850,
-    "sha256": "b6375557465fceb6c2885abebe2336896875a51c273da82c570b54d583751531"
+    "bytes": 244941,
+    "sha256": "0f0f07c14a72b51fc645a1c7b10e5c53daf59d3f5add84510f6ee49702f9d0b0"
   },
   {
     "chapter": 44,
     "title": "Chapter 44",
     "filename": "WYTT_C44_V06_GEMINI_CANVAS_TTS.html",
-    "bytes": 222099,
-    "sha256": "5f89868eec2877fff1f3c716edfd3d7cf628df1e7a3da83d9e0d5054462a65d5"
+    "bytes": 222116,
+    "sha256": "fa67004d9104f86249221d45145657405a09268ef14840b0d65eb79d6e03ac35"
   },
   {
     "chapter": 45,
@@ -87,21 +87,21 @@
     "chapter": 46,
     "title": "Chapter 46",
     "filename": "WYTT_C46_V06_GEMINI_CANVAS_TTS.html",
-    "bytes": 389447,
-    "sha256": "f73c0effd28a5bf433f9ef9abbd0b4e5abe79644e22c14cf753f22fb5ecc5909"
+    "bytes": 396347,
+    "sha256": "807c686df01df2ba1902f4a7c8a365d17abf36fdae0cf686f49b71b9fa2b4b79"
   },
   {
     "chapter": 47,
     "title": "Author’s Note",
     "filename": "WYTT_C47_V06_GEMINI_CANVAS_TTS.html",
-    "bytes": 286340,
-    "sha256": "2c4830b7626352c7f6b8d8d31f383b549bb25cd820cbb278fac5f926983ed256"
+    "bytes": 286338,
+    "sha256": "0c8269c3aaa32e2d5e81aa8aa25a9a13e3be259f4be568d5e7c97614e15418ff"
   },
   {
     "chapter": 48,
     "title": "Acknowledgments",
     "filename": "WYTT_C48_V06_GEMINI_CANVAS_TTS.html",
     "bytes": 179839,
-    "sha256": "eede717fd4beee815d864ef439744818dc6c5f696aefe10a374528f645fb1d3a"
+    "sha256": "2dc22f9732cbf8742d7ef1e983510d9a4de52ba349dd453780d15b4325dfbd5b"
   }
 ]
