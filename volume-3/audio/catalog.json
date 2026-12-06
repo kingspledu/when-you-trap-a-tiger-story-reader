@@ -76,7 +76,42 @@
       "duration": 725.2229999999998,
       "word_timing_coverage": 0.896,
       "source_issues": []
+    },
+    {
+      "chapter": 31,
+      "segments": 124,
+      "duration": 394.47329999999994,
+      "word_timing_coverage": 0.9138,
+      "source_issues": []
+    },
+    {
+      "chapter": 32,
+      "segments": 190,
+      "duration": 539.4023999999998,
+      "word_timing_coverage": 0.8868,
+      "source_issues": []
+    },
+    {
+      "chapter": 33,
+      "segments": 82,
+      "duration": 251.88929999999993,
+      "word_timing_coverage": 0.8987,
+      "source_issues": []
     }
   ],
-  "missing_chapters": []
+  "missing_chapters": [
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46
+  ]
 }
