@@ -1,0 +1,1424 @@
+{
+  "chapter": 45,
+  "duration": 201.216,
+  "engine": "Qwen/Qwen3-TTS-12Hz-1.7B-Base (Voice Bible V07)",
+  "method": "Locked 8-actor create_voice_clone_prompt; independent 96kbps MP3s; V07 Director's Cut metadata",
+  "timing_coverage": 1.0,
+  "revision": "20261212-qwen3-v07",
+  "segments": [
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0000_C45_S0000_LILY.mp3",
+      "order": 0,
+      "id": "C45_0000",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": "sfx_water_drip_basement",
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.488,
+      "trim_start": 0.0,
+      "trim_end": 1.488,
+      "duration": 1.488,
+      "offset": 0.0,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0001_C45_S0001_LILY.mp3",
+      "order": 1,
+      "id": "C45_0001",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": "sfx_wooden_door_open_cc0",
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 6.864,
+      "trim_start": 0.0,
+      "trim_end": 6.864,
+      "duration": 6.864,
+      "offset": 1.488,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0002_C45_S0002_LILY.mp3",
+      "order": 2,
+      "id": "C45_0002",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": "sfx_water_drip_basement",
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.896,
+      "trim_start": 0.0,
+      "trim_end": 1.896,
+      "duration": 1.896,
+      "offset": 8.352,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0003_C45_S0003_LILY.mp3",
+      "order": 3,
+      "id": "C45_0003",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 5.016,
+      "trim_start": 0.0,
+      "trim_end": 5.016,
+      "duration": 5.016,
+      "offset": 10.248,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0004_C45_S0004_LILY.mp3",
+      "order": 4,
+      "id": "C45_0004",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": "sfx_water_drip_basement",
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 4.944,
+      "trim_start": 0.0,
+      "trim_end": 4.944,
+      "duration": 4.944,
+      "offset": 15.264,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0005_C45_S0005_LILY.mp3",
+      "order": 5,
+      "id": "C45_0005",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 4.056,
+      "trim_start": 0.0,
+      "trim_end": 4.056,
+      "duration": 4.056,
+      "offset": 20.208,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0006_C45_S0006_LILY.mp3",
+      "order": 6,
+      "id": "C45_0006",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.928,
+      "trim_start": 0.0,
+      "trim_end": 2.928,
+      "duration": 2.928,
+      "offset": 24.264,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0007_C45_S0007_LILY.mp3",
+      "order": 7,
+      "id": "C45_0007",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.064,
+      "trim_start": 0.0,
+      "trim_end": 2.064,
+      "duration": 2.064,
+      "offset": 27.192,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0008_C45_S0008_LILY.mp3",
+      "order": 8,
+      "id": "C45_0008",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.616,
+      "trim_start": 0.0,
+      "trim_end": 2.616,
+      "duration": 2.616,
+      "offset": 29.256,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0009_C45_S0009_LILY.mp3",
+      "order": 9,
+      "id": "C45_0009",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.584,
+      "trim_start": 0.0,
+      "trim_end": 1.584,
+      "duration": 1.584,
+      "offset": 31.872,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0010_C45_S0010_LILY.mp3",
+      "order": 10,
+      "id": "C45_0010",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 3.408,
+      "trim_start": 0.0,
+      "trim_end": 3.408,
+      "duration": 3.408,
+      "offset": 33.456,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0011_C45_S0011_LILY.mp3",
+      "order": 11,
+      "id": "C45_0011",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 4.296,
+      "trim_start": 0.0,
+      "trim_end": 4.296,
+      "duration": 4.296,
+      "offset": 36.864,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0012_C45_S0012_LILY.mp3",
+      "order": 12,
+      "id": "C45_0012",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
+        {
+          "type": "hushed_whisper",
+          "position": "inline",
+          "intensity": 0.6,
+          "note": "Close-mic hushed delivery, gentle breathiness"
+        }
+      ],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.824,
+      "trim_start": 0.0,
+      "trim_end": 1.824,
+      "duration": 1.824,
+      "offset": 41.16,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0013_C45_S0013_LILY.mp3",
+      "order": 13,
+      "id": "C45_0013",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.896,
+      "trim_start": 0.0,
+      "trim_end": 1.896,
+      "duration": 1.896,
+      "offset": 42.984,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0014_C45_S0014_LILY.mp3",
+      "order": 14,
+      "id": "C45_0014",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 4.536,
+      "trim_start": 0.0,
+      "trim_end": 4.536,
+      "duration": 4.536,
+      "offset": 44.88,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0015_C45_S0015_LILY.mp3",
+      "order": 15,
+      "id": "C45_0015",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 5.568,
+      "trim_start": 0.0,
+      "trim_end": 5.568,
+      "duration": 5.568,
+      "offset": 49.416,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0016_C45_S0016_LILY.mp3",
+      "order": 16,
+      "id": "C45_0016",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [
+        {
+          "type": "tearful_tremble",
+          "position": "inline",
+          "intensity": 0.55,
+          "note": "Subtle vocal fragility and moisture; restrained emotion rather than loud sobbing"
+        }
+      ],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 7.416,
+      "trim_start": 0.0,
+      "trim_end": 7.416,
+      "duration": 7.416,
+      "offset": 54.984,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0017_C45_S0017_LILY.mp3",
+      "order": 17,
+      "id": "C45_0017",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.136,
+      "trim_start": 0.0,
+      "trim_end": 2.136,
+      "duration": 2.136,
+      "offset": 62.4,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0018_C45_S0018_LILY.mp3",
+      "order": 18,
+      "id": "C45_0018",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.688,
+      "trim_start": 0.0,
+      "trim_end": 2.688,
+      "duration": 2.688,
+      "offset": 64.536,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0019_C45_S0019_LILY.mp3",
+      "order": 19,
+      "id": "C45_0019",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 6.216,
+      "trim_start": 0.0,
+      "trim_end": 6.216,
+      "duration": 6.216,
+      "offset": 67.224,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0020_C45_S0020_LILY.mp3",
+      "order": 20,
+      "id": "C45_0020",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 6.768,
+      "trim_start": 0.0,
+      "trim_end": 6.768,
+      "duration": 6.768,
+      "offset": 73.44,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0021_C45_S0021_LILY.mp3",
+      "order": 21,
+      "id": "C45_0021",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 5.088,
+      "trim_start": 0.0,
+      "trim_end": 5.088,
+      "duration": 5.088,
+      "offset": 80.208,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0022_C45_S0022_LILY.mp3",
+      "order": 22,
+      "id": "C45_0022",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 3.888,
+      "trim_start": 0.0,
+      "trim_end": 3.888,
+      "duration": 3.888,
+      "offset": 85.296,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0023_C45_S0023_LILY.mp3",
+      "order": 23,
+      "id": "C45_0023",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": "sfx_kitchen_soft_prep",
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 5.664,
+      "trim_start": 0.0,
+      "trim_end": 5.664,
+      "duration": 5.664,
+      "offset": 89.184,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0024_C45_S0024_LILY.mp3",
+      "order": 24,
+      "id": "C45_0024",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.824,
+      "trim_start": 0.0,
+      "trim_end": 1.824,
+      "duration": 1.824,
+      "offset": 94.848,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0025_C45_S0025_LILY.mp3",
+      "order": 25,
+      "id": "C45_0025",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": "sfx_kitchen_soft_prep",
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 3.648,
+      "trim_start": 0.0,
+      "trim_end": 3.648,
+      "duration": 3.648,
+      "offset": 96.672,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0026_C45_S0026_SAM.mp3",
+      "order": 26,
+      "id": "C45_0026",
+      "speaker": "Sam",
+      "speaker_id": "sam",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.728,
+      "trim_start": 0.0,
+      "trim_end": 1.728,
+      "duration": 1.728,
+      "offset": 100.32,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0027_C45_S0027_LILY.mp3",
+      "order": 27,
+      "id": "C45_0027",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.416,
+      "trim_start": 0.0,
+      "trim_end": 1.416,
+      "duration": 1.416,
+      "offset": 102.048,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0028_C45_S0028_LILY.mp3",
+      "order": 28,
+      "id": "C45_0028",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.104,
+      "trim_start": 0.0,
+      "trim_end": 1.104,
+      "duration": 1.104,
+      "offset": 103.464,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0029_C45_S0029_LILY.mp3",
+      "order": 29,
+      "id": "C45_0029",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.584,
+      "trim_start": 0.0,
+      "trim_end": 1.584,
+      "duration": 1.584,
+      "offset": 104.568,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0030_C45_S0030_LILY.mp3",
+      "order": 30,
+      "id": "C45_0030",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 3.336,
+      "trim_start": 0.0,
+      "trim_end": 3.336,
+      "duration": 3.336,
+      "offset": 106.152,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0031_C45_S0031_LILY.mp3",
+      "order": 31,
+      "id": "C45_0031",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "neutral",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": "sfx_kitchen_soft_prep",
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 8.688,
+      "trim_start": 0.0,
+      "trim_end": 8.688,
+      "duration": 8.688,
+      "offset": 109.488,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0032_C45_S0032_LILY.mp3",
+      "order": 32,
+      "id": "C45_0032",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.104,
+      "trim_start": 0.0,
+      "trim_end": 1.104,
+      "duration": 1.104,
+      "offset": 118.176,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0033_C45_S0033_SAM.mp3",
+      "order": 33,
+      "id": "C45_0033",
+      "speaker": "Sam",
+      "speaker_id": "sam",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.376,
+      "trim_start": 0.0,
+      "trim_end": 2.376,
+      "duration": 2.376,
+      "offset": 119.28,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0034_C45_S0034_LILY.mp3",
+      "order": 34,
+      "id": "C45_0034",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.248,
+      "trim_start": 0.0,
+      "trim_end": 1.248,
+      "duration": 1.248,
+      "offset": 121.656,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0035_C45_S0035_LILY.mp3",
+      "order": 35,
+      "id": "C45_0035",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.616,
+      "trim_start": 0.0,
+      "trim_end": 2.616,
+      "duration": 2.616,
+      "offset": 122.904,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0036_C45_S0036_LILY.mp3",
+      "order": 36,
+      "id": "C45_0036",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "neutral",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.416,
+      "trim_start": 0.0,
+      "trim_end": 1.416,
+      "duration": 1.416,
+      "offset": 125.52,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0037_C45_S0037_LILY.mp3",
+      "order": 37,
+      "id": "C45_0037",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.248,
+      "trim_start": 0.0,
+      "trim_end": 1.248,
+      "duration": 1.248,
+      "offset": 126.936,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0038_C45_S0038_LILY.mp3",
+      "order": 38,
+      "id": "C45_0038",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.344,
+      "trim_start": 0.0,
+      "trim_end": 1.344,
+      "duration": 1.344,
+      "offset": 128.184,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0039_C45_S0039_LILY.mp3",
+      "order": 39,
+      "id": "C45_0039",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "neutral",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 0.624,
+      "trim_start": 0.0,
+      "trim_end": 0.624,
+      "duration": 0.624,
+      "offset": 129.528,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0040_C45_S0040_LILY.mp3",
+      "order": 40,
+      "id": "C45_0040",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 4.536,
+      "trim_start": 0.0,
+      "trim_end": 4.536,
+      "duration": 4.536,
+      "offset": 130.152,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0041_C45_S0041_SAM.mp3",
+      "order": 41,
+      "id": "C45_0041",
+      "speaker": "Sam",
+      "speaker_id": "sam",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.728,
+      "trim_start": 0.0,
+      "trim_end": 1.728,
+      "duration": 1.728,
+      "offset": 134.688,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0042_C45_S0042_MOM.mp3",
+      "order": 42,
+      "id": "C45_0042",
+      "speaker": "Joan / Mom",
+      "speaker_id": "mom",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.488,
+      "trim_start": 0.0,
+      "trim_end": 1.488,
+      "duration": 1.488,
+      "offset": 136.416,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0043_C45_S0043_LILY.mp3",
+      "order": 43,
+      "id": "C45_0043",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.104,
+      "trim_start": 0.0,
+      "trim_end": 1.104,
+      "duration": 1.104,
+      "offset": 137.904,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0044_C45_S0044_LILY.mp3",
+      "order": 44,
+      "id": "C45_0044",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 3.984,
+      "trim_start": 0.0,
+      "trim_end": 3.984,
+      "duration": 3.984,
+      "offset": 139.008,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0045_C45_S0045_MOM.mp3",
+      "order": 45,
+      "id": "C45_0045",
+      "speaker": "Joan / Mom",
+      "speaker_id": "mom",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 4.296,
+      "trim_start": 0.0,
+      "trim_end": 4.296,
+      "duration": 4.296,
+      "offset": 142.992,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0046_C45_S0046_MOM.mp3",
+      "order": 46,
+      "id": "C45_0046",
+      "speaker": "Joan / Mom",
+      "speaker_id": "mom",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 3.336,
+      "trim_start": 0.0,
+      "trim_end": 3.336,
+      "duration": 3.336,
+      "offset": 147.288,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0047_C45_S0047_MOM.mp3",
+      "order": 47,
+      "id": "C45_0047",
+      "speaker": "Joan / Mom",
+      "speaker_id": "mom",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.544,
+      "trim_start": 0.0,
+      "trim_end": 2.544,
+      "duration": 2.544,
+      "offset": 150.624,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0048_C45_S0048_LILY.mp3",
+      "order": 48,
+      "id": "C45_0048",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 3.888,
+      "trim_start": 0.0,
+      "trim_end": 3.888,
+      "duration": 3.888,
+      "offset": 153.168,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0049_C45_S0049_LILY.mp3",
+      "order": 49,
+      "id": "C45_0049",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 4.536,
+      "trim_start": 0.0,
+      "trim_end": 4.536,
+      "duration": 4.536,
+      "offset": 157.056,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0050_C45_S0050_SAM.mp3",
+      "order": 50,
+      "id": "C45_0050",
+      "speaker": "Sam",
+      "speaker_id": "sam",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.544,
+      "trim_start": 0.0,
+      "trim_end": 2.544,
+      "duration": 2.544,
+      "offset": 161.592,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0051_C45_S0051_LILY.mp3",
+      "order": 51,
+      "id": "C45_0051",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 3.888,
+      "trim_start": 0.0,
+      "trim_end": 3.888,
+      "duration": 3.888,
+      "offset": 164.136,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0052_C45_S0052_MOM.mp3",
+      "order": 52,
+      "id": "C45_0052",
+      "speaker": "Joan / Mom",
+      "speaker_id": "mom",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.896,
+      "trim_start": 0.0,
+      "trim_end": 1.896,
+      "duration": 1.896,
+      "offset": 168.024,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0053_C45_S0053_MOM.mp3",
+      "order": 53,
+      "id": "C45_0053",
+      "speaker": "Joan / Mom",
+      "speaker_id": "mom",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.176,
+      "trim_start": 0.0,
+      "trim_end": 1.176,
+      "duration": 1.176,
+      "offset": 169.92,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0054_C45_S0054_MOM.mp3",
+      "order": 54,
+      "id": "C45_0054",
+      "speaker": "Joan / Mom",
+      "speaker_id": "mom",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 0.864,
+      "trim_start": 0.0,
+      "trim_end": 0.864,
+      "duration": 0.864,
+      "offset": 171.096,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0055_C45_S0055_LILY.mp3",
+      "order": 55,
+      "id": "C45_0055",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.968,
+      "trim_start": 0.0,
+      "trim_end": 1.968,
+      "duration": 1.968,
+      "offset": 171.96,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0056_C45_S0056_MOM.mp3",
+      "order": 56,
+      "id": "C45_0056",
+      "speaker": "Joan / Mom",
+      "speaker_id": "mom",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.656,
+      "trim_start": 0.0,
+      "trim_end": 1.656,
+      "duration": 1.656,
+      "offset": 173.928,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0057_C45_S0057_LILY.mp3",
+      "order": 57,
+      "id": "C45_0057",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "neutral",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 4.224,
+      "trim_start": 0.0,
+      "trim_end": 4.224,
+      "duration": 4.224,
+      "offset": 175.584,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0058_C45_S0058_LILY.mp3",
+      "order": 58,
+      "id": "C45_0058",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.416,
+      "trim_start": 0.0,
+      "trim_end": 1.416,
+      "duration": 1.416,
+      "offset": 179.808,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0059_C45_S0059_LILY.mp3",
+      "order": 59,
+      "id": "C45_0059",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 3.168,
+      "trim_start": 0.0,
+      "trim_end": 3.168,
+      "duration": 3.168,
+      "offset": 181.224,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0060_C45_S0060_LILY.mp3",
+      "order": 60,
+      "id": "C45_0060",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.008,
+      "trim_start": 0.0,
+      "trim_end": 1.008,
+      "duration": 1.008,
+      "offset": 184.392,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0061_C45_S0061_LILY.mp3",
+      "order": 61,
+      "id": "C45_0061",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.248,
+      "trim_start": 0.0,
+      "trim_end": 1.248,
+      "duration": 1.248,
+      "offset": 185.4,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0062_C45_S0062_LILY.mp3",
+      "order": 62,
+      "id": "C45_0062",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 3.576,
+      "trim_start": 0.0,
+      "trim_end": 3.576,
+      "duration": 3.576,
+      "offset": 186.648,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0063_C45_S0063_LILY.mp3",
+      "order": 63,
+      "id": "C45_0063",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 6.144,
+      "trim_start": 0.0,
+      "trim_end": 6.144,
+      "duration": 6.144,
+      "offset": 190.224,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch45/clips/WYTT_C45_V06_0064_C45_S0064_LILY.mp3",
+      "order": 64,
+      "id": "C45_0064",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "neutral",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": "sfx_kitchen_soft_prep",
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 4.848,
+      "trim_start": 0.0,
+      "trim_end": 4.848,
+      "duration": 4.848,
+      "offset": 196.368,
+      "timing_coverage": 1.0
+    }
+  ]
+}

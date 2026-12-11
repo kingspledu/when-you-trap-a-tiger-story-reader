@@ -1,0 +1,1032 @@
+{
+  "chapter": 44,
+  "duration": 134.808,
+  "engine": "Qwen/Qwen3-TTS-12Hz-1.7B-Base (Voice Bible V07)",
+  "method": "Locked 8-actor create_voice_clone_prompt; independent 96kbps MP3s; V07 Director's Cut metadata",
+  "timing_coverage": 1.0,
+  "revision": "20261212-qwen3-v07",
+  "segments": [
+    {
+      "src": "audio/ch44/clips/WYTT_C44_V06_0000_C44_S0000_LILY.mp3",
+      "order": 0,
+      "id": "C44_0000",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 3.576,
+      "trim_start": 0.0,
+      "trim_end": 3.576,
+      "duration": 3.576,
+      "offset": 0.0,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch44/clips/WYTT_C44_V06_0001_C44_S0001_LILY.mp3",
+      "order": 1,
+      "id": "C44_0001",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 3.984,
+      "trim_start": 0.0,
+      "trim_end": 3.984,
+      "duration": 3.984,
+      "offset": 3.576,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch44/clips/WYTT_C44_V06_0002_C44_S0002_LILY.mp3",
+      "order": 2,
+      "id": "C44_0002",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.176,
+      "trim_start": 0.0,
+      "trim_end": 1.176,
+      "duration": 1.176,
+      "offset": 7.56,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch44/clips/WYTT_C44_V06_0003_C44_S0003_LILY.mp3",
+      "order": 3,
+      "id": "C44_0003",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.248,
+      "trim_start": 0.0,
+      "trim_end": 1.248,
+      "duration": 1.248,
+      "offset": 8.736,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch44/clips/WYTT_C44_V06_0004_C44_S0004_LILY.mp3",
+      "order": 4,
+      "id": "C44_0004",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.896,
+      "trim_start": 0.0,
+      "trim_end": 1.896,
+      "duration": 1.896,
+      "offset": 9.984,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch44/clips/WYTT_C44_V06_0005_C44_S0005_LILY.mp3",
+      "order": 5,
+      "id": "C44_0005",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.896,
+      "trim_start": 0.0,
+      "trim_end": 1.896,
+      "duration": 1.896,
+      "offset": 11.88,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch44/clips/WYTT_C44_V06_0006_C44_S0006_LILY.mp3",
+      "order": 6,
+      "id": "C44_0006",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.968,
+      "trim_start": 0.0,
+      "trim_end": 1.968,
+      "duration": 1.968,
+      "offset": 13.776,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch44/clips/WYTT_C44_V06_0007_C44_S0007_LILY.mp3",
+      "order": 7,
+      "id": "C44_0007",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.656,
+      "trim_start": 0.0,
+      "trim_end": 1.656,
+      "duration": 1.656,
+      "offset": 15.744,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch44/clips/WYTT_C44_V06_0008_C44_S0008_LILY.mp3",
+      "order": 8,
+      "id": "C44_0008",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 3.648,
+      "trim_start": 0.0,
+      "trim_end": 3.648,
+      "duration": 3.648,
+      "offset": 17.4,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch44/clips/WYTT_C44_V06_0009_C44_S0009_LILY.mp3",
+      "order": 9,
+      "id": "C44_0009",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 4.704,
+      "trim_start": 0.0,
+      "trim_end": 4.704,
+      "duration": 4.704,
+      "offset": 21.048,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch44/clips/WYTT_C44_V06_0010_C44_S0010_LILY.mp3",
+      "order": 10,
+      "id": "C44_0010",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.488,
+      "trim_start": 0.0,
+      "trim_end": 1.488,
+      "duration": 1.488,
+      "offset": 25.752,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch44/clips/WYTT_C44_V06_0011_C44_S0011_LILY.mp3",
+      "order": 11,
+      "id": "C44_0011",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.968,
+      "trim_start": 0.0,
+      "trim_end": 1.968,
+      "duration": 1.968,
+      "offset": 27.24,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch44/clips/WYTT_C44_V06_0012_C44_S0012_LILY.mp3",
+      "order": 12,
+      "id": "C44_0012",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.824,
+      "trim_start": 0.0,
+      "trim_end": 1.824,
+      "duration": 1.824,
+      "offset": 29.208,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch44/clips/WYTT_C44_V06_0013_C44_S0013_LILY.mp3",
+      "order": 13,
+      "id": "C44_0013",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [
+        {
+          "type": "tearful_tremble",
+          "position": "inline",
+          "intensity": 0.55,
+          "note": "Subtle vocal fragility and moisture; restrained emotion rather than loud sobbing"
+        }
+      ],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 4.704,
+      "trim_start": 0.0,
+      "trim_end": 4.704,
+      "duration": 4.704,
+      "offset": 31.032,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch44/clips/WYTT_C44_V06_0014_C44_S0014_MOM.mp3",
+      "order": 14,
+      "id": "C44_0014",
+      "speaker": "Joan / Mom",
+      "speaker_id": "mom",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.968,
+      "trim_start": 0.0,
+      "trim_end": 1.968,
+      "duration": 1.968,
+      "offset": 35.736,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch44/clips/WYTT_C44_V06_0015_C44_S0015_MOM.mp3",
+      "order": 15,
+      "id": "C44_0015",
+      "speaker": "Joan / Mom",
+      "speaker_id": "mom",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.688,
+      "trim_start": 0.0,
+      "trim_end": 2.688,
+      "duration": 2.688,
+      "offset": 37.704,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch44/clips/WYTT_C44_V06_0016_C44_S0016_MOM.mp3",
+      "order": 16,
+      "id": "C44_0016",
+      "speaker": "Joan / Mom",
+      "speaker_id": "mom",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 3.888,
+      "trim_start": 0.0,
+      "trim_end": 3.888,
+      "duration": 3.888,
+      "offset": 40.392,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch44/clips/WYTT_C44_V06_0017_C44_S0017_LILY.mp3",
+      "order": 17,
+      "id": "C44_0017",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 3.264,
+      "trim_start": 0.0,
+      "trim_end": 3.264,
+      "duration": 3.264,
+      "offset": 44.28,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch44/clips/WYTT_C44_V06_0018_C44_S0018_LILY.mp3",
+      "order": 18,
+      "id": "C44_0018",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.896,
+      "trim_start": 0.0,
+      "trim_end": 1.896,
+      "duration": 1.896,
+      "offset": 47.544,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch44/clips/WYTT_C44_V06_0019_C44_S0019_LILY.mp3",
+      "order": 19,
+      "id": "C44_0019",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.008,
+      "trim_start": 0.0,
+      "trim_end": 1.008,
+      "duration": 1.008,
+      "offset": 49.44,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch44/clips/WYTT_C44_V06_0020_C44_S0020_LILY.mp3",
+      "order": 20,
+      "id": "C44_0020",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.488,
+      "trim_start": 0.0,
+      "trim_end": 1.488,
+      "duration": 1.488,
+      "offset": 50.448,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch44/clips/WYTT_C44_V06_0021_C44_S0021_MOM.mp3",
+      "order": 21,
+      "id": "C44_0021",
+      "speaker": "Joan / Mom",
+      "speaker_id": "mom",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.104,
+      "trim_start": 0.0,
+      "trim_end": 1.104,
+      "duration": 1.104,
+      "offset": 51.936,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch44/clips/WYTT_C44_V06_0022_C44_S0022_LILY.mp3",
+      "order": 22,
+      "id": "C44_0022",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.104,
+      "trim_start": 0.0,
+      "trim_end": 1.104,
+      "duration": 1.104,
+      "offset": 53.04,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch44/clips/WYTT_C44_V06_0023_C44_S0023_MOM.mp3",
+      "order": 23,
+      "id": "C44_0023",
+      "speaker": "Joan / Mom",
+      "speaker_id": "mom",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.656,
+      "trim_start": 0.0,
+      "trim_end": 1.656,
+      "duration": 1.656,
+      "offset": 54.144,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch44/clips/WYTT_C44_V06_0024_C44_S0024_LILY.mp3",
+      "order": 24,
+      "id": "C44_0024",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.616,
+      "trim_start": 0.0,
+      "trim_end": 2.616,
+      "duration": 2.616,
+      "offset": 55.8,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch44/clips/WYTT_C44_V06_0025_C44_S0025_LILY.mp3",
+      "order": 25,
+      "id": "C44_0025",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 5.328,
+      "trim_start": 0.0,
+      "trim_end": 5.328,
+      "duration": 5.328,
+      "offset": 58.416,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch44/clips/WYTT_C44_V06_0026_C44_S0026_LILY.mp3",
+      "order": 26,
+      "id": "C44_0026",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 4.224,
+      "trim_start": 0.0,
+      "trim_end": 4.224,
+      "duration": 4.224,
+      "offset": 63.744,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch44/clips/WYTT_C44_V06_0027_C44_S0027_LILY.mp3",
+      "order": 27,
+      "id": "C44_0027",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.488,
+      "trim_start": 0.0,
+      "trim_end": 1.488,
+      "duration": 1.488,
+      "offset": 67.968,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch44/clips/WYTT_C44_V06_0028_C44_S0028_LILY.mp3",
+      "order": 28,
+      "id": "C44_0028",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
+        {
+          "type": "hushed_whisper",
+          "position": "inline",
+          "intensity": 0.6,
+          "note": "Close-mic hushed delivery, gentle breathiness"
+        }
+      ],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 4.536,
+      "trim_start": 0.0,
+      "trim_end": 4.536,
+      "duration": 4.536,
+      "offset": 69.456,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch44/clips/WYTT_C44_V06_0029_C44_S0029_LILY.mp3",
+      "order": 29,
+      "id": "C44_0029",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.968,
+      "trim_start": 0.0,
+      "trim_end": 1.968,
+      "duration": 1.968,
+      "offset": 73.992,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch44/clips/WYTT_C44_V06_0030_C44_S0030_LILY.mp3",
+      "order": 30,
+      "id": "C44_0030",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 3.168,
+      "trim_start": 0.0,
+      "trim_end": 3.168,
+      "duration": 3.168,
+      "offset": 75.96,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch44/clips/WYTT_C44_V06_0031_C44_S0031_LILY.mp3",
+      "order": 31,
+      "id": "C44_0031",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.248,
+      "trim_start": 0.0,
+      "trim_end": 1.248,
+      "duration": 1.248,
+      "offset": 79.128,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch44/clips/WYTT_C44_V06_0032_C44_S0032_LILY.mp3",
+      "order": 32,
+      "id": "C44_0032",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.344,
+      "trim_start": 0.0,
+      "trim_end": 1.344,
+      "duration": 1.344,
+      "offset": 80.376,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch44/clips/WYTT_C44_V06_0033_C44_S0033_LILY.mp3",
+      "order": 33,
+      "id": "C44_0033",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.448,
+      "trim_start": 0.0,
+      "trim_end": 2.448,
+      "duration": 2.448,
+      "offset": 81.72,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch44/clips/WYTT_C44_V06_0034_C44_S0034_LILY.mp3",
+      "order": 34,
+      "id": "C44_0034",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.584,
+      "trim_start": 0.0,
+      "trim_end": 1.584,
+      "duration": 1.584,
+      "offset": 84.168,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch44/clips/WYTT_C44_V06_0035_C44_S0035_LILY.mp3",
+      "order": 35,
+      "id": "C44_0035",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [
+        {
+          "type": "gentle_sigh",
+          "position": "before",
+          "intensity": 0.45,
+          "note": "Soft audible exhale before speaking"
+        }
+      ],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.784,
+      "trim_start": 0.0,
+      "trim_end": 2.784,
+      "duration": 2.784,
+      "offset": 85.752,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch44/clips/WYTT_C44_V06_0036_C44_S0036_LILY.mp3",
+      "order": 36,
+      "id": "C44_0036",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 7.656,
+      "trim_start": 0.0,
+      "trim_end": 7.656,
+      "duration": 7.656,
+      "offset": 88.536,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch44/clips/WYTT_C44_V06_0037_C44_S0037_LILY.mp3",
+      "order": 37,
+      "id": "C44_0037",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.248,
+      "trim_start": 0.0,
+      "trim_end": 1.248,
+      "duration": 1.248,
+      "offset": 96.192,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch44/clips/WYTT_C44_V06_0038_C44_S0038_LILY.mp3",
+      "order": 38,
+      "id": "C44_0038",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.728,
+      "trim_start": 0.0,
+      "trim_end": 1.728,
+      "duration": 1.728,
+      "offset": 97.44,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch44/clips/WYTT_C44_V06_0039_C44_S0039_LILY.mp3",
+      "order": 39,
+      "id": "C44_0039",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 5.976,
+      "trim_start": 0.0,
+      "trim_end": 5.976,
+      "duration": 5.976,
+      "offset": 99.168,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch44/clips/WYTT_C44_V06_0040_C44_S0040_LILY.mp3",
+      "order": 40,
+      "id": "C44_0040",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 7.488,
+      "trim_start": 0.0,
+      "trim_end": 7.488,
+      "duration": 7.488,
+      "offset": 105.144,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch44/clips/WYTT_C44_V06_0041_C44_S0041_LILY.mp3",
+      "order": 41,
+      "id": "C44_0041",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 4.704,
+      "trim_start": 0.0,
+      "trim_end": 4.704,
+      "duration": 4.704,
+      "offset": 112.632,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch44/clips/WYTT_C44_V06_0042_C44_S0042_LILY.mp3",
+      "order": 42,
+      "id": "C44_0042",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 4.536,
+      "trim_start": 0.0,
+      "trim_end": 4.536,
+      "duration": 4.536,
+      "offset": 117.336,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch44/clips/WYTT_C44_V06_0043_C44_S0043_LILY.mp3",
+      "order": 43,
+      "id": "C44_0043",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.208,
+      "trim_start": 0.0,
+      "trim_end": 2.208,
+      "duration": 2.208,
+      "offset": 121.872,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch44/clips/WYTT_C44_V06_0044_C44_S0044_LILY.mp3",
+      "order": 44,
+      "id": "C44_0044",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 5.424,
+      "trim_start": 0.0,
+      "trim_end": 5.424,
+      "duration": 5.424,
+      "offset": 124.08,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch44/clips/WYTT_C44_V06_0045_C44_S0045_LILY.mp3",
+      "order": 45,
+      "id": "C44_0045",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 3.648,
+      "trim_start": 0.0,
+      "trim_end": 3.648,
+      "duration": 3.648,
+      "offset": 129.504,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch44/clips/WYTT_C44_V06_0046_C44_S0046_LILY.mp3",
+      "order": 46,
+      "id": "C44_0046",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.656,
+      "trim_start": 0.0,
+      "trim_end": 1.656,
+      "duration": 1.656,
+      "offset": 133.152,
+      "timing_coverage": 1.0
+    }
+  ]
+}
