@@ -4,7 +4,7 @@
   "engine": "Qwen/Qwen3-TTS-12Hz-1.7B-Base (Voice Bible V07)",
   "method": "Locked 8-actor create_voice_clone_prompt; independent 96kbps MP3s; V07 Director's Cut metadata",
   "timing_coverage": 1.0,
-  "revision": "20261212-qwen3-v07",
+  "revision": "20261212-qwen3-v07-aligned",
   "segments": [
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0000_C36_S0000_LILY.mp3",
@@ -25,7 +25,102 @@
       "trim_end": 4.056,
       "duration": 4.056,
       "offset": 0.0,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0001-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0001-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.074
+        },
+        {
+          "sentence": "remaining-chapter-036-p0001-s1",
+          "word": 1,
+          "start": 0.074,
+          "end": 0.369
+        },
+        {
+          "sentence": "remaining-chapter-036-p0001-s1",
+          "word": 2,
+          "start": 0.369,
+          "end": 0.516
+        },
+        {
+          "sentence": "remaining-chapter-036-p0001-s1",
+          "word": 3,
+          "start": 0.516,
+          "end": 0.664
+        },
+        {
+          "sentence": "remaining-chapter-036-p0001-s1",
+          "word": 4,
+          "start": 0.664,
+          "end": 0.885
+        },
+        {
+          "sentence": "remaining-chapter-036-p0001-s1",
+          "word": 5,
+          "start": 0.885,
+          "end": 1.254
+        },
+        {
+          "sentence": "remaining-chapter-036-p0001-s1",
+          "word": 6,
+          "start": 1.254,
+          "end": 1.622
+        },
+        {
+          "sentence": "remaining-chapter-036-p0001-s1",
+          "word": 7,
+          "start": 1.622,
+          "end": 2.139
+        },
+        {
+          "sentence": "remaining-chapter-036-p0001-s1",
+          "word": 8,
+          "start": 2.139,
+          "end": 2.36
+        },
+        {
+          "sentence": "remaining-chapter-036-p0001-s1",
+          "word": 9,
+          "start": 2.36,
+          "end": 2.802
+        },
+        {
+          "sentence": "remaining-chapter-036-p0001-s1",
+          "word": 10,
+          "start": 2.802,
+          "end": 3.097
+        },
+        {
+          "sentence": "remaining-chapter-036-p0001-s1",
+          "word": 11,
+          "start": 3.097,
+          "end": 3.319
+        },
+        {
+          "sentence": "remaining-chapter-036-p0001-s1",
+          "word": 12,
+          "start": 3.319,
+          "end": 3.466
+        },
+        {
+          "sentence": "remaining-chapter-036-p0001-s1",
+          "word": 13,
+          "start": 3.466,
+          "end": 3.614
+        },
+        {
+          "sentence": "remaining-chapter-036-p0001-s1",
+          "word": 14,
+          "start": 3.614,
+          "end": 4.056
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0001_C36_S0001_LILY.mp3",
@@ -46,7 +141,36 @@
       "trim_end": 1.824,
       "duration": 1.824,
       "offset": 4.056,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0001-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0001-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.322
+        },
+        {
+          "sentence": "remaining-chapter-036-p0001-s2",
+          "word": 1,
+          "start": 0.322,
+          "end": 0.644
+        },
+        {
+          "sentence": "remaining-chapter-036-p0001-s2",
+          "word": 2,
+          "start": 0.644,
+          "end": 1.18
+        },
+        {
+          "sentence": "remaining-chapter-036-p0001-s2",
+          "word": 3,
+          "start": 1.18,
+          "end": 1.824
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0002_C36_S0002_LILY.mp3",
@@ -67,7 +191,30 @@
       "trim_end": 1.104,
       "duration": 1.104,
       "offset": 5.88,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0001-s3"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0001-s3",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.1
+        },
+        {
+          "sentence": "remaining-chapter-036-p0001-s3",
+          "word": 1,
+          "start": 0.1,
+          "end": 0.502
+        },
+        {
+          "sentence": "remaining-chapter-036-p0001-s3",
+          "word": 2,
+          "start": 0.502,
+          "end": 1.104
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0003_C36_S0003_LILY.mp3",
@@ -88,7 +235,30 @@
       "trim_end": 1.104,
       "duration": 1.104,
       "offset": 6.984,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0002-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0002-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.11
+        },
+        {
+          "sentence": "remaining-chapter-036-p0002-s1",
+          "word": 1,
+          "start": 0.11,
+          "end": 0.442
+        },
+        {
+          "sentence": "remaining-chapter-036-p0002-s1",
+          "word": 2,
+          "start": 0.442,
+          "end": 1.104
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0004_C36_S0004_LILY.mp3",
@@ -109,7 +279,30 @@
       "trim_end": 1.344,
       "duration": 1.344,
       "offset": 8.088,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0002-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0002-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.122
+        },
+        {
+          "sentence": "remaining-chapter-036-p0002-s2",
+          "word": 1,
+          "start": 0.122,
+          "end": 0.489
+        },
+        {
+          "sentence": "remaining-chapter-036-p0002-s2",
+          "word": 2,
+          "start": 0.489,
+          "end": 1.344
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0005_C36_S0005_LILY.mp3",
@@ -130,7 +323,48 @@
       "trim_end": 1.896,
       "duration": 1.896,
       "offset": 9.432,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0003-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0003-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.237
+        },
+        {
+          "sentence": "remaining-chapter-036-p0003-s1",
+          "word": 1,
+          "start": 0.237,
+          "end": 0.474
+        },
+        {
+          "sentence": "remaining-chapter-036-p0003-s1",
+          "word": 2,
+          "start": 0.474,
+          "end": 0.79
+        },
+        {
+          "sentence": "remaining-chapter-036-p0003-s1",
+          "word": 3,
+          "start": 0.79,
+          "end": 1.027
+        },
+        {
+          "sentence": "remaining-chapter-036-p0003-s1",
+          "word": 4,
+          "start": 1.027,
+          "end": 1.264
+        },
+        {
+          "sentence": "remaining-chapter-036-p0003-s1",
+          "word": 5,
+          "start": 1.264,
+          "end": 1.896
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0006_C36_S0006_LILY.mp3",
@@ -151,7 +385,60 @@
       "trim_end": 3.264,
       "duration": 3.264,
       "offset": 11.328,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0003-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0003-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.306
+        },
+        {
+          "sentence": "remaining-chapter-036-p0003-s2",
+          "word": 1,
+          "start": 0.306,
+          "end": 0.816
+        },
+        {
+          "sentence": "remaining-chapter-036-p0003-s2",
+          "word": 2,
+          "start": 0.816,
+          "end": 1.02
+        },
+        {
+          "sentence": "remaining-chapter-036-p0003-s2",
+          "word": 3,
+          "start": 1.02,
+          "end": 1.53
+        },
+        {
+          "sentence": "remaining-chapter-036-p0003-s2",
+          "word": 4,
+          "start": 1.53,
+          "end": 1.836
+        },
+        {
+          "sentence": "remaining-chapter-036-p0003-s2",
+          "word": 5,
+          "start": 1.836,
+          "end": 2.55
+        },
+        {
+          "sentence": "remaining-chapter-036-p0003-s2",
+          "word": 6,
+          "start": 2.55,
+          "end": 2.754
+        },
+        {
+          "sentence": "remaining-chapter-036-p0003-s2",
+          "word": 7,
+          "start": 2.754,
+          "end": 3.264
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0007_C36_S0007_LILY.mp3",
@@ -172,7 +459,84 @@
       "trim_end": 2.688,
       "duration": 2.688,
       "offset": 14.592,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0004-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0004-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.197
+        },
+        {
+          "sentence": "remaining-chapter-036-p0004-s1",
+          "word": 1,
+          "start": 0.197,
+          "end": 0.393
+        },
+        {
+          "sentence": "remaining-chapter-036-p0004-s1",
+          "word": 2,
+          "start": 0.393,
+          "end": 0.459
+        },
+        {
+          "sentence": "remaining-chapter-036-p0004-s1",
+          "word": 3,
+          "start": 0.459,
+          "end": 0.787
+        },
+        {
+          "sentence": "remaining-chapter-036-p0004-s1",
+          "word": 4,
+          "start": 0.787,
+          "end": 0.918
+        },
+        {
+          "sentence": "remaining-chapter-036-p0004-s1",
+          "word": 5,
+          "start": 0.918,
+          "end": 1.18
+        },
+        {
+          "sentence": "remaining-chapter-036-p0004-s1",
+          "word": 6,
+          "start": 1.18,
+          "end": 1.311
+        },
+        {
+          "sentence": "remaining-chapter-036-p0004-s1",
+          "word": 7,
+          "start": 1.311,
+          "end": 1.508
+        },
+        {
+          "sentence": "remaining-chapter-036-p0004-s1",
+          "word": 8,
+          "start": 1.508,
+          "end": 1.705
+        },
+        {
+          "sentence": "remaining-chapter-036-p0004-s1",
+          "word": 9,
+          "start": 1.705,
+          "end": 2.164
+        },
+        {
+          "sentence": "remaining-chapter-036-p0004-s1",
+          "word": 10,
+          "start": 2.164,
+          "end": 2.491
+        },
+        {
+          "sentence": "remaining-chapter-036-p0004-s1",
+          "word": 11,
+          "start": 2.491,
+          "end": 2.688
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0008_C36_S0008_LILY.mp3",
@@ -193,7 +557,30 @@
       "trim_end": 1.176,
       "duration": 1.176,
       "offset": 17.28,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0005-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0005-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.504
+        },
+        {
+          "sentence": "remaining-chapter-036-p0005-s1",
+          "word": 1,
+          "start": 0.504,
+          "end": 0.756
+        },
+        {
+          "sentence": "remaining-chapter-036-p0005-s1",
+          "word": 2,
+          "start": 0.756,
+          "end": 1.176
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0009_C36_S0009_LILY.mp3",
@@ -221,7 +608,72 @@
       "trim_end": 2.688,
       "duration": 2.688,
       "offset": 18.456,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0005-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0005-s1",
+          "word": 3,
+          "start": 0.0,
+          "end": 0.075
+        },
+        {
+          "sentence": "remaining-chapter-036-p0005-s1",
+          "word": 4,
+          "start": 0.075,
+          "end": 0.597
+        },
+        {
+          "sentence": "remaining-chapter-036-p0005-s1",
+          "word": 5,
+          "start": 0.597,
+          "end": 0.896
+        },
+        {
+          "sentence": "remaining-chapter-036-p0005-s1",
+          "word": 6,
+          "start": 0.896,
+          "end": 0.971
+        },
+        {
+          "sentence": "remaining-chapter-036-p0005-s1",
+          "word": 7,
+          "start": 0.971,
+          "end": 1.344
+        },
+        {
+          "sentence": "remaining-chapter-036-p0005-s1",
+          "word": 8,
+          "start": 1.344,
+          "end": 1.568
+        },
+        {
+          "sentence": "remaining-chapter-036-p0005-s1",
+          "word": 9,
+          "start": 1.568,
+          "end": 1.792
+        },
+        {
+          "sentence": "remaining-chapter-036-p0005-s1",
+          "word": 10,
+          "start": 1.792,
+          "end": 1.941
+        },
+        {
+          "sentence": "remaining-chapter-036-p0005-s1",
+          "word": 11,
+          "start": 1.941,
+          "end": 2.165
+        },
+        {
+          "sentence": "remaining-chapter-036-p0005-s1",
+          "word": 12,
+          "start": 2.165,
+          "end": 2.688
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0010_C36_S0010_LILY.mp3",
@@ -242,7 +694,42 @@
       "trim_end": 1.824,
       "duration": 1.824,
       "offset": 21.144,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0006-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0006-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.228
+        },
+        {
+          "sentence": "remaining-chapter-036-p0006-s1",
+          "word": 1,
+          "start": 0.228,
+          "end": 0.608
+        },
+        {
+          "sentence": "remaining-chapter-036-p0006-s1",
+          "word": 2,
+          "start": 0.608,
+          "end": 0.836
+        },
+        {
+          "sentence": "remaining-chapter-036-p0006-s1",
+          "word": 3,
+          "start": 0.836,
+          "end": 1.216
+        },
+        {
+          "sentence": "remaining-chapter-036-p0006-s1",
+          "word": 4,
+          "start": 1.216,
+          "end": 1.824
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0011_C36_S0011_LILY.mp3",
@@ -263,7 +750,54 @@
       "trim_end": 2.616,
       "duration": 2.616,
       "offset": 22.968,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0006-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0006-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.231
+        },
+        {
+          "sentence": "remaining-chapter-036-p0006-s2",
+          "word": 1,
+          "start": 0.231,
+          "end": 0.539
+        },
+        {
+          "sentence": "remaining-chapter-036-p0006-s2",
+          "word": 2,
+          "start": 0.539,
+          "end": 0.923
+        },
+        {
+          "sentence": "remaining-chapter-036-p0006-s2",
+          "word": 3,
+          "start": 0.923,
+          "end": 1.308
+        },
+        {
+          "sentence": "remaining-chapter-036-p0006-s2",
+          "word": 4,
+          "start": 1.308,
+          "end": 1.847
+        },
+        {
+          "sentence": "remaining-chapter-036-p0006-s2",
+          "word": 5,
+          "start": 1.847,
+          "end": 2.077
+        },
+        {
+          "sentence": "remaining-chapter-036-p0006-s2",
+          "word": 6,
+          "start": 2.077,
+          "end": 2.616
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0012_C36_S0012_LILY.mp3",
@@ -284,7 +818,54 @@
       "trim_end": 2.448,
       "duration": 2.448,
       "offset": 25.584,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0006-s3"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0006-s3",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.229
+        },
+        {
+          "sentence": "remaining-chapter-036-p0006-s3",
+          "word": 1,
+          "start": 0.229,
+          "end": 0.612
+        },
+        {
+          "sentence": "remaining-chapter-036-p0006-s3",
+          "word": 2,
+          "start": 0.612,
+          "end": 0.994
+        },
+        {
+          "sentence": "remaining-chapter-036-p0006-s3",
+          "word": 3,
+          "start": 0.994,
+          "end": 1.224
+        },
+        {
+          "sentence": "remaining-chapter-036-p0006-s3",
+          "word": 4,
+          "start": 1.224,
+          "end": 1.76
+        },
+        {
+          "sentence": "remaining-chapter-036-p0006-s3",
+          "word": 5,
+          "start": 1.76,
+          "end": 1.989
+        },
+        {
+          "sentence": "remaining-chapter-036-p0006-s3",
+          "word": 6,
+          "start": 1.989,
+          "end": 2.448
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0013_C36_S0013_LILY.mp3",
@@ -305,7 +886,162 @@
       "trim_end": 7.728,
       "duration": 7.728,
       "offset": 28.032,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0007-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0007-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.332
+        },
+        {
+          "sentence": "remaining-chapter-036-p0007-s1",
+          "word": 1,
+          "start": 0.332,
+          "end": 0.415
+        },
+        {
+          "sentence": "remaining-chapter-036-p0007-s1",
+          "word": 2,
+          "start": 0.415,
+          "end": 0.665
+        },
+        {
+          "sentence": "remaining-chapter-036-p0007-s1",
+          "word": 3,
+          "start": 0.665,
+          "end": 0.831
+        },
+        {
+          "sentence": "remaining-chapter-036-p0007-s1",
+          "word": 4,
+          "start": 0.831,
+          "end": 1.579
+        },
+        {
+          "sentence": "remaining-chapter-036-p0007-s1",
+          "word": 5,
+          "start": 1.579,
+          "end": 1.662
+        },
+        {
+          "sentence": "remaining-chapter-036-p0007-s1",
+          "word": 6,
+          "start": 1.662,
+          "end": 1.994
+        },
+        {
+          "sentence": "remaining-chapter-036-p0007-s1",
+          "word": 7,
+          "start": 1.994,
+          "end": 2.244
+        },
+        {
+          "sentence": "remaining-chapter-036-p0007-s1",
+          "word": 8,
+          "start": 2.244,
+          "end": 2.493
+        },
+        {
+          "sentence": "remaining-chapter-036-p0007-s1",
+          "word": 9,
+          "start": 2.493,
+          "end": 2.908
+        },
+        {
+          "sentence": "remaining-chapter-036-p0007-s1",
+          "word": 10,
+          "start": 2.908,
+          "end": 3.241
+        },
+        {
+          "sentence": "remaining-chapter-036-p0007-s1",
+          "word": 11,
+          "start": 3.241,
+          "end": 3.573
+        },
+        {
+          "sentence": "remaining-chapter-036-p0007-s1",
+          "word": 12,
+          "start": 3.573,
+          "end": 3.822
+        },
+        {
+          "sentence": "remaining-chapter-036-p0007-s1",
+          "word": 13,
+          "start": 3.822,
+          "end": 4.155
+        },
+        {
+          "sentence": "remaining-chapter-036-p0007-s1",
+          "word": 14,
+          "start": 4.155,
+          "end": 4.57
+        },
+        {
+          "sentence": "remaining-chapter-036-p0007-s1",
+          "word": 15,
+          "start": 4.57,
+          "end": 4.737
+        },
+        {
+          "sentence": "remaining-chapter-036-p0007-s1",
+          "word": 16,
+          "start": 4.737,
+          "end": 5.069
+        },
+        {
+          "sentence": "remaining-chapter-036-p0007-s1",
+          "word": 17,
+          "start": 5.069,
+          "end": 5.817
+        },
+        {
+          "sentence": "remaining-chapter-036-p0007-s1",
+          "word": 18,
+          "start": 5.817,
+          "end": 6.066
+        },
+        {
+          "sentence": "remaining-chapter-036-p0007-s1",
+          "word": 19,
+          "start": 6.066,
+          "end": 6.482
+        },
+        {
+          "sentence": "remaining-chapter-036-p0007-s1",
+          "word": 20,
+          "start": 6.482,
+          "end": 6.648
+        },
+        {
+          "sentence": "remaining-chapter-036-p0007-s1",
+          "word": 21,
+          "start": 6.648,
+          "end": 6.98
+        },
+        {
+          "sentence": "remaining-chapter-036-p0007-s1",
+          "word": 22,
+          "start": 6.98,
+          "end": 7.146
+        },
+        {
+          "sentence": "remaining-chapter-036-p0007-s1",
+          "word": 23,
+          "start": 7.146,
+          "end": 7.313
+        },
+        {
+          "sentence": "remaining-chapter-036-p0007-s1",
+          "word": 24,
+          "start": 7.313,
+          "end": 7.728
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0014_C36_S0014_LILY.mp3",
@@ -326,7 +1062,48 @@
       "trim_end": 1.896,
       "duration": 1.896,
       "offset": 35.76,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0007-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0007-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.165
+        },
+        {
+          "sentence": "remaining-chapter-036-p0007-s2",
+          "word": 1,
+          "start": 0.165,
+          "end": 0.577
+        },
+        {
+          "sentence": "remaining-chapter-036-p0007-s2",
+          "word": 2,
+          "start": 0.577,
+          "end": 1.072
+        },
+        {
+          "sentence": "remaining-chapter-036-p0007-s2",
+          "word": 3,
+          "start": 1.072,
+          "end": 1.237
+        },
+        {
+          "sentence": "remaining-chapter-036-p0007-s2",
+          "word": 4,
+          "start": 1.237,
+          "end": 1.401
+        },
+        {
+          "sentence": "remaining-chapter-036-p0007-s2",
+          "word": 5,
+          "start": 1.401,
+          "end": 1.896
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0015_C36_S0015_LILY.mp3",
@@ -354,7 +1131,138 @@
       "trim_end": 7.416,
       "duration": 7.416,
       "offset": 37.656,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0007-s3"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0007-s3",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.247
+        },
+        {
+          "sentence": "remaining-chapter-036-p0007-s3",
+          "word": 1,
+          "start": 0.247,
+          "end": 0.494
+        },
+        {
+          "sentence": "remaining-chapter-036-p0007-s3",
+          "word": 2,
+          "start": 0.494,
+          "end": 0.906
+        },
+        {
+          "sentence": "remaining-chapter-036-p0007-s3",
+          "word": 3,
+          "start": 0.906,
+          "end": 1.401
+        },
+        {
+          "sentence": "remaining-chapter-036-p0007-s3",
+          "word": 4,
+          "start": 1.401,
+          "end": 1.566
+        },
+        {
+          "sentence": "remaining-chapter-036-p0007-s3",
+          "word": 5,
+          "start": 1.566,
+          "end": 1.895
+        },
+        {
+          "sentence": "remaining-chapter-036-p0007-s3",
+          "word": 6,
+          "start": 1.895,
+          "end": 2.06
+        },
+        {
+          "sentence": "remaining-chapter-036-p0007-s3",
+          "word": 7,
+          "start": 2.06,
+          "end": 2.472
+        },
+        {
+          "sentence": "remaining-chapter-036-p0007-s3",
+          "word": 8,
+          "start": 2.472,
+          "end": 2.637
+        },
+        {
+          "sentence": "remaining-chapter-036-p0007-s3",
+          "word": 9,
+          "start": 2.637,
+          "end": 3.214
+        },
+        {
+          "sentence": "remaining-chapter-036-p0007-s3",
+          "word": 10,
+          "start": 3.214,
+          "end": 3.626
+        },
+        {
+          "sentence": "remaining-chapter-036-p0007-s3",
+          "word": 11,
+          "start": 3.626,
+          "end": 4.285
+        },
+        {
+          "sentence": "remaining-chapter-036-p0007-s3",
+          "word": 12,
+          "start": 4.285,
+          "end": 4.779
+        },
+        {
+          "sentence": "remaining-chapter-036-p0007-s3",
+          "word": 13,
+          "start": 4.779,
+          "end": 5.109
+        },
+        {
+          "sentence": "remaining-chapter-036-p0007-s3",
+          "word": 14,
+          "start": 5.109,
+          "end": 5.356
+        },
+        {
+          "sentence": "remaining-chapter-036-p0007-s3",
+          "word": 15,
+          "start": 5.356,
+          "end": 5.768
+        },
+        {
+          "sentence": "remaining-chapter-036-p0007-s3",
+          "word": 16,
+          "start": 5.768,
+          "end": 6.18
+        },
+        {
+          "sentence": "remaining-chapter-036-p0007-s3",
+          "word": 17,
+          "start": 6.18,
+          "end": 6.345
+        },
+        {
+          "sentence": "remaining-chapter-036-p0007-s3",
+          "word": 18,
+          "start": 6.345,
+          "end": 6.592
+        },
+        {
+          "sentence": "remaining-chapter-036-p0007-s3",
+          "word": 19,
+          "start": 6.592,
+          "end": 6.757
+        },
+        {
+          "sentence": "remaining-chapter-036-p0007-s3",
+          "word": 20,
+          "start": 6.757,
+          "end": 7.416
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0016_C36_S0016_LILY.mp3",
@@ -375,7 +1283,42 @@
       "trim_end": 1.416,
       "duration": 1.416,
       "offset": 45.072,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0008-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0008-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.135
+        },
+        {
+          "sentence": "remaining-chapter-036-p0008-s1",
+          "word": 1,
+          "start": 0.135,
+          "end": 0.607
+        },
+        {
+          "sentence": "remaining-chapter-036-p0008-s1",
+          "word": 2,
+          "start": 0.607,
+          "end": 0.944
+        },
+        {
+          "sentence": "remaining-chapter-036-p0008-s1",
+          "word": 3,
+          "start": 0.944,
+          "end": 1.079
+        },
+        {
+          "sentence": "remaining-chapter-036-p0008-s1",
+          "word": 4,
+          "start": 1.079,
+          "end": 1.416
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0017_C36_S0017_LILY.mp3",
@@ -396,7 +1339,66 @@
       "trim_end": 2.616,
       "duration": 2.616,
       "offset": 46.488,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0008-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0008-s1",
+          "word": 5,
+          "start": 0.0,
+          "end": 0.087
+        },
+        {
+          "sentence": "remaining-chapter-036-p0008-s1",
+          "word": 6,
+          "start": 0.087,
+          "end": 0.436
+        },
+        {
+          "sentence": "remaining-chapter-036-p0008-s1",
+          "word": 7,
+          "start": 0.436,
+          "end": 0.698
+        },
+        {
+          "sentence": "remaining-chapter-036-p0008-s1",
+          "word": 8,
+          "start": 0.698,
+          "end": 0.872
+        },
+        {
+          "sentence": "remaining-chapter-036-p0008-s1",
+          "word": 9,
+          "start": 0.872,
+          "end": 0.959
+        },
+        {
+          "sentence": "remaining-chapter-036-p0008-s1",
+          "word": 10,
+          "start": 0.959,
+          "end": 1.395
+        },
+        {
+          "sentence": "remaining-chapter-036-p0008-s1",
+          "word": 11,
+          "start": 1.395,
+          "end": 1.657
+        },
+        {
+          "sentence": "remaining-chapter-036-p0008-s1",
+          "word": 12,
+          "start": 1.657,
+          "end": 2.093
+        },
+        {
+          "sentence": "remaining-chapter-036-p0008-s1",
+          "word": 13,
+          "start": 2.093,
+          "end": 2.616
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0018_C36_S0018_LILY.mp3",
@@ -417,7 +1419,42 @@
       "trim_end": 1.344,
       "duration": 1.344,
       "offset": 49.104,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0008-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0008-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.244
+        },
+        {
+          "sentence": "remaining-chapter-036-p0008-s2",
+          "word": 1,
+          "start": 0.244,
+          "end": 0.489
+        },
+        {
+          "sentence": "remaining-chapter-036-p0008-s2",
+          "word": 2,
+          "start": 0.489,
+          "end": 0.672
+        },
+        {
+          "sentence": "remaining-chapter-036-p0008-s2",
+          "word": 3,
+          "start": 0.672,
+          "end": 0.977
+        },
+        {
+          "sentence": "remaining-chapter-036-p0008-s2",
+          "word": 4,
+          "start": 0.977,
+          "end": 1.344
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0019_C36_S0019_LILY.mp3",
@@ -438,7 +1475,66 @@
       "trim_end": 5.184,
       "duration": 5.184,
       "offset": 50.448,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0009-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0009-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.882
+        },
+        {
+          "sentence": "remaining-chapter-036-p0009-s1",
+          "word": 1,
+          "start": 0.882,
+          "end": 1.544
+        },
+        {
+          "sentence": "remaining-chapter-036-p0009-s1",
+          "word": 2,
+          "start": 1.544,
+          "end": 2.206
+        },
+        {
+          "sentence": "remaining-chapter-036-p0009-s1",
+          "word": 3,
+          "start": 2.206,
+          "end": 2.537
+        },
+        {
+          "sentence": "remaining-chapter-036-p0009-s1",
+          "word": 4,
+          "start": 2.537,
+          "end": 2.868
+        },
+        {
+          "sentence": "remaining-chapter-036-p0009-s1",
+          "word": 5,
+          "start": 2.868,
+          "end": 3.86
+        },
+        {
+          "sentence": "remaining-chapter-036-p0009-s1",
+          "word": 6,
+          "start": 3.86,
+          "end": 4.191
+        },
+        {
+          "sentence": "remaining-chapter-036-p0009-s1",
+          "word": 7,
+          "start": 4.191,
+          "end": 4.522
+        },
+        {
+          "sentence": "remaining-chapter-036-p0009-s1",
+          "word": 9,
+          "start": 4.522,
+          "end": 5.184
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0020_C36_S0020_LILY.mp3",
@@ -466,7 +1562,30 @@
       "trim_end": 1.728,
       "duration": 1.728,
       "offset": 55.632,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0010-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0010-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.864
+        },
+        {
+          "sentence": "remaining-chapter-036-p0010-s1",
+          "word": 1,
+          "start": 0.864,
+          "end": 0.987
+        },
+        {
+          "sentence": "remaining-chapter-036-p0010-s1",
+          "word": 2,
+          "start": 0.987,
+          "end": 1.728
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0021_C36_S0021_LILY.mp3",
@@ -487,7 +1606,36 @@
       "trim_end": 1.584,
       "duration": 1.584,
       "offset": 57.36,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0010-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0010-s1",
+          "word": 3,
+          "start": 0.0,
+          "end": 0.288
+        },
+        {
+          "sentence": "remaining-chapter-036-p0010-s1",
+          "word": 4,
+          "start": 0.288,
+          "end": 0.648
+        },
+        {
+          "sentence": "remaining-chapter-036-p0010-s1",
+          "word": 5,
+          "start": 0.648,
+          "end": 0.864
+        },
+        {
+          "sentence": "remaining-chapter-036-p0010-s1",
+          "word": 6,
+          "start": 0.864,
+          "end": 1.584
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0022_C36_S0022_LILY.mp3",
@@ -508,7 +1656,54 @@
       "trim_end": 2.208,
       "duration": 2.208,
       "offset": 58.944,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0010-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0010-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.228
+        },
+        {
+          "sentence": "remaining-chapter-036-p0010-s2",
+          "word": 1,
+          "start": 0.228,
+          "end": 0.609
+        },
+        {
+          "sentence": "remaining-chapter-036-p0010-s2",
+          "word": 2,
+          "start": 0.609,
+          "end": 0.838
+        },
+        {
+          "sentence": "remaining-chapter-036-p0010-s2",
+          "word": 3,
+          "start": 0.838,
+          "end": 1.142
+        },
+        {
+          "sentence": "remaining-chapter-036-p0010-s2",
+          "word": 4,
+          "start": 1.142,
+          "end": 1.523
+        },
+        {
+          "sentence": "remaining-chapter-036-p0010-s2",
+          "word": 5,
+          "start": 1.523,
+          "end": 1.675
+        },
+        {
+          "sentence": "remaining-chapter-036-p0010-s2",
+          "word": 6,
+          "start": 1.675,
+          "end": 2.208
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0023_C36_S0023_LILY.mp3",
@@ -536,7 +1731,126 @@
       "trim_end": 7.968,
       "duration": 7.968,
       "offset": 61.152,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0011-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0011-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.263
+        },
+        {
+          "sentence": "remaining-chapter-036-p0011-s1",
+          "word": 1,
+          "start": 0.263,
+          "end": 0.963
+        },
+        {
+          "sentence": "remaining-chapter-036-p0011-s1",
+          "word": 2,
+          "start": 0.963,
+          "end": 1.489
+        },
+        {
+          "sentence": "remaining-chapter-036-p0011-s1",
+          "word": 3,
+          "start": 1.489,
+          "end": 1.664
+        },
+        {
+          "sentence": "remaining-chapter-036-p0011-s1",
+          "word": 4,
+          "start": 1.664,
+          "end": 2.014
+        },
+        {
+          "sentence": "remaining-chapter-036-p0011-s1",
+          "word": 5,
+          "start": 2.014,
+          "end": 2.627
+        },
+        {
+          "sentence": "remaining-chapter-036-p0011-s1",
+          "word": 6,
+          "start": 2.627,
+          "end": 3.152
+        },
+        {
+          "sentence": "remaining-chapter-036-p0011-s1",
+          "word": 7,
+          "start": 3.152,
+          "end": 3.502
+        },
+        {
+          "sentence": "remaining-chapter-036-p0011-s1",
+          "word": 8,
+          "start": 3.502,
+          "end": 3.765
+        },
+        {
+          "sentence": "remaining-chapter-036-p0011-s1",
+          "word": 9,
+          "start": 3.765,
+          "end": 4.29
+        },
+        {
+          "sentence": "remaining-chapter-036-p0011-s1",
+          "word": 10,
+          "start": 4.29,
+          "end": 4.641
+        },
+        {
+          "sentence": "remaining-chapter-036-p0011-s1",
+          "word": 11,
+          "start": 4.641,
+          "end": 4.903
+        },
+        {
+          "sentence": "remaining-chapter-036-p0011-s1",
+          "word": 12,
+          "start": 4.903,
+          "end": 4.991
+        },
+        {
+          "sentence": "remaining-chapter-036-p0011-s1",
+          "word": 13,
+          "start": 4.991,
+          "end": 5.429
+        },
+        {
+          "sentence": "remaining-chapter-036-p0011-s1",
+          "word": 14,
+          "start": 5.429,
+          "end": 6.217
+        },
+        {
+          "sentence": "remaining-chapter-036-p0011-s1",
+          "word": 15,
+          "start": 6.217,
+          "end": 6.479
+        },
+        {
+          "sentence": "remaining-chapter-036-p0011-s1",
+          "word": 16,
+          "start": 6.479,
+          "end": 7.268
+        },
+        {
+          "sentence": "remaining-chapter-036-p0011-s1",
+          "word": 17,
+          "start": 7.268,
+          "end": 7.618
+        },
+        {
+          "sentence": "remaining-chapter-036-p0011-s1",
+          "word": 18,
+          "start": 7.618,
+          "end": 7.968
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0024_C36_S0024_LILY.mp3",
@@ -557,7 +1871,108 @@
       "trim_end": 6.144,
       "duration": 6.144,
       "offset": 69.12,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0011-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0011-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.246
+        },
+        {
+          "sentence": "remaining-chapter-036-p0011-s2",
+          "word": 1,
+          "start": 0.246,
+          "end": 0.573
+        },
+        {
+          "sentence": "remaining-chapter-036-p0011-s2",
+          "word": 2,
+          "start": 0.573,
+          "end": 0.901
+        },
+        {
+          "sentence": "remaining-chapter-036-p0011-s2",
+          "word": 3,
+          "start": 0.901,
+          "end": 1.065
+        },
+        {
+          "sentence": "remaining-chapter-036-p0011-s2",
+          "word": 4,
+          "start": 1.065,
+          "end": 1.638
+        },
+        {
+          "sentence": "remaining-chapter-036-p0011-s2",
+          "word": 5,
+          "start": 1.638,
+          "end": 1.884
+        },
+        {
+          "sentence": "remaining-chapter-036-p0011-s2",
+          "word": 6,
+          "start": 1.884,
+          "end": 2.458
+        },
+        {
+          "sentence": "remaining-chapter-036-p0011-s2",
+          "word": 7,
+          "start": 2.458,
+          "end": 2.703
+        },
+        {
+          "sentence": "remaining-chapter-036-p0011-s2",
+          "word": 8,
+          "start": 2.703,
+          "end": 2.949
+        },
+        {
+          "sentence": "remaining-chapter-036-p0011-s2",
+          "word": 9,
+          "start": 2.949,
+          "end": 3.441
+        },
+        {
+          "sentence": "remaining-chapter-036-p0011-s2",
+          "word": 10,
+          "start": 3.441,
+          "end": 4.014
+        },
+        {
+          "sentence": "remaining-chapter-036-p0011-s2",
+          "word": 11,
+          "start": 4.014,
+          "end": 4.588
+        },
+        {
+          "sentence": "remaining-chapter-036-p0011-s2",
+          "word": 12,
+          "start": 4.588,
+          "end": 4.833
+        },
+        {
+          "sentence": "remaining-chapter-036-p0011-s2",
+          "word": 13,
+          "start": 4.833,
+          "end": 5.243
+        },
+        {
+          "sentence": "remaining-chapter-036-p0011-s2",
+          "word": 14,
+          "start": 5.243,
+          "end": 5.489
+        },
+        {
+          "sentence": "remaining-chapter-036-p0011-s2",
+          "word": 15,
+          "start": 5.489,
+          "end": 6.144
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0025_C36_S0025_LILY.mp3",
@@ -578,7 +1993,78 @@
       "trim_end": 4.464,
       "duration": 4.464,
       "offset": 75.264,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0012-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0012-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.093
+        },
+        {
+          "sentence": "remaining-chapter-036-p0012-s1",
+          "word": 1,
+          "start": 0.093,
+          "end": 0.744
+        },
+        {
+          "sentence": "remaining-chapter-036-p0012-s1",
+          "word": 2,
+          "start": 0.744,
+          "end": 1.116
+        },
+        {
+          "sentence": "remaining-chapter-036-p0012-s1",
+          "word": 3,
+          "start": 1.116,
+          "end": 1.395
+        },
+        {
+          "sentence": "remaining-chapter-036-p0012-s1",
+          "word": 4,
+          "start": 1.395,
+          "end": 2.139
+        },
+        {
+          "sentence": "remaining-chapter-036-p0012-s1",
+          "word": 5,
+          "start": 2.139,
+          "end": 2.418
+        },
+        {
+          "sentence": "remaining-chapter-036-p0012-s1",
+          "word": 6,
+          "start": 2.418,
+          "end": 2.79
+        },
+        {
+          "sentence": "remaining-chapter-036-p0012-s1",
+          "word": 7,
+          "start": 2.79,
+          "end": 3.534
+        },
+        {
+          "sentence": "remaining-chapter-036-p0012-s1",
+          "word": 8,
+          "start": 3.534,
+          "end": 3.72
+        },
+        {
+          "sentence": "remaining-chapter-036-p0012-s1",
+          "word": 9,
+          "start": 3.72,
+          "end": 3.999
+        },
+        {
+          "sentence": "remaining-chapter-036-p0012-s1",
+          "word": 10,
+          "start": 3.999,
+          "end": 4.464
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0026_C36_S0026_LILY.mp3",
@@ -599,7 +2085,84 @@
       "trim_end": 3.816,
       "duration": 3.816,
       "offset": 79.728,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0013-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0013-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.197
+        },
+        {
+          "sentence": "remaining-chapter-036-p0013-s1",
+          "word": 1,
+          "start": 0.197,
+          "end": 0.592
+        },
+        {
+          "sentence": "remaining-chapter-036-p0013-s1",
+          "word": 2,
+          "start": 0.592,
+          "end": 0.79
+        },
+        {
+          "sentence": "remaining-chapter-036-p0013-s1",
+          "word": 3,
+          "start": 0.79,
+          "end": 1.316
+        },
+        {
+          "sentence": "remaining-chapter-036-p0013-s1",
+          "word": 4,
+          "start": 1.316,
+          "end": 1.513
+        },
+        {
+          "sentence": "remaining-chapter-036-p0013-s1",
+          "word": 5,
+          "start": 1.513,
+          "end": 1.711
+        },
+        {
+          "sentence": "remaining-chapter-036-p0013-s1",
+          "word": 6,
+          "start": 1.711,
+          "end": 2.369
+        },
+        {
+          "sentence": "remaining-chapter-036-p0013-s1",
+          "word": 7,
+          "start": 2.369,
+          "end": 2.829
+        },
+        {
+          "sentence": "remaining-chapter-036-p0013-s1",
+          "word": 8,
+          "start": 2.829,
+          "end": 2.961
+        },
+        {
+          "sentence": "remaining-chapter-036-p0013-s1",
+          "word": 9,
+          "start": 2.961,
+          "end": 3.224
+        },
+        {
+          "sentence": "remaining-chapter-036-p0013-s1",
+          "word": 10,
+          "start": 3.224,
+          "end": 3.421
+        },
+        {
+          "sentence": "remaining-chapter-036-p0013-s1",
+          "word": 11,
+          "start": 3.421,
+          "end": 3.816
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0027_C36_S0027_LILY.mp3",
@@ -620,7 +2183,72 @@
       "trim_end": 3.984,
       "duration": 3.984,
       "offset": 83.544,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0013-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0013-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.346
+        },
+        {
+          "sentence": "remaining-chapter-036-p0013-s2",
+          "word": 1,
+          "start": 0.346,
+          "end": 0.606
+        },
+        {
+          "sentence": "remaining-chapter-036-p0013-s2",
+          "word": 2,
+          "start": 0.606,
+          "end": 1.126
+        },
+        {
+          "sentence": "remaining-chapter-036-p0013-s2",
+          "word": 3,
+          "start": 1.126,
+          "end": 1.905
+        },
+        {
+          "sentence": "remaining-chapter-036-p0013-s2",
+          "word": 4,
+          "start": 1.905,
+          "end": 2.165
+        },
+        {
+          "sentence": "remaining-chapter-036-p0013-s2",
+          "word": 5,
+          "start": 2.165,
+          "end": 2.252
+        },
+        {
+          "sentence": "remaining-chapter-036-p0013-s2",
+          "word": 6,
+          "start": 2.252,
+          "end": 2.858
+        },
+        {
+          "sentence": "remaining-chapter-036-p0013-s2",
+          "word": 7,
+          "start": 2.858,
+          "end": 3.118
+        },
+        {
+          "sentence": "remaining-chapter-036-p0013-s2",
+          "word": 8,
+          "start": 3.118,
+          "end": 3.638
+        },
+        {
+          "sentence": "remaining-chapter-036-p0013-s2",
+          "word": 9,
+          "start": 3.638,
+          "end": 3.984
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0028_C36_S0028_LILY.mp3",
@@ -641,7 +2269,102 @@
       "trim_end": 5.088,
       "duration": 5.088,
       "offset": 87.528,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0013-s3"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0013-s3",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.154
+        },
+        {
+          "sentence": "remaining-chapter-036-p0013-s3",
+          "word": 1,
+          "start": 0.154,
+          "end": 0.54
+        },
+        {
+          "sentence": "remaining-chapter-036-p0013-s3",
+          "word": 2,
+          "start": 0.54,
+          "end": 0.848
+        },
+        {
+          "sentence": "remaining-chapter-036-p0013-s3",
+          "word": 3,
+          "start": 0.848,
+          "end": 1.156
+        },
+        {
+          "sentence": "remaining-chapter-036-p0013-s3",
+          "word": 4,
+          "start": 1.156,
+          "end": 1.619
+        },
+        {
+          "sentence": "remaining-chapter-036-p0013-s3",
+          "word": 5,
+          "start": 1.619,
+          "end": 1.927
+        },
+        {
+          "sentence": "remaining-chapter-036-p0013-s3",
+          "word": 6,
+          "start": 1.927,
+          "end": 2.313
+        },
+        {
+          "sentence": "remaining-chapter-036-p0013-s3",
+          "word": 7,
+          "start": 2.313,
+          "end": 2.544
+        },
+        {
+          "sentence": "remaining-chapter-036-p0013-s3",
+          "word": 8,
+          "start": 2.544,
+          "end": 2.698
+        },
+        {
+          "sentence": "remaining-chapter-036-p0013-s3",
+          "word": 9,
+          "start": 2.698,
+          "end": 2.929
+        },
+        {
+          "sentence": "remaining-chapter-036-p0013-s3",
+          "word": 10,
+          "start": 2.929,
+          "end": 3.7
+        },
+        {
+          "sentence": "remaining-chapter-036-p0013-s3",
+          "word": 11,
+          "start": 3.7,
+          "end": 3.777
+        },
+        {
+          "sentence": "remaining-chapter-036-p0013-s3",
+          "word": 12,
+          "start": 3.777,
+          "end": 4.163
+        },
+        {
+          "sentence": "remaining-chapter-036-p0013-s3",
+          "word": 13,
+          "start": 4.163,
+          "end": 4.703
+        },
+        {
+          "sentence": "remaining-chapter-036-p0013-s3",
+          "word": 14,
+          "start": 4.703,
+          "end": 5.088
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0029_C36_S0029_LILY.mp3",
@@ -662,7 +2385,36 @@
       "trim_end": 1.728,
       "duration": 1.728,
       "offset": 92.616,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0014-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0014-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.259
+        },
+        {
+          "sentence": "remaining-chapter-036-p0014-s1",
+          "word": 1,
+          "start": 0.259,
+          "end": 0.864
+        },
+        {
+          "sentence": "remaining-chapter-036-p0014-s1",
+          "word": 2,
+          "start": 0.864,
+          "end": 1.123
+        },
+        {
+          "sentence": "remaining-chapter-036-p0014-s1",
+          "word": 3,
+          "start": 1.123,
+          "end": 1.728
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0030_C36_S0030_SAM.mp3",
@@ -683,7 +2435,30 @@
       "trim_end": 1.248,
       "duration": 1.248,
       "offset": 94.344,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0014-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0014-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.25
+        },
+        {
+          "sentence": "remaining-chapter-036-p0014-s2",
+          "word": 1,
+          "start": 0.25,
+          "end": 0.749
+        },
+        {
+          "sentence": "remaining-chapter-036-p0014-s2",
+          "word": 2,
+          "start": 0.749,
+          "end": 1.248
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0031_C36_S0031_SAM.mp3",
@@ -704,7 +2479,48 @@
       "trim_end": 1.824,
       "duration": 1.824,
       "offset": 95.592,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0014-s3"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0014-s3",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.107
+        },
+        {
+          "sentence": "remaining-chapter-036-p0014-s3",
+          "word": 1,
+          "start": 0.107,
+          "end": 0.536
+        },
+        {
+          "sentence": "remaining-chapter-036-p0014-s3",
+          "word": 2,
+          "start": 0.536,
+          "end": 0.858
+        },
+        {
+          "sentence": "remaining-chapter-036-p0014-s3",
+          "word": 3,
+          "start": 0.858,
+          "end": 1.073
+        },
+        {
+          "sentence": "remaining-chapter-036-p0014-s3",
+          "word": 4,
+          "start": 1.073,
+          "end": 1.395
+        },
+        {
+          "sentence": "remaining-chapter-036-p0014-s3",
+          "word": 5,
+          "start": 1.395,
+          "end": 1.824
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0032_C36_S0032_SAM.mp3",
@@ -725,7 +2541,36 @@
       "trim_end": 1.344,
       "duration": 1.344,
       "offset": 97.416,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0014-s4"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0014-s4",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.224
+        },
+        {
+          "sentence": "remaining-chapter-036-p0014-s4",
+          "word": 1,
+          "start": 0.224,
+          "end": 0.448
+        },
+        {
+          "sentence": "remaining-chapter-036-p0014-s4",
+          "word": 2,
+          "start": 0.448,
+          "end": 0.971
+        },
+        {
+          "sentence": "remaining-chapter-036-p0014-s4",
+          "word": 3,
+          "start": 0.971,
+          "end": 1.344
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0033_C36_S0033_LILY.mp3",
@@ -746,7 +2591,42 @@
       "trim_end": 1.896,
       "duration": 1.896,
       "offset": 98.76,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0015-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0015-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.172
+        },
+        {
+          "sentence": "remaining-chapter-036-p0015-s1",
+          "word": 1,
+          "start": 0.172,
+          "end": 0.689
+        },
+        {
+          "sentence": "remaining-chapter-036-p0015-s1",
+          "word": 2,
+          "start": 0.689,
+          "end": 1.293
+        },
+        {
+          "sentence": "remaining-chapter-036-p0015-s1",
+          "word": 3,
+          "start": 1.293,
+          "end": 1.465
+        },
+        {
+          "sentence": "remaining-chapter-036-p0015-s1",
+          "word": 4,
+          "start": 1.465,
+          "end": 1.896
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0034_C36_S0034_LILY.mp3",
@@ -767,7 +2647,24 @@
       "trim_end": 0.768,
       "duration": 0.768,
       "offset": 100.656,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0015-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0015-s1",
+          "word": 5,
+          "start": 0.0,
+          "end": 0.154
+        },
+        {
+          "sentence": "remaining-chapter-036-p0015-s1",
+          "word": 6,
+          "start": 0.154,
+          "end": 0.768
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0035_C36_S0035_LILY.mp3",
@@ -788,7 +2685,96 @@
       "trim_end": 4.128,
       "duration": 4.128,
       "offset": 101.424,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0016-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0016-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.225
+        },
+        {
+          "sentence": "remaining-chapter-036-p0016-s1",
+          "word": 1,
+          "start": 0.225,
+          "end": 0.751
+        },
+        {
+          "sentence": "remaining-chapter-036-p0016-s1",
+          "word": 2,
+          "start": 0.751,
+          "end": 0.976
+        },
+        {
+          "sentence": "remaining-chapter-036-p0016-s1",
+          "word": 3,
+          "start": 0.976,
+          "end": 1.276
+        },
+        {
+          "sentence": "remaining-chapter-036-p0016-s1",
+          "word": 4,
+          "start": 1.276,
+          "end": 1.651
+        },
+        {
+          "sentence": "remaining-chapter-036-p0016-s1",
+          "word": 5,
+          "start": 1.651,
+          "end": 1.876
+        },
+        {
+          "sentence": "remaining-chapter-036-p0016-s1",
+          "word": 6,
+          "start": 1.876,
+          "end": 2.252
+        },
+        {
+          "sentence": "remaining-chapter-036-p0016-s1",
+          "word": 7,
+          "start": 2.252,
+          "end": 2.777
+        },
+        {
+          "sentence": "remaining-chapter-036-p0016-s1",
+          "word": 8,
+          "start": 2.777,
+          "end": 2.927
+        },
+        {
+          "sentence": "remaining-chapter-036-p0016-s1",
+          "word": 9,
+          "start": 2.927,
+          "end": 3.152
+        },
+        {
+          "sentence": "remaining-chapter-036-p0016-s1",
+          "word": 10,
+          "start": 3.152,
+          "end": 3.453
+        },
+        {
+          "sentence": "remaining-chapter-036-p0016-s1",
+          "word": 11,
+          "start": 3.453,
+          "end": 3.603
+        },
+        {
+          "sentence": "remaining-chapter-036-p0016-s1",
+          "word": 12,
+          "start": 3.603,
+          "end": 3.753
+        },
+        {
+          "sentence": "remaining-chapter-036-p0016-s1",
+          "word": 13,
+          "start": 3.753,
+          "end": 4.128
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0036_C36_S0036_SAM.mp3",
@@ -809,7 +2795,42 @@
       "trim_end": 1.824,
       "duration": 1.824,
       "offset": 105.552,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0016-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0016-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.561
+        },
+        {
+          "sentence": "remaining-chapter-036-p0016-s2",
+          "word": 1,
+          "start": 0.561,
+          "end": 0.772
+        },
+        {
+          "sentence": "remaining-chapter-036-p0016-s2",
+          "word": 2,
+          "start": 0.772,
+          "end": 0.982
+        },
+        {
+          "sentence": "remaining-chapter-036-p0016-s2",
+          "word": 3,
+          "start": 0.982,
+          "end": 1.333
+        },
+        {
+          "sentence": "remaining-chapter-036-p0016-s2",
+          "word": 4,
+          "start": 1.333,
+          "end": 1.824
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0037_C36_S0037_LILY.mp3",
@@ -830,7 +2851,30 @@
       "trim_end": 1.488,
       "duration": 1.488,
       "offset": 107.376,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0017-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0017-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.438
+        },
+        {
+          "sentence": "remaining-chapter-036-p0017-s1",
+          "word": 1,
+          "start": 0.438,
+          "end": 0.963
+        },
+        {
+          "sentence": "remaining-chapter-036-p0017-s1",
+          "word": 2,
+          "start": 0.963,
+          "end": 1.488
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0038_C36_S0038_LILY.mp3",
@@ -858,7 +2902,18 @@
       "trim_end": 0.696,
       "duration": 0.696,
       "offset": 108.864,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0017-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0017-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.696
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0039_C36_S0039_LILY.mp3",
@@ -879,7 +2934,114 @@
       "trim_end": 4.464,
       "duration": 4.464,
       "offset": 109.56,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0018-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0018-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.203
+        },
+        {
+          "sentence": "remaining-chapter-036-p0018-s1",
+          "word": 1,
+          "start": 0.203,
+          "end": 0.609
+        },
+        {
+          "sentence": "remaining-chapter-036-p0018-s1",
+          "word": 2,
+          "start": 0.609,
+          "end": 0.744
+        },
+        {
+          "sentence": "remaining-chapter-036-p0018-s1",
+          "word": 3,
+          "start": 0.744,
+          "end": 1.217
+        },
+        {
+          "sentence": "remaining-chapter-036-p0018-s1",
+          "word": 4,
+          "start": 1.217,
+          "end": 1.42
+        },
+        {
+          "sentence": "remaining-chapter-036-p0018-s1",
+          "word": 5,
+          "start": 1.42,
+          "end": 1.759
+        },
+        {
+          "sentence": "remaining-chapter-036-p0018-s1",
+          "word": 6,
+          "start": 1.759,
+          "end": 1.894
+        },
+        {
+          "sentence": "remaining-chapter-036-p0018-s1",
+          "word": 7,
+          "start": 1.894,
+          "end": 1.961
+        },
+        {
+          "sentence": "remaining-chapter-036-p0018-s1",
+          "word": 8,
+          "start": 1.961,
+          "end": 2.232
+        },
+        {
+          "sentence": "remaining-chapter-036-p0018-s1",
+          "word": 9,
+          "start": 2.232,
+          "end": 2.503
+        },
+        {
+          "sentence": "remaining-chapter-036-p0018-s1",
+          "word": 10,
+          "start": 2.503,
+          "end": 2.57
+        },
+        {
+          "sentence": "remaining-chapter-036-p0018-s1",
+          "word": 11,
+          "start": 2.57,
+          "end": 2.705
+        },
+        {
+          "sentence": "remaining-chapter-036-p0018-s1",
+          "word": 12,
+          "start": 2.705,
+          "end": 2.908
+        },
+        {
+          "sentence": "remaining-chapter-036-p0018-s1",
+          "word": 13,
+          "start": 2.908,
+          "end": 3.517
+        },
+        {
+          "sentence": "remaining-chapter-036-p0018-s1",
+          "word": 14,
+          "start": 3.517,
+          "end": 3.923
+        },
+        {
+          "sentence": "remaining-chapter-036-p0018-s1",
+          "word": 15,
+          "start": 3.923,
+          "end": 4.126
+        },
+        {
+          "sentence": "remaining-chapter-036-p0018-s1",
+          "word": 16,
+          "start": 4.126,
+          "end": 4.464
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0040_C36_S0040_LILY.mp3",
@@ -900,7 +3062,24 @@
       "trim_end": 1.104,
       "duration": 1.104,
       "offset": 114.024,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0019-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0019-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.552
+        },
+        {
+          "sentence": "remaining-chapter-036-p0019-s1",
+          "word": 1,
+          "start": 0.552,
+          "end": 1.104
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0041_C36_S0041_LILY.mp3",
@@ -921,7 +3100,54 @@
       "trim_end": 3.024,
       "duration": 3.024,
       "offset": 115.128,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0019-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0019-s1",
+          "word": 2,
+          "start": 0.0,
+          "end": 0.938
+        },
+        {
+          "sentence": "remaining-chapter-036-p0019-s1",
+          "word": 3,
+          "start": 0.938,
+          "end": 1.251
+        },
+        {
+          "sentence": "remaining-chapter-036-p0019-s1",
+          "word": 4,
+          "start": 1.251,
+          "end": 1.668
+        },
+        {
+          "sentence": "remaining-chapter-036-p0019-s1",
+          "word": 5,
+          "start": 1.668,
+          "end": 1.981
+        },
+        {
+          "sentence": "remaining-chapter-036-p0019-s1",
+          "word": 6,
+          "start": 1.981,
+          "end": 2.398
+        },
+        {
+          "sentence": "remaining-chapter-036-p0019-s1",
+          "word": 7,
+          "start": 2.398,
+          "end": 2.607
+        },
+        {
+          "sentence": "remaining-chapter-036-p0019-s1",
+          "word": 8,
+          "start": 2.607,
+          "end": 3.024
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0042_C36_S0042_LILY.mp3",
@@ -942,7 +3168,78 @@
       "trim_end": 3.264,
       "duration": 3.264,
       "offset": 118.152,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0020-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0020-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.213
+        },
+        {
+          "sentence": "remaining-chapter-036-p0020-s1",
+          "word": 1,
+          "start": 0.213,
+          "end": 0.497
+        },
+        {
+          "sentence": "remaining-chapter-036-p0020-s1",
+          "word": 2,
+          "start": 0.497,
+          "end": 0.71
+        },
+        {
+          "sentence": "remaining-chapter-036-p0020-s1",
+          "word": 3,
+          "start": 0.71,
+          "end": 1.064
+        },
+        {
+          "sentence": "remaining-chapter-036-p0020-s1",
+          "word": 4,
+          "start": 1.064,
+          "end": 1.277
+        },
+        {
+          "sentence": "remaining-chapter-036-p0020-s1",
+          "word": 5,
+          "start": 1.277,
+          "end": 1.561
+        },
+        {
+          "sentence": "remaining-chapter-036-p0020-s1",
+          "word": 6,
+          "start": 1.561,
+          "end": 1.703
+        },
+        {
+          "sentence": "remaining-chapter-036-p0020-s1",
+          "word": 7,
+          "start": 1.703,
+          "end": 2.058
+        },
+        {
+          "sentence": "remaining-chapter-036-p0020-s1",
+          "word": 8,
+          "start": 2.058,
+          "end": 2.342
+        },
+        {
+          "sentence": "remaining-chapter-036-p0020-s1",
+          "word": 9,
+          "start": 2.342,
+          "end": 2.625
+        },
+        {
+          "sentence": "remaining-chapter-036-p0020-s1",
+          "word": 10,
+          "start": 2.625,
+          "end": 3.264
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0043_C36_S0043_LILY.mp3",
@@ -963,7 +3260,78 @@
       "trim_end": 3.336,
       "duration": 3.336,
       "offset": 121.416,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0020-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0020-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.257
+        },
+        {
+          "sentence": "remaining-chapter-036-p0020-s2",
+          "word": 1,
+          "start": 0.257,
+          "end": 0.599
+        },
+        {
+          "sentence": "remaining-chapter-036-p0020-s2",
+          "word": 2,
+          "start": 0.599,
+          "end": 0.855
+        },
+        {
+          "sentence": "remaining-chapter-036-p0020-s2",
+          "word": 3,
+          "start": 0.855,
+          "end": 1.112
+        },
+        {
+          "sentence": "remaining-chapter-036-p0020-s2",
+          "word": 4,
+          "start": 1.112,
+          "end": 1.283
+        },
+        {
+          "sentence": "remaining-chapter-036-p0020-s2",
+          "word": 5,
+          "start": 1.283,
+          "end": 1.967
+        },
+        {
+          "sentence": "remaining-chapter-036-p0020-s2",
+          "word": 6,
+          "start": 1.967,
+          "end": 2.31
+        },
+        {
+          "sentence": "remaining-chapter-036-p0020-s2",
+          "word": 7,
+          "start": 2.31,
+          "end": 2.395
+        },
+        {
+          "sentence": "remaining-chapter-036-p0020-s2",
+          "word": 8,
+          "start": 2.395,
+          "end": 2.737
+        },
+        {
+          "sentence": "remaining-chapter-036-p0020-s2",
+          "word": 9,
+          "start": 2.737,
+          "end": 2.908
+        },
+        {
+          "sentence": "remaining-chapter-036-p0020-s2",
+          "word": 10,
+          "start": 2.908,
+          "end": 3.336
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0044_C36_S0044_LILY.mp3",
@@ -984,7 +3352,54 @@
       "trim_end": 2.136,
       "duration": 2.136,
       "offset": 124.752,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0020-s3"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0020-s3",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.082
+        },
+        {
+          "sentence": "remaining-chapter-036-p0020-s3",
+          "word": 1,
+          "start": 0.082,
+          "end": 0.493
+        },
+        {
+          "sentence": "remaining-chapter-036-p0020-s3",
+          "word": 2,
+          "start": 0.493,
+          "end": 1.068
+        },
+        {
+          "sentence": "remaining-chapter-036-p0020-s3",
+          "word": 3,
+          "start": 1.068,
+          "end": 1.397
+        },
+        {
+          "sentence": "remaining-chapter-036-p0020-s3",
+          "word": 4,
+          "start": 1.397,
+          "end": 1.561
+        },
+        {
+          "sentence": "remaining-chapter-036-p0020-s3",
+          "word": 5,
+          "start": 1.561,
+          "end": 1.725
+        },
+        {
+          "sentence": "remaining-chapter-036-p0020-s3",
+          "word": 6,
+          "start": 1.725,
+          "end": 2.136
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0045_C36_S0045_LILY.mp3",
@@ -1005,7 +3420,48 @@
       "trim_end": 1.728,
       "duration": 1.728,
       "offset": 126.888,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0020-s4"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0020-s4",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.064
+        },
+        {
+          "sentence": "remaining-chapter-036-p0020-s4",
+          "word": 1,
+          "start": 0.064,
+          "end": 0.384
+        },
+        {
+          "sentence": "remaining-chapter-036-p0020-s4",
+          "word": 2,
+          "start": 0.384,
+          "end": 0.768
+        },
+        {
+          "sentence": "remaining-chapter-036-p0020-s4",
+          "word": 3,
+          "start": 0.768,
+          "end": 1.088
+        },
+        {
+          "sentence": "remaining-chapter-036-p0020-s4",
+          "word": 4,
+          "start": 1.088,
+          "end": 1.216
+        },
+        {
+          "sentence": "remaining-chapter-036-p0020-s4",
+          "word": 5,
+          "start": 1.216,
+          "end": 1.728
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0046_C36_S0046_LILY.mp3",
@@ -1026,7 +3482,18 @@
       "trim_end": 0.384,
       "duration": 0.384,
       "offset": 128.616,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0020-s5"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0020-s5",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.384
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0047_C36_S0047_LILY.mp3",
@@ -1047,7 +3514,96 @@
       "trim_end": 4.056,
       "duration": 4.056,
       "offset": 129.0,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0020-s6"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0020-s6",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.074
+        },
+        {
+          "sentence": "remaining-chapter-036-p0020-s6",
+          "word": 1,
+          "start": 0.074,
+          "end": 0.369
+        },
+        {
+          "sentence": "remaining-chapter-036-p0020-s6",
+          "word": 2,
+          "start": 0.369,
+          "end": 0.59
+        },
+        {
+          "sentence": "remaining-chapter-036-p0020-s6",
+          "word": 3,
+          "start": 0.59,
+          "end": 0.959
+        },
+        {
+          "sentence": "remaining-chapter-036-p0020-s6",
+          "word": 4,
+          "start": 0.959,
+          "end": 1.18
+        },
+        {
+          "sentence": "remaining-chapter-036-p0020-s6",
+          "word": 5,
+          "start": 1.18,
+          "end": 1.401
+        },
+        {
+          "sentence": "remaining-chapter-036-p0020-s6",
+          "word": 6,
+          "start": 1.401,
+          "end": 1.77
+        },
+        {
+          "sentence": "remaining-chapter-036-p0020-s6",
+          "word": 7,
+          "start": 1.77,
+          "end": 1.991
+        },
+        {
+          "sentence": "remaining-chapter-036-p0020-s6",
+          "word": 8,
+          "start": 1.991,
+          "end": 2.212
+        },
+        {
+          "sentence": "remaining-chapter-036-p0020-s6",
+          "word": 9,
+          "start": 2.212,
+          "end": 2.36
+        },
+        {
+          "sentence": "remaining-chapter-036-p0020-s6",
+          "word": 10,
+          "start": 2.36,
+          "end": 2.95
+        },
+        {
+          "sentence": "remaining-chapter-036-p0020-s6",
+          "word": 11,
+          "start": 2.95,
+          "end": 3.466
+        },
+        {
+          "sentence": "remaining-chapter-036-p0020-s6",
+          "word": 12,
+          "start": 3.466,
+          "end": 3.687
+        },
+        {
+          "sentence": "remaining-chapter-036-p0020-s6",
+          "word": 13,
+          "start": 3.687,
+          "end": 4.056
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0048_C36_S0048_LILY.mp3",
@@ -1068,7 +3624,24 @@
       "trim_end": 1.416,
       "duration": 1.416,
       "offset": 133.056,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0021-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0021-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.386
+        },
+        {
+          "sentence": "remaining-chapter-036-p0021-s1",
+          "word": 1,
+          "start": 0.386,
+          "end": 1.416
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0049_C36_S0049_SAM.mp3",
@@ -1089,7 +3662,36 @@
       "trim_end": 1.584,
       "duration": 1.584,
       "offset": 134.472,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0021-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0021-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.44
+        },
+        {
+          "sentence": "remaining-chapter-036-p0021-s2",
+          "word": 1,
+          "start": 0.44,
+          "end": 0.704
+        },
+        {
+          "sentence": "remaining-chapter-036-p0021-s2",
+          "word": 2,
+          "start": 0.704,
+          "end": 0.968
+        },
+        {
+          "sentence": "remaining-chapter-036-p0021-s2",
+          "word": 3,
+          "start": 0.968,
+          "end": 1.584
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0050_C36_S0050_LILY.mp3",
@@ -1110,7 +3712,36 @@
       "trim_end": 1.008,
       "duration": 1.008,
       "offset": 136.056,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0022-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0022-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.202
+        },
+        {
+          "sentence": "remaining-chapter-036-p0022-s1",
+          "word": 1,
+          "start": 0.202,
+          "end": 0.403
+        },
+        {
+          "sentence": "remaining-chapter-036-p0022-s1",
+          "word": 2,
+          "start": 0.403,
+          "end": 0.672
+        },
+        {
+          "sentence": "remaining-chapter-036-p0022-s1",
+          "word": 3,
+          "start": 0.672,
+          "end": 1.008
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0051_C36_S0051_LILY.mp3",
@@ -1131,7 +3762,48 @@
       "trim_end": 2.136,
       "duration": 2.136,
       "offset": 137.064,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0022-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0022-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.203
+        },
+        {
+          "sentence": "remaining-chapter-036-p0022-s2",
+          "word": 1,
+          "start": 0.203,
+          "end": 0.712
+        },
+        {
+          "sentence": "remaining-chapter-036-p0022-s2",
+          "word": 2,
+          "start": 0.712,
+          "end": 1.119
+        },
+        {
+          "sentence": "remaining-chapter-036-p0022-s2",
+          "word": 3,
+          "start": 1.119,
+          "end": 1.322
+        },
+        {
+          "sentence": "remaining-chapter-036-p0022-s2",
+          "word": 4,
+          "start": 1.322,
+          "end": 1.831
+        },
+        {
+          "sentence": "remaining-chapter-036-p0022-s2",
+          "word": 5,
+          "start": 1.831,
+          "end": 2.136
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0052_C36_S0052_LILY.mp3",
@@ -1159,7 +3831,55 @@
       "trim_end": 4.608,
       "duration": 4.608,
       "offset": 139.2,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0023-s1",
+        "remaining-chapter-036-p0023-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0023-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.658
+        },
+        {
+          "sentence": "remaining-chapter-036-p0023-s1",
+          "word": 1,
+          "start": 0.658,
+          "end": 1.317
+        },
+        {
+          "sentence": "remaining-chapter-036-p0023-s1",
+          "word": 2,
+          "start": 1.317,
+          "end": 1.81
+        },
+        {
+          "sentence": "remaining-chapter-036-p0023-s1",
+          "word": 3,
+          "start": 1.81,
+          "end": 3.127
+        },
+        {
+          "sentence": "remaining-chapter-036-p0023-s2",
+          "word": 0,
+          "start": 3.127,
+          "end": 3.621
+        },
+        {
+          "sentence": "remaining-chapter-036-p0023-s2",
+          "word": 3,
+          "start": 3.621,
+          "end": 4.114
+        },
+        {
+          "sentence": "remaining-chapter-036-p0023-s2",
+          "word": 5,
+          "start": 4.114,
+          "end": 4.608
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0053_C36_S0053_LILY.mp3",
@@ -1180,7 +3900,18 @@
       "trim_end": 3.816,
       "duration": 3.816,
       "offset": 143.808,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0023-s3"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0023-s3",
+          "word": 1,
+          "start": 0.0,
+          "end": 3.816
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0054_C36_S0054_LILY.mp3",
@@ -1201,7 +3932,60 @@
       "trim_end": 2.928,
       "duration": 2.928,
       "offset": 147.624,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0023-s3"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0023-s3",
+          "word": 2,
+          "start": 0.0,
+          "end": 0.283
+        },
+        {
+          "sentence": "remaining-chapter-036-p0023-s3",
+          "word": 3,
+          "start": 0.283,
+          "end": 0.661
+        },
+        {
+          "sentence": "remaining-chapter-036-p0023-s3",
+          "word": 4,
+          "start": 0.661,
+          "end": 0.85
+        },
+        {
+          "sentence": "remaining-chapter-036-p0023-s3",
+          "word": 5,
+          "start": 0.85,
+          "end": 1.228
+        },
+        {
+          "sentence": "remaining-chapter-036-p0023-s3",
+          "word": 6,
+          "start": 1.228,
+          "end": 1.889
+        },
+        {
+          "sentence": "remaining-chapter-036-p0023-s3",
+          "word": 7,
+          "start": 1.889,
+          "end": 2.078
+        },
+        {
+          "sentence": "remaining-chapter-036-p0023-s3",
+          "word": 8,
+          "start": 2.078,
+          "end": 2.645
+        },
+        {
+          "sentence": "remaining-chapter-036-p0023-s3",
+          "word": 9,
+          "start": 2.645,
+          "end": 2.928
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0055_C36_S0055_LILY.mp3",
@@ -1235,7 +4019,132 @@
       "trim_end": 6.864,
       "duration": 6.864,
       "offset": 150.552,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0024-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0024-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.079
+        },
+        {
+          "sentence": "remaining-chapter-036-p0024-s1",
+          "word": 1,
+          "start": 0.079,
+          "end": 0.394
+        },
+        {
+          "sentence": "remaining-chapter-036-p0024-s1",
+          "word": 2,
+          "start": 0.394,
+          "end": 0.631
+        },
+        {
+          "sentence": "remaining-chapter-036-p0024-s1",
+          "word": 3,
+          "start": 0.631,
+          "end": 1.026
+        },
+        {
+          "sentence": "remaining-chapter-036-p0024-s1",
+          "word": 4,
+          "start": 1.026,
+          "end": 1.341
+        },
+        {
+          "sentence": "remaining-chapter-036-p0024-s1",
+          "word": 5,
+          "start": 1.341,
+          "end": 1.894
+        },
+        {
+          "sentence": "remaining-chapter-036-p0024-s1",
+          "word": 6,
+          "start": 1.894,
+          "end": 1.972
+        },
+        {
+          "sentence": "remaining-chapter-036-p0024-s1",
+          "word": 7,
+          "start": 1.972,
+          "end": 2.367
+        },
+        {
+          "sentence": "remaining-chapter-036-p0024-s1",
+          "word": 8,
+          "start": 2.367,
+          "end": 2.525
+        },
+        {
+          "sentence": "remaining-chapter-036-p0024-s1",
+          "word": 9,
+          "start": 2.525,
+          "end": 3.077
+        },
+        {
+          "sentence": "remaining-chapter-036-p0024-s1",
+          "word": 10,
+          "start": 3.077,
+          "end": 3.314
+        },
+        {
+          "sentence": "remaining-chapter-036-p0024-s1",
+          "word": 11,
+          "start": 3.314,
+          "end": 3.708
+        },
+        {
+          "sentence": "remaining-chapter-036-p0024-s1",
+          "word": 12,
+          "start": 3.708,
+          "end": 4.339
+        },
+        {
+          "sentence": "remaining-chapter-036-p0024-s1",
+          "word": 13,
+          "start": 4.339,
+          "end": 4.655
+        },
+        {
+          "sentence": "remaining-chapter-036-p0024-s1",
+          "word": 14,
+          "start": 4.655,
+          "end": 5.128
+        },
+        {
+          "sentence": "remaining-chapter-036-p0024-s1",
+          "word": 15,
+          "start": 5.128,
+          "end": 5.286
+        },
+        {
+          "sentence": "remaining-chapter-036-p0024-s1",
+          "word": 16,
+          "start": 5.286,
+          "end": 5.602
+        },
+        {
+          "sentence": "remaining-chapter-036-p0024-s1",
+          "word": 17,
+          "start": 5.602,
+          "end": 5.838
+        },
+        {
+          "sentence": "remaining-chapter-036-p0024-s1",
+          "word": 18,
+          "start": 5.838,
+          "end": 6.548
+        },
+        {
+          "sentence": "remaining-chapter-036-p0024-s1",
+          "word": 19,
+          "start": 6.548,
+          "end": 6.864
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0056_C36_S0056_SAM.mp3",
@@ -1256,7 +4165,18 @@
       "trim_end": 1.248,
       "duration": 1.248,
       "offset": 157.416,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0025-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0025-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 1.248
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0057_C36_S0057_LILY.mp3",
@@ -1284,7 +4204,24 @@
       "trim_end": 1.416,
       "duration": 1.416,
       "offset": 158.664,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0025-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0025-s1",
+          "word": 1,
+          "start": 0.0,
+          "end": 0.425
+        },
+        {
+          "sentence": "remaining-chapter-036-p0025-s1",
+          "word": 2,
+          "start": 0.425,
+          "end": 1.416
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0058_C36_S0058_SAM.mp3",
@@ -1305,7 +4242,18 @@
       "trim_end": 1.488,
       "duration": 1.488,
       "offset": 160.08,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0025-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0025-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 1.488
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0059_C36_S0059_LILY.mp3",
@@ -1326,7 +4274,48 @@
       "trim_end": 1.416,
       "duration": 1.416,
       "offset": 161.568,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0026-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0026-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.129
+        },
+        {
+          "sentence": "remaining-chapter-036-p0026-s1",
+          "word": 1,
+          "start": 0.129,
+          "end": 0.322
+        },
+        {
+          "sentence": "remaining-chapter-036-p0026-s1",
+          "word": 2,
+          "start": 0.322,
+          "end": 0.708
+        },
+        {
+          "sentence": "remaining-chapter-036-p0026-s1",
+          "word": 3,
+          "start": 0.708,
+          "end": 0.837
+        },
+        {
+          "sentence": "remaining-chapter-036-p0026-s1",
+          "word": 4,
+          "start": 0.837,
+          "end": 1.094
+        },
+        {
+          "sentence": "remaining-chapter-036-p0026-s1",
+          "word": 5,
+          "start": 1.094,
+          "end": 1.416
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0060_C36_S0060_LILY.mp3",
@@ -1354,7 +4343,108 @@
       "trim_end": 6.456,
       "duration": 6.456,
       "offset": 162.984,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0026-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0026-s1",
+          "word": 6,
+          "start": 0.0,
+          "end": 0.675
+        },
+        {
+          "sentence": "remaining-chapter-036-p0026-s1",
+          "word": 7,
+          "start": 0.675,
+          "end": 1.349
+        },
+        {
+          "sentence": "remaining-chapter-036-p0026-s1",
+          "word": 8,
+          "start": 1.349,
+          "end": 1.638
+        },
+        {
+          "sentence": "remaining-chapter-036-p0026-s1",
+          "word": 9,
+          "start": 1.638,
+          "end": 1.927
+        },
+        {
+          "sentence": "remaining-chapter-036-p0026-s1",
+          "word": 10,
+          "start": 1.927,
+          "end": 2.409
+        },
+        {
+          "sentence": "remaining-chapter-036-p0026-s1",
+          "word": 11,
+          "start": 2.409,
+          "end": 2.698
+        },
+        {
+          "sentence": "remaining-chapter-036-p0026-s1",
+          "word": 12,
+          "start": 2.698,
+          "end": 2.794
+        },
+        {
+          "sentence": "remaining-chapter-036-p0026-s1",
+          "word": 13,
+          "start": 2.794,
+          "end": 3.469
+        },
+        {
+          "sentence": "remaining-chapter-036-p0026-s1",
+          "word": 14,
+          "start": 3.469,
+          "end": 3.854
+        },
+        {
+          "sentence": "remaining-chapter-036-p0026-s1",
+          "word": 15,
+          "start": 3.854,
+          "end": 4.143
+        },
+        {
+          "sentence": "remaining-chapter-036-p0026-s1",
+          "word": 16,
+          "start": 4.143,
+          "end": 4.432
+        },
+        {
+          "sentence": "remaining-chapter-036-p0026-s1",
+          "word": 17,
+          "start": 4.432,
+          "end": 4.625
+        },
+        {
+          "sentence": "remaining-chapter-036-p0026-s1",
+          "word": 18,
+          "start": 4.625,
+          "end": 5.3
+        },
+        {
+          "sentence": "remaining-chapter-036-p0026-s1",
+          "word": 19,
+          "start": 5.3,
+          "end": 5.781
+        },
+        {
+          "sentence": "remaining-chapter-036-p0026-s1",
+          "word": 20,
+          "start": 5.781,
+          "end": 6.167
+        },
+        {
+          "sentence": "remaining-chapter-036-p0026-s1",
+          "word": 21,
+          "start": 6.167,
+          "end": 6.456
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0061_C36_S0061_LILY.mp3",
@@ -1375,7 +4465,42 @@
       "trim_end": 1.488,
       "duration": 1.488,
       "offset": 169.44,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0027-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0027-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.283
+        },
+        {
+          "sentence": "remaining-chapter-036-p0027-s1",
+          "word": 1,
+          "start": 0.283,
+          "end": 0.567
+        },
+        {
+          "sentence": "remaining-chapter-036-p0027-s1",
+          "word": 2,
+          "start": 0.567,
+          "end": 0.638
+        },
+        {
+          "sentence": "remaining-chapter-036-p0027-s1",
+          "word": 3,
+          "start": 0.638,
+          "end": 0.779
+        },
+        {
+          "sentence": "remaining-chapter-036-p0027-s1",
+          "word": 4,
+          "start": 0.779,
+          "end": 1.488
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0062_C36_S0062_LILY.mp3",
@@ -1396,7 +4521,24 @@
       "trim_end": 1.344,
       "duration": 1.344,
       "offset": 170.928,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0027-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0027-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.299
+        },
+        {
+          "sentence": "remaining-chapter-036-p0027-s2",
+          "word": 1,
+          "start": 0.299,
+          "end": 1.344
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0063_C36_S0063_LILY.mp3",
@@ -1417,7 +4559,24 @@
       "trim_end": 1.344,
       "duration": 1.344,
       "offset": 172.272,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0027-s3"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0027-s3",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.224
+        },
+        {
+          "sentence": "remaining-chapter-036-p0027-s3",
+          "word": 1,
+          "start": 0.224,
+          "end": 1.344
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0064_C36_S0064_LILY.mp3",
@@ -1438,7 +4597,30 @@
       "trim_end": 2.064,
       "duration": 2.064,
       "offset": 173.616,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0028-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0028-s1",
+          "word": 2,
+          "start": 0.0,
+          "end": 0.722
+        },
+        {
+          "sentence": "remaining-chapter-036-p0028-s1",
+          "word": 3,
+          "start": 0.722,
+          "end": 1.032
+        },
+        {
+          "sentence": "remaining-chapter-036-p0028-s1",
+          "word": 4,
+          "start": 1.032,
+          "end": 2.064
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0065_C36_S0065_LILY.mp3",
@@ -1459,7 +4641,42 @@
       "trim_end": 1.248,
       "duration": 1.248,
       "offset": 175.68,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0028-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0028-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.078
+        },
+        {
+          "sentence": "remaining-chapter-036-p0028-s2",
+          "word": 1,
+          "start": 0.078,
+          "end": 0.234
+        },
+        {
+          "sentence": "remaining-chapter-036-p0028-s2",
+          "word": 2,
+          "start": 0.234,
+          "end": 0.468
+        },
+        {
+          "sentence": "remaining-chapter-036-p0028-s2",
+          "word": 3,
+          "start": 0.468,
+          "end": 0.624
+        },
+        {
+          "sentence": "remaining-chapter-036-p0028-s2",
+          "word": 4,
+          "start": 0.624,
+          "end": 1.248
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0066_C36_S0066_LILY.mp3",
@@ -1487,7 +4704,80 @@
       "trim_end": 3.984,
       "duration": 3.984,
       "offset": 176.928,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0029-s1",
+        "remaining-chapter-036-p0029-s2",
+        "remaining-chapter-036-p0030-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0029-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.278
+        },
+        {
+          "sentence": "remaining-chapter-036-p0029-s1",
+          "word": 1,
+          "start": 0.278,
+          "end": 0.649
+        },
+        {
+          "sentence": "remaining-chapter-036-p0029-s1",
+          "word": 2,
+          "start": 0.649,
+          "end": 0.927
+        },
+        {
+          "sentence": "remaining-chapter-036-p0029-s1",
+          "word": 3,
+          "start": 0.927,
+          "end": 1.297
+        },
+        {
+          "sentence": "remaining-chapter-036-p0029-s1",
+          "word": 4,
+          "start": 1.297,
+          "end": 1.482
+        },
+        {
+          "sentence": "remaining-chapter-036-p0029-s1",
+          "word": 5,
+          "start": 1.482,
+          "end": 1.76
+        },
+        {
+          "sentence": "remaining-chapter-036-p0029-s1",
+          "word": 6,
+          "start": 1.76,
+          "end": 2.316
+        },
+        {
+          "sentence": "remaining-chapter-036-p0029-s1",
+          "word": 7,
+          "start": 2.316,
+          "end": 2.687
+        },
+        {
+          "sentence": "remaining-chapter-036-p0029-s1",
+          "word": 8,
+          "start": 2.687,
+          "end": 3.335
+        },
+        {
+          "sentence": "remaining-chapter-036-p0029-s2",
+          "word": 0,
+          "start": 3.335,
+          "end": 3.613
+        },
+        {
+          "sentence": "remaining-chapter-036-p0030-s1",
+          "word": 2,
+          "start": 3.613,
+          "end": 3.984
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0067_C36_S0067_LILY.mp3",
@@ -1508,7 +4798,18 @@
       "trim_end": 2.784,
       "duration": 2.784,
       "offset": 180.912,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0031-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0031-s1",
+          "word": 6,
+          "start": 0.0,
+          "end": 2.784
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0068_C36_S0068_LILY.mp3",
@@ -1529,7 +4830,18 @@
       "trim_end": 1.344,
       "duration": 1.344,
       "offset": 183.696,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0031-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0031-s1",
+          "word": 9,
+          "start": 0.0,
+          "end": 1.344
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0069_C36_S0069_LILY.mp3",
@@ -1550,7 +4862,50 @@
       "trim_end": 2.208,
       "duration": 2.208,
       "offset": 185.04,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0031-s1",
+        "remaining-chapter-036-p0031-s2",
+        "remaining-chapter-036-p0032-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0031-s1",
+          "word": 10,
+          "start": 0.0,
+          "end": 0.189
+        },
+        {
+          "sentence": "remaining-chapter-036-p0031-s1",
+          "word": 11,
+          "start": 0.189,
+          "end": 0.505
+        },
+        {
+          "sentence": "remaining-chapter-036-p0031-s2",
+          "word": 0,
+          "start": 0.505,
+          "end": 0.883
+        },
+        {
+          "sentence": "remaining-chapter-036-p0032-s1",
+          "word": 0,
+          "start": 0.883,
+          "end": 1.451
+        },
+        {
+          "sentence": "remaining-chapter-036-p0032-s1",
+          "word": 1,
+          "start": 1.451,
+          "end": 1.766
+        },
+        {
+          "sentence": "remaining-chapter-036-p0032-s1",
+          "word": 2,
+          "start": 1.766,
+          "end": 2.208
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0070_C36_S0070_LILY.mp3",
@@ -1571,7 +4926,24 @@
       "trim_end": 2.928,
       "duration": 2.928,
       "offset": 187.248,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0032-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0032-s1",
+          "word": 5,
+          "start": 0.0,
+          "end": 1.098
+        },
+        {
+          "sentence": "remaining-chapter-036-p0032-s1",
+          "word": 6,
+          "start": 1.098,
+          "end": 2.928
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0071_C36_S0071_LILY.mp3",
@@ -1599,7 +4971,31 @@
       "trim_end": 3.504,
       "duration": 3.504,
       "offset": 190.176,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0033-s1",
+        "remaining-chapter-036-p0034-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0033-s1",
+          "word": 10,
+          "start": 0.0,
+          "end": 1.168
+        },
+        {
+          "sentence": "remaining-chapter-036-p0034-s2",
+          "word": 0,
+          "start": 1.168,
+          "end": 2.725
+        },
+        {
+          "sentence": "remaining-chapter-036-p0034-s2",
+          "word": 1,
+          "start": 2.725,
+          "end": 3.504
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0072_C36_S0072_LILY.mp3",
@@ -1620,7 +5016,24 @@
       "trim_end": 3.504,
       "duration": 3.504,
       "offset": 193.68,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0035-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0035-s1",
+          "word": 2,
+          "start": 0.0,
+          "end": 1.168
+        },
+        {
+          "sentence": "remaining-chapter-036-p0035-s1",
+          "word": 3,
+          "start": 1.168,
+          "end": 3.504
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0073_C36_S0073_LILY.mp3",
@@ -1648,7 +5061,103 @@
       "trim_end": 8.856,
       "duration": 8.856,
       "offset": 197.184,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0035-s1",
+        "remaining-chapter-036-p0035-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0035-s1",
+          "word": 4,
+          "start": 0.0,
+          "end": 0.415
+        },
+        {
+          "sentence": "remaining-chapter-036-p0035-s1",
+          "word": 5,
+          "start": 0.415,
+          "end": 0.969
+        },
+        {
+          "sentence": "remaining-chapter-036-p0035-s1",
+          "word": 6,
+          "start": 0.969,
+          "end": 1.107
+        },
+        {
+          "sentence": "remaining-chapter-036-p0035-s1",
+          "word": 7,
+          "start": 1.107,
+          "end": 2.076
+        },
+        {
+          "sentence": "remaining-chapter-036-p0035-s1",
+          "word": 8,
+          "start": 2.076,
+          "end": 2.768
+        },
+        {
+          "sentence": "remaining-chapter-036-p0035-s1",
+          "word": 9,
+          "start": 2.768,
+          "end": 3.044
+        },
+        {
+          "sentence": "remaining-chapter-036-p0035-s1",
+          "word": 10,
+          "start": 3.044,
+          "end": 3.183
+        },
+        {
+          "sentence": "remaining-chapter-036-p0035-s1",
+          "word": 11,
+          "start": 3.183,
+          "end": 4.013
+        },
+        {
+          "sentence": "remaining-chapter-036-p0035-s1",
+          "word": 12,
+          "start": 4.013,
+          "end": 4.843
+        },
+        {
+          "sentence": "remaining-chapter-036-p0035-s1",
+          "word": 13,
+          "start": 4.843,
+          "end": 5.95
+        },
+        {
+          "sentence": "remaining-chapter-036-p0035-s1",
+          "word": 14,
+          "start": 5.95,
+          "end": 6.642
+        },
+        {
+          "sentence": "remaining-chapter-036-p0035-s1",
+          "word": 15,
+          "start": 6.642,
+          "end": 7.195
+        },
+        {
+          "sentence": "remaining-chapter-036-p0035-s2",
+          "word": 0,
+          "start": 7.195,
+          "end": 7.887
+        },
+        {
+          "sentence": "remaining-chapter-036-p0035-s2",
+          "word": 1,
+          "start": 7.887,
+          "end": 8.441
+        },
+        {
+          "sentence": "remaining-chapter-036-p0035-s2",
+          "word": 2,
+          "start": 8.441,
+          "end": 8.856
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0074_C36_S0074_LILY.mp3",
@@ -1669,7 +5178,18 @@
       "trim_end": 6.528,
       "duration": 6.528,
       "offset": 206.04,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0035-s3"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0035-s3",
+          "word": 0,
+          "start": 0.0,
+          "end": 6.528
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0075_C36_S0075_LILY.mp3",
@@ -1690,7 +5210,42 @@
       "trim_end": 2.064,
       "duration": 2.064,
       "offset": 212.568,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0035-s3"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0035-s3",
+          "word": 1,
+          "start": 0.0,
+          "end": 0.159
+        },
+        {
+          "sentence": "remaining-chapter-036-p0035-s3",
+          "word": 2,
+          "start": 0.159,
+          "end": 1.111
+        },
+        {
+          "sentence": "remaining-chapter-036-p0035-s3",
+          "word": 3,
+          "start": 1.111,
+          "end": 1.429
+        },
+        {
+          "sentence": "remaining-chapter-036-p0035-s3",
+          "word": 4,
+          "start": 1.429,
+          "end": 1.746
+        },
+        {
+          "sentence": "remaining-chapter-036-p0035-s3",
+          "word": 5,
+          "start": 1.746,
+          "end": 2.064
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0076_C36_S0076_LILY.mp3",
@@ -1711,7 +5266,25 @@
       "trim_end": 4.224,
       "duration": 4.224,
       "offset": 214.632,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0035-s3",
+        "remaining-chapter-036-p0037-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0035-s3",
+          "word": 10,
+          "start": 0.0,
+          "end": 1.408
+        },
+        {
+          "sentence": "remaining-chapter-036-p0037-s1",
+          "word": 0,
+          "start": 1.408,
+          "end": 4.224
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0077_C36_S0077_LILY.mp3",
@@ -1732,7 +5305,18 @@
       "trim_end": 1.728,
       "duration": 1.728,
       "offset": 218.856,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0037-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0037-s1",
+          "word": 1,
+          "start": 0.0,
+          "end": 1.728
+        }
+      ]
     },
     {
       "src": "audio/ch36/clips/WYTT_C36_V06_0078_C36_S0078_LILY.mp3",
@@ -1760,7 +5344,18 @@
       "trim_end": 1.248,
       "duration": 1.248,
       "offset": 220.584,
-      "timing_coverage": 1.0
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-036-p0037-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-036-p0037-s1",
+          "word": 1,
+          "start": 0.0,
+          "end": 1.248
+        }
+      ]
     }
   ]
 }
