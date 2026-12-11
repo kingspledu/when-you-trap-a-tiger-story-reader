@@ -2,12 +2,28 @@
  'use strict';
  const root=document.documentElement, version='audio-20261121-v3';
  const panel=document.createElement('section');panel.className='audiobook';panel.setAttribute('aria-label','오디오북');
- panel.innerHTML=`<div class="audio-controls"><button type="button" class="audio-play" aria-label="오디오북 재생">▶ 듣기</button><button type="button" class="audio-prev" aria-label="이전 구간">⏮</button><button type="button" class="audio-next" aria-label="다음 구간">⏭</button><select class="audio-chapter" aria-label="오디오북 장 선택"></select><select class="audio-rate" aria-label="재생 속도"><option value="0.75">0.75×</option><option value="1" selected>1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option></select><label class="audio-follow"><input type="checkbox" checked>본문 따라가기</label><button type="button" class="audio-close" aria-label="오디오북 접기">⌄</button></div><div class="audio-progress"><input type="range" min="0" max="1" value="0" step="0.1" aria-label="장 재생 위치"><output>0:00 / 0:00</output></div><p class="audio-status" role="status" aria-live="polite">오디오북 준비 중…</p>`;
+ panel.innerHTML=`<div class="audio-controls"><button type="button" class="audio-play" aria-label="오디오북 재생">▶ 듣기</button><button type="button" class="audio-prev" aria-label="이전 구간">⏮</button><button type="button" class="audio-next" aria-label="다음 구간">⏭</button><select class="audio-chapter" aria-label="오디오북 장 선택"></select><select class="audio-rate" aria-label="재생 속도"><option value="0.75">0.75×</option><option value="1" selected>1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option></select><label class="audio-follow"><input type="checkbox" checked>본문 따라가기</label><button type="button" class="audio-close" aria-label="오디오북 접기">⌄</button></div><div class="audio-progress"><input type="range" min="0" max="1" value="0" step="0.1" aria-label="장 재생 위치"><output>0:00 / 0:00</output></div><div class="bgm-bar"><button type="button" class="bgm-toggle" aria-label="배경음악 켜기/끄기">♪ BGM 켜짐</button><label class="bgm-vol-wrap"><span>음량</span><input type="range" class="bgm-vol" min="0" max="1" step="0.05" value="0.35" aria-label="배경음악 기본 볼륨"></label><select class="bgm-duck" aria-label="낭독 시 배경음악 볼륨 비율"><option value="0.3" selected>낭독 시 30%</option><option value="0.2">낭독 시 20%</option><option value="0.4">낭독 시 40%</option><option value="0">낭독 시 음소거</option></select><span class="bgm-cue">30장부터 BGM 적용</span></div><p class="audio-status" role="status" aria-live="polite">오디오북 준비 중…</p>`;
  document.body.append(panel);
  const $=s=>panel.querySelector(s), play=$('.audio-play'),chapter=$('.audio-chapter'),rate=$('.audio-rate'),seek=$('input[type=range]'),status=$('.audio-status'),output=$('output'),follow=$('.audio-follow input');
- const mediaMode=new URLSearchParams(location.search).get('audioMode')==='media';const audio=mediaMode?new TigerMediaPlayer():new TigerClipPlayer();let preloaded=null,book=null,track=null,index=0,loading=false,playing=false,frame=0,generation=0,retries=0,activeWord=null,activeSentences=[],lastFollow=null,saveAt=0,selection=0;
+ const mediaMode=new URLSearchParams(location.search).get('audioMode')==='media';const audio=mediaMode?new TigerMediaPlayer():new TigerClipPlayer();const bgm=window.TigerBgmPlayer?new window.TigerBgmPlayer():null;let preloaded=null,book=null,track=null,index=0,loading=false,playing=false,frame=0,generation=0,retries=0,activeWord=null,activeSentences=[],lastFollow=null,saveAt=0,selection=0;
+ if(bgm){
+  const bgmBtn=$('.bgm-toggle'),bgmVol=$('.bgm-vol'),bgmDuck=$('.bgm-duck'),bgmCue=$('.bgm-cue');
+  const syncBgmUi=st=>{
+   bgmBtn.textContent=st.enabled?'♪ BGM 켜짐':'♪ BGM 꺼짐';
+   bgmBtn.classList.toggle('is-off',!st.enabled);
+   bgmVol.value=String(st.baseVolume);
+   bgmDuck.value=String(st.duckRatio);
+   if(!st.enabled)bgmCue.textContent='배경음악 꺼짐';
+   else if(st.cue)bgmCue.textContent=`${st.chapter}장 · ${st.cue.cue_id} ${st.cue.title_ko}${st.ducked?` (${Math.round(st.duckRatio*100)}% 덕킹)`:''}`;
+   else bgmCue.textContent=`${st.minChapter}장부터 BGM 적용`;
+  };
+  bgm.onChange(syncBgmUi);syncBgmUi(bgm.getState());
+  bgmBtn.onclick=()=>bgm.setEnabled(!bgm.enabled);
+  bgmVol.oninput=()=>bgm.setBaseVolume(Number(bgmVol.value));
+  bgmDuck.onchange=()=>bgm.setDuckRatio(Number(bgmDuck.value));
+ }
  const mode=document.createElement('a');const modeUrl=new URL(location.href);modeUrl.searchParams.set('audioMode',mediaMode?'precise':'media');mode.href=modeUrl.href;mode.textContent=mediaMode?'정밀 연결 모드로 전환':'호환 재생 모드 시험';mode.style.cssText='font-size:11px;text-decoration:underline';panel.append(mode);
- addEventListener('tiger-stop-audio',()=>{audio.pause();cancelAnimationFrame(frame);clear();if(audio.media){audio.media.removeAttribute('src');audio.media.load()}else{audio.cache.clear();audio.pending.clear();audio.ctx?.close();audio.ctx=null;}});
+ addEventListener('tiger-stop-audio',()=>{audio.pause();bgm?.stop();cancelAnimationFrame(frame);clear();if(audio.media){audio.media.removeAttribute('src');audio.media.load()}else{audio.cache.clear();audio.pending.clear();audio.ctx?.close();audio.ctx=null;}});
  const domWords=new Map(),sentenceNodes=new Map();const token=/[A-Za-z0-9]+(?:['’][A-Za-z0-9]+)*/g;
  const storage='tiger-audiobook:'+location.pathname;
  if('mediaSession'in navigator){for(const [action,handler] of Object.entries({play:()=>audio.play().then(tick),pause:()=>{audio.pause();cancelAnimationFrame(frame)},previoustrack:()=>{const previous=book?.chapters.find(c=>c.chapter===track?.chapter-1);if(previous)select(previous.chapter,true)},nexttrack:()=>{const next=book?.chapters.find(c=>c.chapter===track?.chapter+1);if(next)select(next.chapter,true)},seekbackward:()=>{audio.currentTime=Math.max(0,audio.currentTime-15)},seekforward:()=>{audio.currentTime=Math.min(track?.duration||0,audio.currentTime+15)},seekto:e=>{audio.currentTime=e.seekTime}}))try{navigator.mediaSession.setActionHandler(action,handler)}catch{}}
@@ -67,7 +83,7 @@
   mark();state();if(autoplay){try{await audio.play();if(token!==generation)return;state();tick()}catch(e){if(token===generation){status.textContent='재생을 시작하려면 듣기 버튼을 눌러 주세요.';state()}}}
  }
  async function select(ch,autoplay=false){
-  const request=++selection;loading=true;play.disabled=true;audio.pause();clear();
+  const request=++selection;loading=true;play.disabled=true;audio.pause();clear();bgm?.setChapter(ch);
   try{const res=await fetch(`audio/ch${String(ch).padStart(2,'0')}/timing.json?v=${version}`,{cache:'no-store'});if(!res.ok)throw Error(res.status);const data=await res.json();if(request!==selection)return;track=data;audio.setTrack(track);wrap(ch);chapter.value=String(ch);seek.max=String(track.duration);await load(saved?.chapter===ch?saved.index:0,autoplay,saved?.chapter===ch?saved.time:0);saved=null;}
   catch(e){if(request===selection){track=null;status.textContent='오디오 정보를 불러오지 못했습니다. 새로고침 후 다시 시도해 주세요.'}}
   finally{if(request===selection){loading=false;play.disabled=!track}}
@@ -77,8 +93,8 @@
  chapter.onchange=()=>{saved=null;select(Number(chapter.value),true)};rate.onchange=()=>{audio.playbackRate=Number(rate.value)};
  seek.oninput=()=>{if(!track)return;const t=Number(seek.value);let i=track.segments.findIndex(s=>s.offset+s.duration>t);if(i<0)i=track.segments.length-1;load(i,!audio.paused,t-track.segments[i].offset)};
  $('.audio-close').onclick=()=>{panel.classList.toggle('collapsed');$('.audio-close').textContent=panel.classList.contains('collapsed')?'⌃':'⌄'};
- audio.addEventListener('ended',()=>{cancelAnimationFrame(frame);const next=book.chapters.find(c=>c.chapter===track.chapter+1);if(next)select(next.chapter,true);else{state();clear();status.textContent=`${track.chapter}장 재생 완료. 다음 장 오디오가 있으면 장 목록에서 선택하세요.`}});
- audio.addEventListener('pause',state);audio.addEventListener('play',state);audio.addEventListener('seeked',mark);
+ audio.addEventListener('ended',()=>{cancelAnimationFrame(frame);bgm?.setDucking(false);const next=book.chapters.find(c=>c.chapter===track.chapter+1);if(next)select(next.chapter,true);else{state();clear();status.textContent=`${track.chapter}장 재생 완료. 다음 장 오디오가 있으면 장 목록에서 선택하세요.`}});
+ audio.addEventListener('pause',()=>{state();bgm?.setDucking(false)});audio.addEventListener('play',()=>{state();bgm?.setDucking(true)});audio.addEventListener('seeked',mark);
  audio.addEventListener('error',()=>{if(retries++<2){const t=audio.currentTime;setTimeout(()=>{audio.load();audio.currentTime=t;audio.play().then(tick).catch(()=>{})},1000*retries)}else{state();status.textContent='이 구간의 오디오를 읽지 못했습니다. 듣기를 다시 눌러 주세요.'}});
  document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!audio.paused){cancelAnimationFrame(frame);tick()}});
  fetch(`audio/catalog.json?v=${version}`,{cache:'no-store'}).then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(async data=>{

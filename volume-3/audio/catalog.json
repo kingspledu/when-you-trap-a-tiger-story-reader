@@ -97,6 +97,13 @@
       "duration": 251.88929999999993,
       "word_timing_coverage": 0.8987,
       "source_issues": []
+    },
+    {
+      "chapter": 39,
+      "segments": 86,
+      "duration": 295.4708,
+      "word_timing_coverage": 0.9237,
+      "source_issues": []
     }
   ],
   "missing_chapters": [
@@ -105,7 +112,6 @@
     36,
     37,
     38,
-    39,
     40,
     41,
     42,
