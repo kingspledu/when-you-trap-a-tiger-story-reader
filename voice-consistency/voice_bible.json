@@ -11,8 +11,8 @@
   "production_policy": {
     "chapter_replacement_rule": "REPLACE_ENTIRE_CHAPTER_FOR_CONSISTENCY",
     "rule_description": "Never mix legacy audio and newly generated Qwen3-TTS audio inside the same chapter. For any unproduced or incomplete chapter, regenerate and replace the ENTIRE chapter using this locked Voice Bible so vocal timbre, loudness, and pacing remain 100% consistent across the whole chapter.",
-    "completed_chapters": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 39],
-    "target_full_regeneration_chapters": [35, 36, 37, 38, 40, 41, 42, 43, 44, 45, 46],
+    "completed_chapters": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34],
+    "target_full_regeneration_chapters": [35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46],
     "optional_backmatter_chapters": [47, 48],
     "source_script_manifest_url": "https://kingspledu.github.io/when-you-trap-a-tiger-story-reader/tts/ch34-end-v06/manifest.json"
   },
