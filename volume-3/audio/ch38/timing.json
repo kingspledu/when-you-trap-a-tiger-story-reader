@@ -1,0 +1,1949 @@
+{
+  "chapter": 38,
+  "duration": 252.264,
+  "engine": "Qwen/Qwen3-TTS-12Hz-1.7B-Base (Voice Bible V07)",
+  "method": "Locked 8-actor create_voice_clone_prompt; independent 96kbps MP3s; V07 Director's Cut metadata",
+  "timing_coverage": 1.0,
+  "revision": "20261212-qwen3-v07",
+  "segments": [
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0000_C38_S0000_MOM.mp3",
+      "order": 0,
+      "id": "C38_0000",
+      "speaker": "Joan / Mom",
+      "speaker_id": "mom",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.248,
+      "trim_start": 0.0,
+      "trim_end": 1.248,
+      "duration": 1.248,
+      "offset": 0.0,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0001_C38_S0001_LILY.mp3",
+      "order": 1,
+      "id": "C38_0001",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.008,
+      "trim_start": 0.0,
+      "trim_end": 1.008,
+      "duration": 1.008,
+      "offset": 1.248,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0002_C38_S0002_MOM.mp3",
+      "order": 2,
+      "id": "C38_0002",
+      "speaker": "Joan / Mom",
+      "speaker_id": "mom",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 0.936,
+      "trim_start": 0.0,
+      "trim_end": 0.936,
+      "duration": 0.936,
+      "offset": 2.256,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0003_C38_S0003_LILY.mp3",
+      "order": 3,
+      "id": "C38_0003",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 5.496,
+      "trim_start": 0.0,
+      "trim_end": 5.496,
+      "duration": 5.496,
+      "offset": 3.192,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0004_C38_S0004_LILY.mp3",
+      "order": 4,
+      "id": "C38_0004",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.064,
+      "trim_start": 0.0,
+      "trim_end": 2.064,
+      "duration": 2.064,
+      "offset": 8.688,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0005_C38_S0005_LILY.mp3",
+      "order": 5,
+      "id": "C38_0005",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 4.368,
+      "trim_start": 0.0,
+      "trim_end": 4.368,
+      "duration": 4.368,
+      "offset": 10.752,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0006_C38_S0006_LILY.mp3",
+      "order": 6,
+      "id": "C38_0006",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.416,
+      "trim_start": 0.0,
+      "trim_end": 1.416,
+      "duration": 1.416,
+      "offset": 15.12,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0007_C38_S0007_LILY.mp3",
+      "order": 7,
+      "id": "C38_0007",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 5.976,
+      "trim_start": 0.0,
+      "trim_end": 5.976,
+      "duration": 5.976,
+      "offset": 16.536,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0008_C38_S0008_LILY.mp3",
+      "order": 8,
+      "id": "C38_0008",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.064,
+      "trim_start": 0.0,
+      "trim_end": 2.064,
+      "duration": 2.064,
+      "offset": 22.512,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0009_C38_S0009_LILY.mp3",
+      "order": 9,
+      "id": "C38_0009",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [
+        {
+          "type": "sharp_inhale_gasp",
+          "position": "before",
+          "intensity": 0.65,
+          "note": "Brief startled intake of breath / tight chest tension"
+        }
+      ],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": "sfx_glass_jar_shatter",
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.136,
+      "trim_start": 0.0,
+      "trim_end": 2.136,
+      "duration": 2.136,
+      "offset": 24.576,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0010_C38_S0010_LILY.mp3",
+      "order": 10,
+      "id": "C38_0010",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.008,
+      "trim_start": 0.0,
+      "trim_end": 1.008,
+      "duration": 1.008,
+      "offset": 26.712,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0011_C38_S0011_LILY.mp3",
+      "order": 11,
+      "id": "C38_0011",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.584,
+      "trim_start": 0.0,
+      "trim_end": 1.584,
+      "duration": 1.584,
+      "offset": 27.72,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0012_C38_S0012_LILY.mp3",
+      "order": 12,
+      "id": "C38_0012",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 12.384,
+      "trim_start": 0.0,
+      "trim_end": 12.384,
+      "duration": 12.384,
+      "offset": 29.304,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0013_C38_S0013_LILY.mp3",
+      "order": 13,
+      "id": "C38_0013",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 3.888,
+      "trim_start": 0.0,
+      "trim_end": 3.888,
+      "duration": 3.888,
+      "offset": 41.688,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0014_C38_S0014_LILY.mp3",
+      "order": 14,
+      "id": "C38_0014",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 4.536,
+      "trim_start": 0.0,
+      "trim_end": 4.536,
+      "duration": 4.536,
+      "offset": 45.576,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0015_C38_S0015_LILY.mp3",
+      "order": 15,
+      "id": "C38_0015",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 0.864,
+      "trim_start": 0.0,
+      "trim_end": 0.864,
+      "duration": 0.864,
+      "offset": 50.112,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0016_C38_S0016_LILY.mp3",
+      "order": 16,
+      "id": "C38_0016",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
+        {
+          "type": "hushed_whisper",
+          "position": "inline",
+          "intensity": 0.6,
+          "note": "Close-mic hushed delivery, gentle breathiness"
+        }
+      ],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 10.776,
+      "trim_start": 0.0,
+      "trim_end": 10.776,
+      "duration": 10.776,
+      "offset": 50.976,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0017_C38_S0017_LILY.mp3",
+      "order": 17,
+      "id": "C38_0017",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 5.088,
+      "trim_start": 0.0,
+      "trim_end": 5.088,
+      "duration": 5.088,
+      "offset": 61.752,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0018_C38_S0018_LILY.mp3",
+      "order": 18,
+      "id": "C38_0018",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 6.864,
+      "trim_start": 0.0,
+      "trim_end": 6.864,
+      "duration": 6.864,
+      "offset": 66.84,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0019_C38_S0019_LILY.mp3",
+      "order": 19,
+      "id": "C38_0019",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.104,
+      "trim_start": 0.0,
+      "trim_end": 1.104,
+      "duration": 1.104,
+      "offset": 73.704,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0020_C38_S0020_LILY.mp3",
+      "order": 20,
+      "id": "C38_0020",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.824,
+      "trim_start": 0.0,
+      "trim_end": 1.824,
+      "duration": 1.824,
+      "offset": 74.808,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0021_C38_S0021_LILY.mp3",
+      "order": 21,
+      "id": "C38_0021",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 5.808,
+      "trim_start": 0.0,
+      "trim_end": 5.808,
+      "duration": 5.808,
+      "offset": 76.632,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0022_C38_S0022_LILY.mp3",
+      "order": 22,
+      "id": "C38_0022",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 8.376,
+      "trim_start": 0.0,
+      "trim_end": 8.376,
+      "duration": 8.376,
+      "offset": 82.44,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0023_C38_S0023_LILY.mp3",
+      "order": 23,
+      "id": "C38_0023",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 3.336,
+      "trim_start": 0.0,
+      "trim_end": 3.336,
+      "duration": 3.336,
+      "offset": 90.816,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0024_C38_S0024_MOM.mp3",
+      "order": 24,
+      "id": "C38_0024",
+      "speaker": "Joan / Mom",
+      "speaker_id": "mom",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.248,
+      "trim_start": 0.0,
+      "trim_end": 1.248,
+      "duration": 1.248,
+      "offset": 94.152,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0025_C38_S0025_LILY.mp3",
+      "order": 25,
+      "id": "C38_0025",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.488,
+      "trim_start": 0.0,
+      "trim_end": 1.488,
+      "duration": 1.488,
+      "offset": 95.4,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0026_C38_S0026_MOM.mp3",
+      "order": 26,
+      "id": "C38_0026",
+      "speaker": "Joan / Mom",
+      "speaker_id": "mom",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.008,
+      "trim_start": 0.0,
+      "trim_end": 1.008,
+      "duration": 1.008,
+      "offset": 96.888,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0027_C38_S0027_LILY.mp3",
+      "order": 27,
+      "id": "C38_0027",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 7.416,
+      "trim_start": 0.0,
+      "trim_end": 7.416,
+      "duration": 7.416,
+      "offset": 97.896,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0028_C38_S0028_LILY.mp3",
+      "order": 28,
+      "id": "C38_0028",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.304,
+      "trim_start": 0.0,
+      "trim_end": 2.304,
+      "duration": 2.304,
+      "offset": 105.312,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0029_C38_S0029_LILY.mp3",
+      "order": 29,
+      "id": "C38_0029",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 5.736,
+      "trim_start": 0.0,
+      "trim_end": 5.736,
+      "duration": 5.736,
+      "offset": 107.616,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0030_C38_S0030_SAM.mp3",
+      "order": 30,
+      "id": "C38_0030",
+      "speaker": "Sam",
+      "speaker_id": "sam",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.896,
+      "trim_start": 0.0,
+      "trim_end": 1.896,
+      "duration": 1.896,
+      "offset": 113.352,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0031_C38_S0031_LILY.mp3",
+      "order": 31,
+      "id": "C38_0031",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.008,
+      "trim_start": 0.0,
+      "trim_end": 1.008,
+      "duration": 1.008,
+      "offset": 115.248,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0032_C38_S0032_LILY.mp3",
+      "order": 32,
+      "id": "C38_0032",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.376,
+      "trim_start": 0.0,
+      "trim_end": 2.376,
+      "duration": 2.376,
+      "offset": 116.256,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0033_C38_S0033_LILY.mp3",
+      "order": 33,
+      "id": "C38_0033",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.728,
+      "trim_start": 0.0,
+      "trim_end": 1.728,
+      "duration": 1.728,
+      "offset": 118.632,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0034_C38_S0034_LILY.mp3",
+      "order": 34,
+      "id": "C38_0034",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.248,
+      "trim_start": 0.0,
+      "trim_end": 1.248,
+      "duration": 1.248,
+      "offset": 120.36,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0035_C38_S0035_LILY.mp3",
+      "order": 35,
+      "id": "C38_0035",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.064,
+      "trim_start": 0.0,
+      "trim_end": 2.064,
+      "duration": 2.064,
+      "offset": 121.608,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0036_C38_S0036_LILY.mp3",
+      "order": 36,
+      "id": "C38_0036",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [
+        {
+          "type": "tearful_tremble",
+          "position": "inline",
+          "intensity": 0.55,
+          "note": "Subtle vocal fragility and moisture; restrained emotion rather than loud sobbing"
+        }
+      ],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 5.664,
+      "trim_start": 0.0,
+      "trim_end": 5.664,
+      "duration": 5.664,
+      "offset": 123.672,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0037_C38_S0037_SAM.mp3",
+      "order": 37,
+      "id": "C38_0037",
+      "speaker": "Sam",
+      "speaker_id": "sam",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.136,
+      "trim_start": 0.0,
+      "trim_end": 2.136,
+      "duration": 2.136,
+      "offset": 129.336,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0038_C38_S0038_LILY.mp3",
+      "order": 38,
+      "id": "C38_0038",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.104,
+      "trim_start": 0.0,
+      "trim_end": 1.104,
+      "duration": 1.104,
+      "offset": 131.472,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0039_C38_S0039_LILY.mp3",
+      "order": 39,
+      "id": "C38_0039",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.208,
+      "trim_start": 0.0,
+      "trim_end": 2.208,
+      "duration": 2.208,
+      "offset": 132.576,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0040_C38_S0040_SAM.mp3",
+      "order": 40,
+      "id": "C38_0040",
+      "speaker": "Sam",
+      "speaker_id": "sam",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.616,
+      "trim_start": 0.0,
+      "trim_end": 2.616,
+      "duration": 2.616,
+      "offset": 134.784,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0041_C38_S0041_SAM.mp3",
+      "order": 41,
+      "id": "C38_0041",
+      "speaker": "Sam",
+      "speaker_id": "sam",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": "sfx_gentle_door_knock",
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.896,
+      "trim_start": 0.0,
+      "trim_end": 1.896,
+      "duration": 1.896,
+      "offset": 137.4,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0042_C38_S0042_LILY.mp3",
+      "order": 42,
+      "id": "C38_0042",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.488,
+      "trim_start": 0.0,
+      "trim_end": 1.488,
+      "duration": 1.488,
+      "offset": 139.296,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0043_C38_S0043_SAM.mp3",
+      "order": 43,
+      "id": "C38_0043",
+      "speaker": "Sam",
+      "speaker_id": "sam",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.656,
+      "trim_start": 0.0,
+      "trim_end": 1.656,
+      "duration": 1.656,
+      "offset": 140.784,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0044_C38_S0044_SAM.mp3",
+      "order": 44,
+      "id": "C38_0044",
+      "speaker": "Sam",
+      "speaker_id": "sam",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.656,
+      "trim_start": 0.0,
+      "trim_end": 1.656,
+      "duration": 1.656,
+      "offset": 142.44,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0045_C38_S0045_SAM.mp3",
+      "order": 45,
+      "id": "C38_0045",
+      "speaker": "Sam",
+      "speaker_id": "sam",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 5.568,
+      "trim_start": 0.0,
+      "trim_end": 5.568,
+      "duration": 5.568,
+      "offset": 144.096,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0046_C38_S0046_LILY.mp3",
+      "order": 46,
+      "id": "C38_0046",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.488,
+      "trim_start": 0.0,
+      "trim_end": 1.488,
+      "duration": 1.488,
+      "offset": 149.664,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0047_C38_S0047_LILY.mp3",
+      "order": 47,
+      "id": "C38_0047",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 4.944,
+      "trim_start": 0.0,
+      "trim_end": 4.944,
+      "duration": 4.944,
+      "offset": 151.152,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0048_C38_S0048_LILY.mp3",
+      "order": 48,
+      "id": "C38_0048",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.968,
+      "trim_start": 0.0,
+      "trim_end": 1.968,
+      "duration": 1.968,
+      "offset": 156.096,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0049_C38_S0049_LILY.mp3",
+      "order": 49,
+      "id": "C38_0049",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 4.296,
+      "trim_start": 0.0,
+      "trim_end": 4.296,
+      "duration": 4.296,
+      "offset": 158.064,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0050_C38_S0050_LILY.mp3",
+      "order": 50,
+      "id": "C38_0050",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.304,
+      "trim_start": 0.0,
+      "trim_end": 2.304,
+      "duration": 2.304,
+      "offset": 162.36,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0051_C38_S0051_LILY.mp3",
+      "order": 51,
+      "id": "C38_0051",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.344,
+      "trim_start": 0.0,
+      "trim_end": 1.344,
+      "duration": 1.344,
+      "offset": 164.664,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0052_C38_S0052_LILY.mp3",
+      "order": 52,
+      "id": "C38_0052",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
+        {
+          "type": "hushed_whisper",
+          "position": "inline",
+          "intensity": 0.6,
+          "note": "Close-mic hushed delivery, gentle breathiness"
+        }
+      ],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.008,
+      "trim_start": 0.0,
+      "trim_end": 1.008,
+      "duration": 1.008,
+      "offset": 166.008,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0053_C38_S0053_LILY.mp3",
+      "order": 53,
+      "id": "C38_0053",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
+        {
+          "type": "hushed_whisper",
+          "position": "inline",
+          "intensity": 0.6,
+          "note": "Close-mic hushed delivery, gentle breathiness"
+        }
+      ],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.584,
+      "trim_start": 0.0,
+      "trim_end": 1.584,
+      "duration": 1.584,
+      "offset": 167.016,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0054_C38_S0054_LILY.mp3",
+      "order": 54,
+      "id": "C38_0054",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.544,
+      "trim_start": 0.0,
+      "trim_end": 2.544,
+      "duration": 2.544,
+      "offset": 168.6,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0055_C38_S0055_SAM.mp3",
+      "order": 55,
+      "id": "C38_0055",
+      "speaker": "Sam",
+      "speaker_id": "sam",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.728,
+      "trim_start": 0.0,
+      "trim_end": 1.728,
+      "duration": 1.728,
+      "offset": 171.144,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0056_C38_S0056_SAM.mp3",
+      "order": 56,
+      "id": "C38_0056",
+      "speaker": "Sam",
+      "speaker_id": "sam",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.064,
+      "trim_start": 0.0,
+      "trim_end": 2.064,
+      "duration": 2.064,
+      "offset": 172.872,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0057_C38_S0057_LILY.mp3",
+      "order": 57,
+      "id": "C38_0057",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 3.408,
+      "trim_start": 0.0,
+      "trim_end": 3.408,
+      "duration": 3.408,
+      "offset": 174.936,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0058_C38_S0058_LILY.mp3",
+      "order": 58,
+      "id": "C38_0058",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.064,
+      "trim_start": 0.0,
+      "trim_end": 2.064,
+      "duration": 2.064,
+      "offset": 178.344,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0059_C38_S0059_LILY.mp3",
+      "order": 59,
+      "id": "C38_0059",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 0.864,
+      "trim_start": 0.0,
+      "trim_end": 0.864,
+      "duration": 0.864,
+      "offset": 180.408,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0060_C38_S0060_LILY.mp3",
+      "order": 60,
+      "id": "C38_0060",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.968,
+      "trim_start": 0.0,
+      "trim_end": 1.968,
+      "duration": 1.968,
+      "offset": 181.272,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0061_C38_S0061_SAM.mp3",
+      "order": 61,
+      "id": "C38_0061",
+      "speaker": "Sam",
+      "speaker_id": "sam",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.728,
+      "trim_start": 0.0,
+      "trim_end": 1.728,
+      "duration": 1.728,
+      "offset": 183.24,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0062_C38_S0062_SAM.mp3",
+      "order": 62,
+      "id": "C38_0062",
+      "speaker": "Sam",
+      "speaker_id": "sam",
+      "emotion_preset": "defensive_sharp",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.656,
+      "trim_start": 0.0,
+      "trim_end": 1.656,
+      "duration": 1.656,
+      "offset": 184.968,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0063_C38_S0063_LILY.mp3",
+      "order": 63,
+      "id": "C38_0063",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 0.864,
+      "trim_start": 0.0,
+      "trim_end": 0.864,
+      "duration": 0.864,
+      "offset": 186.624,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0064_C38_S0064_LILY.mp3",
+      "order": 64,
+      "id": "C38_0064",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.376,
+      "trim_start": 0.0,
+      "trim_end": 2.376,
+      "duration": 2.376,
+      "offset": 187.488,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0065_C38_S0065_LILY.mp3",
+      "order": 65,
+      "id": "C38_0065",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 5.088,
+      "trim_start": 0.0,
+      "trim_end": 5.088,
+      "duration": 5.088,
+      "offset": 189.864,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0066_C38_S0066_LILY.mp3",
+      "order": 66,
+      "id": "C38_0066",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 3.648,
+      "trim_start": 0.0,
+      "trim_end": 3.648,
+      "duration": 3.648,
+      "offset": 194.952,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0067_C38_S0067_SAM.mp3",
+      "order": 67,
+      "id": "C38_0067",
+      "speaker": "Sam",
+      "speaker_id": "sam",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.064,
+      "trim_start": 0.0,
+      "trim_end": 2.064,
+      "duration": 2.064,
+      "offset": 198.6,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0068_C38_S0068_SAM.mp3",
+      "order": 68,
+      "id": "C38_0068",
+      "speaker": "Sam",
+      "speaker_id": "sam",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.856,
+      "trim_start": 0.0,
+      "trim_end": 2.856,
+      "duration": 2.856,
+      "offset": 200.664,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0069_C38_S0069_LILY.mp3",
+      "order": 69,
+      "id": "C38_0069",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 3.168,
+      "trim_start": 0.0,
+      "trim_end": 3.168,
+      "duration": 3.168,
+      "offset": 203.52,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0070_C38_S0070_LILY.mp3",
+      "order": 70,
+      "id": "C38_0070",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.136,
+      "trim_start": 0.0,
+      "trim_end": 2.136,
+      "duration": 2.136,
+      "offset": 206.688,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0071_C38_S0071_SAM.mp3",
+      "order": 71,
+      "id": "C38_0071",
+      "speaker": "Sam",
+      "speaker_id": "sam",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.376,
+      "trim_start": 0.0,
+      "trim_end": 2.376,
+      "duration": 2.376,
+      "offset": 208.824,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0072_C38_S0072_LILY.mp3",
+      "order": 72,
+      "id": "C38_0072",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.176,
+      "trim_start": 0.0,
+      "trim_end": 1.176,
+      "duration": 1.176,
+      "offset": 211.2,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0073_C38_S0073_SAM.mp3",
+      "order": 73,
+      "id": "C38_0073",
+      "speaker": "Sam",
+      "speaker_id": "sam",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.656,
+      "trim_start": 0.0,
+      "trim_end": 1.656,
+      "duration": 1.656,
+      "offset": 212.376,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0074_C38_S0074_LILY.mp3",
+      "order": 74,
+      "id": "C38_0074",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 0.864,
+      "trim_start": 0.0,
+      "trim_end": 0.864,
+      "duration": 0.864,
+      "offset": 214.032,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0075_C38_S0075_LILY.mp3",
+      "order": 75,
+      "id": "C38_0075",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 3.024,
+      "trim_start": 0.0,
+      "trim_end": 3.024,
+      "duration": 3.024,
+      "offset": 214.896,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0076_C38_S0076_LILY.mp3",
+      "order": 76,
+      "id": "C38_0076",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.688,
+      "trim_start": 0.0,
+      "trim_end": 2.688,
+      "duration": 2.688,
+      "offset": 217.92,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0077_C38_S0077_SAM.mp3",
+      "order": 77,
+      "id": "C38_0077",
+      "speaker": "Sam",
+      "speaker_id": "sam",
+      "emotion_preset": "defensive_sharp",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.544,
+      "trim_start": 0.0,
+      "trim_end": 2.544,
+      "duration": 2.544,
+      "offset": 220.608,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0078_C38_S0078_LILY.mp3",
+      "order": 78,
+      "id": "C38_0078",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.448,
+      "trim_start": 0.0,
+      "trim_end": 2.448,
+      "duration": 2.448,
+      "offset": 223.152,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0079_C38_S0079_LILY.mp3",
+      "order": 79,
+      "id": "C38_0079",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 0.864,
+      "trim_start": 0.0,
+      "trim_end": 0.864,
+      "duration": 0.864,
+      "offset": 225.6,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0080_C38_S0080_LILY.mp3",
+      "order": 80,
+      "id": "C38_0080",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 4.944,
+      "trim_start": 0.0,
+      "trim_end": 4.944,
+      "duration": 4.944,
+      "offset": 226.464,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0081_C38_S0081_LILY.mp3",
+      "order": 81,
+      "id": "C38_0081",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.136,
+      "trim_start": 0.0,
+      "trim_end": 2.136,
+      "duration": 2.136,
+      "offset": 231.408,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0082_C38_S0082_LILY.mp3",
+      "order": 82,
+      "id": "C38_0082",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 3.984,
+      "trim_start": 0.0,
+      "trim_end": 3.984,
+      "duration": 3.984,
+      "offset": 233.544,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0083_C38_S0083_LILY.mp3",
+      "order": 83,
+      "id": "C38_0083",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.248,
+      "trim_start": 0.0,
+      "trim_end": 1.248,
+      "duration": 1.248,
+      "offset": 237.528,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0084_C38_S0084_LILY.mp3",
+      "order": 84,
+      "id": "C38_0084",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.176,
+      "trim_start": 0.0,
+      "trim_end": 1.176,
+      "duration": 1.176,
+      "offset": 238.776,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0085_C38_S0085_LILY.mp3",
+      "order": 85,
+      "id": "C38_0085",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 3.984,
+      "trim_start": 0.0,
+      "trim_end": 3.984,
+      "duration": 3.984,
+      "offset": 239.952,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0086_C38_S0086_LILY.mp3",
+      "order": 86,
+      "id": "C38_0086",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": "sfx_wooden_door_open_cc0",
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 4.296,
+      "trim_start": 0.0,
+      "trim_end": 4.296,
+      "duration": 4.296,
+      "offset": 243.936,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0087_C38_S0087_LILY.mp3",
+      "order": 87,
+      "id": "C38_0087",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.064,
+      "trim_start": 0.0,
+      "trim_end": 2.064,
+      "duration": 2.064,
+      "offset": 248.232,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch38/clips/WYTT_C38_V06_0088_C38_S0088_LILY.mp3",
+      "order": 88,
+      "id": "C38_0088",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.968,
+      "trim_start": 0.0,
+      "trim_end": 1.968,
+      "duration": 1.968,
+      "offset": 250.296,
+      "timing_coverage": 1.0
+    }
+  ]
+}
