@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>성우 일관성 바이블 (Voice Consistency Bible) · When You Trap a Tiger</title>
+  <style>
+    :root {
+      --bg: #0f1713;
+      --panel: #15211b;
+      --panel-2: #1c2c24;
+      --border: #2c4337;
+      --text: #eef3ef;
+      --muted: #9eb3a7;
+      --accent: #e5a93c;
+      --ok: #34d399;
+      --warn: #fbbf24;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Pretendard", "Segoe UI", system-ui, sans-serif;
+      background: radial-gradient(circle at top right, #1f3328, var(--bg) 58%);
+      color: var(--text);
+      min-height: 100vh;
+      padding-bottom: 64px;
+    }
+    .container { max-width: 1120px; margin: 0 auto; padding: 26px 20px; }
+    .nav-bar {
+      display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between;
+      margin-bottom: 22px; padding-bottom: 14px; border-bottom: 1px solid var(--border);
+    }
+    .nav-links { display: flex; flex-wrap: wrap; gap: 8px; }
+    .nav-links a {
+      text-decoration: none; color: var(--text); background: var(--panel-2);
+      border: 1px solid var(--border); padding: 7px 13px; border-radius: 999px; font-size: 0.84rem; font-weight: 600;
+    }
+    .nav-links a.active { background: var(--accent); color: #121a15; border-color: transparent; }
+    h1 { margin: 0 0 6px; font-size: 1.55rem; letter-spacing: -0.02em; }
+    .sub { margin: 0; color: var(--muted); font-size: 0.9rem; line-height: 1.5; }
+    .policy-box {
+      margin: 20px 0; padding: 16px 18px; border-radius: 14px;
+      background: rgba(229, 169, 60, 0.09); border: 1px solid rgba(229, 169, 60, 0.35);
+    }
+    .policy-box h2 { margin: 0 0 8px; font-size: 1rem; color: #fde68a; }
+    .policy-box p { margin: 4px 0; font-size: 0.88rem; line-height: 1.55; }
+    .ai-bar {
+      display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 18px 0 22px;
+      padding: 14px 16px; border-radius: 12px; background: var(--panel); border: 1px solid var(--border);
+    }
+    button.btn, a.btn {
+      text-decoration: none; border: 1px solid var(--border); background: var(--panel-2); color: var(--text);
+      padding: 8px 13px; border-radius: 9px; font-size: 0.83rem; font-weight: 700; cursor: pointer;
+      display: inline-flex; align-items: center; gap: 6px;
+    }
+    button.btn.primary, a.btn.primary { background: var(--accent); color: #121a15; border-color: transparent; }
+    button.btn:disabled { opacity: 0.45; cursor: not-allowed; }
+    .grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    .char-card {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 16px; padding: 18px 20px;
+    }
+    .char-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+    .char-name { font-size: 1.12rem; font-weight: 800; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .badge {
+      font-size: 0.74rem; padding: 3px 9px; border-radius: 999px; font-weight: 800;
+    }
+    .badge.locked { background: rgba(52, 211, 153, 0.18); color: #6ee7b7; border: 1px solid rgba(52, 211, 153, 0.4); }
+    .badge.pending { background: rgba(251, 191, 36, 0.16); color: #fcd34d; border: 1px solid rgba(251, 191, 36, 0.4); }
+    .meta-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 10px; margin: 12px 0;
+    }
+    .meta-box {
+      background: var(--panel-2); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; font-size: 0.81rem; line-height: 1.5;
+    }
+    .meta-box b { color: #fde68a; display: block; margin-bottom: 4px; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.03em; }
+    .quote {
+      font-style: italic; font-size: 0.88rem; color: #d1fae5; background: #0d1511;
+      border-left: 3px solid var(--ok); padding: 9px 12px; border-radius: 8px; margin: 10px 0;
+    }
+    .cand-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 12px; }
+    @media (max-width: 820px) { .cand-grid { grid-template-columns: 1fr; } }
+    .cand-card { background: var(--panel-2); border: 1px solid var(--border); border-radius: 10px; padding: 11px; font-size: 0.8rem; }
+    .cand-card.chosen { border-color: var(--ok); background: rgba(52, 211, 153, 0.1); }
+    pre#rawJson {
+      display: none; background: #0a100d; border: 1px solid var(--border); border-radius: 12px;
+      padding: 16px; overflow-x: auto; font-size: 0.78rem; line-height: 1.5; color: #a7f3d0; max-height: 520px;
+    }
+    .ch-pills { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+    .ch-pill { font-size: 0.75rem; padding: 3px 8px; border-radius: 6px; font-weight: 700; }
+    .ch-pill.done { background: rgba(52, 211, 153, 0.14); color: #6ee7b7; }
+    .ch-pill.todo { background: rgba(251, 191, 36, 0.18); color: #fde68a; border: 1px solid rgba(251, 191, 36, 0.45); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav class="nav-bar" aria-label="리더 이동">
+      <div class="nav-links">
+        <a href="../volume-1/">📖 1–10장</a>
+        <a href="../volume-2/">📖 11–20장</a>
+        <a href="../volume-3/">📖 21–29장</a>
+        <a class="active" href="./">🎙️ 성우 일관성 바이블</a>
+      </div>
+      <div class="nav-links">
+        <a href="./voice_bible.json" target="_blank">🤖 voice_bible.json (AI 참조용)</a>
+      </div>
+    </nav>
+
+    <header>
+      <h1>🎙️ 성우 일관성 바이블 (Voice Consistency Bible)</h1>
+      <p class="sub">When You Trap a Tiger (Tae Keller) · <code>Qwen3-TTS-12Hz-1.7B-Base</code> 클로닝 고정 기준서 · 모든 AI/자동화 파이프라인이 직접 참조하는 단일 진실 공급원(Single Source of Truth)</p>
+    </header>
+
+    <section class="policy-box">
+      <h2>📌 챕터 일관성 제작 원칙 (REPLACE_ENTIRE_CHAPTER_FOR_CONSISTENCY)</h2>
+      <p id="policyDesc">로딩 중...</p>
+      <div id="chapterMatrix" class="ch-pills"></div>
+    </section>
+
+    <div class="ai-bar">
+      <span style="font-size:0.86rem; color:var(--muted); flex:1;">🤖 AI 에이전트나 Colab 스크립트에서 이 페이지의 <code>voice_bible.json</code>을 그대로 읽어 동일한 성우·연기 규칙·마스터링 버스를 재현할 수 있습니다.</span>
+      <button id="copyJsonBtn" class="btn primary">📋 AI용 JSON 전체 복사</button>
+      <button id="toggleJsonBtn" class="btn">{ } JSON 원문 보기</button>
+      <button id="copyPendingCastBtn" class="btn" style="display:none;">✅ 조연 오디션 선택 복사</button>
+    </div>
+
+    <pre id="rawJson"></pre>
+
+    <section id="charGrid" class="grid">로딩 중...</section>
+  </div>
+
+  <script>
+    const SUPPORTING_AUDITIONS = {
+      hospital_nurse: [
+        { id: "nurse_A", label: "후보 A — 차분·따뜻한 35세 간호사", desc: "Calm, compassionate, professional 35-year-old female nurse, soft bedside manner." },
+        { id: "nurse_B", label: "후보 B — 포근한 중저음 45세 간호사", desc: "Warm, kind-hearted 45-year-old female nurse, soothing low-mid tone." },
+        { id: "nurse_C", label: "후보 C — 또렷하고 정중한 30세 간호사", desc: "Crisp, attentive, polite 30-year-old female nurse, quiet clinical poise." }
+      ],
+      joe: [
+        { id: "joe_A", label: "후보 A — 따뜻한 55세 이웃 바리톤", desc: "Warm, friendly, slightly gruff 55-year-old small-town man, kind-hearted baritone." },
+        { id: "joe_B", label: "후보 B — 온화한 62세 할아버지 느낌", desc: "Gentle, grandfatherly 62-year-old man, soft resonant low tone, heartfelt sincerity." },
+        { id: "joe_C", label: "후보 C — 편안하고 담백한 48세 남성", desc: "Easygoing, steady 48-year-old man, warm mid-baritone, natural neighborly delivery." }
+      ],
+      ricky: [
+        { id: "ricky_A", label: "후보 A — 밝고 진심 어린 12세 소년", desc: "Bright, earnest, friendly 12-year-old American boy, upbeat and sincere." },
+        { id: "ricky_B", label: "후보 B — 차분하고 다정한 12세 소년", desc: "Gentle, thoughtful, slightly shy 12-year-old boy, soft-spoken and loyal." },
+        { id: "ricky_C", label: "후보 C — 활기차고 또렷한 13세 소년", desc: "Cheerful, energetic, clear 13-year-old boy, lively friendly tone." }
+      ]
+    };
+
+    const state = { bible: null, audioCtx: null, src: null, chosenSupporting: {}, availableAuditions: new Set() };
+
+    function createIR(ctx, dur = 1.5, decay = 2.8) {
+      const len = ctx.sampleRate * dur;
+      const buf = ctx.createBuffer(2, len, ctx.sampleRate);
+      for (let c = 0; c < 2; c++) {
+        const d = buf.getChannelData(c);
+        for (let i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / len, decay);
+      }
+      return buf;
+    }
+
+    async function playAudio(url, isTiger = false) {
+      if (state.src) { try { state.src.stop(); } catch (_) {} }
+      if (!state.audioCtx) state.audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      if (state.audioCtx.state === "suspended") await state.audioCtx.resume();
+      const res = await fetch(url);
+      if (!res.ok) return alert("오디오 파일을 아직 불러올 수 없습니다.");
+      const buf = await state.audioCtx.decodeAudioData(await res.arrayBuffer());
+      const src = state.audioCtx.createBufferSource();
+      src.buffer = buf;
+      if (isTiger) {
+        const ls = state.audioCtx.createBiquadFilter();
+        ls.type = "lowshelf"; ls.frequency.value = 150; ls.gain.value = 4.5;
+        const dry = state.audioCtx.createGain(); dry.gain.value = 0.85;
+        const wet = state.audioCtx.createGain(); wet.gain.value = 0.32;
+        const conv = state.audioCtx.createConvolver(); conv.buffer = createIR(state.audioCtx);
+        src.connect(ls); ls.connect(dry); dry.connect(state.audioCtx.destination);
+        ls.connect(conv); conv.connect(wet); wet.connect(state.audioCtx.destination);
+      } else {
+        src.connect(state.audioCtx.destination);
+      }
+      src.start();
+      state.src = src;
+    }
+
+    async function render() {
+      const b = state.bible;
+      document.getElementById("policyDesc").textContent = b.production_policy.rule_description;
+      document.getElementById("rawJson").textContent = JSON.stringify(b, null, 2);
+
+      // Chapter matrix
+      const mat = document.getElementById("chapterMatrix");
+      mat.innerHTML = "";
+      const doneSet = new Set(b.production_policy.completed_chapters);
+      const todoSet = new Set(b.production_policy.target_full_regeneration_chapters);
+      for (let c = 1; c <= 46; c++) {
+        const sp = document.createElement("span");
+        sp.className = `ch-pill ${todoSet.has(c) ? "todo" : "done"}`;
+        sp.textContent = todoSet.has(c) ? `Ch ${c} (전체 재제작)` : `Ch ${c} ✓`;
+        mat.appendChild(sp);
+      }
+
+      // Check supporting audition wavs
+      const checks = [];
+      for (const arr of Object.values(SUPPORTING_AUDITIONS)) {
+        for (const cand of arr) {
+          checks.push(fetch(`./auditions/${cand.id}.wav`, { method: "HEAD" }).then(r => { if (r.ok) state.availableAuditions.add(cand.id); }).catch(() => {}));
+        }
+      }
+      await Promise.all(checks);
+
+      const grid = document.getElementById("charGrid");
+      grid.innerHTML = "";
+      for (const ch of b.characters) {
+        const isLocked = ch.casting_status === "LOCKED";
+        const isTiger = ch.canonical_id === "tiger";
+        const card = document.createElement("div");
+        card.className = "char-card";
+        card.innerHTML = `
+          <div class="char-head">
+            <div class="char-name">
+              <span>${ch.display_name}</span>
+              <span class="badge ${isLocked ? "locked" : "pending"}">${isLocked ? `✅ LOCKED (${ch.selected_candidate_id})` : "🎙️ 오디션 진행 중"}</span>
+            </div>
+            <div>
+              ${isLocked ? `<button class="btn primary play-ref">▶ 마스터 레퍼런스 듣기${isTiger ? " (호랑이 리버브)" : ""}</button>` : ""}
+            </div>
+          </div>
+          ${ch.ref_text ? `<div class="quote"><b>Ref Text:</b> “${ch.ref_text}”</div>` : ""}
+          <div class="meta-grid">
+            <div class="meta-box"><b>식별자 &amp; 별칭 (AI 매핑용)</b>ID: <code>${ch.canonical_id}</code><br/>Aliases: ${ch.aliases.join(", ")}<br/>Legacy Gemini Voice: <code>${ch.legacy_gemini_voice}</code></div>
+            <div class="meta-box"><b>음성 프로필</b>${ch.vocal_profile.age} / ${ch.vocal_profile.gender}<br/>Pitch: ${ch.vocal_profile.pitch_register}<br/>Timbre: ${ch.vocal_profile.timbre}<br/>Pace: ${ch.vocal_profile.speaking_pace}</div>
+            <div class="meta-box"><b>VoiceDesign 프롬프트</b>${ch.voice_design_prompt}</div>
+            <div class="meta-box"><b>연기 &amp; 마스터링 규칙</b>${ch.acting_guidelines.join(" · ")}<br/><code>Bus: ${JSON.stringify(ch.web_audio_bus)}</code></div>
+          </div>
+          <div style="font-size:0.79rem; color:var(--muted);">미제작 11챕터 등장: <b>${ch.missing_chapters_stats.utterances}발화</b> (Ch ${ch.missing_chapters_stats.chapters.join(", ")})</div>
+          <div class="cand-grid" id="aud-${ch.canonical_id}" style="${!isLocked && SUPPORTING_AUDITIONS[ch.canonical_id] ? "" : "display:none"}"></div>
+        `;
+        grid.appendChild(card);
+
+        if (isLocked) {
+          card.querySelector(".play-ref").addEventListener("click", () => playAudio(`./${ch.ref_audio_relative_path}`, isTiger));
+        } else if (SUPPORTING_AUDITIONS[ch.canonical_id]) {
+          const cGrid = card.querySelector(`#aud-${ch.canonical_id}`);
+          for (const cand of SUPPORTING_AUDITIONS[ch.canonical_id]) {
+            const ready = state.availableAuditions.has(cand.id);
+            const chosen = state.chosenSupporting[ch.canonical_id] === cand.id;
+            const d = document.createElement("div");
+            d.className = `cand-card ${chosen ? "chosen" : ""}`;
+            d.innerHTML = `
+              <b>${cand.label}</b>
+              <p style="color:var(--muted); margin:6px 0;">${cand.desc}</p>
+              <div style="display:flex; gap:6px; flex-wrap:wrap;">
+                <button class="btn play-c" ${ready ? "" : "disabled"}>${ready ? "▶ 오디션 듣기" : "⏳ Colab 생성 중"}</button>
+                <button class="btn pick-c">${chosen ? "✅ 선택됨" : "선택"}</button>
+              </div>
+            `;
+            d.querySelector(".play-c").addEventListener("click", () => playAudio(`./auditions/${cand.id}.wav`, false));
+            d.querySelector(".pick-c").addEventListener("click", () => {
+              state.chosenSupporting[ch.canonical_id] = cand.id;
+              document.getElementById("copyPendingCastBtn").style.display = "inline-flex";
+              render();
+            });
+            cGrid.appendChild(d);
+          }
+        }
+      }
+    }
+
+    document.getElementById("toggleJsonBtn").addEventListener("click", () => {
+      const pre = document.getElementById("rawJson");
+      pre.style.display = pre.style.display === "block" ? "none" : "block";
+    });
+    document.getElementById("copyJsonBtn").addEventListener("click", async () => {
+      await navigator.clipboard.writeText(JSON.stringify(state.bible, null, 2));
+      alert("AI 참조용 voice_bible.json 전체가 클립보드에 복사되었습니다!");
+    });
+    document.getElementById("copyPendingCastBtn").addEventListener("click", async () => {
+      const txt = JSON.stringify(state.chosenSupporting, null, 2);
+      await navigator.clipboard.writeText(txt);
+      alert("조연 캐스팅 선택이 복사되었습니다:\n" + txt);
+    });
+
+    fetch("./voice_bible.json").then(r => r.json()).then(d => { state.bible = d; render(); });
+  </script>
+</body>
+</html>
