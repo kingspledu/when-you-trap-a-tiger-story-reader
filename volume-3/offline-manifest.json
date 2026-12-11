@@ -2644,9 +2644,9 @@
     "audio/ch34/clips/WYTT_C34_V06_0108_C34_S0108_LILY_90def2520da8.mp3",
     "audio/ch34/timing.json"
   ],
-  "bytes": 237548658,
+  "bytes": 237548398,
   "sha256": {
-    "./": "e3d745d67e140077c3258230230487776c7922b3d4d33fabc3dae62d4579ae2b",
+    "./": "1bf807a4d3b0434b358ce9d9f461fcbafc0a3fb021b55c1755d11fff8aee9b4e",
     "app.js": "fe1c262bb9434b4a5c22d18e8d97690fdee654664c31bb22009d5cfb0e58d625",
     "assets/app-icon-180.png": "5ee93db8cb7292d514ee8b307367c15b9eb6a94a1a9fc9bc4361289b1d8278bc",
     "assets/app-icon-192.png": "9ca5de86669c8f3aac22650c6a4ab5c96cff4da92ff9525488a4679d785b244e",
@@ -3808,7 +3808,7 @@
     "audiobook.css": "e92c80391c8aa1391565763cd03cb6a1a6d908dafaf6a71cd8fa6ebb64c94872",
     "audiobook.js": "425c446527f3270d8ced38e40d7fd68a4b98bcf7c89120b045528eede70f9d44",
     "clip-player.js": "c872373704a10c16105930a53560b0a77dc0f4d9f2a3585eca3167be73a7d1ab",
-    "index.html": "e3d745d67e140077c3258230230487776c7922b3d4d33fabc3dae62d4579ae2b",
+    "index.html": "1bf807a4d3b0434b358ce9d9f461fcbafc0a3fb021b55c1755d11fff8aee9b4e",
     "manifest.webmanifest": "c1c4fdf11ed2f7ade2379c0e9b0adf8a7f30eec80bfebae9f2c8045b9711bfe5",
     "media-player.js": "3bcc6477e0138910a42fdbae5e696b3b7c93b4aad1b9690b97d6a0cb6c5d415b",
     "offline.js": "4995da1e39e4d54b8e71571cdac92848f1bc5833343c765bb11e091136749554",
