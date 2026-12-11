@@ -278,22 +278,22 @@
     {
       "canonical_id": "hospital_nurse",
       "display_name": "Hospital Nurse (병원 간호사)",
-      "casting_status": "PENDING_AUDITION",
-      "selected_candidate_id": null,
+      "casting_status": "LOCKED",
+      "selected_candidate_id": "nurse_C",
       "aliases": [
         "Hospital nurse",
         "Nurse"
       ],
       "legacy_gemini_voice": "Aoede",
-      "ref_audio_relative_path": null,
-      "ref_audio_url": null,
-      "ref_text": null,
-      "voice_design_prompt": "DRAFT: A calm, compassionate, professional 35-year-old female hospital nurse voice, soft and reassuring bedside manner, clear and gentle.",
+      "ref_audio_relative_path": "refs/nurse_C.wav",
+      "ref_audio_url": "https://kingspledu.github.io/when-you-trap-a-tiger-story-reader/voice-consistency/refs/nurse_C.wav",
+      "ref_text": "She's resting comfortably right now. You can sit beside her and talk softly as long as you need.",
+      "voice_design_prompt": "A crisp, attentive, polite 30-year-old female nurse voice, quiet clinical poise with genuine kindness.",
       "vocal_profile": {
-        "age": "30-40",
+        "age": "30",
         "gender": "female",
         "pitch_register": "clear mid-range",
-        "timbre": "calm, professional, gentle",
+        "timbre": "crisp, attentive, polite, quiet clinical poise",
         "accent": "General American",
         "speaking_pace": "steady, reassuring",
         "emotional_baseline": "kind, composed, clinical warmth"
@@ -315,22 +315,22 @@
     {
       "canonical_id": "joe",
       "display_name": "Joe (조)",
-      "casting_status": "PENDING_AUDITION",
-      "selected_candidate_id": null,
+      "casting_status": "LOCKED",
+      "selected_candidate_id": "joe_C",
       "aliases": [
         "Joe",
         "JOE"
       ],
       "legacy_gemini_voice": "Charon",
-      "ref_audio_relative_path": null,
-      "ref_audio_url": null,
-      "ref_text": null,
-      "voice_design_prompt": "DRAFT: A warm, friendly, slightly gruff 55-year-old small-town American man voice, kind-hearted and unhurried with genuine community warmth.",
+      "ref_audio_relative_path": "refs/joe_C.wav",
+      "ref_audio_url": "https://kingspledu.github.io/when-you-trap-a-tiger-story-reader/voice-consistency/refs/joe_C.wav",
+      "ref_text": "Your grandmother always spoke so proudly of you, Lily. This whole town is here for you whenever you need a hand.",
+      "voice_design_prompt": "An easygoing, steady 48-year-old man voice, warm mid-baritone, natural down-to-earth neighborly delivery.",
       "vocal_profile": {
-        "age": "50-60",
+        "age": "48",
         "gender": "male",
-        "pitch_register": "warm baritone",
-        "timbre": "friendly, slightly weathered, comforting",
+        "pitch_register": "warm mid-baritone",
+        "timbre": "easygoing, steady, down-to-earth",
         "accent": "General American",
         "speaking_pace": "relaxed, conversational",
         "emotional_baseline": "gentle, supportive small-town neighbor"
@@ -352,22 +352,22 @@
     {
       "canonical_id": "ricky",
       "display_name": "Ricky (리키)",
-      "casting_status": "PENDING_AUDITION",
-      "selected_candidate_id": null,
+      "casting_status": "LOCKED",
+      "selected_candidate_id": "ricky_C",
       "aliases": [
         "Ricky",
         "RICKY"
       ],
       "legacy_gemini_voice": "Puck",
-      "ref_audio_relative_path": null,
-      "ref_audio_url": null,
-      "ref_text": null,
-      "voice_design_prompt": "DRAFT: A bright, earnest, friendly 12-year-old American boy voice, upbeat and warm with natural youthful energy and sincerity.",
+      "ref_audio_relative_path": "refs/ricky_C.wav",
+      "ref_audio_url": "https://kingspledu.github.io/when-you-trap-a-tiger-story-reader/voice-consistency/refs/ricky_C.wav",
+      "ref_text": "Hey, Lily! I saved you a seat. Whenever you want to talk—or even if you just want to sit quietly—I'm right here.",
+      "voice_design_prompt": "A cheerful, energetic, clear 13-year-old boy voice, lively friendly tone with genuine care.",
       "vocal_profile": {
-        "age": "12",
+        "age": "13",
         "gender": "male",
         "pitch_register": "youthful bright boy",
-        "timbre": "open, cheerful, sincere",
+        "timbre": "cheerful, energetic, clear",
         "accent": "General American",
         "speaking_pace": "lively, natural",
         "emotional_baseline": "friendly, loyal, encouraging friend"
