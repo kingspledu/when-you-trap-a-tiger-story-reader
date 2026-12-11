@@ -1,0 +1,7245 @@
+{
+  "chapter": 34,
+  "duration": 436.202,
+  "engine": "faster-whisper/base/int8",
+  "method": "Whisper cross-attention DTW alignment; constant speaker-level gain; independent MP3s; browser-only paragraph cuts",
+  "timing_coverage": 0.9229,
+  "revision": "20261211",
+  "segments": [
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0000_C34_S0000_LILY_c72ae6d1cf9a.mp3",
+      "order": 0,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0001-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0001-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.46
+        },
+        {
+          "sentence": "remaining-chapter-034-p0001-s1",
+          "word": 1,
+          "start": 0.46,
+          "end": 0.62
+        },
+        {
+          "sentence": "remaining-chapter-034-p0001-s1",
+          "word": 2,
+          "start": 0.62,
+          "end": 0.82
+        },
+        {
+          "sentence": "remaining-chapter-034-p0001-s1",
+          "word": 3,
+          "start": 0.82,
+          "end": 1.04
+        },
+        {
+          "sentence": "remaining-chapter-034-p0001-s1",
+          "word": 4,
+          "start": 1.04,
+          "end": 1.36
+        },
+        {
+          "sentence": "remaining-chapter-034-p0001-s1",
+          "word": 5,
+          "start": 1.36,
+          "end": 1.72
+        },
+        {
+          "sentence": "remaining-chapter-034-p0001-s1",
+          "word": 6,
+          "start": 1.72,
+          "end": 1.94
+        },
+        {
+          "sentence": "remaining-chapter-034-p0001-s1",
+          "word": 7,
+          "start": 1.94,
+          "end": 2.1
+        },
+        {
+          "sentence": "remaining-chapter-034-p0001-s1",
+          "word": 8,
+          "start": 2.1,
+          "end": 2.58
+        },
+        {
+          "sentence": "remaining-chapter-034-p0001-s1",
+          "word": 9,
+          "start": 2.9,
+          "end": 3.14
+        },
+        {
+          "sentence": "remaining-chapter-034-p0001-s1",
+          "word": 10,
+          "start": 3.14,
+          "end": 3.38
+        },
+        {
+          "sentence": "remaining-chapter-034-p0001-s1",
+          "word": 11,
+          "start": 3.38,
+          "end": 3.48
+        },
+        {
+          "sentence": "remaining-chapter-034-p0001-s1",
+          "word": 12,
+          "start": 3.48,
+          "end": 3.78
+        }
+      ],
+      "original_duration": 4.464,
+      "trim_start": 0.0,
+      "trim_end": 4.02,
+      "duration": 4.02,
+      "offset": 0.0,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0001_C34_S0001_LILY_c54504784534.mp3",
+      "order": 1,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0001-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0001-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.56
+        },
+        {
+          "sentence": "remaining-chapter-034-p0001-s2",
+          "word": 1,
+          "start": 0.56,
+          "end": 1.12
+        },
+        {
+          "sentence": "remaining-chapter-034-p0001-s2",
+          "word": 2,
+          "start": 1.12,
+          "end": 1.36
+        },
+        {
+          "sentence": "remaining-chapter-034-p0001-s2",
+          "word": 3,
+          "start": 1.36,
+          "end": 1.46
+        },
+        {
+          "sentence": "remaining-chapter-034-p0001-s2",
+          "word": 4,
+          "start": 1.46,
+          "end": 1.82
+        },
+        {
+          "sentence": "remaining-chapter-034-p0001-s2",
+          "word": 5,
+          "start": 1.82,
+          "end": 2.1
+        },
+        {
+          "sentence": "remaining-chapter-034-p0001-s2",
+          "word": 6,
+          "start": 2.1,
+          "end": 2.4
+        },
+        {
+          "sentence": "remaining-chapter-034-p0001-s2",
+          "word": 7,
+          "start": 2.4,
+          "end": 2.64
+        },
+        {
+          "sentence": "remaining-chapter-034-p0001-s2",
+          "word": 8,
+          "start": 2.64,
+          "end": 2.92
+        },
+        {
+          "sentence": "remaining-chapter-034-p0001-s2",
+          "word": 9,
+          "start": 3.14,
+          "end": 3.34
+        },
+        {
+          "sentence": "remaining-chapter-034-p0001-s2",
+          "word": 10,
+          "start": 3.34,
+          "end": 3.68
+        },
+        {
+          "sentence": "remaining-chapter-034-p0001-s2",
+          "word": 11,
+          "start": 3.68,
+          "end": 3.92
+        },
+        {
+          "sentence": "remaining-chapter-034-p0001-s2",
+          "word": 12,
+          "start": 3.92,
+          "end": 4.14
+        },
+        {
+          "sentence": "remaining-chapter-034-p0001-s2",
+          "word": 13,
+          "start": 4.14,
+          "end": 4.46
+        },
+        {
+          "sentence": "remaining-chapter-034-p0001-s2",
+          "word": 14,
+          "start": 4.86,
+          "end": 5.12
+        },
+        {
+          "sentence": "remaining-chapter-034-p0001-s2",
+          "word": 15,
+          "start": 5.12,
+          "end": 5.28
+        },
+        {
+          "sentence": "remaining-chapter-034-p0001-s2",
+          "word": 16,
+          "start": 5.28,
+          "end": 5.72
+        },
+        {
+          "sentence": "remaining-chapter-034-p0001-s2",
+          "word": 17,
+          "start": 5.72,
+          "end": 6.04
+        },
+        {
+          "sentence": "remaining-chapter-034-p0001-s2",
+          "word": 18,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0001-s2",
+          "word": 19,
+          "start": 6.3,
+          "end": 6.58
+        },
+        {
+          "sentence": "remaining-chapter-034-p0001-s2",
+          "word": 20,
+          "start": 6.58,
+          "end": 6.88
+        },
+        {
+          "sentence": "remaining-chapter-034-p0001-s2",
+          "word": 21,
+          "start": 6.88,
+          "end": 7.14
+        },
+        {
+          "sentence": "remaining-chapter-034-p0001-s2",
+          "word": 22,
+          "start": 7.14,
+          "end": 7.34
+        },
+        {
+          "sentence": "remaining-chapter-034-p0001-s2",
+          "word": 23,
+          "start": 7.34,
+          "end": 8.3
+        },
+        {
+          "sentence": "remaining-chapter-034-p0001-s2",
+          "word": 24,
+          "start": 7.34,
+          "end": 8.3
+        },
+        {
+          "sentence": "remaining-chapter-034-p0001-s2",
+          "word": 25,
+          "start": 8.3,
+          "end": 9.16
+        },
+        {
+          "sentence": "remaining-chapter-034-p0001-s2",
+          "word": 26,
+          "start": 9.16,
+          "end": 9.42
+        },
+        {
+          "sentence": "remaining-chapter-034-p0001-s2",
+          "word": 27,
+          "start": 9.42,
+          "end": 9.72
+        },
+        {
+          "sentence": "remaining-chapter-034-p0001-s2",
+          "word": 28,
+          "start": 9.72,
+          "end": 10.22
+        },
+        {
+          "sentence": "remaining-chapter-034-p0001-s2",
+          "word": 29,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0001-s2",
+          "word": 30,
+          "start": 10.54,
+          "end": 10.88
+        },
+        {
+          "sentence": "remaining-chapter-034-p0001-s2",
+          "word": 31,
+          "start": 10.88,
+          "end": 11.0
+        },
+        {
+          "sentence": "remaining-chapter-034-p0001-s2",
+          "word": 32,
+          "start": 11.0,
+          "end": 11.18
+        },
+        {
+          "sentence": "remaining-chapter-034-p0001-s2",
+          "word": 33,
+          "start": 11.18,
+          "end": 11.32
+        },
+        {
+          "sentence": "remaining-chapter-034-p0001-s2",
+          "word": 34,
+          "start": 11.32,
+          "end": 11.6
+        }
+      ],
+      "original_duration": 12.12,
+      "trim_start": 0.33,
+      "trim_end": 12.12,
+      "duration": 11.79,
+      "offset": 4.02,
+      "timing_coverage": 0.9429
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0002_C34_S0002_LILY_e8f88426a6a7.mp3",
+      "order": 2,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0002-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0002-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.66
+        },
+        {
+          "sentence": "remaining-chapter-034-p0002-s1",
+          "word": 1,
+          "start": 0.66,
+          "end": 1.2
+        },
+        {
+          "sentence": "remaining-chapter-034-p0002-s1",
+          "word": 2,
+          "start": 1.2,
+          "end": 1.48
+        },
+        {
+          "sentence": "remaining-chapter-034-p0002-s1",
+          "word": 3,
+          "start": 1.48,
+          "end": 1.8
+        },
+        {
+          "sentence": "remaining-chapter-034-p0002-s1",
+          "word": 4,
+          "start": 1.8,
+          "end": 2.04
+        },
+        {
+          "sentence": "remaining-chapter-034-p0002-s1",
+          "word": 5,
+          "start": 2.04,
+          "end": 2.2
+        },
+        {
+          "sentence": "remaining-chapter-034-p0002-s1",
+          "word": 6,
+          "start": 2.2,
+          "end": 3.36
+        },
+        {
+          "sentence": "remaining-chapter-034-p0002-s1",
+          "word": 7,
+          "start": 2.2,
+          "end": 3.36
+        },
+        {
+          "sentence": "remaining-chapter-034-p0002-s1",
+          "word": 8,
+          "start": 3.36,
+          "end": 3.5
+        },
+        {
+          "sentence": "remaining-chapter-034-p0002-s1",
+          "word": 9,
+          "start": 3.5,
+          "end": 3.84
+        },
+        {
+          "sentence": "remaining-chapter-034-p0002-s1",
+          "word": 10,
+          "start": 3.84,
+          "end": 4.04
+        },
+        {
+          "sentence": "remaining-chapter-034-p0002-s1",
+          "word": 11,
+          "start": 4.04,
+          "end": 4.36
+        },
+        {
+          "sentence": "remaining-chapter-034-p0002-s1",
+          "word": 12,
+          "start": 4.36,
+          "end": 4.64
+        },
+        {
+          "sentence": "remaining-chapter-034-p0002-s1",
+          "word": 13,
+          "start": 4.64,
+          "end": 4.98
+        },
+        {
+          "sentence": "remaining-chapter-034-p0002-s1",
+          "word": 14,
+          "start": 4.98,
+          "end": 5.3
+        },
+        {
+          "sentence": "remaining-chapter-034-p0002-s1",
+          "word": 15,
+          "start": 5.3,
+          "end": 5.42
+        },
+        {
+          "sentence": "remaining-chapter-034-p0002-s1",
+          "word": 16,
+          "start": 5.42,
+          "end": 5.6
+        },
+        {
+          "sentence": "remaining-chapter-034-p0002-s1",
+          "word": 17,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0002-s1",
+          "word": 18,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0002-s1",
+          "word": 19,
+          "start": 5.88,
+          "end": 7.08
+        },
+        {
+          "sentence": "remaining-chapter-034-p0002-s1",
+          "word": 20,
+          "start": 5.88,
+          "end": 7.08
+        },
+        {
+          "sentence": "remaining-chapter-034-p0002-s1",
+          "word": 21,
+          "start": 7.08,
+          "end": 7.26
+        },
+        {
+          "sentence": "remaining-chapter-034-p0002-s1",
+          "word": 22,
+          "start": 7.26,
+          "end": 7.44
+        },
+        {
+          "sentence": "remaining-chapter-034-p0002-s1",
+          "word": 23,
+          "start": 7.44,
+          "end": 7.68
+        },
+        {
+          "sentence": "remaining-chapter-034-p0002-s1",
+          "word": 24,
+          "start": 7.68,
+          "end": 7.9
+        },
+        {
+          "sentence": "remaining-chapter-034-p0002-s1",
+          "word": 25,
+          "start": 7.9,
+          "end": 8.22
+        },
+        {
+          "sentence": "remaining-chapter-034-p0002-s1",
+          "word": 26,
+          "start": 8.22,
+          "end": 8.64
+        }
+      ],
+      "original_duration": 9.144,
+      "trim_start": 0.0,
+      "trim_end": 8.93,
+      "duration": 8.93,
+      "offset": 15.81,
+      "timing_coverage": 0.9259
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0003_C34_S0003_LILY_f587d7845efd.mp3",
+      "order": 3,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0002-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0002-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.7
+        },
+        {
+          "sentence": "remaining-chapter-034-p0002-s2",
+          "word": 1,
+          "start": 0.7,
+          "end": 1.02
+        },
+        {
+          "sentence": "remaining-chapter-034-p0002-s2",
+          "word": 2,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0002-s2",
+          "word": 3,
+          "start": 1.28,
+          "end": 1.42
+        },
+        {
+          "sentence": "remaining-chapter-034-p0002-s2",
+          "word": 4,
+          "start": 1.42,
+          "end": 1.64
+        },
+        {
+          "sentence": "remaining-chapter-034-p0002-s2",
+          "word": 5,
+          "start": 1.64,
+          "end": 2.02
+        },
+        {
+          "sentence": "remaining-chapter-034-p0002-s2",
+          "word": 6,
+          "start": 2.02,
+          "end": 2.56
+        },
+        {
+          "sentence": "remaining-chapter-034-p0002-s2",
+          "word": 7,
+          "start": 2.56,
+          "end": 2.9
+        },
+        {
+          "sentence": "remaining-chapter-034-p0002-s2",
+          "word": 8,
+          "start": 2.9,
+          "end": 3.16
+        },
+        {
+          "sentence": "remaining-chapter-034-p0002-s2",
+          "word": 9,
+          "start": 3.16,
+          "end": 3.58
+        },
+        {
+          "sentence": "remaining-chapter-034-p0002-s2",
+          "word": 10,
+          "start": 3.58,
+          "end": 4.16
+        },
+        {
+          "sentence": "remaining-chapter-034-p0002-s2",
+          "word": 11,
+          "start": 4.16,
+          "end": 4.56
+        },
+        {
+          "sentence": "remaining-chapter-034-p0002-s2",
+          "word": 12,
+          "start": 4.56,
+          "end": 4.76
+        },
+        {
+          "sentence": "remaining-chapter-034-p0002-s2",
+          "word": 13,
+          "start": 4.76,
+          "end": 5.48
+        }
+      ],
+      "original_duration": 6.36,
+      "trim_start": 0.5,
+      "trim_end": 5.95,
+      "duration": 5.45,
+      "offset": 24.74,
+      "timing_coverage": 0.9286
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0004_C34_S0004_LILY_7bf6696d16b9.mp3",
+      "order": 4,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0002-s3"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0002-s3",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.76
+        },
+        {
+          "sentence": "remaining-chapter-034-p0002-s3",
+          "word": 1,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0002-s3",
+          "word": 2,
+          "start": 1.08,
+          "end": 1.4
+        },
+        {
+          "sentence": "remaining-chapter-034-p0002-s3",
+          "word": 3,
+          "start": 1.4,
+          "end": 2.0
+        }
+      ],
+      "original_duration": 2.712,
+      "trim_start": 0.21,
+      "trim_end": 2.712,
+      "duration": 2.502,
+      "offset": 30.19,
+      "timing_coverage": 0.75
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0005_C34_S0005_LILY_c4b06e4dadd6.mp3",
+      "order": 5,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0003-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0003-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.56
+        },
+        {
+          "sentence": "remaining-chapter-034-p0003-s1",
+          "word": 1,
+          "start": 0.56,
+          "end": 1.12
+        },
+        {
+          "sentence": "remaining-chapter-034-p0003-s1",
+          "word": 2,
+          "start": 1.12,
+          "end": 1.4
+        },
+        {
+          "sentence": "remaining-chapter-034-p0003-s1",
+          "word": 3,
+          "start": 1.4,
+          "end": 1.62
+        },
+        {
+          "sentence": "remaining-chapter-034-p0003-s1",
+          "word": 4,
+          "start": 1.62,
+          "end": 1.78
+        },
+        {
+          "sentence": "remaining-chapter-034-p0003-s1",
+          "word": 5,
+          "start": 1.78,
+          "end": 1.88
+        },
+        {
+          "sentence": "remaining-chapter-034-p0003-s1",
+          "word": 6,
+          "start": 1.88,
+          "end": 2.18
+        },
+        {
+          "sentence": "remaining-chapter-034-p0003-s1",
+          "word": 7,
+          "start": 2.68,
+          "end": 2.96
+        },
+        {
+          "sentence": "remaining-chapter-034-p0003-s1",
+          "word": 8,
+          "start": 2.96,
+          "end": 3.38
+        },
+        {
+          "sentence": "remaining-chapter-034-p0003-s1",
+          "word": 9,
+          "start": 3.38,
+          "end": 3.74
+        },
+        {
+          "sentence": "remaining-chapter-034-p0003-s1",
+          "word": 10,
+          "start": 3.74,
+          "end": 4.34
+        },
+        {
+          "sentence": "remaining-chapter-034-p0003-s1",
+          "word": 11,
+          "start": 4.34,
+          "end": 4.66
+        },
+        {
+          "sentence": "remaining-chapter-034-p0003-s1",
+          "word": 12,
+          "start": 4.66,
+          "end": 4.86
+        },
+        {
+          "sentence": "remaining-chapter-034-p0003-s1",
+          "word": 13,
+          "start": 4.86,
+          "end": 5.02
+        },
+        {
+          "sentence": "remaining-chapter-034-p0003-s1",
+          "word": 14,
+          "start": 5.02,
+          "end": 5.14
+        },
+        {
+          "sentence": "remaining-chapter-034-p0003-s1",
+          "word": 15,
+          "start": 5.14,
+          "end": 5.56
+        }
+      ],
+      "original_duration": 6.24,
+      "trim_start": 0.0,
+      "trim_end": 5.77,
+      "duration": 5.77,
+      "offset": 32.692,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0006_C34_S0006_LILY_aa2dd7118183.mp3",
+      "order": 6,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0003-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0003-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.56
+        },
+        {
+          "sentence": "remaining-chapter-034-p0003-s2",
+          "word": 1,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0003-s2",
+          "word": 2,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0003-s2",
+          "word": 3,
+          "start": 1.02,
+          "end": 1.5
+        }
+      ],
+      "original_duration": 2.184,
+      "trim_start": 0.12,
+      "trim_end": 2.184,
+      "duration": 2.064,
+      "offset": 38.462,
+      "timing_coverage": 0.5
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0007_C34_S0007_MOM_a63b1feb91ba.mp3",
+      "order": 7,
+      "speaker": "Joan / Mom",
+      "sentences": [
+        "remaining-chapter-034-p0004-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0004-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.56
+        },
+        {
+          "sentence": "remaining-chapter-034-p0004-s1",
+          "word": 1,
+          "start": 0.56,
+          "end": 0.74
+        },
+        {
+          "sentence": "remaining-chapter-034-p0004-s1",
+          "word": 2,
+          "start": 0.74,
+          "end": 1.08
+        },
+        {
+          "sentence": "remaining-chapter-034-p0004-s1",
+          "word": 3,
+          "start": 1.08,
+          "end": 1.64
+        }
+      ],
+      "original_duration": 2.304,
+      "trim_start": 0.0,
+      "trim_end": 1.95,
+      "duration": 1.95,
+      "offset": 40.526,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0008_C34_S0008_LILY_8e374c54d0ea.mp3",
+      "order": 8,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0004-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0004-s1",
+          "word": 4,
+          "start": 0.0,
+          "end": 0.5
+        },
+        {
+          "sentence": "remaining-chapter-034-p0004-s1",
+          "word": 5,
+          "start": 0.5,
+          "end": 0.8
+        },
+        {
+          "sentence": "remaining-chapter-034-p0004-s1",
+          "word": 6,
+          "start": 0.8,
+          "end": 1.02
+        },
+        {
+          "sentence": "remaining-chapter-034-p0004-s1",
+          "word": 7,
+          "start": 1.3,
+          "end": 1.96
+        },
+        {
+          "sentence": "remaining-chapter-034-p0004-s1",
+          "word": 8,
+          "start": 1.96,
+          "end": 2.2
+        },
+        {
+          "sentence": "remaining-chapter-034-p0004-s1",
+          "word": 9,
+          "start": 2.2,
+          "end": 2.42
+        },
+        {
+          "sentence": "remaining-chapter-034-p0004-s1",
+          "word": 10,
+          "start": 2.42,
+          "end": 2.76
+        },
+        {
+          "sentence": "remaining-chapter-034-p0004-s1",
+          "word": 11,
+          "start": 2.76,
+          "end": 3.22
+        },
+        {
+          "sentence": "remaining-chapter-034-p0004-s1",
+          "word": 12,
+          "start": 3.22,
+          "end": 3.52
+        },
+        {
+          "sentence": "remaining-chapter-034-p0004-s1",
+          "word": 13,
+          "start": 3.98,
+          "end": 4.26
+        },
+        {
+          "sentence": "remaining-chapter-034-p0004-s1",
+          "word": 14,
+          "start": 4.26,
+          "end": 4.38
+        },
+        {
+          "sentence": "remaining-chapter-034-p0004-s1",
+          "word": 15,
+          "start": 4.38,
+          "end": 4.62
+        },
+        {
+          "sentence": "remaining-chapter-034-p0004-s1",
+          "word": 16,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0004-s1",
+          "word": 17,
+          "start": 4.88,
+          "end": 5.2
+        },
+        {
+          "sentence": "remaining-chapter-034-p0004-s1",
+          "word": 18,
+          "start": 5.2,
+          "end": 5.5
+        },
+        {
+          "sentence": "remaining-chapter-034-p0004-s1",
+          "word": 19,
+          "start": 5.5,
+          "end": 5.64
+        },
+        {
+          "sentence": "remaining-chapter-034-p0004-s1",
+          "word": 20,
+          "start": 5.64,
+          "end": 6.0
+        },
+        {
+          "sentence": "remaining-chapter-034-p0004-s1",
+          "word": 21,
+          "start": 6.6,
+          "end": 6.86
+        },
+        {
+          "sentence": "remaining-chapter-034-p0004-s1",
+          "word": 22,
+          "start": 6.86,
+          "end": 7.1
+        },
+        {
+          "sentence": "remaining-chapter-034-p0004-s1",
+          "word": 23,
+          "start": 7.1,
+          "end": 7.44
+        },
+        {
+          "sentence": "remaining-chapter-034-p0004-s1",
+          "word": 24,
+          "start": 7.44,
+          "end": 7.62
+        },
+        {
+          "sentence": "remaining-chapter-034-p0004-s1",
+          "word": 25,
+          "start": 7.62,
+          "end": 7.94
+        },
+        {
+          "sentence": "remaining-chapter-034-p0004-s1",
+          "word": 26,
+          "start": 7.94,
+          "end": 8.28
+        },
+        {
+          "sentence": "remaining-chapter-034-p0004-s1",
+          "word": 27,
+          "start": 8.98,
+          "end": 9.34
+        },
+        {
+          "sentence": "remaining-chapter-034-p0004-s1",
+          "word": 28,
+          "start": 9.34,
+          "end": 9.64
+        },
+        {
+          "sentence": "remaining-chapter-034-p0004-s1",
+          "word": 29,
+          "start": 9.64,
+          "end": 10.24
+        },
+        {
+          "sentence": "remaining-chapter-034-p0004-s1",
+          "word": 30,
+          "start": 10.24,
+          "end": 10.44
+        },
+        {
+          "sentence": "remaining-chapter-034-p0004-s1",
+          "word": 31,
+          "start": 10.44,
+          "end": 10.76
+        }
+      ],
+      "original_duration": 11.4,
+      "trim_start": 0.21,
+      "trim_end": 11.4,
+      "duration": 11.19,
+      "offset": 42.476,
+      "timing_coverage": 0.9643
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0009_C34_S0009_LILY_445db777ebd9.mp3",
+      "order": 9,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0005-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0005-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.6
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s1",
+          "word": 1,
+          "start": 0.6,
+          "end": 0.8
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s1",
+          "word": 2,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s1",
+          "word": 3,
+          "start": 1.02,
+          "end": 1.16
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s1",
+          "word": 4,
+          "start": 1.16,
+          "end": 1.62
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s1",
+          "word": 5,
+          "start": 1.62,
+          "end": 1.84
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s1",
+          "word": 6,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s1",
+          "word": 7,
+          "start": 2.1,
+          "end": 2.32
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s1",
+          "word": 8,
+          "start": 2.32,
+          "end": 2.62
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s1",
+          "word": 9,
+          "start": 2.62,
+          "end": 2.94
+        }
+      ],
+      "original_duration": 3.672,
+      "trim_start": 0.0,
+      "trim_end": 3.26,
+      "duration": 3.26,
+      "offset": 53.666,
+      "timing_coverage": 0.8
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0010_C34_S0010_LILY_8d71379fafc8.mp3",
+      "order": 10,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0005-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0005-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.44
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s2",
+          "word": 1,
+          "start": 0.44,
+          "end": 0.9
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s2",
+          "word": 2,
+          "start": 0.9,
+          "end": 1.3
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s2",
+          "word": 3,
+          "start": 1.3,
+          "end": 1.5
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s2",
+          "word": 4,
+          "start": 1.5,
+          "end": 1.7
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s2",
+          "word": 5,
+          "start": 1.7,
+          "end": 1.84
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s2",
+          "word": 6,
+          "start": 1.84,
+          "end": 2.12
+        }
+      ],
+      "original_duration": 2.76,
+      "trim_start": 0.24,
+      "trim_end": 2.46,
+      "duration": 2.22,
+      "offset": 56.926,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0011_C34_S0011_LILY_0fa35ed06cd8.mp3",
+      "order": 11,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0005-s3"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0005-s3",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.46
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s3",
+          "word": 1,
+          "start": 0.46,
+          "end": 0.72
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s3",
+          "word": 2,
+          "start": 0.72,
+          "end": 0.98
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s3",
+          "word": 3,
+          "start": 0.98,
+          "end": 1.38
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s3",
+          "word": 4,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s3",
+          "word": 5,
+          "start": 1.46,
+          "end": 1.66
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s3",
+          "word": 6,
+          "start": 1.66,
+          "end": 1.92
+        }
+      ],
+      "original_duration": 2.472,
+      "trim_start": 0.22,
+      "trim_end": 2.16,
+      "duration": 1.94,
+      "offset": 59.146,
+      "timing_coverage": 0.8571
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0012_C34_S0012_LILY_8552e5e866cc.mp3",
+      "order": 12,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0005-s4"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0005-s4",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.74
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s4",
+          "word": 1,
+          "start": 0.74,
+          "end": 0.94
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s4",
+          "word": 2,
+          "start": 0.94,
+          "end": 1.12
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s4",
+          "word": 3,
+          "start": 1.12,
+          "end": 1.54
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s4",
+          "word": 4,
+          "start": 2.16,
+          "end": 2.22
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s4",
+          "word": 5,
+          "start": 2.22,
+          "end": 2.46
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s4",
+          "word": 6,
+          "start": 2.46,
+          "end": 2.7
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s4",
+          "word": 7,
+          "start": 2.7,
+          "end": 2.86
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s4",
+          "word": 8,
+          "start": 2.86,
+          "end": 3.08
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s4",
+          "word": 9,
+          "start": 3.08,
+          "end": 3.36
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s4",
+          "word": 10,
+          "start": 3.36,
+          "end": 3.56
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s4",
+          "word": 11,
+          "start": 3.56,
+          "end": 3.96
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s4",
+          "word": 12,
+          "start": 3.96,
+          "end": 4.42
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s4",
+          "word": 13,
+          "start": 4.42,
+          "end": 4.7
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s4",
+          "word": 14,
+          "start": 4.7,
+          "end": 4.84
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s4",
+          "word": 15,
+          "start": 4.84,
+          "end": 5.04
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s4",
+          "word": 16,
+          "start": 5.04,
+          "end": 5.2
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s4",
+          "word": 17,
+          "start": 5.2,
+          "end": 5.58
+        }
+      ],
+      "original_duration": 6.144,
+      "trim_start": 0.27,
+      "trim_end": 5.94,
+      "duration": 5.67,
+      "offset": 61.086,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0013_C34_S0013_LILY_b7aa441c5842.mp3",
+      "order": 13,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0005-s5"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0005-s5",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.34
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s5",
+          "word": 1,
+          "start": 0.34,
+          "end": 0.94
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s5",
+          "word": 2,
+          "start": 0.94,
+          "end": 1.14
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s5",
+          "word": 3,
+          "start": 1.14,
+          "end": 1.4
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s5",
+          "word": 4,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s5",
+          "word": 5,
+          "start": 1.7,
+          "end": 2.02
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s5",
+          "word": 6,
+          "start": 2.02,
+          "end": 2.28
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s5",
+          "word": 7,
+          "start": 2.28,
+          "end": 2.44
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s5",
+          "word": 8,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s5",
+          "word": 9,
+          "start": 2.58,
+          "end": 2.88
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s5",
+          "word": 10,
+          "start": 3.36,
+          "end": 3.72
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s5",
+          "word": 11,
+          "start": 3.72,
+          "end": 4.16
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s5",
+          "word": 12,
+          "start": 4.16,
+          "end": 4.46
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s5",
+          "word": 13,
+          "start": 4.46,
+          "end": 4.6
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s5",
+          "word": 14,
+          "start": 4.6,
+          "end": 4.92
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s5",
+          "word": 15,
+          "start": 4.92,
+          "end": 5.2
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s5",
+          "word": 16,
+          "start": 5.2,
+          "end": 5.42
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s5",
+          "word": 17,
+          "start": 5.42,
+          "end": 5.86
+        },
+        {
+          "sentence": "remaining-chapter-034-p0005-s5",
+          "word": 18,
+          "start": 5.86,
+          "end": 6.46
+        }
+      ],
+      "original_duration": 7.344,
+      "trim_start": 0.11,
+      "trim_end": 7.344,
+      "duration": 7.234,
+      "offset": 66.756,
+      "timing_coverage": 0.8947
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0014_C34_S0014_LILY_dc186b83ec98.mp3",
+      "order": 14,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0006-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0006-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.44
+        },
+        {
+          "sentence": "remaining-chapter-034-p0006-s1",
+          "word": 1,
+          "start": 0.44,
+          "end": 0.62
+        },
+        {
+          "sentence": "remaining-chapter-034-p0006-s1",
+          "word": 2,
+          "start": 0.62,
+          "end": 1.04
+        },
+        {
+          "sentence": "remaining-chapter-034-p0006-s1",
+          "word": 3,
+          "start": 1.04,
+          "end": 1.28
+        },
+        {
+          "sentence": "remaining-chapter-034-p0006-s1",
+          "word": 4,
+          "start": 1.28,
+          "end": 1.7
+        },
+        {
+          "sentence": "remaining-chapter-034-p0006-s1",
+          "word": 5,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0006-s1",
+          "word": 6,
+          "start": 1.94,
+          "end": 2.14
+        },
+        {
+          "sentence": "remaining-chapter-034-p0006-s1",
+          "word": 7,
+          "start": 2.14,
+          "end": 2.36
+        },
+        {
+          "sentence": "remaining-chapter-034-p0006-s1",
+          "word": 8,
+          "start": 2.36,
+          "end": 2.52
+        },
+        {
+          "sentence": "remaining-chapter-034-p0006-s1",
+          "word": 9,
+          "start": 2.52,
+          "end": 2.92
+        }
+      ],
+      "original_duration": 3.48,
+      "trim_start": 0.0,
+      "trim_end": 3.08,
+      "duration": 3.08,
+      "offset": 73.99,
+      "timing_coverage": 0.9
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0015_C34_S0015_LILY_cb1f0c545ead.mp3",
+      "order": 15,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0006-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0006-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.44
+        },
+        {
+          "sentence": "remaining-chapter-034-p0006-s2",
+          "word": 1,
+          "start": 0.44,
+          "end": 0.74
+        },
+        {
+          "sentence": "remaining-chapter-034-p0006-s2",
+          "word": 2,
+          "start": 0.74,
+          "end": 1.0
+        },
+        {
+          "sentence": "remaining-chapter-034-p0006-s2",
+          "word": 3,
+          "start": 1.0,
+          "end": 1.34
+        },
+        {
+          "sentence": "remaining-chapter-034-p0006-s2",
+          "word": 4,
+          "start": 1.34,
+          "end": 1.62
+        }
+      ],
+      "original_duration": 2.112,
+      "trim_start": 0.25,
+      "trim_end": 2.112,
+      "duration": 1.862,
+      "offset": 77.07,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0016_C34_S0016_LILY_3162d69a1155.mp3",
+      "order": 16,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0007-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0007-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.44
+        },
+        {
+          "sentence": "remaining-chapter-034-p0007-s1",
+          "word": 1,
+          "start": 0.44,
+          "end": 0.92
+        },
+        {
+          "sentence": "remaining-chapter-034-p0007-s1",
+          "word": 2,
+          "start": 0.92,
+          "end": 1.1
+        },
+        {
+          "sentence": "remaining-chapter-034-p0007-s1",
+          "word": 3,
+          "start": 1.1,
+          "end": 1.24
+        },
+        {
+          "sentence": "remaining-chapter-034-p0007-s1",
+          "word": 4,
+          "start": 1.24,
+          "end": 1.42
+        },
+        {
+          "sentence": "remaining-chapter-034-p0007-s1",
+          "word": 5,
+          "start": 1.42,
+          "end": 2.06
+        },
+        {
+          "sentence": "remaining-chapter-034-p0007-s1",
+          "word": 6,
+          "start": 2.06,
+          "end": 2.38
+        },
+        {
+          "sentence": "remaining-chapter-034-p0007-s1",
+          "word": 7,
+          "start": 2.38,
+          "end": 2.9
+        },
+        {
+          "sentence": "remaining-chapter-034-p0007-s1",
+          "word": 8,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0007-s1",
+          "word": 9,
+          "start": 3.08,
+          "end": 3.48
+        },
+        {
+          "sentence": "remaining-chapter-034-p0007-s1",
+          "word": 10,
+          "start": 3.48,
+          "end": 3.86
+        },
+        {
+          "sentence": "remaining-chapter-034-p0007-s1",
+          "word": 11,
+          "start": 3.86,
+          "end": 4.42
+        },
+        {
+          "sentence": "remaining-chapter-034-p0007-s1",
+          "word": 12,
+          "start": 4.42,
+          "end": 4.94
+        },
+        {
+          "sentence": "remaining-chapter-034-p0007-s1",
+          "word": 13,
+          "start": 4.94,
+          "end": 5.28
+        },
+        {
+          "sentence": "remaining-chapter-034-p0007-s1",
+          "word": 14,
+          "start": 5.9,
+          "end": 6.1
+        },
+        {
+          "sentence": "remaining-chapter-034-p0007-s1",
+          "word": 15,
+          "start": 6.1,
+          "end": 6.46
+        },
+        {
+          "sentence": "remaining-chapter-034-p0007-s1",
+          "word": 16,
+          "start": 6.46,
+          "end": 6.72
+        },
+        {
+          "sentence": "remaining-chapter-034-p0007-s1",
+          "word": 17,
+          "start": 6.72,
+          "end": 7.26
+        },
+        {
+          "sentence": "remaining-chapter-034-p0007-s1",
+          "word": 18,
+          "start": 7.26,
+          "end": 7.52
+        },
+        {
+          "sentence": "remaining-chapter-034-p0007-s1",
+          "word": 19,
+          "start": 7.52,
+          "end": 8.04
+        },
+        {
+          "sentence": "remaining-chapter-034-p0007-s1",
+          "word": 20,
+          "start": 8.04,
+          "end": 8.5
+        },
+        {
+          "sentence": "remaining-chapter-034-p0007-s1",
+          "word": 21,
+          "start": 8.5,
+          "end": 8.86
+        },
+        {
+          "sentence": "remaining-chapter-034-p0007-s1",
+          "word": 22,
+          "start": 8.86,
+          "end": 9.02
+        },
+        {
+          "sentence": "remaining-chapter-034-p0007-s1",
+          "word": 23,
+          "start": 9.02,
+          "end": 9.44
+        },
+        {
+          "sentence": "remaining-chapter-034-p0007-s1",
+          "word": 24,
+          "start": 9.44,
+          "end": 9.66
+        },
+        {
+          "sentence": "remaining-chapter-034-p0007-s1",
+          "word": 25,
+          "start": 9.66,
+          "end": 10.02
+        }
+      ],
+      "original_duration": 10.56,
+      "trim_start": 0.0,
+      "trim_end": 10.56,
+      "duration": 10.56,
+      "offset": 78.932,
+      "timing_coverage": 0.9615
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0017_C34_S0017_LILY_a7d6ef91ee9b.mp3",
+      "order": 17,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0008-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0008-s1",
+          "word": 0,
+          "start": 1.3,
+          "end": 1.82
+        },
+        {
+          "sentence": "remaining-chapter-034-p0008-s1",
+          "word": 1,
+          "start": 1.82,
+          "end": 2.28
+        },
+        {
+          "sentence": "remaining-chapter-034-p0008-s1",
+          "word": 2,
+          "start": 2.28,
+          "end": 2.46
+        },
+        {
+          "sentence": "remaining-chapter-034-p0008-s1",
+          "word": 3,
+          "start": 2.46,
+          "end": 2.7
+        },
+        {
+          "sentence": "remaining-chapter-034-p0008-s1",
+          "word": 4,
+          "start": 2.7,
+          "end": 2.84
+        },
+        {
+          "sentence": "remaining-chapter-034-p0008-s1",
+          "word": 5,
+          "start": 2.84,
+          "end": 3.12
+        },
+        {
+          "sentence": "remaining-chapter-034-p0008-s1",
+          "word": 6,
+          "start": 3.12,
+          "end": 3.44
+        },
+        {
+          "sentence": "remaining-chapter-034-p0008-s1",
+          "word": 7,
+          "start": 3.44,
+          "end": 3.78
+        },
+        {
+          "sentence": "remaining-chapter-034-p0008-s1",
+          "word": 8,
+          "start": 3.78,
+          "end": 3.94
+        },
+        {
+          "sentence": "remaining-chapter-034-p0008-s1",
+          "word": 9,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0008-s1",
+          "word": 10,
+          "start": 4.1,
+          "end": 4.62
+        }
+      ],
+      "original_duration": 5.112,
+      "trim_start": 0.0,
+      "trim_end": 5.112,
+      "duration": 5.112,
+      "offset": 89.492,
+      "timing_coverage": 0.9091
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0018_C34_S0018_MOM_cfb43cb49a1d.mp3",
+      "order": 18,
+      "speaker": "Joan / Mom",
+      "sentences": [
+        "remaining-chapter-034-p0009-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0009-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.74
+        },
+        {
+          "sentence": "remaining-chapter-034-p0009-s1",
+          "word": 1,
+          "start": 0.74,
+          "end": 0.96
+        },
+        {
+          "sentence": "remaining-chapter-034-p0009-s1",
+          "word": 2,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0009-s1",
+          "word": 3,
+          "start": 1.22,
+          "end": 1.4
+        },
+        {
+          "sentence": "remaining-chapter-034-p0009-s1",
+          "word": 4,
+          "start": 1.4,
+          "end": 1.56
+        },
+        {
+          "sentence": "remaining-chapter-034-p0009-s1",
+          "word": 5,
+          "start": 1.56,
+          "end": 1.84
+        },
+        {
+          "sentence": "remaining-chapter-034-p0009-s1",
+          "word": 6,
+          "start": 2.06,
+          "end": 2.16
+        }
+      ],
+      "original_duration": 2.952,
+      "trim_start": 0.0,
+      "trim_end": 2.54,
+      "duration": 2.54,
+      "offset": 94.604,
+      "timing_coverage": 0.8571
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0019_C34_S0019_LILY_b963a852fc80.mp3",
+      "order": 19,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0009-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0009-s1",
+          "word": 7,
+          "start": 0.0,
+          "end": 0.68
+        },
+        {
+          "sentence": "remaining-chapter-034-p0009-s1",
+          "word": 8,
+          "start": 0.68,
+          "end": 1.14
+        }
+      ],
+      "original_duration": 1.824,
+      "trim_start": 0.43,
+      "trim_end": 1.35,
+      "duration": 0.92,
+      "offset": 97.144,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0020_C34_S0020_MOM_0299f53de9f7.mp3",
+      "order": 20,
+      "speaker": "Joan / Mom",
+      "sentences": [
+        "remaining-chapter-034-p0009-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0009-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.44
+        },
+        {
+          "sentence": "remaining-chapter-034-p0009-s2",
+          "word": 1,
+          "start": 0.44,
+          "end": 0.6
+        },
+        {
+          "sentence": "remaining-chapter-034-p0009-s2",
+          "word": 2,
+          "start": 0.6,
+          "end": 0.78
+        },
+        {
+          "sentence": "remaining-chapter-034-p0009-s2",
+          "word": 3,
+          "start": 0.78,
+          "end": 1.2
+        },
+        {
+          "sentence": "remaining-chapter-034-p0009-s2",
+          "word": 4,
+          "start": 1.2,
+          "end": 1.32
+        },
+        {
+          "sentence": "remaining-chapter-034-p0009-s2",
+          "word": 5,
+          "start": 1.32,
+          "end": 1.54
+        },
+        {
+          "sentence": "remaining-chapter-034-p0009-s2",
+          "word": 6,
+          "start": 1.54,
+          "end": 1.86
+        },
+        {
+          "sentence": "remaining-chapter-034-p0009-s2",
+          "word": 7,
+          "start": 2.26,
+          "end": 2.42
+        },
+        {
+          "sentence": "remaining-chapter-034-p0009-s2",
+          "word": 8,
+          "start": 2.42,
+          "end": 2.7
+        },
+        {
+          "sentence": "remaining-chapter-034-p0009-s2",
+          "word": 9,
+          "start": 2.7,
+          "end": 2.88
+        },
+        {
+          "sentence": "remaining-chapter-034-p0009-s2",
+          "word": 10,
+          "start": 2.88,
+          "end": 3.12
+        }
+      ],
+      "original_duration": 3.624,
+      "trim_start": 0.23,
+      "trim_end": 3.28,
+      "duration": 3.05,
+      "offset": 98.064,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0021_C34_S0021_MOM_d15f387e25d9.mp3",
+      "order": 21,
+      "speaker": "Joan / Mom",
+      "sentences": [
+        "remaining-chapter-034-p0009-s3",
+        "remaining-chapter-034-p0010-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0009-s3",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.72
+        },
+        {
+          "sentence": "remaining-chapter-034-p0009-s3",
+          "word": 1,
+          "start": 0.72,
+          "end": 1.08
+        },
+        {
+          "sentence": "remaining-chapter-034-p0009-s3",
+          "word": 2,
+          "start": 1.08,
+          "end": 1.74
+        },
+        {
+          "sentence": "remaining-chapter-034-p0009-s3",
+          "word": 3,
+          "start": 1.74,
+          "end": 2.32
+        },
+        {
+          "sentence": "remaining-chapter-034-p0009-s3",
+          "word": 4,
+          "start": 2.32,
+          "end": 3.08
+        },
+        {
+          "sentence": "remaining-chapter-034-p0009-s3",
+          "word": 5,
+          "start": 3.34,
+          "end": 4.06
+        },
+        {
+          "sentence": "remaining-chapter-034-p0009-s3",
+          "word": 6,
+          "start": 4.06,
+          "end": 4.28
+        },
+        {
+          "sentence": "remaining-chapter-034-p0009-s3",
+          "word": 7,
+          "start": 4.28,
+          "end": 4.5
+        },
+        {
+          "sentence": "remaining-chapter-034-p0009-s3",
+          "word": 8,
+          "start": 4.5,
+          "end": 4.76
+        },
+        {
+          "sentence": "remaining-chapter-034-p0009-s3",
+          "word": 9,
+          "start": 4.76,
+          "end": 5.12
+        },
+        {
+          "sentence": "remaining-chapter-034-p0009-s3",
+          "word": 10,
+          "start": 5.12,
+          "end": 5.56
+        },
+        {
+          "sentence": "remaining-chapter-034-p0009-s3",
+          "word": 11,
+          "start": 5.56,
+          "end": 5.68
+        },
+        {
+          "sentence": "remaining-chapter-034-p0010-s1",
+          "word": 0,
+          "start": 5.68,
+          "end": 5.86
+        },
+        {
+          "sentence": "remaining-chapter-034-p0010-s1",
+          "word": 1,
+          "start": 5.86,
+          "end": 5.98
+        },
+        {
+          "sentence": "remaining-chapter-034-p0010-s1",
+          "word": 2,
+          "start": 5.98,
+          "end": 6.24
+        }
+      ],
+      "original_duration": 6.624,
+      "trim_start": 0.53,
+      "trim_end": 6.624,
+      "duration": 6.094,
+      "offset": 101.114,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0022_C34_S0022_LILY_77640bdadce7.mp3",
+      "order": 22,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0011-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0011-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.54
+        },
+        {
+          "sentence": "remaining-chapter-034-p0011-s1",
+          "word": 1,
+          "start": 0.54,
+          "end": 1.26
+        },
+        {
+          "sentence": "remaining-chapter-034-p0011-s1",
+          "word": 2,
+          "start": 1.26,
+          "end": 1.76
+        }
+      ],
+      "original_duration": 2.52,
+      "trim_start": 0.0,
+      "trim_end": 2.08,
+      "duration": 2.08,
+      "offset": 107.208,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0023_C34_S0023_LILY_b6ba5bd54ccc.mp3",
+      "order": 23,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0011-s2",
+        "remaining-chapter-034-p0012-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0011-s2",
+          "word": 0,
+          "start": 0.88,
+          "end": 1.72
+        },
+        {
+          "sentence": "remaining-chapter-034-p0011-s2",
+          "word": 1,
+          "start": 1.72,
+          "end": 2.38
+        },
+        {
+          "sentence": "remaining-chapter-034-p0011-s2",
+          "word": 2,
+          "start": 2.38,
+          "end": 2.84
+        },
+        {
+          "sentence": "remaining-chapter-034-p0011-s2",
+          "word": 3,
+          "start": 2.84,
+          "end": 3.1
+        },
+        {
+          "sentence": "remaining-chapter-034-p0011-s2",
+          "word": 4,
+          "start": 3.1,
+          "end": 3.32
+        },
+        {
+          "sentence": "remaining-chapter-034-p0011-s2",
+          "word": 5,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0012-s1",
+          "word": 0,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0012-s1",
+          "word": 1,
+          "start": 3.82,
+          "end": 4.12
+        },
+        {
+          "sentence": "remaining-chapter-034-p0012-s1",
+          "word": 2,
+          "start": 4.12,
+          "end": 4.3
+        },
+        {
+          "sentence": "remaining-chapter-034-p0012-s1",
+          "word": 3,
+          "start": 4.3,
+          "end": 4.74
+        },
+        {
+          "sentence": "remaining-chapter-034-p0012-s1",
+          "word": 4,
+          "start": 5.34,
+          "end": 5.8
+        },
+        {
+          "sentence": "remaining-chapter-034-p0012-s1",
+          "word": 5,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0012-s1",
+          "word": 6,
+          "start": 6.08,
+          "end": 6.56
+        },
+        {
+          "sentence": "remaining-chapter-034-p0012-s1",
+          "word": 7,
+          "start": 6.56,
+          "end": 6.96
+        },
+        {
+          "sentence": "remaining-chapter-034-p0012-s1",
+          "word": 8,
+          "start": 6.96,
+          "end": 7.3
+        },
+        {
+          "sentence": "remaining-chapter-034-p0012-s1",
+          "word": 9,
+          "start": 7.3,
+          "end": 8.06
+        },
+        {
+          "sentence": "remaining-chapter-034-p0012-s1",
+          "word": 10,
+          "start": 8.06,
+          "end": 8.28
+        }
+      ],
+      "original_duration": 8.952,
+      "trim_start": 0.3,
+      "trim_end": 8.952,
+      "duration": 8.652,
+      "offset": 109.288,
+      "timing_coverage": 0.8235
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0024_C34_S0024_LILY_6fae84077b33.mp3",
+      "order": 24,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0013-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0013-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.64
+        },
+        {
+          "sentence": "remaining-chapter-034-p0013-s1",
+          "word": 1,
+          "start": 0.64,
+          "end": 1.18
+        },
+        {
+          "sentence": "remaining-chapter-034-p0013-s1",
+          "word": 2,
+          "start": 1.18,
+          "end": 1.54
+        }
+      ],
+      "original_duration": 2.16,
+      "trim_start": 0.0,
+      "trim_end": 1.79,
+      "duration": 1.79,
+      "offset": 117.94,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0025_C34_S0025_MOM_dc57e034c2c8.mp3",
+      "order": 25,
+      "speaker": "Joan / Mom",
+      "sentences": [
+        "remaining-chapter-034-p0013-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0013-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.64
+        },
+        {
+          "sentence": "remaining-chapter-034-p0013-s2",
+          "word": 1,
+          "start": 0.64,
+          "end": 0.8
+        },
+        {
+          "sentence": "remaining-chapter-034-p0013-s2",
+          "word": 2,
+          "start": 0.8,
+          "end": 1.14
+        }
+      ],
+      "original_duration": 1.896,
+      "trim_start": 0.25,
+      "trim_end": 1.896,
+      "duration": 1.646,
+      "offset": 119.73,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0026_C34_S0026_LILY_dcef94729925.mp3",
+      "order": 26,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0014-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0014-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.44
+        },
+        {
+          "sentence": "remaining-chapter-034-p0014-s1",
+          "word": 1,
+          "start": 0.44,
+          "end": 0.84
+        }
+      ],
+      "original_duration": 1.584,
+      "trim_start": 0.0,
+      "trim_end": 1.29,
+      "duration": 1.29,
+      "offset": 121.376,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0027_C34_S0027_LILY_84f3e3f3627e.mp3",
+      "order": 27,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0014-s2",
+        "remaining-chapter-034-p0015-s1",
+        "remaining-chapter-034-p0016-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0014-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.66
+        },
+        {
+          "sentence": "remaining-chapter-034-p0014-s2",
+          "word": 1,
+          "start": 0.66,
+          "end": 1.02
+        },
+        {
+          "sentence": "remaining-chapter-034-p0014-s2",
+          "word": 2,
+          "start": 1.02,
+          "end": 1.7
+        },
+        {
+          "sentence": "remaining-chapter-034-p0014-s2",
+          "word": 3,
+          "start": 1.7,
+          "end": 2.18
+        },
+        {
+          "sentence": "remaining-chapter-034-p0014-s2",
+          "word": 4,
+          "start": 2.18,
+          "end": 2.56
+        },
+        {
+          "sentence": "remaining-chapter-034-p0014-s2",
+          "word": 5,
+          "start": 2.56,
+          "end": 2.76
+        },
+        {
+          "sentence": "remaining-chapter-034-p0014-s2",
+          "word": 6,
+          "start": 2.76,
+          "end": 3.0
+        },
+        {
+          "sentence": "remaining-chapter-034-p0014-s2",
+          "word": 7,
+          "start": 3.0,
+          "end": 3.32
+        },
+        {
+          "sentence": "remaining-chapter-034-p0015-s1",
+          "word": 0,
+          "start": 3.32,
+          "end": 3.6
+        },
+        {
+          "sentence": "remaining-chapter-034-p0015-s1",
+          "word": 1,
+          "start": 3.6,
+          "end": 3.78
+        },
+        {
+          "sentence": "remaining-chapter-034-p0015-s1",
+          "word": 2,
+          "start": 3.78,
+          "end": 4.18
+        },
+        {
+          "sentence": "remaining-chapter-034-p0015-s1",
+          "word": 3,
+          "start": 4.68,
+          "end": 5.0
+        },
+        {
+          "sentence": "remaining-chapter-034-p0015-s1",
+          "word": 4,
+          "start": 5.0,
+          "end": 5.4
+        },
+        {
+          "sentence": "remaining-chapter-034-p0015-s1",
+          "word": 5,
+          "start": 5.4,
+          "end": 5.6
+        },
+        {
+          "sentence": "remaining-chapter-034-p0015-s1",
+          "word": 6,
+          "start": 5.6,
+          "end": 5.82
+        },
+        {
+          "sentence": "remaining-chapter-034-p0015-s1",
+          "word": 7,
+          "start": 5.82,
+          "end": 6.16
+        },
+        {
+          "sentence": "remaining-chapter-034-p0015-s1",
+          "word": 8,
+          "start": 6.16,
+          "end": 6.44
+        },
+        {
+          "sentence": "remaining-chapter-034-p0015-s1",
+          "word": 9,
+          "start": 6.44,
+          "end": 6.66
+        },
+        {
+          "sentence": "remaining-chapter-034-p0016-s1",
+          "word": 0,
+          "start": 6.66,
+          "end": 7.0
+        },
+        {
+          "sentence": "remaining-chapter-034-p0016-s1",
+          "word": 1,
+          "start": 7.0,
+          "end": 7.28
+        },
+        {
+          "sentence": "remaining-chapter-034-p0016-s1",
+          "word": 2,
+          "start": 7.28,
+          "end": 7.8
+        },
+        {
+          "sentence": "remaining-chapter-034-p0016-s1",
+          "word": 3,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0016-s1",
+          "word": 4,
+          "start": 8.84,
+          "end": 9.16
+        },
+        {
+          "sentence": "remaining-chapter-034-p0016-s1",
+          "word": 5,
+          "start": 9.16,
+          "end": 9.42
+        }
+      ],
+      "original_duration": 10.176,
+      "trim_start": 0.26,
+      "trim_end": 10.176,
+      "duration": 9.916,
+      "offset": 122.666,
+      "timing_coverage": 0.9583
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0028_C34_S0028_LILY_b0f9c6567e16.mp3",
+      "order": 28,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0016-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0016-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.78
+        }
+      ],
+      "original_duration": 5.28,
+      "trim_start": 0.0,
+      "trim_end": 5.28,
+      "duration": 5.28,
+      "offset": 132.582,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0029_C34_S0029_LILY_1749dbadac81.mp3",
+      "order": 29,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0017-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0017-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.58
+        },
+        {
+          "sentence": "remaining-chapter-034-p0017-s1",
+          "word": 1,
+          "start": 0.58,
+          "end": 1.1
+        },
+        {
+          "sentence": "remaining-chapter-034-p0017-s1",
+          "word": 2,
+          "start": 1.1,
+          "end": 1.74
+        }
+      ],
+      "original_duration": 4.944,
+      "trim_start": 0.0,
+      "trim_end": 4.53,
+      "duration": 4.53,
+      "offset": 137.862,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0030_C34_S0030_MOM_d6eceba42b28.mp3",
+      "order": 30,
+      "speaker": "Joan / Mom",
+      "sentences": [
+        "remaining-chapter-034-p0017-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0017-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.6
+        },
+        {
+          "sentence": "remaining-chapter-034-p0017-s2",
+          "word": 1,
+          "start": 1.14,
+          "end": 1.44
+        },
+        {
+          "sentence": "remaining-chapter-034-p0017-s2",
+          "word": 2,
+          "start": 1.44,
+          "end": 1.62
+        },
+        {
+          "sentence": "remaining-chapter-034-p0017-s2",
+          "word": 3,
+          "start": 1.62,
+          "end": 1.94
+        },
+        {
+          "sentence": "remaining-chapter-034-p0017-s2",
+          "word": 4,
+          "start": 1.94,
+          "end": 2.0
+        },
+        {
+          "sentence": "remaining-chapter-034-p0017-s2",
+          "word": 5,
+          "start": 2.0,
+          "end": 2.14
+        },
+        {
+          "sentence": "remaining-chapter-034-p0017-s2",
+          "word": 6,
+          "start": 2.14,
+          "end": 2.48
+        }
+      ],
+      "original_duration": 3.072,
+      "trim_start": 0.25,
+      "trim_end": 3.072,
+      "duration": 2.822,
+      "offset": 142.392,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0031_C34_S0031_LILY_233a8ecb9c69.mp3",
+      "order": 31,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0018-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0018-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.58
+        },
+        {
+          "sentence": "remaining-chapter-034-p0018-s1",
+          "word": 1,
+          "start": 0.58,
+          "end": 0.82
+        },
+        {
+          "sentence": "remaining-chapter-034-p0018-s1",
+          "word": 2,
+          "start": 0.82,
+          "end": 1.2
+        },
+        {
+          "sentence": "remaining-chapter-034-p0018-s1",
+          "word": 3,
+          "start": 1.2,
+          "end": 1.32
+        },
+        {
+          "sentence": "remaining-chapter-034-p0018-s1",
+          "word": 4,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0018-s1",
+          "word": 5,
+          "start": 1.52,
+          "end": 1.78
+        },
+        {
+          "sentence": "remaining-chapter-034-p0018-s1",
+          "word": 6,
+          "start": 2.08,
+          "end": 2.28
+        },
+        {
+          "sentence": "remaining-chapter-034-p0018-s1",
+          "word": 7,
+          "start": 2.28,
+          "end": 2.38
+        },
+        {
+          "sentence": "remaining-chapter-034-p0018-s1",
+          "word": 8,
+          "start": 2.38,
+          "end": 2.58
+        },
+        {
+          "sentence": "remaining-chapter-034-p0018-s1",
+          "word": 9,
+          "start": 2.58,
+          "end": 2.74
+        },
+        {
+          "sentence": "remaining-chapter-034-p0018-s1",
+          "word": 10,
+          "start": 2.74,
+          "end": 2.92
+        },
+        {
+          "sentence": "remaining-chapter-034-p0018-s1",
+          "word": 11,
+          "start": 2.92,
+          "end": 3.18
+        },
+        {
+          "sentence": "remaining-chapter-034-p0018-s1",
+          "word": 12,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0018-s1",
+          "word": 13,
+          "start": 3.42,
+          "end": 3.58
+        },
+        {
+          "sentence": "remaining-chapter-034-p0018-s1",
+          "word": 14,
+          "start": 3.58,
+          "end": 3.84
+        },
+        {
+          "sentence": "remaining-chapter-034-p0018-s1",
+          "word": 15,
+          "start": 3.84,
+          "end": 4.08
+        },
+        {
+          "sentence": "remaining-chapter-034-p0018-s1",
+          "word": 16,
+          "start": 4.08,
+          "end": 4.22
+        },
+        {
+          "sentence": "remaining-chapter-034-p0018-s1",
+          "word": 17,
+          "start": 4.22,
+          "end": 4.52
+        }
+      ],
+      "original_duration": 4.992,
+      "trim_start": 0.0,
+      "trim_end": 4.992,
+      "duration": 4.992,
+      "offset": 145.214,
+      "timing_coverage": 0.8889
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0032_C34_S0032_LILY_1a9191a7f368.mp3",
+      "order": 32,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0019-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0019-s1",
+          "word": 0,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0019-s1",
+          "word": 1,
+          "start": null,
+          "end": null
+        }
+      ],
+      "original_duration": 11.4,
+      "trim_start": 0.0,
+      "trim_end": 10.96,
+      "duration": 10.96,
+      "offset": 150.206,
+      "timing_coverage": 0.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0033_C34_S0033_MOM_f91b86aa5d09.mp3",
+      "order": 33,
+      "speaker": "Joan / Mom",
+      "sentences": [
+        "remaining-chapter-034-p0019-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0019-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.5
+        },
+        {
+          "sentence": "remaining-chapter-034-p0019-s2",
+          "word": 1,
+          "start": 0.5,
+          "end": 0.88
+        },
+        {
+          "sentence": "remaining-chapter-034-p0019-s2",
+          "word": 2,
+          "start": 0.88,
+          "end": 1.6
+        }
+      ],
+      "original_duration": 2.328,
+      "trim_start": 0.26,
+      "trim_end": 2.328,
+      "duration": 2.068,
+      "offset": 161.166,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0034_C34_S0034_LILY_2081c532aa72.mp3",
+      "order": 34,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0020-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0020-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.46
+        }
+      ],
+      "original_duration": 1.344,
+      "trim_start": 0.0,
+      "trim_end": 1.344,
+      "duration": 1.344,
+      "offset": 163.234,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0035_C34_S0035_LILY_7afa54b90bff.mp3",
+      "order": 35,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0021-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0021-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.58
+        },
+        {
+          "sentence": "remaining-chapter-034-p0021-s1",
+          "word": 1,
+          "start": 0.58,
+          "end": 1.02
+        },
+        {
+          "sentence": "remaining-chapter-034-p0021-s1",
+          "word": 2,
+          "start": 1.02,
+          "end": 1.14
+        },
+        {
+          "sentence": "remaining-chapter-034-p0021-s1",
+          "word": 3,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0021-s1",
+          "word": 4,
+          "start": 1.34,
+          "end": 1.44
+        },
+        {
+          "sentence": "remaining-chapter-034-p0021-s1",
+          "word": 5,
+          "start": 1.44,
+          "end": 1.62
+        },
+        {
+          "sentence": "remaining-chapter-034-p0021-s1",
+          "word": 6,
+          "start": 1.62,
+          "end": 1.78
+        },
+        {
+          "sentence": "remaining-chapter-034-p0021-s1",
+          "word": 7,
+          "start": 1.78,
+          "end": 1.9
+        },
+        {
+          "sentence": "remaining-chapter-034-p0021-s1",
+          "word": 8,
+          "start": 1.9,
+          "end": 2.32
+        },
+        {
+          "sentence": "remaining-chapter-034-p0021-s1",
+          "word": 9,
+          "start": 2.8,
+          "end": 2.96
+        },
+        {
+          "sentence": "remaining-chapter-034-p0021-s1",
+          "word": 10,
+          "start": 2.96,
+          "end": 3.36
+        }
+      ],
+      "original_duration": 4.152,
+      "trim_start": 0.0,
+      "trim_end": 3.71,
+      "duration": 3.71,
+      "offset": 164.578,
+      "timing_coverage": 0.9091
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0036_C34_S0036_MOM_5a29308e0f4c.mp3",
+      "order": 36,
+      "speaker": "Joan / Mom",
+      "sentences": [
+        "remaining-chapter-034-p0021-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0021-s1",
+          "word": 11,
+          "start": 0.0,
+          "end": 0.7
+        },
+        {
+          "sentence": "remaining-chapter-034-p0021-s1",
+          "word": 12,
+          "start": 0.7,
+          "end": 1.36
+        },
+        {
+          "sentence": "remaining-chapter-034-p0021-s1",
+          "word": 13,
+          "start": 1.36,
+          "end": 1.8
+        },
+        {
+          "sentence": "remaining-chapter-034-p0021-s1",
+          "word": 14,
+          "start": 1.8,
+          "end": 1.96
+        },
+        {
+          "sentence": "remaining-chapter-034-p0021-s1",
+          "word": 15,
+          "start": 1.96,
+          "end": 2.5
+        }
+      ],
+      "original_duration": 3.0,
+      "trim_start": 0.21,
+      "trim_end": 3.0,
+      "duration": 2.79,
+      "offset": 168.288,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0037_C34_S0037_LILY_d5b08e6756ad.mp3",
+      "order": 37,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0022-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0022-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.44
+        },
+        {
+          "sentence": "remaining-chapter-034-p0022-s1",
+          "word": 1,
+          "start": 0.44,
+          "end": 0.78
+        },
+        {
+          "sentence": "remaining-chapter-034-p0022-s1",
+          "word": 2,
+          "start": 0.78,
+          "end": 0.94
+        },
+        {
+          "sentence": "remaining-chapter-034-p0022-s1",
+          "word": 3,
+          "start": 0.94,
+          "end": 1.08
+        },
+        {
+          "sentence": "remaining-chapter-034-p0022-s1",
+          "word": 4,
+          "start": 1.08,
+          "end": 1.42
+        },
+        {
+          "sentence": "remaining-chapter-034-p0022-s1",
+          "word": 5,
+          "start": 1.42,
+          "end": 1.6
+        },
+        {
+          "sentence": "remaining-chapter-034-p0022-s1",
+          "word": 6,
+          "start": 1.6,
+          "end": 1.68
+        },
+        {
+          "sentence": "remaining-chapter-034-p0022-s1",
+          "word": 7,
+          "start": 1.68,
+          "end": 2.06
+        },
+        {
+          "sentence": "remaining-chapter-034-p0022-s1",
+          "word": 8,
+          "start": 2.34,
+          "end": 2.44
+        },
+        {
+          "sentence": "remaining-chapter-034-p0022-s1",
+          "word": 9,
+          "start": 2.44,
+          "end": 2.62
+        },
+        {
+          "sentence": "remaining-chapter-034-p0022-s1",
+          "word": 10,
+          "start": 2.62,
+          "end": 2.96
+        }
+      ],
+      "original_duration": 3.624,
+      "trim_start": 0.0,
+      "trim_end": 3.47,
+      "duration": 3.47,
+      "offset": 171.078,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0038_C34_S0038_LILY_bf6938605aa8.mp3",
+      "order": 38,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0022-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0022-s1",
+          "word": 11,
+          "start": 0.0,
+          "end": 0.82
+        }
+      ],
+      "original_duration": 1.392,
+      "trim_start": 0.24,
+      "trim_end": 1.392,
+      "duration": 1.152,
+      "offset": 174.548,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0039_C34_S0039_MOM_0d6efc7d0e44.mp3",
+      "order": 39,
+      "speaker": "Joan / Mom",
+      "sentences": [
+        "remaining-chapter-034-p0023-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0023-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.72
+        },
+        {
+          "sentence": "remaining-chapter-034-p0023-s1",
+          "word": 1,
+          "start": 0.72,
+          "end": 0.92
+        },
+        {
+          "sentence": "remaining-chapter-034-p0023-s1",
+          "word": 2,
+          "start": 0.92,
+          "end": 1.24
+        },
+        {
+          "sentence": "remaining-chapter-034-p0023-s1",
+          "word": 3,
+          "start": 1.24,
+          "end": 1.66
+        },
+        {
+          "sentence": "remaining-chapter-034-p0023-s1",
+          "word": 4,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0023-s1",
+          "word": 5,
+          "start": 1.94,
+          "end": 2.56
+        },
+        {
+          "sentence": "remaining-chapter-034-p0023-s1",
+          "word": 6,
+          "start": 2.56,
+          "end": 2.66
+        },
+        {
+          "sentence": "remaining-chapter-034-p0023-s1",
+          "word": 7,
+          "start": null,
+          "end": null
+        }
+      ],
+      "original_duration": 3.72,
+      "trim_start": 0.0,
+      "trim_end": 3.22,
+      "duration": 3.22,
+      "offset": 175.7,
+      "timing_coverage": 0.75
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0040_C34_S0040_MOM_c25d768f4737.mp3",
+      "order": 40,
+      "speaker": "Joan / Mom",
+      "sentences": [
+        "remaining-chapter-034-p0023-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0023-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.5
+        },
+        {
+          "sentence": "remaining-chapter-034-p0023-s2",
+          "word": 1,
+          "start": 0.5,
+          "end": 0.74
+        },
+        {
+          "sentence": "remaining-chapter-034-p0023-s2",
+          "word": 2,
+          "start": 0.74,
+          "end": 0.98
+        },
+        {
+          "sentence": "remaining-chapter-034-p0023-s2",
+          "word": 3,
+          "start": 0.98,
+          "end": 1.08
+        },
+        {
+          "sentence": "remaining-chapter-034-p0023-s2",
+          "word": 4,
+          "start": 1.08,
+          "end": 1.66
+        },
+        {
+          "sentence": "remaining-chapter-034-p0023-s2",
+          "word": 5,
+          "start": 2.04,
+          "end": 2.32
+        },
+        {
+          "sentence": "remaining-chapter-034-p0023-s2",
+          "word": 6,
+          "start": 2.32,
+          "end": 2.6
+        },
+        {
+          "sentence": "remaining-chapter-034-p0023-s2",
+          "word": 7,
+          "start": 2.6,
+          "end": 2.86
+        },
+        {
+          "sentence": "remaining-chapter-034-p0023-s2",
+          "word": 8,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0023-s2",
+          "word": 9,
+          "start": 3.16,
+          "end": 3.24
+        },
+        {
+          "sentence": "remaining-chapter-034-p0023-s2",
+          "word": 10,
+          "start": 3.24,
+          "end": 3.58
+        },
+        {
+          "sentence": "remaining-chapter-034-p0023-s2",
+          "word": 11,
+          "start": 3.58,
+          "end": 3.92
+        },
+        {
+          "sentence": "remaining-chapter-034-p0023-s2",
+          "word": 12,
+          "start": 3.92,
+          "end": 4.34
+        },
+        {
+          "sentence": "remaining-chapter-034-p0023-s2",
+          "word": 13,
+          "start": 4.34,
+          "end": 4.64
+        },
+        {
+          "sentence": "remaining-chapter-034-p0023-s2",
+          "word": 14,
+          "start": 4.64,
+          "end": 4.96
+        }
+      ],
+      "original_duration": 5.712,
+      "trim_start": 0.28,
+      "trim_end": 5.41,
+      "duration": 5.13,
+      "offset": 178.92,
+      "timing_coverage": 0.9333
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0041_C34_S0041_MOM_534f4e6d1baf.mp3",
+      "order": 41,
+      "speaker": "Joan / Mom",
+      "sentences": [
+        "remaining-chapter-034-p0023-s3"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0023-s3",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.46
+        },
+        {
+          "sentence": "remaining-chapter-034-p0023-s3",
+          "word": 1,
+          "start": 0.46,
+          "end": 0.64
+        },
+        {
+          "sentence": "remaining-chapter-034-p0023-s3",
+          "word": 2,
+          "start": 0.64,
+          "end": 1.04
+        },
+        {
+          "sentence": "remaining-chapter-034-p0023-s3",
+          "word": 3,
+          "start": 1.04,
+          "end": 1.36
+        },
+        {
+          "sentence": "remaining-chapter-034-p0023-s3",
+          "word": 4,
+          "start": 1.36,
+          "end": 1.8
+        },
+        {
+          "sentence": "remaining-chapter-034-p0023-s3",
+          "word": 5,
+          "start": 1.92,
+          "end": 2.04
+        },
+        {
+          "sentence": "remaining-chapter-034-p0023-s3",
+          "word": 6,
+          "start": 2.04,
+          "end": 2.32
+        },
+        {
+          "sentence": "remaining-chapter-034-p0023-s3",
+          "word": 7,
+          "start": 2.62,
+          "end": 3.1
+        },
+        {
+          "sentence": "remaining-chapter-034-p0023-s3",
+          "word": 8,
+          "start": 3.1,
+          "end": 3.34
+        },
+        {
+          "sentence": "remaining-chapter-034-p0023-s3",
+          "word": 9,
+          "start": 3.34,
+          "end": 3.5
+        },
+        {
+          "sentence": "remaining-chapter-034-p0023-s3",
+          "word": 10,
+          "start": 3.5,
+          "end": 3.98
+        }
+      ],
+      "original_duration": 4.704,
+      "trim_start": 0.12,
+      "trim_end": 4.48,
+      "duration": 4.36,
+      "offset": 184.05,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0042_C34_S0042_MOM_46b7f90d15b1.mp3",
+      "order": 42,
+      "speaker": "Joan / Mom",
+      "sentences": [
+        "remaining-chapter-034-p0023-s4"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0023-s4",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.48
+        },
+        {
+          "sentence": "remaining-chapter-034-p0023-s4",
+          "word": 1,
+          "start": 0.48,
+          "end": 1.16
+        },
+        {
+          "sentence": "remaining-chapter-034-p0023-s4",
+          "word": 2,
+          "start": 1.16,
+          "end": 1.38
+        },
+        {
+          "sentence": "remaining-chapter-034-p0023-s4",
+          "word": 3,
+          "start": 1.38,
+          "end": 1.66
+        },
+        {
+          "sentence": "remaining-chapter-034-p0023-s4",
+          "word": 4,
+          "start": 1.66,
+          "end": 1.98
+        },
+        {
+          "sentence": "remaining-chapter-034-p0023-s4",
+          "word": 5,
+          "start": 1.98,
+          "end": 2.18
+        },
+        {
+          "sentence": "remaining-chapter-034-p0023-s4",
+          "word": 6,
+          "start": 2.18,
+          "end": 2.54
+        }
+      ],
+      "original_duration": 3.384,
+      "trim_start": 0.19,
+      "trim_end": 3.384,
+      "duration": 3.194,
+      "offset": 188.41,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0043_C34_S0043_LILY_6c9737fcfd1b.mp3",
+      "order": 43,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0024-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0024-s1",
+          "word": 0,
+          "start": null,
+          "end": null
+        }
+      ],
+      "original_duration": 0.912,
+      "trim_start": 0.0,
+      "trim_end": 0.83,
+      "duration": 0.83,
+      "offset": 191.604,
+      "timing_coverage": 0.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0044_C34_S0044_LILY_91631c72a480.mp3",
+      "order": 44,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0024-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0024-s1",
+          "word": 1,
+          "start": 0.0,
+          "end": 0.46
+        },
+        {
+          "sentence": "remaining-chapter-034-p0024-s1",
+          "word": 2,
+          "start": 0.46,
+          "end": 0.66
+        },
+        {
+          "sentence": "remaining-chapter-034-p0024-s1",
+          "word": 3,
+          "start": 0.66,
+          "end": 0.9
+        },
+        {
+          "sentence": "remaining-chapter-034-p0024-s1",
+          "word": 4,
+          "start": 0.9,
+          "end": 1.1
+        },
+        {
+          "sentence": "remaining-chapter-034-p0024-s1",
+          "word": 5,
+          "start": 1.1,
+          "end": 1.24
+        },
+        {
+          "sentence": "remaining-chapter-034-p0024-s1",
+          "word": 6,
+          "start": 1.24,
+          "end": 1.74
+        },
+        {
+          "sentence": "remaining-chapter-034-p0024-s1",
+          "word": 7,
+          "start": 1.74,
+          "end": 1.98
+        },
+        {
+          "sentence": "remaining-chapter-034-p0024-s1",
+          "word": 8,
+          "start": 1.98,
+          "end": 2.12
+        },
+        {
+          "sentence": "remaining-chapter-034-p0024-s1",
+          "word": 9,
+          "start": 2.12,
+          "end": 2.24
+        },
+        {
+          "sentence": "remaining-chapter-034-p0024-s1",
+          "word": 10,
+          "start": 2.24,
+          "end": 2.58
+        }
+      ],
+      "original_duration": 3.264,
+      "trim_start": 0.31,
+      "trim_end": 2.87,
+      "duration": 2.56,
+      "offset": 192.434,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0045_C34_S0045_LILY_876a96a9fc31.mp3",
+      "order": 45,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0024-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0024-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.46
+        },
+        {
+          "sentence": "remaining-chapter-034-p0024-s2",
+          "word": 1,
+          "start": 0.46,
+          "end": 0.94
+        },
+        {
+          "sentence": "remaining-chapter-034-p0024-s2",
+          "word": 2,
+          "start": 0.94,
+          "end": 1.26
+        },
+        {
+          "sentence": "remaining-chapter-034-p0024-s2",
+          "word": 3,
+          "start": 1.26,
+          "end": 1.74
+        },
+        {
+          "sentence": "remaining-chapter-034-p0024-s2",
+          "word": 4,
+          "start": 1.74,
+          "end": 2.2
+        }
+      ],
+      "original_duration": 2.904,
+      "trim_start": 0.23,
+      "trim_end": 2.46,
+      "duration": 2.23,
+      "offset": 194.994,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0046_C34_S0046_LILY_9a6747a151a5.mp3",
+      "order": 46,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0024-s3"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0024-s3",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.74
+        },
+        {
+          "sentence": "remaining-chapter-034-p0024-s3",
+          "word": 1,
+          "start": 0.74,
+          "end": 1.18
+        },
+        {
+          "sentence": "remaining-chapter-034-p0024-s3",
+          "word": 2,
+          "start": 1.18,
+          "end": 1.8
+        },
+        {
+          "sentence": "remaining-chapter-034-p0024-s3",
+          "word": 3,
+          "start": 1.8,
+          "end": 2.2
+        },
+        {
+          "sentence": "remaining-chapter-034-p0024-s3",
+          "word": 4,
+          "start": 2.2,
+          "end": 2.4
+        },
+        {
+          "sentence": "remaining-chapter-034-p0024-s3",
+          "word": 5,
+          "start": 2.4,
+          "end": 2.54
+        },
+        {
+          "sentence": "remaining-chapter-034-p0024-s3",
+          "word": 6,
+          "start": 2.54,
+          "end": 2.9
+        }
+      ],
+      "original_duration": 3.6,
+      "trim_start": 0.17,
+      "trim_end": 3.6,
+      "duration": 3.43,
+      "offset": 197.224,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0047_C34_S0047_LILY_98a4b2280906.mp3",
+      "order": 47,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0025-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0025-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.6
+        },
+        {
+          "sentence": "remaining-chapter-034-p0025-s1",
+          "word": 1,
+          "start": 1.02,
+          "end": 1.32
+        }
+      ],
+      "original_duration": 1.992,
+      "trim_start": 0.0,
+      "trim_end": 1.63,
+      "duration": 1.63,
+      "offset": 200.654,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0048_C34_S0048_LILY_317b2fd5a9b3.mp3",
+      "order": 48,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0025-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0025-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.42
+        },
+        {
+          "sentence": "remaining-chapter-034-p0025-s2",
+          "word": 1,
+          "start": 0.42,
+          "end": 0.9
+        },
+        {
+          "sentence": "remaining-chapter-034-p0025-s2",
+          "word": 2,
+          "start": 0.9,
+          "end": 1.2
+        },
+        {
+          "sentence": "remaining-chapter-034-p0025-s2",
+          "word": 3,
+          "start": 1.2,
+          "end": 1.54
+        }
+      ],
+      "original_duration": 2.28,
+      "trim_start": 0.19,
+      "trim_end": 1.96,
+      "duration": 1.77,
+      "offset": 202.284,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0049_C34_S0049_LILY_d1c2f78d7df2.mp3",
+      "order": 49,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0025-s3"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0025-s3",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.42
+        },
+        {
+          "sentence": "remaining-chapter-034-p0025-s3",
+          "word": 1,
+          "start": 0.42,
+          "end": 0.6
+        },
+        {
+          "sentence": "remaining-chapter-034-p0025-s3",
+          "word": 2,
+          "start": 0.6,
+          "end": 0.84
+        },
+        {
+          "sentence": "remaining-chapter-034-p0025-s3",
+          "word": 3,
+          "start": 0.84,
+          "end": 1.06
+        }
+      ],
+      "original_duration": 1.56,
+      "trim_start": 0.22,
+      "trim_end": 1.56,
+      "duration": 1.34,
+      "offset": 204.054,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0050_C34_S0050_LILY_08dac5e24069.mp3",
+      "order": 50,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0026-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0026-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.62
+        },
+        {
+          "sentence": "remaining-chapter-034-p0026-s1",
+          "word": 1,
+          "start": 0.62,
+          "end": 1.56
+        }
+      ],
+      "original_duration": 1.824,
+      "trim_start": 0.0,
+      "trim_end": 1.54,
+      "duration": 1.54,
+      "offset": 205.394,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0051_C34_S0051_LILY_2f3df4a379f5.mp3",
+      "order": 51,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0026-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0026-s1",
+          "word": 2,
+          "start": 0.0,
+          "end": 0.36
+        },
+        {
+          "sentence": "remaining-chapter-034-p0026-s1",
+          "word": 3,
+          "start": 0.36,
+          "end": 0.66
+        },
+        {
+          "sentence": "remaining-chapter-034-p0026-s1",
+          "word": 4,
+          "start": 0.66,
+          "end": 0.84
+        }
+      ],
+      "original_duration": 1.32,
+      "trim_start": 0.18,
+      "trim_end": 1.0,
+      "duration": 0.82,
+      "offset": 206.934,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0052_C34_S0052_LILY_7f4a4530c7dd.mp3",
+      "order": 52,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0026-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0026-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.84
+        },
+        {
+          "sentence": "remaining-chapter-034-p0026-s2",
+          "word": 1,
+          "start": 0.84,
+          "end": 1.04
+        },
+        {
+          "sentence": "remaining-chapter-034-p0026-s2",
+          "word": 2,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0026-s2",
+          "word": 3,
+          "start": 1.26,
+          "end": 1.42
+        },
+        {
+          "sentence": "remaining-chapter-034-p0026-s2",
+          "word": 4,
+          "start": 1.42,
+          "end": 1.9
+        }
+      ],
+      "original_duration": 2.592,
+      "trim_start": 0.2,
+      "trim_end": 2.592,
+      "duration": 2.392,
+      "offset": 207.754,
+      "timing_coverage": 0.8
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0053_C34_S0053_LILY_0610e96e4d29.mp3",
+      "order": 53,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0027-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0027-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.66
+        },
+        {
+          "sentence": "remaining-chapter-034-p0027-s1",
+          "word": 1,
+          "start": 0.66,
+          "end": 1.22
+        },
+        {
+          "sentence": "remaining-chapter-034-p0027-s1",
+          "word": 2,
+          "start": 1.22,
+          "end": 1.42
+        },
+        {
+          "sentence": "remaining-chapter-034-p0027-s1",
+          "word": 3,
+          "start": 1.42,
+          "end": 1.82
+        },
+        {
+          "sentence": "remaining-chapter-034-p0027-s1",
+          "word": 4,
+          "start": 2.28,
+          "end": 2.54
+        },
+        {
+          "sentence": "remaining-chapter-034-p0027-s1",
+          "word": 5,
+          "start": 2.54,
+          "end": 2.96
+        },
+        {
+          "sentence": "remaining-chapter-034-p0027-s1",
+          "word": 6,
+          "start": 2.96,
+          "end": 3.24
+        },
+        {
+          "sentence": "remaining-chapter-034-p0027-s1",
+          "word": 7,
+          "start": 3.24,
+          "end": 3.64
+        },
+        {
+          "sentence": "remaining-chapter-034-p0027-s1",
+          "word": 8,
+          "start": 3.64,
+          "end": 3.92
+        }
+      ],
+      "original_duration": 4.704,
+      "trim_start": 0.0,
+      "trim_end": 4.38,
+      "duration": 4.38,
+      "offset": 210.146,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0054_C34_S0054_MOM_2f2e8cd22994.mp3",
+      "order": 54,
+      "speaker": "Joan / Mom",
+      "sentences": [
+        "remaining-chapter-034-p0027-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0027-s2",
+          "word": 0,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0027-s2",
+          "word": 1,
+          "start": 0.82,
+          "end": 0.98
+        },
+        {
+          "sentence": "remaining-chapter-034-p0027-s2",
+          "word": 2,
+          "start": 0.98,
+          "end": 1.3
+        },
+        {
+          "sentence": "remaining-chapter-034-p0027-s2",
+          "word": 3,
+          "start": 1.3,
+          "end": 1.76
+        }
+      ],
+      "original_duration": 2.352,
+      "trim_start": 0.07,
+      "trim_end": 2.1,
+      "duration": 2.03,
+      "offset": 214.526,
+      "timing_coverage": 0.75
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0055_C34_S0055_MOM_6869cd345eff.mp3",
+      "order": 55,
+      "speaker": "Joan / Mom",
+      "sentences": [
+        "remaining-chapter-034-p0027-s3"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0027-s3",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.82
+        },
+        {
+          "sentence": "remaining-chapter-034-p0027-s3",
+          "word": 1,
+          "start": 0.82,
+          "end": 1.04
+        },
+        {
+          "sentence": "remaining-chapter-034-p0027-s3",
+          "word": 2,
+          "start": 1.04,
+          "end": 1.26
+        },
+        {
+          "sentence": "remaining-chapter-034-p0027-s3",
+          "word": 3,
+          "start": 1.26,
+          "end": 1.58
+        },
+        {
+          "sentence": "remaining-chapter-034-p0027-s3",
+          "word": 4,
+          "start": 1.58,
+          "end": 1.96
+        }
+      ],
+      "original_duration": 2.784,
+      "trim_start": 0.3,
+      "trim_end": 2.46,
+      "duration": 2.16,
+      "offset": 216.556,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0056_C34_S0056_LILY_7d09ae0ea53b.mp3",
+      "order": 56,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0027-s3"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0027-s3",
+          "word": 5,
+          "start": 0.0,
+          "end": 0.36
+        },
+        {
+          "sentence": "remaining-chapter-034-p0027-s3",
+          "word": 6,
+          "start": 0.36,
+          "end": 0.7
+        }
+      ],
+      "original_duration": 1.224,
+      "trim_start": 0.07,
+      "trim_end": 0.95,
+      "duration": 0.88,
+      "offset": 218.716,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0057_C34_S0057_LILY_28abf603b821.mp3",
+      "order": 57,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0027-s4"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0027-s4",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.56
+        }
+      ],
+      "original_duration": 5.472,
+      "trim_start": 0.16,
+      "trim_end": 5.16,
+      "duration": 5.0,
+      "offset": 219.596,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0058_C34_S0058_MOM_7ea8c2fe6e24.mp3",
+      "order": 58,
+      "speaker": "Joan / Mom",
+      "sentences": [
+        "remaining-chapter-034-p0027-s4"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0027-s4",
+          "word": 1,
+          "start": 0.0,
+          "end": 0.46
+        },
+        {
+          "sentence": "remaining-chapter-034-p0027-s4",
+          "word": 2,
+          "start": 0.46,
+          "end": 0.6
+        },
+        {
+          "sentence": "remaining-chapter-034-p0027-s4",
+          "word": 3,
+          "start": 0.6,
+          "end": 0.84
+        }
+      ],
+      "original_duration": 1.44,
+      "trim_start": 0.27,
+      "trim_end": 1.44,
+      "duration": 1.17,
+      "offset": 224.596,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0059_C34_S0059_LILY_3e638a155c71.mp3",
+      "order": 59,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0028-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0028-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.48
+        },
+        {
+          "sentence": "remaining-chapter-034-p0028-s1",
+          "word": 1,
+          "start": 0.48,
+          "end": 0.84
+        },
+        {
+          "sentence": "remaining-chapter-034-p0028-s1",
+          "word": 2,
+          "start": 0.84,
+          "end": 1.26
+        },
+        {
+          "sentence": "remaining-chapter-034-p0028-s1",
+          "word": 3,
+          "start": 1.26,
+          "end": 1.46
+        },
+        {
+          "sentence": "remaining-chapter-034-p0028-s1",
+          "word": 4,
+          "start": 1.46,
+          "end": 1.68
+        },
+        {
+          "sentence": "remaining-chapter-034-p0028-s1",
+          "word": 5,
+          "start": 1.68,
+          "end": 2.06
+        },
+        {
+          "sentence": "remaining-chapter-034-p0028-s1",
+          "word": 6,
+          "start": 2.06,
+          "end": 2.26
+        },
+        {
+          "sentence": "remaining-chapter-034-p0028-s1",
+          "word": 7,
+          "start": 2.26,
+          "end": 2.58
+        },
+        {
+          "sentence": "remaining-chapter-034-p0028-s1",
+          "word": 8,
+          "start": 2.58,
+          "end": 2.98
+        },
+        {
+          "sentence": "remaining-chapter-034-p0028-s1",
+          "word": 9,
+          "start": 2.98,
+          "end": 3.42
+        },
+        {
+          "sentence": "remaining-chapter-034-p0028-s1",
+          "word": 10,
+          "start": 3.42,
+          "end": 3.6
+        },
+        {
+          "sentence": "remaining-chapter-034-p0028-s1",
+          "word": 11,
+          "start": 3.6,
+          "end": 3.8
+        },
+        {
+          "sentence": "remaining-chapter-034-p0028-s1",
+          "word": 12,
+          "start": 3.8,
+          "end": 4.14
+        },
+        {
+          "sentence": "remaining-chapter-034-p0028-s1",
+          "word": 13,
+          "start": 4.14,
+          "end": 4.68
+        },
+        {
+          "sentence": "remaining-chapter-034-p0028-s1",
+          "word": 14,
+          "start": 5.14,
+          "end": 5.26
+        },
+        {
+          "sentence": "remaining-chapter-034-p0028-s1",
+          "word": 15,
+          "start": 5.26,
+          "end": 5.78
+        },
+        {
+          "sentence": "remaining-chapter-034-p0028-s1",
+          "word": 16,
+          "start": 5.78,
+          "end": 6.08
+        },
+        {
+          "sentence": "remaining-chapter-034-p0028-s1",
+          "word": 17,
+          "start": 6.08,
+          "end": 6.38
+        },
+        {
+          "sentence": "remaining-chapter-034-p0028-s1",
+          "word": 18,
+          "start": 6.38,
+          "end": 6.84
+        }
+      ],
+      "original_duration": 7.704,
+      "trim_start": 0.0,
+      "trim_end": 7.704,
+      "duration": 7.704,
+      "offset": 225.766,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0060_C34_S0060_RICK_2f36970f992d.mp3",
+      "order": 60,
+      "speaker": "Rick / Ricky’s father",
+      "sentences": [
+        "remaining-chapter-034-p0029-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0029-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.92
+        }
+      ],
+      "original_duration": 1.104,
+      "trim_start": 0.0,
+      "trim_end": 0.96,
+      "duration": 0.96,
+      "offset": 233.47,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0061_C34_S0061_LILY_fe59604d1c40.mp3",
+      "order": 61,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0029-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0029-s1",
+          "word": 1,
+          "start": 0.0,
+          "end": 0.26
+        },
+        {
+          "sentence": "remaining-chapter-034-p0029-s1",
+          "word": 2,
+          "start": 0.26,
+          "end": 0.72
+        }
+      ],
+      "original_duration": 2.304,
+      "trim_start": 0.08,
+      "trim_end": 2.03,
+      "duration": 1.95,
+      "offset": 234.43,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0062_C34_S0062_RICK_c81ee804d6c5.mp3",
+      "order": 62,
+      "speaker": "Rick / Ricky’s father",
+      "sentences": [
+        "remaining-chapter-034-p0029-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0029-s1",
+          "word": 3,
+          "start": 0.0,
+          "end": 0.58
+        },
+        {
+          "sentence": "remaining-chapter-034-p0029-s1",
+          "word": 4,
+          "start": 0.58,
+          "end": 0.76
+        },
+        {
+          "sentence": "remaining-chapter-034-p0029-s1",
+          "word": 5,
+          "start": 0.76,
+          "end": 0.96
+        },
+        {
+          "sentence": "remaining-chapter-034-p0029-s1",
+          "word": 6,
+          "start": 0.96,
+          "end": 1.12
+        }
+      ],
+      "original_duration": 1.464,
+      "trim_start": 0.28,
+      "trim_end": 1.26,
+      "duration": 0.98,
+      "offset": 236.38,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0063_C34_S0063_RICK_486811c9a038.mp3",
+      "order": 63,
+      "speaker": "Rick / Ricky’s father",
+      "sentences": [
+        "remaining-chapter-034-p0029-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0029-s2",
+          "word": 0,
+          "start": 4.8,
+          "end": 6.2
+        }
+      ],
+      "original_duration": 6.84,
+      "trim_start": 5.81,
+      "trim_end": 6.53,
+      "duration": 0.72,
+      "offset": 237.36,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0064_C34_S0064_LILY_71147a3d1e02.mp3",
+      "order": 64,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0029-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0029-s2",
+          "word": 1,
+          "start": 0.0,
+          "end": 0.68
+        },
+        {
+          "sentence": "remaining-chapter-034-p0029-s2",
+          "word": 2,
+          "start": 0.68,
+          "end": 1.5
+        }
+      ],
+      "original_duration": 2.112,
+      "trim_start": 0.28,
+      "trim_end": 2.112,
+      "duration": 1.832,
+      "offset": 238.08,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0065_C34_S0065_LILY_d5e693bd8652.mp3",
+      "order": 65,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0030-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0030-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.34
+        },
+        {
+          "sentence": "remaining-chapter-034-p0030-s1",
+          "word": 1,
+          "start": 0.34,
+          "end": 0.66
+        },
+        {
+          "sentence": "remaining-chapter-034-p0030-s1",
+          "word": 2,
+          "start": 0.66,
+          "end": 1.18
+        },
+        {
+          "sentence": "remaining-chapter-034-p0030-s1",
+          "word": 3,
+          "start": 1.38,
+          "end": 1.86
+        },
+        {
+          "sentence": "remaining-chapter-034-p0030-s1",
+          "word": 4,
+          "start": 1.86,
+          "end": 2.32
+        },
+        {
+          "sentence": "remaining-chapter-034-p0030-s1",
+          "word": 5,
+          "start": 2.32,
+          "end": 2.46
+        },
+        {
+          "sentence": "remaining-chapter-034-p0030-s1",
+          "word": 6,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0030-s1",
+          "word": 7,
+          "start": 2.56,
+          "end": 2.74
+        },
+        {
+          "sentence": "remaining-chapter-034-p0030-s1",
+          "word": 8,
+          "start": 2.74,
+          "end": 3.1
+        },
+        {
+          "sentence": "remaining-chapter-034-p0030-s1",
+          "word": 9,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0030-s1",
+          "word": 10,
+          "start": 3.3,
+          "end": 3.7
+        },
+        {
+          "sentence": "remaining-chapter-034-p0030-s1",
+          "word": 11,
+          "start": 3.7,
+          "end": 3.88
+        },
+        {
+          "sentence": "remaining-chapter-034-p0030-s1",
+          "word": 12,
+          "start": 4.36,
+          "end": 4.68
+        },
+        {
+          "sentence": "remaining-chapter-034-p0030-s1",
+          "word": 13,
+          "start": 4.68,
+          "end": 4.86
+        },
+        {
+          "sentence": "remaining-chapter-034-p0030-s1",
+          "word": 14,
+          "start": 4.86,
+          "end": 5.46
+        },
+        {
+          "sentence": "remaining-chapter-034-p0030-s1",
+          "word": 15,
+          "start": 5.46,
+          "end": 5.7
+        },
+        {
+          "sentence": "remaining-chapter-034-p0030-s1",
+          "word": 16,
+          "start": 6.22,
+          "end": 6.34
+        },
+        {
+          "sentence": "remaining-chapter-034-p0030-s1",
+          "word": 17,
+          "start": 6.34,
+          "end": 6.56
+        },
+        {
+          "sentence": "remaining-chapter-034-p0030-s1",
+          "word": 18,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0030-s1",
+          "word": 19,
+          "start": 6.76,
+          "end": 6.96
+        },
+        {
+          "sentence": "remaining-chapter-034-p0030-s1",
+          "word": 20,
+          "start": 6.96,
+          "end": 7.26
+        }
+      ],
+      "original_duration": 7.704,
+      "trim_start": 0.0,
+      "trim_end": 7.35,
+      "duration": 7.35,
+      "offset": 239.912,
+      "timing_coverage": 0.8571
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0066_C34_S0066_LILY_229fab2f482b.mp3",
+      "order": 66,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0030-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0030-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 1.04
+        },
+        {
+          "sentence": "remaining-chapter-034-p0030-s2",
+          "word": 1,
+          "start": 1.04,
+          "end": 1.52
+        },
+        {
+          "sentence": "remaining-chapter-034-p0030-s2",
+          "word": 2,
+          "start": 1.52,
+          "end": 1.76
+        },
+        {
+          "sentence": "remaining-chapter-034-p0030-s2",
+          "word": 3,
+          "start": 1.76,
+          "end": 2.02
+        },
+        {
+          "sentence": "remaining-chapter-034-p0030-s2",
+          "word": 4,
+          "start": 2.02,
+          "end": 2.58
+        },
+        {
+          "sentence": "remaining-chapter-034-p0030-s2",
+          "word": 5,
+          "start": 2.58,
+          "end": 2.84
+        },
+        {
+          "sentence": "remaining-chapter-034-p0030-s2",
+          "word": 6,
+          "start": 2.84,
+          "end": 3.08
+        }
+      ],
+      "original_duration": 3.6,
+      "trim_start": 0.16,
+      "trim_end": 3.32,
+      "duration": 3.16,
+      "offset": 247.262,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0067_C34_S0067_LILY_b15aba4fb095.mp3",
+      "order": 67,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0030-s3"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0030-s3",
+          "word": 0,
+          "start": 0.5,
+          "end": 0.98
+        },
+        {
+          "sentence": "remaining-chapter-034-p0030-s3",
+          "word": 1,
+          "start": 0.98,
+          "end": 1.1
+        },
+        {
+          "sentence": "remaining-chapter-034-p0030-s3",
+          "word": 2,
+          "start": 1.1,
+          "end": 1.3
+        },
+        {
+          "sentence": "remaining-chapter-034-p0030-s3",
+          "word": 3,
+          "start": 1.3,
+          "end": 1.54
+        }
+      ],
+      "original_duration": 2.28,
+      "trim_start": 0.42,
+      "trim_end": 1.76,
+      "duration": 1.34,
+      "offset": 250.422,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0068_C34_S0068_LILY_cb537333266d.mp3",
+      "order": 68,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0030-s3"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0030-s3",
+          "word": 4,
+          "start": 0.0,
+          "end": 0.42
+        },
+        {
+          "sentence": "remaining-chapter-034-p0030-s3",
+          "word": 5,
+          "start": 0.42,
+          "end": 0.7
+        },
+        {
+          "sentence": "remaining-chapter-034-p0030-s3",
+          "word": 6,
+          "start": 0.7,
+          "end": 0.94
+        }
+      ],
+      "original_duration": 1.56,
+      "trim_start": 0.22,
+      "trim_end": 1.03,
+      "duration": 0.81,
+      "offset": 251.762,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0069_C34_S0069_LILY_f6e55fae0675.mp3",
+      "order": 69,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0030-s4"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0030-s4",
+          "word": 0,
+          "start": 0.0,
+          "end": 1.04
+        },
+        {
+          "sentence": "remaining-chapter-034-p0030-s4",
+          "word": 1,
+          "start": 1.04,
+          "end": 1.22
+        },
+        {
+          "sentence": "remaining-chapter-034-p0030-s4",
+          "word": 2,
+          "start": 1.22,
+          "end": 1.64
+        },
+        {
+          "sentence": "remaining-chapter-034-p0030-s4",
+          "word": 3,
+          "start": 1.64,
+          "end": 1.88
+        },
+        {
+          "sentence": "remaining-chapter-034-p0030-s4",
+          "word": 4,
+          "start": 1.88,
+          "end": 2.3
+        },
+        {
+          "sentence": "remaining-chapter-034-p0030-s4",
+          "word": 5,
+          "start": 2.3,
+          "end": 2.76
+        },
+        {
+          "sentence": "remaining-chapter-034-p0030-s4",
+          "word": 6,
+          "start": 2.76,
+          "end": 3.26
+        },
+        {
+          "sentence": "remaining-chapter-034-p0030-s4",
+          "word": 7,
+          "start": 3.26,
+          "end": 3.54
+        },
+        {
+          "sentence": "remaining-chapter-034-p0030-s4",
+          "word": 8,
+          "start": 4.6,
+          "end": 4.72
+        },
+        {
+          "sentence": "remaining-chapter-034-p0030-s4",
+          "word": 9,
+          "start": 4.72,
+          "end": 5.72
+        }
+      ],
+      "original_duration": 6.336,
+      "trim_start": 0.26,
+      "trim_end": 6.336,
+      "duration": 6.076,
+      "offset": 252.572,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0070_C34_S0070_LILY_8660adcd5fad.mp3",
+      "order": 70,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0031-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0031-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.52
+        },
+        {
+          "sentence": "remaining-chapter-034-p0031-s1",
+          "word": 1,
+          "start": 0.52,
+          "end": 0.84
+        },
+        {
+          "sentence": "remaining-chapter-034-p0031-s1",
+          "word": 2,
+          "start": 0.84,
+          "end": 1.04
+        },
+        {
+          "sentence": "remaining-chapter-034-p0031-s1",
+          "word": 3,
+          "start": 1.04,
+          "end": 1.22
+        },
+        {
+          "sentence": "remaining-chapter-034-p0031-s1",
+          "word": 4,
+          "start": 1.22,
+          "end": 1.54
+        },
+        {
+          "sentence": "remaining-chapter-034-p0031-s1",
+          "word": 5,
+          "start": 1.54,
+          "end": 1.82
+        },
+        {
+          "sentence": "remaining-chapter-034-p0031-s1",
+          "word": 6,
+          "start": 1.82,
+          "end": 2.06
+        },
+        {
+          "sentence": "remaining-chapter-034-p0031-s1",
+          "word": 7,
+          "start": 2.06,
+          "end": 2.2
+        },
+        {
+          "sentence": "remaining-chapter-034-p0031-s1",
+          "word": 8,
+          "start": 2.2,
+          "end": 2.48
+        },
+        {
+          "sentence": "remaining-chapter-034-p0031-s1",
+          "word": 9,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0031-s1",
+          "word": 10,
+          "start": 2.68,
+          "end": 2.86
+        },
+        {
+          "sentence": "remaining-chapter-034-p0031-s1",
+          "word": 11,
+          "start": 2.86,
+          "end": 3.08
+        },
+        {
+          "sentence": "remaining-chapter-034-p0031-s1",
+          "word": 12,
+          "start": 3.08,
+          "end": 3.44
+        },
+        {
+          "sentence": "remaining-chapter-034-p0031-s1",
+          "word": 13,
+          "start": 3.44,
+          "end": 3.78
+        },
+        {
+          "sentence": "remaining-chapter-034-p0031-s1",
+          "word": 14,
+          "start": 3.78,
+          "end": 4.08
+        },
+        {
+          "sentence": "remaining-chapter-034-p0031-s1",
+          "word": 15,
+          "start": 4.08,
+          "end": 4.28
+        },
+        {
+          "sentence": "remaining-chapter-034-p0031-s1",
+          "word": 16,
+          "start": 4.28,
+          "end": 4.52
+        },
+        {
+          "sentence": "remaining-chapter-034-p0031-s1",
+          "word": 17,
+          "start": 4.52,
+          "end": 4.98
+        }
+      ],
+      "original_duration": 5.64,
+      "trim_start": 0.0,
+      "trim_end": 5.64,
+      "duration": 5.64,
+      "offset": 258.648,
+      "timing_coverage": 0.9444
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0071_C34_S0071_LILY_20df962728cb.mp3",
+      "order": 71,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0032-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0032-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.76
+        },
+        {
+          "sentence": "remaining-chapter-034-p0032-s1",
+          "word": 1,
+          "start": 0.76,
+          "end": 0.98
+        },
+        {
+          "sentence": "remaining-chapter-034-p0032-s1",
+          "word": 2,
+          "start": 0.98,
+          "end": 1.5
+        },
+        {
+          "sentence": "remaining-chapter-034-p0032-s1",
+          "word": 3,
+          "start": 1.5,
+          "end": 2.02
+        }
+      ],
+      "original_duration": 2.88,
+      "trim_start": 0.0,
+      "trim_end": 2.43,
+      "duration": 2.43,
+      "offset": 264.288,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0072_C34_S0072_RICK_0b79c5738936.mp3",
+      "order": 72,
+      "speaker": "Rick / Ricky’s father",
+      "sentences": [
+        "remaining-chapter-034-p0032-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0032-s2",
+          "word": 0,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0032-s2",
+          "word": 1,
+          "start": 0.48,
+          "end": 1.16
+        },
+        {
+          "sentence": "remaining-chapter-034-p0032-s2",
+          "word": 2,
+          "start": 1.16,
+          "end": 1.5
+        }
+      ],
+      "original_duration": 2.064,
+      "trim_start": 0.2,
+      "trim_end": 1.74,
+      "duration": 1.54,
+      "offset": 266.718,
+      "timing_coverage": 0.6667
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0073_C34_S0073_RICK_22fe290e4271.mp3",
+      "order": 73,
+      "speaker": "Rick / Ricky’s father",
+      "sentences": [
+        "remaining-chapter-034-p0032-s3"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0032-s3",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.52
+        },
+        {
+          "sentence": "remaining-chapter-034-p0032-s3",
+          "word": 1,
+          "start": 0.52,
+          "end": 0.86
+        },
+        {
+          "sentence": "remaining-chapter-034-p0032-s3",
+          "word": 2,
+          "start": 0.86,
+          "end": 1.08
+        },
+        {
+          "sentence": "remaining-chapter-034-p0032-s3",
+          "word": 3,
+          "start": 1.08,
+          "end": 1.3
+        },
+        {
+          "sentence": "remaining-chapter-034-p0032-s3",
+          "word": 4,
+          "start": 1.3,
+          "end": 1.46
+        },
+        {
+          "sentence": "remaining-chapter-034-p0032-s3",
+          "word": 5,
+          "start": 1.46,
+          "end": 1.68
+        },
+        {
+          "sentence": "remaining-chapter-034-p0032-s3",
+          "word": 6,
+          "start": 1.68,
+          "end": 1.82
+        },
+        {
+          "sentence": "remaining-chapter-034-p0032-s3",
+          "word": 7,
+          "start": 1.82,
+          "end": 1.94
+        },
+        {
+          "sentence": "remaining-chapter-034-p0032-s3",
+          "word": 8,
+          "start": 1.94,
+          "end": 2.28
+        },
+        {
+          "sentence": "remaining-chapter-034-p0032-s3",
+          "word": 9,
+          "start": 2.28,
+          "end": 2.74
+        }
+      ],
+      "original_duration": 3.384,
+      "trim_start": 0.26,
+      "trim_end": 3.384,
+      "duration": 3.124,
+      "offset": 268.258,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0074_C34_S0074_LILY_69025296f119.mp3",
+      "order": 74,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0033-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0033-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.72
+        },
+        {
+          "sentence": "remaining-chapter-034-p0033-s1",
+          "word": 1,
+          "start": 0.72,
+          "end": 1.06
+        },
+        {
+          "sentence": "remaining-chapter-034-p0033-s1",
+          "word": 2,
+          "start": 1.06,
+          "end": 1.52
+        },
+        {
+          "sentence": "remaining-chapter-034-p0033-s1",
+          "word": 3,
+          "start": 1.52,
+          "end": 1.88
+        },
+        {
+          "sentence": "remaining-chapter-034-p0033-s1",
+          "word": 4,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0033-s1",
+          "word": 5,
+          "start": 2.16,
+          "end": 2.54
+        },
+        {
+          "sentence": "remaining-chapter-034-p0033-s1",
+          "word": 6,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0033-s1",
+          "word": 7,
+          "start": 2.86,
+          "end": 3.06
+        },
+        {
+          "sentence": "remaining-chapter-034-p0033-s1",
+          "word": 8,
+          "start": 3.44,
+          "end": 3.7
+        },
+        {
+          "sentence": "remaining-chapter-034-p0033-s1",
+          "word": 9,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0033-s1",
+          "word": 10,
+          "start": 4.16,
+          "end": 4.38
+        },
+        {
+          "sentence": "remaining-chapter-034-p0033-s1",
+          "word": 11,
+          "start": 4.38,
+          "end": 4.52
+        },
+        {
+          "sentence": "remaining-chapter-034-p0033-s1",
+          "word": 12,
+          "start": 4.52,
+          "end": 4.68
+        },
+        {
+          "sentence": "remaining-chapter-034-p0033-s1",
+          "word": 13,
+          "start": 4.68,
+          "end": 4.76
+        },
+        {
+          "sentence": "remaining-chapter-034-p0033-s1",
+          "word": 14,
+          "start": 4.76,
+          "end": 4.94
+        }
+      ],
+      "original_duration": 5.52,
+      "trim_start": 0.0,
+      "trim_end": 5.52,
+      "duration": 5.52,
+      "offset": 271.382,
+      "timing_coverage": 0.8
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0075_C34_S0075_RICK_73dedfeccae5.mp3",
+      "order": 75,
+      "speaker": "Rick / Ricky’s father",
+      "sentences": [
+        "remaining-chapter-034-p0034-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0034-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.94
+        },
+        {
+          "sentence": "remaining-chapter-034-p0034-s1",
+          "word": 1,
+          "start": 0.94,
+          "end": 1.16
+        },
+        {
+          "sentence": "remaining-chapter-034-p0034-s1",
+          "word": 2,
+          "start": 1.16,
+          "end": 1.72
+        },
+        {
+          "sentence": "remaining-chapter-034-p0034-s1",
+          "word": 3,
+          "start": 1.72,
+          "end": 2.24
+        }
+      ],
+      "original_duration": 3.072,
+      "trim_start": 0.0,
+      "trim_end": 2.76,
+      "duration": 2.76,
+      "offset": 276.902,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0076_C34_S0076_LILY_b38432bdc703.mp3",
+      "order": 76,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0034-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0034-s1",
+          "word": 4,
+          "start": 0.0,
+          "end": 0.24
+        },
+        {
+          "sentence": "remaining-chapter-034-p0034-s1",
+          "word": 5,
+          "start": 0.24,
+          "end": 0.48
+        },
+        {
+          "sentence": "remaining-chapter-034-p0034-s1",
+          "word": 6,
+          "start": 0.96,
+          "end": 1.34
+        },
+        {
+          "sentence": "remaining-chapter-034-p0034-s1",
+          "word": 7,
+          "start": 1.34,
+          "end": 1.48
+        },
+        {
+          "sentence": "remaining-chapter-034-p0034-s1",
+          "word": 8,
+          "start": 1.48,
+          "end": 1.76
+        },
+        {
+          "sentence": "remaining-chapter-034-p0034-s1",
+          "word": 9,
+          "start": 1.76,
+          "end": 2.0
+        },
+        {
+          "sentence": "remaining-chapter-034-p0034-s1",
+          "word": 10,
+          "start": 2.0,
+          "end": 2.26
+        },
+        {
+          "sentence": "remaining-chapter-034-p0034-s1",
+          "word": 11,
+          "start": 2.26,
+          "end": 2.38
+        },
+        {
+          "sentence": "remaining-chapter-034-p0034-s1",
+          "word": 12,
+          "start": 2.38,
+          "end": 2.66
+        }
+      ],
+      "original_duration": 3.144,
+      "trim_start": 0.07,
+      "trim_end": 2.9,
+      "duration": 2.83,
+      "offset": 279.662,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0077_C34_S0077_RICK_e659173cc1f0.mp3",
+      "order": 77,
+      "speaker": "Rick / Ricky’s father",
+      "sentences": [
+        "remaining-chapter-034-p0034-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0034-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.6
+        },
+        {
+          "sentence": "remaining-chapter-034-p0034-s2",
+          "word": 1,
+          "start": 1.02,
+          "end": 1.24
+        },
+        {
+          "sentence": "remaining-chapter-034-p0034-s2",
+          "word": 2,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0034-s2",
+          "word": 3,
+          "start": 1.74,
+          "end": 1.92
+        },
+        {
+          "sentence": "remaining-chapter-034-p0034-s2",
+          "word": 4,
+          "start": 1.92,
+          "end": 2.14
+        },
+        {
+          "sentence": "remaining-chapter-034-p0034-s2",
+          "word": 5,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0034-s2",
+          "word": 6,
+          "start": 2.36,
+          "end": 2.44
+        },
+        {
+          "sentence": "remaining-chapter-034-p0034-s2",
+          "word": 7,
+          "start": 2.44,
+          "end": 2.62
+        }
+      ],
+      "original_duration": 3.24,
+      "trim_start": 0.25,
+      "trim_end": 3.24,
+      "duration": 2.99,
+      "offset": 282.492,
+      "timing_coverage": 0.75
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0078_C34_S0078_LILY_fb282f23b581.mp3",
+      "order": 78,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0035-s1",
+        "remaining-chapter-034-p0036-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0035-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.46
+        },
+        {
+          "sentence": "remaining-chapter-034-p0035-s1",
+          "word": 1,
+          "start": 0.46,
+          "end": 0.84
+        },
+        {
+          "sentence": "remaining-chapter-034-p0035-s1",
+          "word": 2,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0035-s1",
+          "word": 3,
+          "start": 1.58,
+          "end": 1.84
+        },
+        {
+          "sentence": "remaining-chapter-034-p0035-s1",
+          "word": 4,
+          "start": 1.84,
+          "end": 2.14
+        },
+        {
+          "sentence": "remaining-chapter-034-p0035-s1",
+          "word": 5,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0035-s1",
+          "word": 6,
+          "start": 2.4,
+          "end": 2.54
+        },
+        {
+          "sentence": "remaining-chapter-034-p0035-s1",
+          "word": 7,
+          "start": 2.54,
+          "end": 2.74
+        },
+        {
+          "sentence": "remaining-chapter-034-p0035-s1",
+          "word": 8,
+          "start": 2.74,
+          "end": 3.26
+        },
+        {
+          "sentence": "remaining-chapter-034-p0035-s1",
+          "word": 9,
+          "start": 3.26,
+          "end": 3.46
+        },
+        {
+          "sentence": "remaining-chapter-034-p0035-s1",
+          "word": 10,
+          "start": 3.46,
+          "end": 3.72
+        },
+        {
+          "sentence": "remaining-chapter-034-p0035-s1",
+          "word": 11,
+          "start": 3.72,
+          "end": 3.92
+        },
+        {
+          "sentence": "remaining-chapter-034-p0035-s1",
+          "word": 12,
+          "start": 3.92,
+          "end": 4.04
+        },
+        {
+          "sentence": "remaining-chapter-034-p0035-s1",
+          "word": 13,
+          "start": 4.04,
+          "end": 4.36
+        },
+        {
+          "sentence": "remaining-chapter-034-p0035-s1",
+          "word": 14,
+          "start": 4.36,
+          "end": 4.7
+        },
+        {
+          "sentence": "remaining-chapter-034-p0035-s1",
+          "word": 15,
+          "start": 4.7,
+          "end": 4.94
+        },
+        {
+          "sentence": "remaining-chapter-034-p0035-s1",
+          "word": 16,
+          "start": 4.94,
+          "end": 5.2
+        },
+        {
+          "sentence": "remaining-chapter-034-p0035-s1",
+          "word": 17,
+          "start": 5.54,
+          "end": 5.78
+        },
+        {
+          "sentence": "remaining-chapter-034-p0035-s1",
+          "word": 18,
+          "start": 5.78,
+          "end": 5.96
+        },
+        {
+          "sentence": "remaining-chapter-034-p0035-s1",
+          "word": 19,
+          "start": 5.96,
+          "end": 6.16
+        },
+        {
+          "sentence": "remaining-chapter-034-p0035-s1",
+          "word": 20,
+          "start": 6.16,
+          "end": 6.48
+        },
+        {
+          "sentence": "remaining-chapter-034-p0035-s1",
+          "word": 21,
+          "start": 6.48,
+          "end": 6.78
+        },
+        {
+          "sentence": "remaining-chapter-034-p0035-s1",
+          "word": 22,
+          "start": 7.1,
+          "end": 7.2
+        },
+        {
+          "sentence": "remaining-chapter-034-p0035-s1",
+          "word": 23,
+          "start": 7.2,
+          "end": 7.52
+        },
+        {
+          "sentence": "remaining-chapter-034-p0035-s1",
+          "word": 24,
+          "start": 7.52,
+          "end": 8.4
+        },
+        {
+          "sentence": "remaining-chapter-034-p0036-s1",
+          "word": 0,
+          "start": null,
+          "end": null
+        }
+      ],
+      "original_duration": 9.024,
+      "trim_start": 0.0,
+      "trim_end": 9.024,
+      "duration": 9.024,
+      "offset": 285.482,
+      "timing_coverage": 0.8846
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0079_C34_S0079_LILY_b5a7d8bb5ef1.mp3",
+      "order": 79,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0036-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0036-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.5
+        },
+        {
+          "sentence": "remaining-chapter-034-p0036-s2",
+          "word": 1,
+          "start": 0.5,
+          "end": 0.76
+        },
+        {
+          "sentence": "remaining-chapter-034-p0036-s2",
+          "word": 2,
+          "start": 0.76,
+          "end": 0.94
+        },
+        {
+          "sentence": "remaining-chapter-034-p0036-s2",
+          "word": 3,
+          "start": 0.94,
+          "end": 1.22
+        },
+        {
+          "sentence": "remaining-chapter-034-p0036-s2",
+          "word": 4,
+          "start": 1.22,
+          "end": 1.56
+        },
+        {
+          "sentence": "remaining-chapter-034-p0036-s2",
+          "word": 5,
+          "start": 1.56,
+          "end": 1.92
+        },
+        {
+          "sentence": "remaining-chapter-034-p0036-s2",
+          "word": 6,
+          "start": 1.92,
+          "end": 2.32
+        }
+      ],
+      "original_duration": 2.832,
+      "trim_start": 0.0,
+      "trim_end": 2.53,
+      "duration": 2.53,
+      "offset": 294.506,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0080_C34_S0080_LILY_963a67fc8806.mp3",
+      "order": 80,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0036-s3",
+        "remaining-chapter-034-p0037-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0036-s3",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.58
+        },
+        {
+          "sentence": "remaining-chapter-034-p0036-s3",
+          "word": 1,
+          "start": 0.58,
+          "end": 0.74
+        },
+        {
+          "sentence": "remaining-chapter-034-p0036-s3",
+          "word": 2,
+          "start": 0.74,
+          "end": 1.0
+        },
+        {
+          "sentence": "remaining-chapter-034-p0037-s1",
+          "word": 0,
+          "start": 1.0,
+          "end": 1.7
+        },
+        {
+          "sentence": "remaining-chapter-034-p0037-s1",
+          "word": 1,
+          "start": 1.7,
+          "end": 2.18
+        },
+        {
+          "sentence": "remaining-chapter-034-p0037-s1",
+          "word": 2,
+          "start": 2.18,
+          "end": 2.38
+        },
+        {
+          "sentence": "remaining-chapter-034-p0037-s1",
+          "word": 3,
+          "start": 2.38,
+          "end": 2.62
+        },
+        {
+          "sentence": "remaining-chapter-034-p0037-s1",
+          "word": 4,
+          "start": 2.62,
+          "end": 2.88
+        }
+      ],
+      "original_duration": 3.384,
+      "trim_start": 0.25,
+      "trim_end": 3.384,
+      "duration": 3.134,
+      "offset": 297.036,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0081_C34_S0081_LILY_5ff6bfdea91a.mp3",
+      "order": 81,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0038-s1",
+        "remaining-chapter-034-p0039-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0038-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.48
+        },
+        {
+          "sentence": "remaining-chapter-034-p0038-s1",
+          "word": 1,
+          "start": 0.48,
+          "end": 0.76
+        },
+        {
+          "sentence": "remaining-chapter-034-p0038-s1",
+          "word": 2,
+          "start": 0.76,
+          "end": 1.0
+        },
+        {
+          "sentence": "remaining-chapter-034-p0038-s1",
+          "word": 3,
+          "start": 1.0,
+          "end": 1.28
+        },
+        {
+          "sentence": "remaining-chapter-034-p0038-s1",
+          "word": 4,
+          "start": 1.28,
+          "end": 1.86
+        },
+        {
+          "sentence": "remaining-chapter-034-p0038-s1",
+          "word": 5,
+          "start": 1.86,
+          "end": 2.28
+        },
+        {
+          "sentence": "remaining-chapter-034-p0038-s1",
+          "word": 6,
+          "start": 2.28,
+          "end": 2.76
+        },
+        {
+          "sentence": "remaining-chapter-034-p0038-s1",
+          "word": 7,
+          "start": 2.76,
+          "end": 2.9
+        },
+        {
+          "sentence": "remaining-chapter-034-p0038-s1",
+          "word": 8,
+          "start": 2.9,
+          "end": 3.18
+        },
+        {
+          "sentence": "remaining-chapter-034-p0038-s1",
+          "word": 9,
+          "start": 3.18,
+          "end": 3.42
+        },
+        {
+          "sentence": "remaining-chapter-034-p0038-s1",
+          "word": 10,
+          "start": 3.42,
+          "end": 3.7
+        },
+        {
+          "sentence": "remaining-chapter-034-p0039-s1",
+          "word": 0,
+          "start": 3.7,
+          "end": 3.86
+        },
+        {
+          "sentence": "remaining-chapter-034-p0039-s1",
+          "word": 1,
+          "start": 3.86,
+          "end": 4.1
+        },
+        {
+          "sentence": "remaining-chapter-034-p0039-s1",
+          "word": 2,
+          "start": 4.1,
+          "end": 4.52
+        },
+        {
+          "sentence": "remaining-chapter-034-p0039-s1",
+          "word": 3,
+          "start": 4.52,
+          "end": 4.8
+        },
+        {
+          "sentence": "remaining-chapter-034-p0039-s1",
+          "word": 4,
+          "start": 4.8,
+          "end": 5.16
+        }
+      ],
+      "original_duration": 5.784,
+      "trim_start": 0.0,
+      "trim_end": 5.784,
+      "duration": 5.784,
+      "offset": 300.17,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0082_C34_S0082_LILY_76fd98236094.mp3",
+      "order": 82,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0039-s2",
+        "remaining-chapter-034-p0040-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0039-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.58
+        },
+        {
+          "sentence": "remaining-chapter-034-p0039-s2",
+          "word": 1,
+          "start": 0.58,
+          "end": 1.3
+        },
+        {
+          "sentence": "remaining-chapter-034-p0039-s2",
+          "word": 2,
+          "start": 1.3,
+          "end": 1.52
+        },
+        {
+          "sentence": "remaining-chapter-034-p0039-s2",
+          "word": 3,
+          "start": 1.52,
+          "end": 1.8
+        },
+        {
+          "sentence": "remaining-chapter-034-p0039-s2",
+          "word": 4,
+          "start": 1.8,
+          "end": 2.04
+        },
+        {
+          "sentence": "remaining-chapter-034-p0039-s2",
+          "word": 5,
+          "start": 2.04,
+          "end": 2.2
+        },
+        {
+          "sentence": "remaining-chapter-034-p0040-s1",
+          "word": 0,
+          "start": 2.2,
+          "end": 2.38
+        },
+        {
+          "sentence": "remaining-chapter-034-p0040-s1",
+          "word": 1,
+          "start": 2.38,
+          "end": 2.72
+        },
+        {
+          "sentence": "remaining-chapter-034-p0040-s1",
+          "word": 2,
+          "start": 3.18,
+          "end": 3.58
+        },
+        {
+          "sentence": "remaining-chapter-034-p0040-s1",
+          "word": 3,
+          "start": 3.58,
+          "end": 4.0
+        },
+        {
+          "sentence": "remaining-chapter-034-p0040-s1",
+          "word": 4,
+          "start": 4.0,
+          "end": 4.3
+        },
+        {
+          "sentence": "remaining-chapter-034-p0040-s1",
+          "word": 5,
+          "start": 4.3,
+          "end": 4.7
+        },
+        {
+          "sentence": "remaining-chapter-034-p0040-s1",
+          "word": 6,
+          "start": 4.7,
+          "end": 5.26
+        }
+      ],
+      "original_duration": 5.88,
+      "trim_start": 0.0,
+      "trim_end": 5.88,
+      "duration": 5.88,
+      "offset": 305.954,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0083_C34_S0083_LILY_f1540bb45d1e.mp3",
+      "order": 83,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0040-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0040-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.48
+        },
+        {
+          "sentence": "remaining-chapter-034-p0040-s2",
+          "word": 1,
+          "start": 0.48,
+          "end": 0.98
+        }
+      ],
+      "original_duration": 1.584,
+      "trim_start": 0.0,
+      "trim_end": 1.584,
+      "duration": 1.584,
+      "offset": 311.834,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0084_C34_S0084_LILY_c428e39476e3.mp3",
+      "order": 84,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0041-s1",
+        "remaining-chapter-034-p0042-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0041-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.6
+        },
+        {
+          "sentence": "remaining-chapter-034-p0041-s1",
+          "word": 1,
+          "start": 0.6,
+          "end": 0.88
+        },
+        {
+          "sentence": "remaining-chapter-034-p0041-s1",
+          "word": 2,
+          "start": 0.88,
+          "end": 1.06
+        },
+        {
+          "sentence": "remaining-chapter-034-p0041-s1",
+          "word": 3,
+          "start": 1.06,
+          "end": 1.18
+        },
+        {
+          "sentence": "remaining-chapter-034-p0041-s1",
+          "word": 4,
+          "start": 1.18,
+          "end": 1.44
+        },
+        {
+          "sentence": "remaining-chapter-034-p0041-s1",
+          "word": 5,
+          "start": 1.44,
+          "end": 1.86
+        },
+        {
+          "sentence": "remaining-chapter-034-p0041-s1",
+          "word": 6,
+          "start": 1.86,
+          "end": 2.0
+        },
+        {
+          "sentence": "remaining-chapter-034-p0041-s1",
+          "word": 7,
+          "start": 2.0,
+          "end": 2.2
+        },
+        {
+          "sentence": "remaining-chapter-034-p0041-s1",
+          "word": 8,
+          "start": 2.2,
+          "end": 2.54
+        },
+        {
+          "sentence": "remaining-chapter-034-p0041-s1",
+          "word": 9,
+          "start": 2.84,
+          "end": 3.2
+        },
+        {
+          "sentence": "remaining-chapter-034-p0041-s1",
+          "word": 10,
+          "start": 3.2,
+          "end": 3.56
+        },
+        {
+          "sentence": "remaining-chapter-034-p0042-s1",
+          "word": 0,
+          "start": 3.56,
+          "end": 3.72
+        },
+        {
+          "sentence": "remaining-chapter-034-p0042-s1",
+          "word": 1,
+          "start": 3.72,
+          "end": 4.04
+        },
+        {
+          "sentence": "remaining-chapter-034-p0042-s1",
+          "word": 2,
+          "start": 4.04,
+          "end": 4.4
+        }
+      ],
+      "original_duration": 4.944,
+      "trim_start": 0.0,
+      "trim_end": 4.944,
+      "duration": 4.944,
+      "offset": 313.418,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0085_C34_S0085_LILY_721fed2f1f7c.mp3",
+      "order": 85,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0042-s2",
+        "remaining-chapter-034-p0043-s1",
+        "remaining-chapter-034-p0044-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0042-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.38
+        },
+        {
+          "sentence": "remaining-chapter-034-p0042-s2",
+          "word": 1,
+          "start": 0.38,
+          "end": 0.86
+        },
+        {
+          "sentence": "remaining-chapter-034-p0042-s2",
+          "word": 2,
+          "start": 0.86,
+          "end": 1.04
+        },
+        {
+          "sentence": "remaining-chapter-034-p0042-s2",
+          "word": 3,
+          "start": 1.04,
+          "end": 1.56
+        },
+        {
+          "sentence": "remaining-chapter-034-p0042-s2",
+          "word": 4,
+          "start": 1.56,
+          "end": 1.74
+        },
+        {
+          "sentence": "remaining-chapter-034-p0042-s2",
+          "word": 5,
+          "start": 1.74,
+          "end": 2.06
+        },
+        {
+          "sentence": "remaining-chapter-034-p0042-s2",
+          "word": 6,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0043-s1",
+          "word": 0,
+          "start": 3.0,
+          "end": 3.32
+        },
+        {
+          "sentence": "remaining-chapter-034-p0043-s1",
+          "word": 1,
+          "start": 3.32,
+          "end": 3.58
+        },
+        {
+          "sentence": "remaining-chapter-034-p0043-s1",
+          "word": 2,
+          "start": 3.58,
+          "end": 3.8
+        },
+        {
+          "sentence": "remaining-chapter-034-p0043-s1",
+          "word": 3,
+          "start": 3.8,
+          "end": 3.96
+        },
+        {
+          "sentence": "remaining-chapter-034-p0043-s1",
+          "word": 4,
+          "start": 3.96,
+          "end": 4.14
+        },
+        {
+          "sentence": "remaining-chapter-034-p0043-s1",
+          "word": 5,
+          "start": 4.14,
+          "end": 4.34
+        },
+        {
+          "sentence": "remaining-chapter-034-p0043-s1",
+          "word": 6,
+          "start": 4.34,
+          "end": 4.6
+        },
+        {
+          "sentence": "remaining-chapter-034-p0043-s1",
+          "word": 7,
+          "start": 4.6,
+          "end": 4.98
+        },
+        {
+          "sentence": "remaining-chapter-034-p0043-s1",
+          "word": 8,
+          "start": 4.98,
+          "end": 5.36
+        },
+        {
+          "sentence": "remaining-chapter-034-p0043-s1",
+          "word": 9,
+          "start": 5.36,
+          "end": 5.64
+        },
+        {
+          "sentence": "remaining-chapter-034-p0043-s1",
+          "word": 10,
+          "start": 5.64,
+          "end": 5.98
+        },
+        {
+          "sentence": "remaining-chapter-034-p0043-s1",
+          "word": 11,
+          "start": 5.98,
+          "end": 6.24
+        },
+        {
+          "sentence": "remaining-chapter-034-p0044-s1",
+          "word": 0,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0044-s1",
+          "word": 1,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0044-s1",
+          "word": 2,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0044-s1",
+          "word": 3,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0044-s1",
+          "word": 4,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0044-s1",
+          "word": 5,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0044-s1",
+          "word": 6,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0044-s1",
+          "word": 7,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0044-s1",
+          "word": 8,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0044-s1",
+          "word": 9,
+          "start": null,
+          "end": null
+        }
+      ],
+      "original_duration": 58.584,
+      "trim_start": 0.0,
+      "trim_end": 58.584,
+      "duration": 58.584,
+      "offset": 318.362,
+      "timing_coverage": 0.6207
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0086_C34_S0086_LILY_85814bfac25e.mp3",
+      "order": 86,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0045-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0045-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.54
+        },
+        {
+          "sentence": "remaining-chapter-034-p0045-s1",
+          "word": 1,
+          "start": 0.54,
+          "end": 1.14
+        },
+        {
+          "sentence": "remaining-chapter-034-p0045-s1",
+          "word": 2,
+          "start": 1.14,
+          "end": 1.28
+        },
+        {
+          "sentence": "remaining-chapter-034-p0045-s1",
+          "word": 3,
+          "start": 1.28,
+          "end": 1.7
+        },
+        {
+          "sentence": "remaining-chapter-034-p0045-s1",
+          "word": 4,
+          "start": 1.7,
+          "end": 1.98
+        },
+        {
+          "sentence": "remaining-chapter-034-p0045-s1",
+          "word": 5,
+          "start": 1.98,
+          "end": 2.24
+        },
+        {
+          "sentence": "remaining-chapter-034-p0045-s1",
+          "word": 6,
+          "start": 2.24,
+          "end": 2.58
+        },
+        {
+          "sentence": "remaining-chapter-034-p0045-s1",
+          "word": 7,
+          "start": 2.58,
+          "end": 3.04
+        },
+        {
+          "sentence": "remaining-chapter-034-p0045-s1",
+          "word": 8,
+          "start": 3.04,
+          "end": 3.34
+        },
+        {
+          "sentence": "remaining-chapter-034-p0045-s1",
+          "word": 9,
+          "start": 3.34,
+          "end": 3.48
+        },
+        {
+          "sentence": "remaining-chapter-034-p0045-s1",
+          "word": 10,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0045-s1",
+          "word": 11,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0045-s1",
+          "word": 12,
+          "start": 3.8,
+          "end": 4.16
+        }
+      ],
+      "original_duration": 4.68,
+      "trim_start": 0.0,
+      "trim_end": 4.35,
+      "duration": 4.35,
+      "offset": 376.946,
+      "timing_coverage": 0.8462
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0087_C34_S0087_RICKY_07fc1e25edd9.mp3",
+      "order": 87,
+      "speaker": "Ricky",
+      "sentences": [
+        "remaining-chapter-034-p0045-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0045-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.62
+        }
+      ],
+      "original_duration": 1.152,
+      "trim_start": 0.26,
+      "trim_end": 1.152,
+      "duration": 0.892,
+      "offset": 381.296,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0088_C34_S0088_LILY_5a70e6a6257d.mp3",
+      "order": 88,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0046-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0046-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.62
+        },
+        {
+          "sentence": "remaining-chapter-034-p0046-s1",
+          "word": 1,
+          "start": 0.62,
+          "end": 1.06
+        },
+        {
+          "sentence": "remaining-chapter-034-p0046-s1",
+          "word": 2,
+          "start": 1.06,
+          "end": 1.18
+        },
+        {
+          "sentence": "remaining-chapter-034-p0046-s1",
+          "word": 3,
+          "start": 1.18,
+          "end": 1.6
+        },
+        {
+          "sentence": "remaining-chapter-034-p0046-s1",
+          "word": 4,
+          "start": 1.6,
+          "end": 1.8
+        },
+        {
+          "sentence": "remaining-chapter-034-p0046-s1",
+          "word": 5,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0046-s1",
+          "word": 6,
+          "start": 1.96,
+          "end": 2.16
+        },
+        {
+          "sentence": "remaining-chapter-034-p0046-s1",
+          "word": 7,
+          "start": 2.84,
+          "end": 3.06
+        },
+        {
+          "sentence": "remaining-chapter-034-p0046-s1",
+          "word": 8,
+          "start": 3.06,
+          "end": 3.28
+        },
+        {
+          "sentence": "remaining-chapter-034-p0046-s1",
+          "word": 9,
+          "start": 3.28,
+          "end": 3.42
+        },
+        {
+          "sentence": "remaining-chapter-034-p0046-s1",
+          "word": 10,
+          "start": 3.42,
+          "end": 3.5
+        },
+        {
+          "sentence": "remaining-chapter-034-p0046-s1",
+          "word": 11,
+          "start": 3.5,
+          "end": 3.84
+        },
+        {
+          "sentence": "remaining-chapter-034-p0046-s1",
+          "word": 12,
+          "start": 4.36,
+          "end": 4.68
+        },
+        {
+          "sentence": "remaining-chapter-034-p0046-s1",
+          "word": 13,
+          "start": 4.68,
+          "end": 4.98
+        },
+        {
+          "sentence": "remaining-chapter-034-p0046-s1",
+          "word": 14,
+          "start": 4.98,
+          "end": 5.14
+        },
+        {
+          "sentence": "remaining-chapter-034-p0046-s1",
+          "word": 15,
+          "start": 5.14,
+          "end": 5.22
+        },
+        {
+          "sentence": "remaining-chapter-034-p0046-s1",
+          "word": 16,
+          "start": 5.22,
+          "end": 6.38
+        },
+        {
+          "sentence": "remaining-chapter-034-p0046-s1",
+          "word": 17,
+          "start": 5.22,
+          "end": 6.38
+        },
+        {
+          "sentence": "remaining-chapter-034-p0046-s1",
+          "word": 18,
+          "start": 6.38,
+          "end": 6.56
+        },
+        {
+          "sentence": "remaining-chapter-034-p0046-s1",
+          "word": 19,
+          "start": 6.56,
+          "end": 6.84
+        },
+        {
+          "sentence": "remaining-chapter-034-p0046-s1",
+          "word": 20,
+          "start": 6.84,
+          "end": 7.12
+        },
+        {
+          "sentence": "remaining-chapter-034-p0046-s1",
+          "word": 21,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0046-s1",
+          "word": 22,
+          "start": 7.52,
+          "end": 7.74
+        },
+        {
+          "sentence": "remaining-chapter-034-p0046-s1",
+          "word": 23,
+          "start": 7.74,
+          "end": 7.9
+        },
+        {
+          "sentence": "remaining-chapter-034-p0046-s1",
+          "word": 24,
+          "start": 7.9,
+          "end": 8.12
+        }
+      ],
+      "original_duration": 8.76,
+      "trim_start": 0.0,
+      "trim_end": 8.76,
+      "duration": 8.76,
+      "offset": 382.188,
+      "timing_coverage": 0.92
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0089_C34_S0089_LILY_ef015416d2db.mp3",
+      "order": 89,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0047-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0047-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.46
+        },
+        {
+          "sentence": "remaining-chapter-034-p0047-s1",
+          "word": 1,
+          "start": 0.46,
+          "end": 0.9
+        },
+        {
+          "sentence": "remaining-chapter-034-p0047-s1",
+          "word": 2,
+          "start": 0.9,
+          "end": 1.1
+        },
+        {
+          "sentence": "remaining-chapter-034-p0047-s1",
+          "word": 3,
+          "start": 1.1,
+          "end": 1.38
+        },
+        {
+          "sentence": "remaining-chapter-034-p0047-s1",
+          "word": 4,
+          "start": 1.38,
+          "end": 1.72
+        },
+        {
+          "sentence": "remaining-chapter-034-p0047-s1",
+          "word": 5,
+          "start": 1.72,
+          "end": 2.46
+        }
+      ],
+      "original_duration": 2.904,
+      "trim_start": 0.0,
+      "trim_end": 2.904,
+      "duration": 2.904,
+      "offset": 390.948,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0090_C34_S0090_LILY_c04deb7240ea.mp3",
+      "order": 90,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0048-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0048-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.66
+        },
+        {
+          "sentence": "remaining-chapter-034-p0048-s1",
+          "word": 1,
+          "start": 0.66,
+          "end": 1.06
+        },
+        {
+          "sentence": "remaining-chapter-034-p0048-s1",
+          "word": 2,
+          "start": 1.06,
+          "end": 1.36
+        },
+        {
+          "sentence": "remaining-chapter-034-p0048-s1",
+          "word": 3,
+          "start": 1.36,
+          "end": 1.84
+        },
+        {
+          "sentence": "remaining-chapter-034-p0048-s1",
+          "word": 4,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0048-s1",
+          "word": 5,
+          "start": 2.18,
+          "end": 2.34
+        },
+        {
+          "sentence": "remaining-chapter-034-p0048-s1",
+          "word": 6,
+          "start": 2.34,
+          "end": 2.72
+        },
+        {
+          "sentence": "remaining-chapter-034-p0048-s1",
+          "word": 7,
+          "start": 2.72,
+          "end": 3.28
+        },
+        {
+          "sentence": "remaining-chapter-034-p0048-s1",
+          "word": 8,
+          "start": 3.28,
+          "end": 3.5
+        },
+        {
+          "sentence": "remaining-chapter-034-p0048-s1",
+          "word": 9,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0048-s1",
+          "word": 10,
+          "start": 3.64,
+          "end": 4.12
+        }
+      ],
+      "original_duration": 4.872,
+      "trim_start": 0.0,
+      "trim_end": 4.46,
+      "duration": 4.46,
+      "offset": 393.852,
+      "timing_coverage": 0.8182
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0091_C34_S0091_LILY_02327de2b7fe.mp3",
+      "order": 91,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0048-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0048-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.4
+        },
+        {
+          "sentence": "remaining-chapter-034-p0048-s2",
+          "word": 1,
+          "start": 0.4,
+          "end": 0.56
+        },
+        {
+          "sentence": "remaining-chapter-034-p0048-s2",
+          "word": 2,
+          "start": 0.56,
+          "end": 0.96
+        },
+        {
+          "sentence": "remaining-chapter-034-p0048-s2",
+          "word": 3,
+          "start": 0.96,
+          "end": 1.22
+        },
+        {
+          "sentence": "remaining-chapter-034-p0048-s2",
+          "word": 4,
+          "start": 1.22,
+          "end": 1.48
+        },
+        {
+          "sentence": "remaining-chapter-034-p0048-s2",
+          "word": 5,
+          "start": 1.48,
+          "end": 1.68
+        },
+        {
+          "sentence": "remaining-chapter-034-p0048-s2",
+          "word": 6,
+          "start": 1.68,
+          "end": 1.9
+        },
+        {
+          "sentence": "remaining-chapter-034-p0048-s2",
+          "word": 7,
+          "start": 1.9,
+          "end": 2.32
+        },
+        {
+          "sentence": "remaining-chapter-034-p0048-s2",
+          "word": 8,
+          "start": 2.32,
+          "end": 2.6
+        },
+        {
+          "sentence": "remaining-chapter-034-p0048-s2",
+          "word": 9,
+          "start": 2.6,
+          "end": 2.78
+        },
+        {
+          "sentence": "remaining-chapter-034-p0048-s2",
+          "word": 10,
+          "start": 2.78,
+          "end": 3.1
+        }
+      ],
+      "original_duration": 3.864,
+      "trim_start": 0.04,
+      "trim_end": 3.25,
+      "duration": 3.21,
+      "offset": 398.312,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0092_C34_S0092_LILY_4b4d69dbfd22.mp3",
+      "order": 92,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0048-s3"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0048-s3",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.46
+        },
+        {
+          "sentence": "remaining-chapter-034-p0048-s3",
+          "word": 1,
+          "start": 0.46,
+          "end": 0.94
+        },
+        {
+          "sentence": "remaining-chapter-034-p0048-s3",
+          "word": 2,
+          "start": 0.94,
+          "end": 1.18
+        },
+        {
+          "sentence": "remaining-chapter-034-p0048-s3",
+          "word": 3,
+          "start": 1.18,
+          "end": 1.56
+        }
+      ],
+      "original_duration": 2.304,
+      "trim_start": 0.23,
+      "trim_end": 2.304,
+      "duration": 2.074,
+      "offset": 401.522,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0093_C34_S0093_LILY_198a4f5ee681.mp3",
+      "order": 93,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0049-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0049-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.48
+        },
+        {
+          "sentence": "remaining-chapter-034-p0049-s1",
+          "word": 1,
+          "start": 0.48,
+          "end": 0.74
+        },
+        {
+          "sentence": "remaining-chapter-034-p0049-s1",
+          "word": 2,
+          "start": 0.74,
+          "end": 1.16
+        },
+        {
+          "sentence": "remaining-chapter-034-p0049-s1",
+          "word": 3,
+          "start": 1.16,
+          "end": 1.54
+        },
+        {
+          "sentence": "remaining-chapter-034-p0049-s1",
+          "word": 4,
+          "start": 1.54,
+          "end": 2.06
+        },
+        {
+          "sentence": "remaining-chapter-034-p0049-s1",
+          "word": 5,
+          "start": 2.06,
+          "end": 2.4
+        },
+        {
+          "sentence": "remaining-chapter-034-p0049-s1",
+          "word": 6,
+          "start": 2.4,
+          "end": 2.82
+        },
+        {
+          "sentence": "remaining-chapter-034-p0049-s1",
+          "word": 7,
+          "start": 2.82,
+          "end": 3.26
+        },
+        {
+          "sentence": "remaining-chapter-034-p0049-s1",
+          "word": 8,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0049-s1",
+          "word": 9,
+          "start": 4.04,
+          "end": 4.22
+        },
+        {
+          "sentence": "remaining-chapter-034-p0049-s1",
+          "word": 10,
+          "start": 4.22,
+          "end": 4.46
+        },
+        {
+          "sentence": "remaining-chapter-034-p0049-s1",
+          "word": 11,
+          "start": 4.46,
+          "end": 4.92
+        },
+        {
+          "sentence": "remaining-chapter-034-p0049-s1",
+          "word": 12,
+          "start": 4.92,
+          "end": 5.16
+        },
+        {
+          "sentence": "remaining-chapter-034-p0049-s1",
+          "word": 13,
+          "start": 5.16,
+          "end": 5.72
+        },
+        {
+          "sentence": "remaining-chapter-034-p0049-s1",
+          "word": 14,
+          "start": 5.72,
+          "end": 6.0
+        },
+        {
+          "sentence": "remaining-chapter-034-p0049-s1",
+          "word": 15,
+          "start": 6.0,
+          "end": 6.34
+        }
+      ],
+      "original_duration": 7.08,
+      "trim_start": 0.0,
+      "trim_end": 7.08,
+      "duration": 7.08,
+      "offset": 403.596,
+      "timing_coverage": 0.9375
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0094_C34_S0094_LILY_cd792f89dc33.mp3",
+      "order": 94,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0050-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0050-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.28
+        },
+        {
+          "sentence": "remaining-chapter-034-p0050-s1",
+          "word": 1,
+          "start": 0.28,
+          "end": 0.9
+        },
+        {
+          "sentence": "remaining-chapter-034-p0050-s1",
+          "word": 2,
+          "start": 0.9,
+          "end": 1.16
+        },
+        {
+          "sentence": "remaining-chapter-034-p0050-s1",
+          "word": 3,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0050-s1",
+          "word": 4,
+          "start": 1.5,
+          "end": 1.76
+        }
+      ],
+      "original_duration": 2.544,
+      "trim_start": 0.0,
+      "trim_end": 2.06,
+      "duration": 2.06,
+      "offset": 410.676,
+      "timing_coverage": 0.8
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0095_C34_S0095_LILY_7aa01b23af2f.mp3",
+      "order": 95,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0050-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0050-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.64
+        },
+        {
+          "sentence": "remaining-chapter-034-p0050-s2",
+          "word": 1,
+          "start": 0.64,
+          "end": 1.02
+        },
+        {
+          "sentence": "remaining-chapter-034-p0050-s2",
+          "word": 2,
+          "start": 1.02,
+          "end": 1.36
+        },
+        {
+          "sentence": "remaining-chapter-034-p0050-s2",
+          "word": 3,
+          "start": 1.36,
+          "end": 1.56
+        },
+        {
+          "sentence": "remaining-chapter-034-p0050-s2",
+          "word": 4,
+          "start": 1.56,
+          "end": 1.76
+        }
+      ],
+      "original_duration": 2.52,
+      "trim_start": 0.22,
+      "trim_end": 2.52,
+      "duration": 2.3,
+      "offset": 412.736,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0096_C34_S0096_LILY_29ede2656459.mp3",
+      "order": 96,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0051-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0051-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.62
+        },
+        {
+          "sentence": "remaining-chapter-034-p0051-s1",
+          "word": 1,
+          "start": 0.62,
+          "end": 1.32
+        }
+      ],
+      "original_duration": 2.064,
+      "trim_start": 0.0,
+      "trim_end": 1.59,
+      "duration": 1.59,
+      "offset": 415.036,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0097_C34_S0097_RICKY_9e46ce946550.mp3",
+      "order": 97,
+      "speaker": "Ricky",
+      "sentences": [
+        "remaining-chapter-034-p0051-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0051-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.64
+        },
+        {
+          "sentence": "remaining-chapter-034-p0051-s2",
+          "word": 1,
+          "start": 0.64,
+          "end": 0.9
+        },
+        {
+          "sentence": "remaining-chapter-034-p0051-s2",
+          "word": 2,
+          "start": 1.06,
+          "end": 1.22
+        }
+      ],
+      "original_duration": 1.8,
+      "trim_start": 0.26,
+      "trim_end": 1.47,
+      "duration": 1.21,
+      "offset": 416.626,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0098_C34_S0098_RICKY_15df2628abef.mp3",
+      "order": 98,
+      "speaker": "Ricky",
+      "sentences": [
+        "remaining-chapter-034-p0051-s3"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0051-s3",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.36
+        },
+        {
+          "sentence": "remaining-chapter-034-p0051-s3",
+          "word": 1,
+          "start": 0.36,
+          "end": 0.54
+        },
+        {
+          "sentence": "remaining-chapter-034-p0051-s3",
+          "word": 2,
+          "start": 0.54,
+          "end": 0.8
+        },
+        {
+          "sentence": "remaining-chapter-034-p0051-s3",
+          "word": 3,
+          "start": 0.8,
+          "end": 0.98
+        },
+        {
+          "sentence": "remaining-chapter-034-p0051-s3",
+          "word": 4,
+          "start": 0.98,
+          "end": 1.28
+        },
+        {
+          "sentence": "remaining-chapter-034-p0051-s3",
+          "word": 5,
+          "start": 1.28,
+          "end": 1.54
+        },
+        {
+          "sentence": "remaining-chapter-034-p0051-s3",
+          "word": 6,
+          "start": 1.54,
+          "end": 1.72
+        },
+        {
+          "sentence": "remaining-chapter-034-p0051-s3",
+          "word": 7,
+          "start": 1.72,
+          "end": 2.12
+        }
+      ],
+      "original_duration": 2.472,
+      "trim_start": 0.04,
+      "trim_end": 2.39,
+      "duration": 2.35,
+      "offset": 417.836,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0100_C34_S0100_LILY_23e579ce0358.mp3",
+      "order": 100,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0051-s4",
+        "remaining-chapter-034-p0052-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0051-s4",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.5
+        },
+        {
+          "sentence": "remaining-chapter-034-p0052-s1",
+          "word": 1,
+          "start": 0.5,
+          "end": 1.12
+        },
+        {
+          "sentence": "remaining-chapter-034-p0052-s1",
+          "word": 2,
+          "start": 1.12,
+          "end": 1.32
+        },
+        {
+          "sentence": "remaining-chapter-034-p0052-s1",
+          "word": 3,
+          "start": 1.32,
+          "end": 1.54
+        },
+        {
+          "sentence": "remaining-chapter-034-p0052-s1",
+          "word": 4,
+          "start": 1.96,
+          "end": 2.32
+        }
+      ],
+      "original_duration": 2.952,
+      "trim_start": 0.23,
+      "trim_end": 2.952,
+      "duration": 2.722,
+      "offset": 420.186,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0101_C34_S0101_RICKY_36ad369f1c0d.mp3",
+      "order": 101,
+      "speaker": "Ricky",
+      "sentences": [
+        "remaining-chapter-034-p0053-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0053-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.5
+        },
+        {
+          "sentence": "remaining-chapter-034-p0053-s1",
+          "word": 1,
+          "start": 0.5,
+          "end": 0.94
+        },
+        {
+          "sentence": "remaining-chapter-034-p0053-s1",
+          "word": 2,
+          "start": 0.94,
+          "end": 1.18
+        },
+        {
+          "sentence": "remaining-chapter-034-p0053-s1",
+          "word": 3,
+          "start": 1.18,
+          "end": 1.3
+        },
+        {
+          "sentence": "remaining-chapter-034-p0053-s1",
+          "word": 4,
+          "start": 1.3,
+          "end": 1.54
+        },
+        {
+          "sentence": "remaining-chapter-034-p0053-s1",
+          "word": 5,
+          "start": 1.54,
+          "end": 1.8
+        },
+        {
+          "sentence": "remaining-chapter-034-p0053-s1",
+          "word": 6,
+          "start": 1.8,
+          "end": 2.32
+        },
+        {
+          "sentence": "remaining-chapter-034-p0053-s1",
+          "word": 7,
+          "start": 2.78,
+          "end": 3.0
+        },
+        {
+          "sentence": "remaining-chapter-034-p0053-s1",
+          "word": 8,
+          "start": 3.0,
+          "end": 3.36
+        },
+        {
+          "sentence": "remaining-chapter-034-p0053-s1",
+          "word": 9,
+          "start": 3.36,
+          "end": 3.62
+        },
+        {
+          "sentence": "remaining-chapter-034-p0053-s1",
+          "word": 10,
+          "start": 3.62,
+          "end": 3.9
+        },
+        {
+          "sentence": "remaining-chapter-034-p0053-s1",
+          "word": 11,
+          "start": 3.9,
+          "end": 4.32
+        },
+        {
+          "sentence": "remaining-chapter-034-p0053-s1",
+          "word": 12,
+          "start": 4.32,
+          "end": 5.12
+        }
+      ],
+      "original_duration": 5.304,
+      "trim_start": 0.0,
+      "trim_end": 4.82,
+      "duration": 4.82,
+      "offset": 422.908,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0102_C34_S0102_LILY_e93af04a94bf.mp3",
+      "order": 102,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0053-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0053-s1",
+          "word": 13,
+          "start": 0.0,
+          "end": 0.42
+        },
+        {
+          "sentence": "remaining-chapter-034-p0053-s1",
+          "word": 14,
+          "start": 0.42,
+          "end": 0.8
+        }
+      ],
+      "original_duration": 1.68,
+      "trim_start": 0.22,
+      "trim_end": 1.23,
+      "duration": 1.01,
+      "offset": 427.728,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0104_C34_S0104_RICKY_7bc351375d53.mp3",
+      "order": 104,
+      "speaker": "Ricky",
+      "sentences": [
+        "remaining-chapter-034-p0053-s2",
+        "remaining-chapter-034-p0053-s3"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0053-s2",
+          "word": 1,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0053-s3",
+          "word": 1,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0053-s3",
+          "word": 2,
+          "start": 0.78,
+          "end": 0.88
+        },
+        {
+          "sentence": "remaining-chapter-034-p0053-s3",
+          "word": 3,
+          "start": 0.88,
+          "end": 1.04
+        },
+        {
+          "sentence": "remaining-chapter-034-p0053-s3",
+          "word": 4,
+          "start": 1.04,
+          "end": 1.2
+        },
+        {
+          "sentence": "remaining-chapter-034-p0053-s3",
+          "word": 5,
+          "start": 1.2,
+          "end": 1.58
+        }
+      ],
+      "original_duration": 2.52,
+      "trim_start": 0.23,
+      "trim_end": 2.52,
+      "duration": 2.29,
+      "offset": 428.738,
+      "timing_coverage": 0.6667
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0106_C34_S0106_LILY_86f932d30ae6.mp3",
+      "order": 106,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0054-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0054-s1",
+          "word": 0,
+          "start": null,
+          "end": null
+        }
+      ],
+      "original_duration": 1.272,
+      "trim_start": 0.0,
+      "trim_end": 1.01,
+      "duration": 1.01,
+      "offset": 431.028,
+      "timing_coverage": 0.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0107_C34_S0107_LILY_1ddd96e0cb3b.mp3",
+      "order": 107,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0054-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0054-s1",
+          "word": 1,
+          "start": 0.0,
+          "end": 0.42
+        },
+        {
+          "sentence": "remaining-chapter-034-p0054-s1",
+          "word": 2,
+          "start": 0.42,
+          "end": 0.7
+        }
+      ],
+      "original_duration": 1.344,
+      "trim_start": 0.23,
+      "trim_end": 0.99,
+      "duration": 0.76,
+      "offset": 432.038,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch34/clips/WYTT_C34_V06_0108_C34_S0108_LILY_90def2520da8.mp3",
+      "order": 108,
+      "speaker": "Lily / first-person narrator",
+      "sentences": [
+        "remaining-chapter-034-p0054-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-034-p0054-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.78
+        },
+        {
+          "sentence": "remaining-chapter-034-p0054-s2",
+          "word": 1,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0054-s2",
+          "word": 2,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0054-s2",
+          "word": 3,
+          "start": null,
+          "end": null
+        },
+        {
+          "sentence": "remaining-chapter-034-p0054-s2",
+          "word": 4,
+          "start": 2.22,
+          "end": 2.44
+        },
+        {
+          "sentence": "remaining-chapter-034-p0054-s2",
+          "word": 5,
+          "start": 2.44,
+          "end": 3.14
+        }
+      ],
+      "original_duration": 3.624,
+      "trim_start": 0.22,
+      "trim_end": 3.624,
+      "duration": 3.404,
+      "offset": 432.798,
+      "timing_coverage": 0.5
+    }
+  ]
+}
