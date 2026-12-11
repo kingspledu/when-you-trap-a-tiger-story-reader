@@ -1,5948 +1,1891 @@
 {
   "chapter": 39,
-  "duration": 295.4708,
-  "engine": "faster-whisper/base/int8",
-  "method": "Whisper cross-attention DTW alignment; constant speaker-level gain; independent MP3s; browser-only paragraph cuts",
-  "timing_coverage": 0.9237,
-  "revision": "20261211",
+  "duration": 269.616,
+  "engine": "Qwen/Qwen3-TTS-12Hz-1.7B-Base (Voice Bible V07)",
+  "method": "Locked 8-actor create_voice_clone_prompt; independent 96kbps MP3s; V07 Director's Cut metadata",
+  "timing_coverage": 1.0,
+  "revision": "20261212-qwen3-v07",
   "segments": [
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0000_C39_S0000_LILY_4fff5237f3be.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0000_C39_S0000_LILY.mp3",
       "order": 0,
+      "id": "C39_0000",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0001-s1"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0001-s1",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.46
-        },
-        {
-          "sentence": "remaining-chapter-039-p0001-s1",
-          "word": 1,
-          "start": 0.46,
-          "end": 0.82
-        },
-        {
-          "sentence": "remaining-chapter-039-p0001-s1",
-          "word": 2,
-          "start": 0.82,
-          "end": 1.14
-        },
-        {
-          "sentence": "remaining-chapter-039-p0001-s1",
-          "word": 3,
-          "start": 1.14,
-          "end": 1.64
-        }
-      ],
-      "original_duration": 2.7422,
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.728,
       "trim_start": 0.0,
-      "trim_end": 2.15,
-      "duration": 2.15,
+      "trim_end": 1.728,
+      "duration": 1.728,
       "offset": 0.0,
       "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0001_C39_S0001_LILY_ee1eb430edbb.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0001_C39_S0001_LILY.mp3",
       "order": 1,
+      "id": "C39_0001",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0001-s2"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0001-s2",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.4
-        },
-        {
-          "sentence": "remaining-chapter-039-p0001-s2",
-          "word": 1,
-          "start": 0.4,
-          "end": 0.56
-        },
-        {
-          "sentence": "remaining-chapter-039-p0001-s2",
-          "word": 2,
-          "start": 0.56,
-          "end": 1.04
-        },
-        {
-          "sentence": "remaining-chapter-039-p0001-s2",
-          "word": 3,
-          "start": 1.04,
-          "end": 1.36
-        },
-        {
-          "sentence": "remaining-chapter-039-p0001-s2",
-          "word": 4,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0001-s2",
-          "word": 5,
-          "start": 1.52,
-          "end": 1.74
-        },
-        {
-          "sentence": "remaining-chapter-039-p0001-s2",
-          "word": 6,
-          "start": 2.58,
-          "end": 2.92
-        },
-        {
-          "sentence": "remaining-chapter-039-p0001-s2",
-          "word": 7,
-          "start": 2.92,
-          "end": 3.34
-        },
-        {
-          "sentence": "remaining-chapter-039-p0001-s2",
-          "word": 8,
-          "start": 3.34,
-          "end": 3.88
-        },
-        {
-          "sentence": "remaining-chapter-039-p0001-s2",
-          "word": 9,
-          "start": 4.6,
-          "end": 4.82
-        },
-        {
-          "sentence": "remaining-chapter-039-p0001-s2",
-          "word": 10,
-          "start": 4.82,
-          "end": 5.38
-        },
-        {
-          "sentence": "remaining-chapter-039-p0001-s2",
-          "word": 11,
-          "start": 5.92,
-          "end": 6.18
-        },
-        {
-          "sentence": "remaining-chapter-039-p0001-s2",
-          "word": 12,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0001-s2",
-          "word": 13,
-          "start": 6.36,
-          "end": 6.62
-        },
-        {
-          "sentence": "remaining-chapter-039-p0001-s2",
-          "word": 14,
-          "start": 6.62,
-          "end": 7.02
-        },
-        {
-          "sentence": "remaining-chapter-039-p0001-s2",
-          "word": 15,
-          "start": 7.5,
-          "end": 7.96
-        },
-        {
-          "sentence": "remaining-chapter-039-p0001-s2",
-          "word": 16,
-          "start": 7.96,
-          "end": 8.06
-        },
-        {
-          "sentence": "remaining-chapter-039-p0001-s2",
-          "word": 17,
-          "start": 8.06,
-          "end": 8.14
-        },
-        {
-          "sentence": "remaining-chapter-039-p0001-s2",
-          "word": 18,
-          "start": 8.14,
-          "end": 8.34
-        },
-        {
-          "sentence": "remaining-chapter-039-p0001-s2",
-          "word": 19,
-          "start": 8.34,
-          "end": 8.66
-        }
-      ],
-      "original_duration": 9.2989,
-      "trim_start": 0.24,
-      "trim_end": 8.96,
-      "duration": 8.72,
-      "offset": 2.15,
-      "timing_coverage": 0.9
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 8.136,
+      "trim_start": 0.0,
+      "trim_end": 8.136,
+      "duration": 8.136,
+      "offset": 1.728,
+      "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0002_C39_S0002_LILY_29caa6c8b8b7.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0002_C39_S0002_LILY.mp3",
       "order": 2,
+      "id": "C39_0002",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0001-s3"
-      ],
-      "words": [
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [
         {
-          "sentence": "remaining-chapter-039-p0001-s3",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.42
-        },
-        {
-          "sentence": "remaining-chapter-039-p0001-s3",
-          "word": 1,
-          "start": 0.42,
-          "end": 0.86
-        },
-        {
-          "sentence": "remaining-chapter-039-p0001-s3",
-          "word": 2,
-          "start": 0.86,
-          "end": 2.24
-        },
-        {
-          "sentence": "remaining-chapter-039-p0001-s3",
-          "word": 3,
-          "start": 0.86,
-          "end": 2.24
-        },
-        {
-          "sentence": "remaining-chapter-039-p0001-s3",
-          "word": 4,
-          "start": 2.24,
-          "end": 2.54
-        },
-        {
-          "sentence": "remaining-chapter-039-p0001-s3",
-          "word": 5,
-          "start": 2.54,
-          "end": 3.08
-        },
-        {
-          "sentence": "remaining-chapter-039-p0001-s3",
-          "word": 6,
-          "start": 3.08,
-          "end": 3.48
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
         }
       ],
-      "original_duration": 4.1789,
-      "trim_start": 0.16,
-      "trim_end": 3.84,
-      "duration": 3.68,
-      "offset": 10.87,
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 3.024,
+      "trim_start": 0.0,
+      "trim_end": 3.024,
+      "duration": 3.024,
+      "offset": 9.864,
       "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0003_C39_S0003_LILY_959595b9f3e3.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0003_C39_S0003_LILY.mp3",
       "order": 3,
+      "id": "C39_0003",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0001-s4"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0001-s4",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.48
-        },
-        {
-          "sentence": "remaining-chapter-039-p0001-s4",
-          "word": 1,
-          "start": 0.48,
-          "end": 0.82
-        },
-        {
-          "sentence": "remaining-chapter-039-p0001-s4",
-          "word": 2,
-          "start": 0.82,
-          "end": 1.02
-        },
-        {
-          "sentence": "remaining-chapter-039-p0001-s4",
-          "word": 3,
-          "start": 1.02,
-          "end": 1.24
-        },
-        {
-          "sentence": "remaining-chapter-039-p0001-s4",
-          "word": 4,
-          "start": 1.24,
-          "end": 1.6
-        },
-        {
-          "sentence": "remaining-chapter-039-p0001-s4",
-          "word": 5,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0001-s4",
-          "word": 6,
-          "start": 1.84,
-          "end": 2.0
-        },
-        {
-          "sentence": "remaining-chapter-039-p0001-s4",
-          "word": 7,
-          "start": 2.0,
-          "end": 2.2
-        },
-        {
-          "sentence": "remaining-chapter-039-p0001-s4",
-          "word": 8,
-          "start": 2.2,
-          "end": 2.36
-        },
-        {
-          "sentence": "remaining-chapter-039-p0001-s4",
-          "word": 9,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0001-s4",
-          "word": 10,
-          "start": 2.44,
-          "end": 2.7
-        },
-        {
-          "sentence": "remaining-chapter-039-p0001-s4",
-          "word": 11,
-          "start": 2.7,
-          "end": 2.96
-        },
-        {
-          "sentence": "remaining-chapter-039-p0001-s4",
-          "word": 12,
-          "start": 2.96,
-          "end": 3.26
-        }
-      ],
-      "original_duration": 4.0483,
-      "trim_start": 0.19,
-      "trim_end": 4.0483,
-      "duration": 3.8583,
-      "offset": 14.55,
-      "timing_coverage": 0.8462
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 3.408,
+      "trim_start": 0.0,
+      "trim_end": 3.408,
+      "duration": 3.408,
+      "offset": 12.888,
+      "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0004_C39_S0004_LILY_8a35a4bc28a5.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0004_C39_S0004_LILY.mp3",
       "order": 4,
+      "id": "C39_0004",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0002-s1"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0002-s1",
-          "word": 0,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0002-s1",
-          "word": 1,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0002-s1",
-          "word": 2,
-          "start": 0.94,
-          "end": 1.04
-        },
-        {
-          "sentence": "remaining-chapter-039-p0002-s1",
-          "word": 3,
-          "start": 1.04,
-          "end": 1.18
-        },
-        {
-          "sentence": "remaining-chapter-039-p0002-s1",
-          "word": 4,
-          "start": 1.18,
-          "end": 1.48
-        }
-      ],
-      "original_duration": 2.1414,
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.656,
       "trim_start": 0.0,
-      "trim_end": 1.78,
-      "duration": 1.78,
-      "offset": 18.4083,
-      "timing_coverage": 0.6
+      "trim_end": 1.656,
+      "duration": 1.656,
+      "offset": 16.296,
+      "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0005_C39_S0005_LILY_9f722d6a92e1.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0005_C39_S0005_LILY.mp3",
       "order": 5,
+      "id": "C39_0005",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0002-s2"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0002-s2",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.56
-        },
-        {
-          "sentence": "remaining-chapter-039-p0002-s2",
-          "word": 1,
-          "start": 0.56,
-          "end": 0.74
-        },
-        {
-          "sentence": "remaining-chapter-039-p0002-s2",
-          "word": 2,
-          "start": 0.74,
-          "end": 1.08
-        },
-        {
-          "sentence": "remaining-chapter-039-p0002-s2",
-          "word": 3,
-          "start": 1.08,
-          "end": 1.26
-        },
-        {
-          "sentence": "remaining-chapter-039-p0002-s2",
-          "word": 4,
-          "start": 1.26,
-          "end": 1.74
-        },
-        {
-          "sentence": "remaining-chapter-039-p0002-s2",
-          "word": 5,
-          "start": 1.74,
-          "end": 2.12
-        },
-        {
-          "sentence": "remaining-chapter-039-p0002-s2",
-          "word": 6,
-          "start": 2.58,
-          "end": 2.8
-        },
-        {
-          "sentence": "remaining-chapter-039-p0002-s2",
-          "word": 7,
-          "start": 2.8,
-          "end": 3.0
-        },
-        {
-          "sentence": "remaining-chapter-039-p0002-s2",
-          "word": 8,
-          "start": 3.0,
-          "end": 3.14
-        },
-        {
-          "sentence": "remaining-chapter-039-p0002-s2",
-          "word": 9,
-          "start": 3.14,
-          "end": 3.3
-        },
-        {
-          "sentence": "remaining-chapter-039-p0002-s2",
-          "word": 10,
-          "start": 3.3,
-          "end": 3.42
-        },
-        {
-          "sentence": "remaining-chapter-039-p0002-s2",
-          "word": 11,
-          "start": 3.42,
-          "end": 3.8
-        }
-      ],
-      "original_duration": 4.5185,
-      "trim_start": 0.23,
-      "trim_end": 4.5185,
-      "duration": 4.2885,
-      "offset": 20.1883,
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 3.888,
+      "trim_start": 0.0,
+      "trim_end": 3.888,
+      "duration": 3.888,
+      "offset": 17.952,
       "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0006_C39_S0006_LILY_8f912cc618ac.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0006_C39_S0006_LILY.mp3",
       "order": 6,
+      "id": "C39_0006",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0003-s1"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0003-s1",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.6
-        },
-        {
-          "sentence": "remaining-chapter-039-p0003-s1",
-          "word": 1,
-          "start": 0.6,
-          "end": 1.02
-        }
-      ],
-      "original_duration": 1.8279,
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.344,
       "trim_start": 0.0,
-      "trim_end": 1.48,
-      "duration": 1.48,
-      "offset": 24.4768,
+      "trim_end": 1.344,
+      "duration": 1.344,
+      "offset": 21.84,
       "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0007_C39_S0007_LILY_42a2682a5e6c.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0007_C39_S0007_LILY.mp3",
       "order": 7,
+      "id": "C39_0007",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0003-s1"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0003-s1",
-          "word": 2,
-          "start": 0.0,
-          "end": 0.36
-        },
-        {
-          "sentence": "remaining-chapter-039-p0003-s1",
-          "word": 3,
-          "start": 0.36,
-          "end": 0.76
-        }
-      ],
-      "original_duration": 1.2532,
-      "trim_start": 0.14,
-      "trim_end": 1.2532,
-      "duration": 1.1132,
-      "offset": 25.9568,
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 0.864,
+      "trim_start": 0.0,
+      "trim_end": 0.864,
+      "duration": 0.864,
+      "offset": 23.184,
       "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0008_C39_S0008_LILY_cf41e82c0a95.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0008_C39_S0008_LILY.mp3",
       "order": 8,
+      "id": "C39_0008",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0004-s1"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0004-s1",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.68
-        },
-        {
-          "sentence": "remaining-chapter-039-p0004-s1",
-          "word": 1,
-          "start": 0.68,
-          "end": 0.86
-        },
-        {
-          "sentence": "remaining-chapter-039-p0004-s1",
-          "word": 2,
-          "start": 0.86,
-          "end": 1.28
-        }
-      ],
-      "original_duration": 1.9585,
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.488,
       "trim_start": 0.0,
-      "trim_end": 1.68,
-      "duration": 1.68,
-      "offset": 27.07,
+      "trim_end": 1.488,
+      "duration": 1.488,
+      "offset": 24.048,
       "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0009_C39_S0009_SAM_108b27393766.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0009_C39_S0009_SAM.mp3",
       "order": 9,
+      "id": "C39_0009",
       "speaker": "Sam",
-      "sentences": [
-        "remaining-chapter-039-p0004-s2",
-        "remaining-chapter-039-p0005-s1",
-        "remaining-chapter-039-p0006-s1"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0004-s2",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.5
-        },
-        {
-          "sentence": "remaining-chapter-039-p0004-s2",
-          "word": 1,
-          "start": 0.5,
-          "end": 0.76
-        },
-        {
-          "sentence": "remaining-chapter-039-p0004-s2",
-          "word": 2,
-          "start": 0.76,
-          "end": 1.14
-        },
-        {
-          "sentence": "remaining-chapter-039-p0004-s2",
-          "word": 3,
-          "start": 1.14,
-          "end": 1.44
-        },
-        {
-          "sentence": "remaining-chapter-039-p0004-s2",
-          "word": 4,
-          "start": 1.44,
-          "end": 1.78
-        },
-        {
-          "sentence": "remaining-chapter-039-p0004-s2",
-          "word": 5,
-          "start": 1.78,
-          "end": 1.96
-        },
-        {
-          "sentence": "remaining-chapter-039-p0004-s2",
-          "word": 6,
-          "start": 1.96,
-          "end": 2.1
-        },
-        {
-          "sentence": "remaining-chapter-039-p0004-s2",
-          "word": 7,
-          "start": 2.1,
-          "end": 3.12
-        },
-        {
-          "sentence": "remaining-chapter-039-p0005-s1",
-          "word": 0,
-          "start": 2.1,
-          "end": 3.12
-        },
-        {
-          "sentence": "remaining-chapter-039-p0005-s1",
-          "word": 1,
-          "start": 3.12,
-          "end": 3.62
-        },
-        {
-          "sentence": "remaining-chapter-039-p0005-s1",
-          "word": 2,
-          "start": 4.1,
-          "end": 4.48
-        },
-        {
-          "sentence": "remaining-chapter-039-p0005-s1",
-          "word": 3,
-          "start": 4.48,
-          "end": 5.0
-        },
-        {
-          "sentence": "remaining-chapter-039-p0005-s1",
-          "word": 4,
-          "start": 5.0,
-          "end": 5.3
-        },
-        {
-          "sentence": "remaining-chapter-039-p0005-s1",
-          "word": 5,
-          "start": 5.3,
-          "end": 5.52
-        },
-        {
-          "sentence": "remaining-chapter-039-p0005-s1",
-          "word": 6,
-          "start": 5.52,
-          "end": 5.68
-        },
-        {
-          "sentence": "remaining-chapter-039-p0005-s1",
-          "word": 7,
-          "start": 5.68,
-          "end": 5.8
-        },
-        {
-          "sentence": "remaining-chapter-039-p0005-s1",
-          "word": 8,
-          "start": 5.8,
-          "end": 5.92
-        },
-        {
-          "sentence": "remaining-chapter-039-p0005-s1",
-          "word": 9,
-          "start": 5.92,
-          "end": 6.26
-        },
-        {
-          "sentence": "remaining-chapter-039-p0005-s1",
-          "word": 10,
-          "start": 6.94,
-          "end": 7.14
-        },
-        {
-          "sentence": "remaining-chapter-039-p0005-s1",
-          "word": 11,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0005-s1",
-          "word": 12,
-          "start": 7.6,
-          "end": 7.98
-        },
-        {
-          "sentence": "remaining-chapter-039-p0006-s1",
-          "word": 0,
-          "start": 7.98,
-          "end": 8.92
-        }
-      ],
-      "original_duration": 9.6907,
-      "trim_start": 0.28,
-      "trim_end": 9.6907,
-      "duration": 9.4108,
-      "offset": 28.75,
-      "timing_coverage": 0.9545
+      "speaker_id": "sam",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 6.216,
+      "trim_start": 0.0,
+      "trim_end": 6.216,
+      "duration": 6.216,
+      "offset": 25.536,
+      "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0010_C39_S0010_LILY_58befa7c7404.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0010_C39_S0010_LILY.mp3",
       "order": 10,
+      "id": "C39_0010",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0007-s1"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0007-s1",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.38
-        },
-        {
-          "sentence": "remaining-chapter-039-p0007-s1",
-          "word": 1,
-          "start": 0.38,
-          "end": 0.68
-        },
-        {
-          "sentence": "remaining-chapter-039-p0007-s1",
-          "word": 2,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0007-s1",
-          "word": 3,
-          "start": 0.9,
-          "end": 1.02
-        },
-        {
-          "sentence": "remaining-chapter-039-p0007-s1",
-          "word": 4,
-          "start": 1.02,
-          "end": 1.18
-        },
-        {
-          "sentence": "remaining-chapter-039-p0007-s1",
-          "word": 5,
-          "start": 1.18,
-          "end": 1.28
-        },
-        {
-          "sentence": "remaining-chapter-039-p0007-s1",
-          "word": 6,
-          "start": 1.28,
-          "end": 1.76
-        },
-        {
-          "sentence": "remaining-chapter-039-p0007-s1",
-          "word": 7,
-          "start": 2.06,
-          "end": 2.12
-        },
-        {
-          "sentence": "remaining-chapter-039-p0007-s1",
-          "word": 8,
-          "start": 2.12,
-          "end": 2.5
-        }
-      ],
-      "original_duration": 3.2385,
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 3.168,
       "trim_start": 0.0,
-      "trim_end": 2.91,
-      "duration": 2.91,
-      "offset": 38.1608,
-      "timing_coverage": 0.8889
+      "trim_end": 3.168,
+      "duration": 3.168,
+      "offset": 31.752,
+      "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0011_C39_S0011_LILY_d97cad1288f5.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0011_C39_S0011_LILY.mp3",
       "order": 11,
+      "id": "C39_0011",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0007-s2",
-        "remaining-chapter-039-p0008-s1"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0007-s2",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.56
-        },
-        {
-          "sentence": "remaining-chapter-039-p0007-s2",
-          "word": 1,
-          "start": 0.56,
-          "end": 1.16
-        },
-        {
-          "sentence": "remaining-chapter-039-p0007-s2",
-          "word": 2,
-          "start": 1.16,
-          "end": 1.76
-        },
-        {
-          "sentence": "remaining-chapter-039-p0008-s1",
-          "word": 0,
-          "start": 1.76,
-          "end": 2.16
-        },
-        {
-          "sentence": "remaining-chapter-039-p0008-s1",
-          "word": 1,
-          "start": 2.64,
-          "end": 2.88
-        },
-        {
-          "sentence": "remaining-chapter-039-p0008-s1",
-          "word": 2,
-          "start": 2.88,
-          "end": 3.14
-        },
-        {
-          "sentence": "remaining-chapter-039-p0008-s1",
-          "word": 3,
-          "start": 3.14,
-          "end": 3.4
-        },
-        {
-          "sentence": "remaining-chapter-039-p0008-s1",
-          "word": 4,
-          "start": 3.4,
-          "end": 3.68
-        },
-        {
-          "sentence": "remaining-chapter-039-p0008-s1",
-          "word": 5,
-          "start": 3.68,
-          "end": 3.82
-        },
-        {
-          "sentence": "remaining-chapter-039-p0008-s1",
-          "word": 6,
-          "start": 3.82,
-          "end": 4.04
-        }
-      ],
-      "original_duration": 4.5185,
-      "trim_start": 0.28,
-      "trim_end": 4.5185,
-      "duration": 4.2385,
-      "offset": 41.0708,
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 3.024,
+      "trim_start": 0.0,
+      "trim_end": 3.024,
+      "duration": 3.024,
+      "offset": 34.92,
       "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0012_C39_S0012_LILY_5fff9df610d7.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0012_C39_S0012_LILY.mp3",
       "order": 12,
+      "id": "C39_0012",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0009-s1"
-      ],
-      "words": [
+      "speaker_id": "lily",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
         {
-          "sentence": "remaining-chapter-039-p0009-s1",
-          "word": 0,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0009-s1",
-          "word": 1,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0009-s1",
-          "word": 2,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0009-s1",
-          "word": 3,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0009-s1",
-          "word": 4,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0009-s1",
-          "word": 5,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0009-s1",
-          "word": 6,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0009-s1",
-          "word": 7,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0009-s1",
-          "word": 8,
-          "start": 1.68,
-          "end": 4.02
+          "type": "hushed_whisper",
+          "position": "inline",
+          "intensity": 0.6,
+          "note": "Close-mic hushed delivery, gentle breathiness"
         }
       ],
-      "original_duration": 4.8842,
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 3.816,
       "trim_start": 0.0,
-      "trim_end": 4.43,
-      "duration": 4.43,
-      "offset": 45.3093,
-      "timing_coverage": 0.1111
+      "trim_end": 3.816,
+      "duration": 3.816,
+      "offset": 37.944,
+      "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0013_C39_S0013_SAM_4709fea1b1d6.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0013_C39_S0013_SAM.mp3",
       "order": 13,
+      "id": "C39_0013",
       "speaker": "Sam",
-      "sentences": [
-        "remaining-chapter-039-p0009-s1"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0009-s1",
-          "word": 9,
-          "start": 0.0,
-          "end": 0.34
-        },
-        {
-          "sentence": "remaining-chapter-039-p0009-s1",
-          "word": 10,
-          "start": 0.34,
-          "end": 0.78
-        },
-        {
-          "sentence": "remaining-chapter-039-p0009-s1",
-          "word": 11,
-          "start": 0.78,
-          "end": 0.96
-        },
-        {
-          "sentence": "remaining-chapter-039-p0009-s1",
-          "word": 12,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0009-s1",
-          "word": 13,
-          "start": 1.24,
-          "end": 1.52
-        },
-        {
-          "sentence": "remaining-chapter-039-p0009-s1",
-          "word": 14,
-          "start": 1.52,
-          "end": 1.8
-        }
-      ],
-      "original_duration": 2.2197,
-      "trim_start": 0.14,
-      "trim_end": 2.09,
-      "duration": 1.95,
-      "offset": 49.7393,
-      "timing_coverage": 0.8333
+      "speaker_id": "sam",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.728,
+      "trim_start": 0.0,
+      "trim_end": 1.728,
+      "duration": 1.728,
+      "offset": 41.76,
+      "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0014_C39_S0014_SAM_037a096db49e.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0014_C39_S0014_SAM.mp3",
       "order": 14,
+      "id": "C39_0014",
       "speaker": "Sam",
-      "sentences": [
-        "remaining-chapter-039-p0009-s2"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0009-s2",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.6
-        },
-        {
-          "sentence": "remaining-chapter-039-p0009-s2",
-          "word": 1,
-          "start": 0.6,
-          "end": 1.04
-        },
-        {
-          "sentence": "remaining-chapter-039-p0009-s2",
-          "word": 2,
-          "start": 1.04,
-          "end": 1.4
-        },
-        {
-          "sentence": "remaining-chapter-039-p0009-s2",
-          "word": 3,
-          "start": 1.4,
-          "end": 1.96
-        },
-        {
-          "sentence": "remaining-chapter-039-p0009-s2",
-          "word": 4,
-          "start": 1.96,
-          "end": 2.26
-        },
-        {
-          "sentence": "remaining-chapter-039-p0009-s2",
-          "word": 5,
-          "start": 2.26,
-          "end": 2.54
-        },
-        {
-          "sentence": "remaining-chapter-039-p0009-s2",
-          "word": 6,
-          "start": 2.54,
-          "end": 2.74
-        },
-        {
-          "sentence": "remaining-chapter-039-p0009-s2",
-          "word": 7,
-          "start": 2.74,
-          "end": 2.86
-        },
-        {
-          "sentence": "remaining-chapter-039-p0009-s2",
-          "word": 8,
-          "start": 2.86,
-          "end": 3.26
-        },
-        {
-          "sentence": "remaining-chapter-039-p0009-s2",
-          "word": 9,
-          "start": 3.56,
-          "end": 4.18
-        },
-        {
-          "sentence": "remaining-chapter-039-p0009-s2",
-          "word": 10,
-          "start": 4.18,
-          "end": 4.4
-        },
-        {
-          "sentence": "remaining-chapter-039-p0009-s2",
-          "word": 11,
-          "start": 4.4,
-          "end": 4.78
-        },
-        {
-          "sentence": "remaining-chapter-039-p0009-s2",
-          "word": 12,
-          "start": 4.78,
-          "end": 5.14
-        },
-        {
-          "sentence": "remaining-chapter-039-p0009-s2",
-          "word": 13,
-          "start": 5.14,
-          "end": 5.7
-        },
-        {
-          "sentence": "remaining-chapter-039-p0009-s2",
-          "word": 14,
-          "start": 5.92,
-          "end": 6.62
-        },
-        {
-          "sentence": "remaining-chapter-039-p0009-s2",
-          "word": 15,
-          "start": 6.62,
-          "end": 6.8
-        },
-        {
-          "sentence": "remaining-chapter-039-p0009-s2",
-          "word": 16,
-          "start": 6.8,
-          "end": 6.96
-        },
-        {
-          "sentence": "remaining-chapter-039-p0009-s2",
-          "word": 17,
-          "start": 6.96,
-          "end": 7.36
-        },
-        {
-          "sentence": "remaining-chapter-039-p0009-s2",
-          "word": 18,
-          "start": 7.36,
-          "end": 7.58
-        },
-        {
-          "sentence": "remaining-chapter-039-p0009-s2",
-          "word": 19,
-          "start": 7.58,
-          "end": 7.82
-        },
-        {
-          "sentence": "remaining-chapter-039-p0009-s2",
-          "word": 20,
-          "start": 7.82,
-          "end": 8.08
-        },
-        {
-          "sentence": "remaining-chapter-039-p0009-s2",
-          "word": 21,
-          "start": 8.08,
-          "end": 8.6
-        },
-        {
-          "sentence": "remaining-chapter-039-p0009-s2",
-          "word": 22,
-          "start": 9.0,
-          "end": 9.14
-        },
-        {
-          "sentence": "remaining-chapter-039-p0009-s2",
-          "word": 23,
-          "start": 9.14,
-          "end": 10.18
-        },
-        {
-          "sentence": "remaining-chapter-039-p0009-s2",
-          "word": 24,
-          "start": 10.18,
-          "end": 10.3
-        }
-      ],
-      "original_duration": 10.6834,
-      "trim_start": 0.21,
-      "trim_end": 10.48,
-      "duration": 10.27,
-      "offset": 51.6893,
+      "speaker_id": "sam",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 8.208,
+      "trim_start": 0.0,
+      "trim_end": 8.208,
+      "duration": 8.208,
+      "offset": 43.488,
       "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0015_C39_S0015_SAM_cf776bc7c4d0.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0015_C39_S0015_SAM.mp3",
       "order": 15,
+      "id": "C39_0015",
       "speaker": "Sam",
-      "sentences": [
-        "remaining-chapter-039-p0009-s3"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0009-s3",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.26
-        },
-        {
-          "sentence": "remaining-chapter-039-p0009-s3",
-          "word": 1,
-          "start": 0.26,
-          "end": 0.62
-        },
-        {
-          "sentence": "remaining-chapter-039-p0009-s3",
-          "word": 2,
-          "start": 0.62,
-          "end": 0.82
-        },
-        {
-          "sentence": "remaining-chapter-039-p0009-s3",
-          "word": 3,
-          "start": 0.82,
-          "end": 1.06
-        },
-        {
-          "sentence": "remaining-chapter-039-p0009-s3",
-          "word": 4,
-          "start": 1.06,
-          "end": 1.32
-        },
-        {
-          "sentence": "remaining-chapter-039-p0009-s3",
-          "word": 5,
-          "start": 1.32,
-          "end": 1.64
-        }
-      ],
-      "original_duration": 2.1675,
-      "trim_start": 0.09,
-      "trim_end": 2.1675,
-      "duration": 2.0775,
-      "offset": 61.9593,
+      "speaker_id": "sam",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.376,
+      "trim_start": 0.0,
+      "trim_end": 2.376,
+      "duration": 2.376,
+      "offset": 51.696,
       "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0016_C39_S0016_LILY_6281a41faf95.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0016_C39_S0016_LILY.mp3",
       "order": 16,
+      "id": "C39_0016",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0010-s1"
-      ],
-      "words": [
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [
         {
-          "sentence": "remaining-chapter-039-p0010-s1",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.42
-        },
-        {
-          "sentence": "remaining-chapter-039-p0010-s1",
-          "word": 1,
-          "start": 0.42,
-          "end": 0.72
-        },
-        {
-          "sentence": "remaining-chapter-039-p0010-s1",
-          "word": 2,
-          "start": 0.72,
-          "end": 0.94
-        },
-        {
-          "sentence": "remaining-chapter-039-p0010-s1",
-          "word": 3,
-          "start": 0.94,
-          "end": 1.18
-        },
-        {
-          "sentence": "remaining-chapter-039-p0010-s1",
-          "word": 4,
-          "start": 1.18,
-          "end": 1.56
-        },
-        {
-          "sentence": "remaining-chapter-039-p0010-s1",
-          "word": 5,
-          "start": 1.56,
-          "end": 1.92
-        },
-        {
-          "sentence": "remaining-chapter-039-p0010-s1",
-          "word": 6,
-          "start": 1.92,
-          "end": 2.04
-        },
-        {
-          "sentence": "remaining-chapter-039-p0010-s1",
-          "word": 7,
-          "start": 2.04,
-          "end": 2.4
-        },
-        {
-          "sentence": "remaining-chapter-039-p0010-s1",
-          "word": 8,
-          "start": 2.4,
-          "end": 2.74
-        },
-        {
-          "sentence": "remaining-chapter-039-p0010-s1",
-          "word": 9,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0010-s1",
-          "word": 10,
-          "start": 3.62,
-          "end": 3.7
-        },
-        {
-          "sentence": "remaining-chapter-039-p0010-s1",
-          "word": 11,
-          "start": 3.7,
-          "end": 4.06
-        },
-        {
-          "sentence": "remaining-chapter-039-p0010-s1",
-          "word": 12,
-          "start": 4.06,
-          "end": 4.3
-        },
-        {
-          "sentence": "remaining-chapter-039-p0010-s1",
-          "word": 13,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0010-s1",
-          "word": 14,
-          "start": 5.1,
-          "end": 5.16
-        },
-        {
-          "sentence": "remaining-chapter-039-p0010-s1",
-          "word": 15,
-          "start": 5.16,
-          "end": 5.3
-        },
-        {
-          "sentence": "remaining-chapter-039-p0010-s1",
-          "word": 16,
-          "start": 5.3,
-          "end": 5.54
-        },
-        {
-          "sentence": "remaining-chapter-039-p0010-s1",
-          "word": 17,
-          "start": 6.08,
-          "end": 6.3
-        },
-        {
-          "sentence": "remaining-chapter-039-p0010-s1",
-          "word": 18,
-          "start": 6.3,
-          "end": 6.44
-        },
-        {
-          "sentence": "remaining-chapter-039-p0010-s1",
-          "word": 19,
-          "start": 6.44,
-          "end": 6.88
-        },
-        {
-          "sentence": "remaining-chapter-039-p0010-s1",
-          "word": 20,
-          "start": 7.22,
-          "end": 7.48
-        },
-        {
-          "sentence": "remaining-chapter-039-p0010-s1",
-          "word": 21,
-          "start": 7.48,
-          "end": 7.84
-        },
-        {
-          "sentence": "remaining-chapter-039-p0010-s1",
-          "word": 22,
-          "start": 7.84,
-          "end": 8.02
-        },
-        {
-          "sentence": "remaining-chapter-039-p0010-s1",
-          "word": 23,
-          "start": 8.02,
-          "end": 8.42
-        },
-        {
-          "sentence": "remaining-chapter-039-p0010-s1",
-          "word": 24,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0010-s1",
-          "word": 25,
-          "start": 8.68,
-          "end": 10.12
-        },
-        {
-          "sentence": "remaining-chapter-039-p0010-s1",
-          "word": 26,
-          "start": 8.68,
-          "end": 10.12
-        },
-        {
-          "sentence": "remaining-chapter-039-p0010-s1",
-          "word": 27,
-          "start": 10.12,
-          "end": 10.34
-        },
-        {
-          "sentence": "remaining-chapter-039-p0010-s1",
-          "word": 28,
-          "start": 10.34,
-          "end": 10.5
-        },
-        {
-          "sentence": "remaining-chapter-039-p0010-s1",
-          "word": 29,
-          "start": 10.5,
-          "end": 10.78
-        },
-        {
-          "sentence": "remaining-chapter-039-p0010-s1",
-          "word": 30,
-          "start": 10.78,
-          "end": 11.0
-        },
-        {
-          "sentence": "remaining-chapter-039-p0010-s1",
-          "word": 31,
-          "start": 11.0,
-          "end": 11.22
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
         }
       ],
-      "original_duration": 11.7544,
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 10.776,
       "trim_start": 0.0,
-      "trim_end": 11.4,
-      "duration": 11.4,
-      "offset": 64.0368,
-      "timing_coverage": 0.9062
+      "trim_end": 10.776,
+      "duration": 10.776,
+      "offset": 54.072,
+      "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0017_C39_S0017_LILY_73a8d3f7ddba.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0017_C39_S0017_LILY.mp3",
       "order": 17,
+      "id": "C39_0017",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0010-s2"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0010-s2",
-          "word": 0,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0010-s2",
-          "word": 1,
-          "start": 0.42,
-          "end": 0.76
-        },
-        {
-          "sentence": "remaining-chapter-039-p0010-s2",
-          "word": 2,
-          "start": 0.76,
-          "end": 1.22
-        },
-        {
-          "sentence": "remaining-chapter-039-p0010-s2",
-          "word": 3,
-          "start": 1.22,
-          "end": 2.04
-        }
-      ],
-      "original_duration": 2.2458,
-      "trim_start": 0.17,
-      "trim_end": 1.84,
-      "duration": 1.67,
-      "offset": 75.4368,
-      "timing_coverage": 0.75
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.304,
+      "trim_start": 0.0,
+      "trim_end": 2.304,
+      "duration": 2.304,
+      "offset": 64.848,
+      "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0018_C39_S0018_LILY_8a5cd974d5ca.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0018_C39_S0018_LILY.mp3",
       "order": 18,
+      "id": "C39_0018",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0010-s2"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0010-s2",
-          "word": 4,
-          "start": 0.0,
-          "end": 0.32
-        },
-        {
-          "sentence": "remaining-chapter-039-p0010-s2",
-          "word": 5,
-          "start": 0.32,
-          "end": 0.62
-        },
-        {
-          "sentence": "remaining-chapter-039-p0010-s2",
-          "word": 6,
-          "start": 0.62,
-          "end": 0.82
-        }
-      ],
-      "original_duration": 1.3316,
-      "trim_start": 0.14,
-      "trim_end": 1.3316,
-      "duration": 1.1916,
-      "offset": 77.1068,
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 0.864,
+      "trim_start": 0.0,
+      "trim_end": 0.864,
+      "duration": 0.864,
+      "offset": 67.152,
       "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0019_C39_S0019_SAM_2d1224819f18.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0019_C39_S0019_SAM.mp3",
       "order": 19,
+      "id": "C39_0019",
       "speaker": "Sam",
-      "sentences": [
-        "remaining-chapter-039-p0011-s1"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0011-s1",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.3
-        },
-        {
-          "sentence": "remaining-chapter-039-p0011-s1",
-          "word": 1,
-          "start": 0.3,
-          "end": 0.96
-        },
-        {
-          "sentence": "remaining-chapter-039-p0011-s1",
-          "word": 2,
-          "start": 0.96,
-          "end": 1.1
-        },
-        {
-          "sentence": "remaining-chapter-039-p0011-s1",
-          "word": 3,
-          "start": 1.1,
-          "end": 1.32
-        },
-        {
-          "sentence": "remaining-chapter-039-p0011-s1",
-          "word": 4,
-          "start": 1.32,
-          "end": 1.68
-        }
-      ],
-      "original_duration": 2.2981,
+      "speaker_id": "sam",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.968,
       "trim_start": 0.0,
-      "trim_end": 2.06,
-      "duration": 2.06,
-      "offset": 78.2983,
+      "trim_end": 1.968,
+      "duration": 1.968,
+      "offset": 68.016,
       "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0020_C39_S0020_SAM_ed7e1bff3782.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0020_C39_S0020_SAM.mp3",
       "order": 20,
+      "id": "C39_0020",
       "speaker": "Sam",
-      "sentences": [
-        "remaining-chapter-039-p0011-s2"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0011-s2",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.58
-        },
-        {
-          "sentence": "remaining-chapter-039-p0011-s2",
-          "word": 1,
-          "start": 0.58,
-          "end": 0.68
-        },
-        {
-          "sentence": "remaining-chapter-039-p0011-s2",
-          "word": 2,
-          "start": 0.68,
-          "end": 0.82
-        },
-        {
-          "sentence": "remaining-chapter-039-p0011-s2",
-          "word": 3,
-          "start": 0.82,
-          "end": 1.0
-        },
-        {
-          "sentence": "remaining-chapter-039-p0011-s2",
-          "word": 4,
-          "start": 1.0,
-          "end": 1.38
-        },
-        {
-          "sentence": "remaining-chapter-039-p0011-s2",
-          "word": 5,
-          "start": 1.9,
-          "end": 2.2
-        },
-        {
-          "sentence": "remaining-chapter-039-p0011-s2",
-          "word": 6,
-          "start": 2.2,
-          "end": 2.38
-        },
-        {
-          "sentence": "remaining-chapter-039-p0011-s2",
-          "word": 7,
-          "start": 2.38,
-          "end": 2.54
-        },
-        {
-          "sentence": "remaining-chapter-039-p0011-s2",
-          "word": 8,
-          "start": 2.54,
-          "end": 2.78
-        },
-        {
-          "sentence": "remaining-chapter-039-p0011-s2",
-          "word": 9,
-          "start": 2.78,
-          "end": 3.0
-        },
-        {
-          "sentence": "remaining-chapter-039-p0011-s2",
-          "word": 10,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0011-s2",
-          "word": 11,
-          "start": 3.2,
-          "end": 3.52
-        },
-        {
-          "sentence": "remaining-chapter-039-p0011-s2",
-          "word": 12,
-          "start": 3.52,
-          "end": 3.78
-        }
-      ],
-      "original_duration": 4.2573,
-      "trim_start": 0.24,
-      "trim_end": 3.97,
-      "duration": 3.73,
-      "offset": 80.3583,
-      "timing_coverage": 0.9231
+      "speaker_id": "sam",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 4.056,
+      "trim_start": 0.0,
+      "trim_end": 4.056,
+      "duration": 4.056,
+      "offset": 69.984,
+      "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0021_C39_S0021_LILY_7b7bbcbb779d.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0021_C39_S0021_LILY.mp3",
       "order": 21,
+      "id": "C39_0021",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0011-s2"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0011-s2",
-          "word": 13,
-          "start": 0.0,
-          "end": 0.44
-        },
-        {
-          "sentence": "remaining-chapter-039-p0011-s2",
-          "word": 14,
-          "start": 0.44,
-          "end": 0.82
-        },
-        {
-          "sentence": "remaining-chapter-039-p0011-s2",
-          "word": 15,
-          "start": 0.82,
-          "end": 1.04
-        },
-        {
-          "sentence": "remaining-chapter-039-p0011-s2",
-          "word": 16,
-          "start": 1.04,
-          "end": 1.38
-        },
-        {
-          "sentence": "remaining-chapter-039-p0011-s2",
-          "word": 17,
-          "start": 1.38,
-          "end": 1.66
-        }
-      ],
-      "original_duration": 2.4026,
-      "trim_start": 0.21,
-      "trim_end": 2.0,
-      "duration": 1.79,
-      "offset": 84.0883,
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.656,
+      "trim_start": 0.0,
+      "trim_end": 1.656,
+      "duration": 1.656,
+      "offset": 74.04,
       "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0022_C39_S0022_SAM_bfa53649967e.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0022_C39_S0022_SAM.mp3",
       "order": 22,
+      "id": "C39_0022",
       "speaker": "Sam",
-      "sentences": [
-        "remaining-chapter-039-p0011-s3"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0011-s3",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.5
-        },
-        {
-          "sentence": "remaining-chapter-039-p0011-s3",
-          "word": 1,
-          "start": 0.5,
-          "end": 0.76
-        },
-        {
-          "sentence": "remaining-chapter-039-p0011-s3",
-          "word": 2,
-          "start": 0.76,
-          "end": 1.08
-        },
-        {
-          "sentence": "remaining-chapter-039-p0011-s3",
-          "word": 3,
-          "start": 1.7,
-          "end": 1.98
-        },
-        {
-          "sentence": "remaining-chapter-039-p0011-s3",
-          "word": 4,
-          "start": 1.98,
-          "end": 2.16
-        },
-        {
-          "sentence": "remaining-chapter-039-p0011-s3",
-          "word": 5,
-          "start": 2.16,
-          "end": 2.3
-        },
-        {
-          "sentence": "remaining-chapter-039-p0011-s3",
-          "word": 6,
-          "start": 2.3,
-          "end": 2.54
-        },
-        {
-          "sentence": "remaining-chapter-039-p0011-s3",
-          "word": 7,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0011-s3",
-          "word": 8,
-          "start": 3.02,
-          "end": 3.14
-        },
-        {
-          "sentence": "remaining-chapter-039-p0011-s3",
-          "word": 9,
-          "start": 3.14,
-          "end": 3.58
-        },
-        {
-          "sentence": "remaining-chapter-039-p0011-s3",
-          "word": 10,
-          "start": 3.58,
-          "end": 3.9
-        },
-        {
-          "sentence": "remaining-chapter-039-p0011-s3",
-          "word": 11,
-          "start": 3.9,
-          "end": 4.14
-        }
-      ],
-      "original_duration": 4.7797,
-      "trim_start": 0.31,
-      "trim_end": 4.32,
-      "duration": 4.01,
-      "offset": 85.8783,
-      "timing_coverage": 0.9167
+      "speaker_id": "sam",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 3.744,
+      "trim_start": 0.0,
+      "trim_end": 3.744,
+      "duration": 3.744,
+      "offset": 75.696,
+      "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0023_C39_S0023_SAM_d28b6be50b7f.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0023_C39_S0023_SAM.mp3",
       "order": 23,
+      "id": "C39_0023",
       "speaker": "Sam",
-      "sentences": [
-        "remaining-chapter-039-p0011-s4"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0011-s4",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.38
-        },
-        {
-          "sentence": "remaining-chapter-039-p0011-s4",
-          "word": 1,
-          "start": 0.38,
-          "end": 0.66
-        },
-        {
-          "sentence": "remaining-chapter-039-p0011-s4",
-          "word": 2,
-          "start": 0.66,
-          "end": 0.96
-        },
-        {
-          "sentence": "remaining-chapter-039-p0011-s4",
-          "word": 3,
-          "start": 0.96,
-          "end": 1.26
-        },
-        {
-          "sentence": "remaining-chapter-039-p0011-s4",
-          "word": 4,
-          "start": 1.26,
-          "end": 1.58
-        },
-        {
-          "sentence": "remaining-chapter-039-p0011-s4",
-          "word": 5,
-          "start": 1.94,
-          "end": 2.18
-        },
-        {
-          "sentence": "remaining-chapter-039-p0011-s4",
-          "word": 6,
-          "start": 2.18,
-          "end": 2.34
-        }
-      ],
-      "original_duration": 2.8989,
-      "trim_start": 0.16,
-      "trim_end": 2.8989,
-      "duration": 2.7389,
-      "offset": 89.8883,
+      "speaker_id": "sam",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.304,
+      "trim_start": 0.0,
+      "trim_end": 2.304,
+      "duration": 2.304,
+      "offset": 79.44,
       "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0024_C39_S0024_SAM_bebab2627cdf.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0024_C39_S0024_SAM.mp3",
       "order": 24,
+      "id": "C39_0024",
       "speaker": "Sam",
-      "sentences": [
-        "remaining-chapter-039-p0012-s1"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0012-s1",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.42
-        },
-        {
-          "sentence": "remaining-chapter-039-p0012-s1",
-          "word": 1,
-          "start": 0.72,
-          "end": 0.96
-        },
-        {
-          "sentence": "remaining-chapter-039-p0012-s1",
-          "word": 2,
-          "start": 0.96,
-          "end": 1.22
-        },
-        {
-          "sentence": "remaining-chapter-039-p0012-s1",
-          "word": 3,
-          "start": 1.22,
-          "end": 1.46
-        },
-        {
-          "sentence": "remaining-chapter-039-p0012-s1",
-          "word": 4,
-          "start": 1.46,
-          "end": 1.84
-        },
-        {
-          "sentence": "remaining-chapter-039-p0012-s1",
-          "word": 5,
-          "start": 1.84,
-          "end": 2.42
-        }
-      ],
-      "original_duration": 2.9773,
+      "speaker_id": "sam",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 3.408,
       "trim_start": 0.0,
-      "trim_end": 2.65,
-      "duration": 2.65,
-      "offset": 92.6273,
+      "trim_end": 3.408,
+      "duration": 3.408,
+      "offset": 81.744,
       "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0025_C39_S0025_SAM_a05dc28d2ef5.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0025_C39_S0025_SAM.mp3",
       "order": 25,
+      "id": "C39_0025",
       "speaker": "Sam",
-      "sentences": [
-        "remaining-chapter-039-p0012-s2"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0012-s2",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.46
-        },
-        {
-          "sentence": "remaining-chapter-039-p0012-s2",
-          "word": 1,
-          "start": 0.46,
-          "end": 0.7
-        },
-        {
-          "sentence": "remaining-chapter-039-p0012-s2",
-          "word": 2,
-          "start": 0.7,
-          "end": 1.32
-        },
-        {
-          "sentence": "remaining-chapter-039-p0012-s2",
-          "word": 3,
-          "start": 1.32,
-          "end": 1.46
-        },
-        {
-          "sentence": "remaining-chapter-039-p0012-s2",
-          "word": 4,
-          "start": 1.46,
-          "end": 2.04
-        },
-        {
-          "sentence": "remaining-chapter-039-p0012-s2",
-          "word": 5,
-          "start": 2.04,
-          "end": 2.22
-        },
-        {
-          "sentence": "remaining-chapter-039-p0012-s2",
-          "word": 6,
-          "start": 2.22,
-          "end": 2.52
-        },
-        {
-          "sentence": "remaining-chapter-039-p0012-s2",
-          "word": 7,
-          "start": 3.02,
-          "end": 3.36
-        },
-        {
-          "sentence": "remaining-chapter-039-p0012-s2",
-          "word": 8,
-          "start": 3.36,
-          "end": 3.54
-        },
-        {
-          "sentence": "remaining-chapter-039-p0012-s2",
-          "word": 9,
-          "start": 3.54,
-          "end": 3.84
-        },
-        {
-          "sentence": "remaining-chapter-039-p0012-s2",
-          "word": 10,
-          "start": 3.84,
-          "end": 4.34
-        },
-        {
-          "sentence": "remaining-chapter-039-p0012-s2",
-          "word": 11,
-          "start": 4.34,
-          "end": 4.58
-        },
-        {
-          "sentence": "remaining-chapter-039-p0012-s2",
-          "word": 12,
-          "start": 4.58,
-          "end": 4.82
-        },
-        {
-          "sentence": "remaining-chapter-039-p0012-s2",
-          "word": 13,
-          "start": 4.82,
-          "end": 5.08
-        }
-      ],
-      "original_duration": 5.5634,
-      "trim_start": 0.24,
-      "trim_end": 5.25,
-      "duration": 5.01,
-      "offset": 95.2773,
+      "speaker_id": "sam",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 5.016,
+      "trim_start": 0.0,
+      "trim_end": 5.016,
+      "duration": 5.016,
+      "offset": 85.152,
       "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0026_C39_S0026_SAM_834f229839ce.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0026_C39_S0026_SAM.mp3",
       "order": 26,
+      "id": "C39_0026",
       "speaker": "Sam",
-      "sentences": [
-        "remaining-chapter-039-p0012-s3"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0012-s3",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.34
-        },
-        {
-          "sentence": "remaining-chapter-039-p0012-s3",
-          "word": 1,
-          "start": 0.34,
-          "end": 0.56
-        },
-        {
-          "sentence": "remaining-chapter-039-p0012-s3",
-          "word": 2,
-          "start": 0.56,
-          "end": 0.82
-        },
-        {
-          "sentence": "remaining-chapter-039-p0012-s3",
-          "word": 3,
-          "start": 0.82,
-          "end": 1.02
-        },
-        {
-          "sentence": "remaining-chapter-039-p0012-s3",
-          "word": 4,
-          "start": 1.02,
-          "end": 1.46
-        },
-        {
-          "sentence": "remaining-chapter-039-p0012-s3",
-          "word": 5,
-          "start": 1.46,
-          "end": 1.84
-        },
-        {
-          "sentence": "remaining-chapter-039-p0012-s3",
-          "word": 6,
-          "start": 1.84,
-          "end": 2.18
-        },
-        {
-          "sentence": "remaining-chapter-039-p0012-s3",
-          "word": 7,
-          "start": 2.18,
-          "end": 2.6
-        },
-        {
-          "sentence": "remaining-chapter-039-p0012-s3",
-          "word": 8,
-          "start": 2.6,
-          "end": 2.82
-        },
-        {
-          "sentence": "remaining-chapter-039-p0012-s3",
-          "word": 9,
-          "start": 2.82,
-          "end": 3.18
-        },
-        {
-          "sentence": "remaining-chapter-039-p0012-s3",
-          "word": 10,
-          "start": 3.18,
-          "end": 3.46
-        },
-        {
-          "sentence": "remaining-chapter-039-p0012-s3",
-          "word": 11,
-          "start": 4.1,
-          "end": 4.44
-        },
-        {
-          "sentence": "remaining-chapter-039-p0012-s3",
-          "word": 12,
-          "start": 4.44,
-          "end": 4.66
-        },
-        {
-          "sentence": "remaining-chapter-039-p0012-s3",
-          "word": 13,
-          "start": 4.66,
-          "end": 4.8
-        },
-        {
-          "sentence": "remaining-chapter-039-p0012-s3",
-          "word": 14,
-          "start": 4.8,
-          "end": 4.94
-        },
-        {
-          "sentence": "remaining-chapter-039-p0012-s3",
-          "word": 15,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0012-s3",
-          "word": 16,
-          "start": 5.18,
-          "end": 5.36
-        },
-        {
-          "sentence": "remaining-chapter-039-p0012-s3",
-          "word": 17,
-          "start": 5.36,
-          "end": 5.54
-        },
-        {
-          "sentence": "remaining-chapter-039-p0012-s3",
-          "word": 18,
-          "start": null,
-          "end": null
-        }
-      ],
-      "original_duration": 6.2426,
-      "trim_start": 0.15,
-      "trim_end": 6.2426,
-      "duration": 6.0926,
-      "offset": 100.2873,
-      "timing_coverage": 0.8947
+      "speaker_id": "sam",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 5.328,
+      "trim_start": 0.0,
+      "trim_end": 5.328,
+      "duration": 5.328,
+      "offset": 90.168,
+      "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0027_C39_S0027_LILY_dc0e6a11736e.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0027_C39_S0027_LILY.mp3",
       "order": 27,
+      "id": "C39_0027",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0013-s1"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0013-s1",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.42
-        },
-        {
-          "sentence": "remaining-chapter-039-p0013-s1",
-          "word": 1,
-          "start": 0.42,
-          "end": 0.82
-        },
-        {
-          "sentence": "remaining-chapter-039-p0013-s1",
-          "word": 2,
-          "start": 0.82,
-          "end": 1.0
-        },
-        {
-          "sentence": "remaining-chapter-039-p0013-s1",
-          "word": 3,
-          "start": 1.0,
-          "end": 1.18
-        }
-      ],
-      "original_duration": 1.6973,
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.488,
       "trim_start": 0.0,
-      "trim_end": 1.38,
-      "duration": 1.38,
-      "offset": 106.3798,
+      "trim_end": 1.488,
+      "duration": 1.488,
+      "offset": 95.496,
       "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0028_C39_S0028_LILY_0f73604e0ab1.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0028_C39_S0028_LILY.mp3",
       "order": 28,
+      "id": "C39_0028",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0013-s2"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0013-s2",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.56
-        },
-        {
-          "sentence": "remaining-chapter-039-p0013-s2",
-          "word": 1,
-          "start": 0.56,
-          "end": 0.9
-        },
-        {
-          "sentence": "remaining-chapter-039-p0013-s2",
-          "word": 2,
-          "start": 0.9,
-          "end": 1.34
-        },
-        {
-          "sentence": "remaining-chapter-039-p0013-s2",
-          "word": 3,
-          "start": 1.34,
-          "end": 1.46
-        },
-        {
-          "sentence": "remaining-chapter-039-p0013-s2",
-          "word": 4,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0013-s2",
-          "word": 5,
-          "start": 1.68,
-          "end": 2.04
-        }
-      ],
-      "original_duration": 2.7422,
-      "trim_start": 0.16,
-      "trim_end": 2.37,
-      "duration": 2.21,
-      "offset": 107.7598,
-      "timing_coverage": 0.8333
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.304,
+      "trim_start": 0.0,
+      "trim_end": 2.304,
+      "duration": 2.304,
+      "offset": 96.984,
+      "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0029_C39_S0029_LILY_48799ec17f9a.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0029_C39_S0029_LILY.mp3",
       "order": 29,
+      "id": "C39_0029",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0013-s3"
-      ],
-      "words": [
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [
         {
-          "sentence": "remaining-chapter-039-p0013-s3",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.64
-        },
-        {
-          "sentence": "remaining-chapter-039-p0013-s3",
-          "word": 1,
-          "start": 0.64,
-          "end": 0.82
-        },
-        {
-          "sentence": "remaining-chapter-039-p0013-s3",
-          "word": 2,
-          "start": 0.82,
-          "end": 1.08
-        },
-        {
-          "sentence": "remaining-chapter-039-p0013-s3",
-          "word": 3,
-          "start": 1.08,
-          "end": 1.28
-        },
-        {
-          "sentence": "remaining-chapter-039-p0013-s3",
-          "word": 4,
-          "start": 1.28,
-          "end": 1.72
-        },
-        {
-          "sentence": "remaining-chapter-039-p0013-s3",
-          "word": 5,
-          "start": 1.72,
-          "end": 1.96
-        },
-        {
-          "sentence": "remaining-chapter-039-p0013-s3",
-          "word": 6,
-          "start": 1.96,
-          "end": 2.36
-        },
-        {
-          "sentence": "remaining-chapter-039-p0013-s3",
-          "word": 7,
-          "start": 2.36,
-          "end": 2.62
-        },
-        {
-          "sentence": "remaining-chapter-039-p0013-s3",
-          "word": 8,
-          "start": 2.62,
-          "end": 2.78
-        },
-        {
-          "sentence": "remaining-chapter-039-p0013-s3",
-          "word": 9,
-          "start": 2.78,
-          "end": 3.92
-        },
-        {
-          "sentence": "remaining-chapter-039-p0013-s3",
-          "word": 10,
-          "start": 2.78,
-          "end": 3.92
-        },
-        {
-          "sentence": "remaining-chapter-039-p0013-s3",
-          "word": 11,
-          "start": 3.92,
-          "end": 4.18
-        },
-        {
-          "sentence": "remaining-chapter-039-p0013-s3",
-          "word": 12,
-          "start": 4.18,
-          "end": 4.52
-        },
-        {
-          "sentence": "remaining-chapter-039-p0013-s3",
-          "word": 13,
-          "start": 4.52,
-          "end": 5.02
-        },
-        {
-          "sentence": "remaining-chapter-039-p0013-s3",
-          "word": 14,
-          "start": 5.02,
-          "end": 5.3
-        },
-        {
-          "sentence": "remaining-chapter-039-p0013-s3",
-          "word": 15,
-          "start": 5.3,
-          "end": 5.52
-        },
-        {
-          "sentence": "remaining-chapter-039-p0013-s3",
-          "word": 16,
-          "start": 5.52,
-          "end": 5.84
-        },
-        {
-          "sentence": "remaining-chapter-039-p0013-s3",
-          "word": 17,
-          "start": 5.84,
-          "end": 6.1
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
         }
       ],
-      "original_duration": 6.5299,
-      "trim_start": 0.27,
-      "trim_end": 6.27,
-      "duration": 6.0,
-      "offset": 109.9698,
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 5.736,
+      "trim_start": 0.0,
+      "trim_end": 5.736,
+      "duration": 5.736,
+      "offset": 99.288,
       "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0030_C39_S0030_LILY_02b640d0a7ab.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0030_C39_S0030_LILY.mp3",
       "order": 30,
+      "id": "C39_0030",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0013-s4"
-      ],
-      "words": [
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [
         {
-          "sentence": "remaining-chapter-039-p0013-s4",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.42
-        },
-        {
-          "sentence": "remaining-chapter-039-p0013-s4",
-          "word": 1,
-          "start": 0.42,
-          "end": 0.92
-        },
-        {
-          "sentence": "remaining-chapter-039-p0013-s4",
-          "word": 2,
-          "start": 0.92,
-          "end": 1.24
-        },
-        {
-          "sentence": "remaining-chapter-039-p0013-s4",
-          "word": 3,
-          "start": 1.24,
-          "end": 1.62
-        },
-        {
-          "sentence": "remaining-chapter-039-p0013-s4",
-          "word": 4,
-          "start": 1.62,
-          "end": 1.88
-        },
-        {
-          "sentence": "remaining-chapter-039-p0013-s4",
-          "word": 5,
-          "start": 1.88,
-          "end": 2.88
-        },
-        {
-          "sentence": "remaining-chapter-039-p0013-s4",
-          "word": 6,
-          "start": 1.88,
-          "end": 2.88
-        },
-        {
-          "sentence": "remaining-chapter-039-p0013-s4",
-          "word": 7,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0013-s4",
-          "word": 8,
-          "start": 3.04,
-          "end": 3.2
-        },
-        {
-          "sentence": "remaining-chapter-039-p0013-s4",
-          "word": 9,
-          "start": 3.2,
-          "end": 3.34
-        },
-        {
-          "sentence": "remaining-chapter-039-p0013-s4",
-          "word": 10,
-          "start": 3.34,
-          "end": 3.54
-        },
-        {
-          "sentence": "remaining-chapter-039-p0013-s4",
-          "word": 11,
-          "start": 3.54,
-          "end": 3.76
-        },
-        {
-          "sentence": "remaining-chapter-039-p0013-s4",
-          "word": 12,
-          "start": 3.76,
-          "end": 4.02
-        },
-        {
-          "sentence": "remaining-chapter-039-p0013-s4",
-          "word": 13,
-          "start": 4.58,
-          "end": 4.86
-        },
-        {
-          "sentence": "remaining-chapter-039-p0013-s4",
-          "word": 14,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0013-s4",
-          "word": 15,
-          "start": 5.02,
-          "end": 5.3
-        },
-        {
-          "sentence": "remaining-chapter-039-p0013-s4",
-          "word": 16,
-          "start": 5.3,
-          "end": 5.54
-        },
-        {
-          "sentence": "remaining-chapter-039-p0013-s4",
-          "word": 17,
-          "start": 5.54,
-          "end": 5.88
-        },
-        {
-          "sentence": "remaining-chapter-039-p0013-s4",
-          "word": 18,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0013-s4",
-          "word": 19,
-          "start": 6.74,
-          "end": 7.1
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
         }
       ],
-      "original_duration": 7.8099,
-      "trim_start": 0.22,
-      "trim_end": 7.8099,
-      "duration": 7.5899,
-      "offset": 115.9698,
-      "timing_coverage": 0.85
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 6.216,
+      "trim_start": 0.0,
+      "trim_end": 6.216,
+      "duration": 6.216,
+      "offset": 105.024,
+      "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0031_C39_S0031_LILY_0ba134a7aa8e.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0031_C39_S0031_LILY.mp3",
       "order": 31,
+      "id": "C39_0031",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0014-s1"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0014-s1",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.44
-        },
-        {
-          "sentence": "remaining-chapter-039-p0014-s1",
-          "word": 1,
-          "start": 0.44,
-          "end": 0.86
-        },
-        {
-          "sentence": "remaining-chapter-039-p0014-s1",
-          "word": 2,
-          "start": 0.86,
-          "end": 1.14
-        },
-        {
-          "sentence": "remaining-chapter-039-p0014-s1",
-          "word": 3,
-          "start": 1.14,
-          "end": 1.48
-        },
-        {
-          "sentence": "remaining-chapter-039-p0014-s1",
-          "word": 4,
-          "start": 1.48,
-          "end": 1.7
-        },
-        {
-          "sentence": "remaining-chapter-039-p0014-s1",
-          "word": 5,
-          "start": 1.7,
-          "end": 1.82
-        },
-        {
-          "sentence": "remaining-chapter-039-p0014-s1",
-          "word": 6,
-          "start": 1.82,
-          "end": 2.32
-        },
-        {
-          "sentence": "remaining-chapter-039-p0014-s1",
-          "word": 7,
-          "start": 2.98,
-          "end": 3.26
-        },
-        {
-          "sentence": "remaining-chapter-039-p0014-s1",
-          "word": 8,
-          "start": 3.26,
-          "end": 3.56
-        },
-        {
-          "sentence": "remaining-chapter-039-p0014-s1",
-          "word": 9,
-          "start": 3.56,
-          "end": 4.36
-        },
-        {
-          "sentence": "remaining-chapter-039-p0014-s1",
-          "word": 10,
-          "start": 4.7,
-          "end": 4.9
-        },
-        {
-          "sentence": "remaining-chapter-039-p0014-s1",
-          "word": 11,
-          "start": 4.9,
-          "end": 5.2
-        },
-        {
-          "sentence": "remaining-chapter-039-p0014-s1",
-          "word": 12,
-          "start": 5.2,
-          "end": 5.36
-        },
-        {
-          "sentence": "remaining-chapter-039-p0014-s1",
-          "word": 13,
-          "start": 5.36,
-          "end": 5.66
-        }
-      ],
-      "original_duration": 6.3732,
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 5.088,
       "trim_start": 0.0,
-      "trim_end": 5.92,
-      "duration": 5.92,
-      "offset": 123.5598,
+      "trim_end": 5.088,
+      "duration": 5.088,
+      "offset": 111.24,
       "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0032_C39_S0032_LILY_ff20d01ef3b4.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0032_C39_S0032_LILY.mp3",
       "order": 32,
+      "id": "C39_0032",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0014-s2"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0014-s2",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.66
-        },
-        {
-          "sentence": "remaining-chapter-039-p0014-s2",
-          "word": 1,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0014-s2",
-          "word": 2,
-          "start": 1.64,
-          "end": 1.98
-        }
-      ],
-      "original_duration": 2.8467,
-      "trim_start": 0.16,
-      "trim_end": 2.8467,
-      "duration": 2.6867,
-      "offset": 129.4798,
-      "timing_coverage": 0.6667
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.824,
+      "trim_start": 0.0,
+      "trim_end": 1.824,
+      "duration": 1.824,
+      "offset": 116.328,
+      "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0033_C39_S0033_SAM_37197b9bd5a3.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0033_C39_S0033_SAM.mp3",
       "order": 33,
+      "id": "C39_0033",
       "speaker": "Sam",
-      "sentences": [
-        "remaining-chapter-039-p0015-s1"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0015-s1",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.22
-        },
-        {
-          "sentence": "remaining-chapter-039-p0015-s1",
-          "word": 1,
-          "start": 0.22,
-          "end": 0.36
-        },
-        {
-          "sentence": "remaining-chapter-039-p0015-s1",
-          "word": 2,
-          "start": 0.36,
-          "end": 0.72
-        },
-        {
-          "sentence": "remaining-chapter-039-p0015-s1",
-          "word": 3,
-          "start": 0.72,
-          "end": 1.16
-        },
-        {
-          "sentence": "remaining-chapter-039-p0015-s1",
-          "word": 4,
-          "start": 1.16,
-          "end": 1.42
-        },
-        {
-          "sentence": "remaining-chapter-039-p0015-s1",
-          "word": 5,
-          "start": 1.42,
-          "end": 1.74
-        },
-        {
-          "sentence": "remaining-chapter-039-p0015-s1",
-          "word": 6,
-          "start": 1.74,
-          "end": 2.16
-        }
-      ],
-      "original_duration": 2.6116,
+      "speaker_id": "sam",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.856,
       "trim_start": 0.0,
-      "trim_end": 2.44,
-      "duration": 2.44,
-      "offset": 132.1664,
+      "trim_end": 2.856,
+      "duration": 2.856,
+      "offset": 118.152,
       "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0034_C39_S0034_LILY_f4b53a8db042.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0034_C39_S0034_LILY.mp3",
       "order": 34,
+      "id": "C39_0034",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0015-s1"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0015-s1",
-          "word": 7,
-          "start": 0.0,
-          "end": 0.64
-        },
-        {
-          "sentence": "remaining-chapter-039-p0015-s1",
-          "word": 8,
-          "start": 0.64,
-          "end": 1.22
-        },
-        {
-          "sentence": "remaining-chapter-039-p0015-s1",
-          "word": 9,
-          "start": 1.5,
-          "end": 1.8
-        },
-        {
-          "sentence": "remaining-chapter-039-p0015-s1",
-          "word": 10,
-          "start": 1.8,
-          "end": 2.34
-        }
-      ],
-      "original_duration": 3.0817,
-      "trim_start": 0.24,
-      "trim_end": 2.69,
-      "duration": 2.45,
-      "offset": 134.6064,
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.208,
+      "trim_start": 0.0,
+      "trim_end": 2.208,
+      "duration": 2.208,
+      "offset": 121.008,
       "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0035_C39_S0035_SAM_bbaa8f3af5c3.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0035_C39_S0035_SAM.mp3",
       "order": 35,
+      "id": "C39_0035",
       "speaker": "Sam",
-      "sentences": [
-        "remaining-chapter-039-p0015-s2"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0015-s2",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.42
-        },
-        {
-          "sentence": "remaining-chapter-039-p0015-s2",
-          "word": 1,
-          "start": 0.42,
-          "end": 0.56
-        },
-        {
-          "sentence": "remaining-chapter-039-p0015-s2",
-          "word": 2,
-          "start": 0.56,
-          "end": 0.88
-        },
-        {
-          "sentence": "remaining-chapter-039-p0015-s2",
-          "word": 3,
-          "start": 0.88,
-          "end": 1.16
-        },
-        {
-          "sentence": "remaining-chapter-039-p0015-s2",
-          "word": 4,
-          "start": 1.16,
-          "end": 1.36
-        }
-      ],
-      "original_duration": 2.0107,
-      "trim_start": 0.26,
-      "trim_end": 1.63,
-      "duration": 1.37,
-      "offset": 137.0564,
+      "speaker_id": "sam",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.728,
+      "trim_start": 0.0,
+      "trim_end": 1.728,
+      "duration": 1.728,
+      "offset": 123.216,
       "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0036_C39_S0036_SAM_8887d3bf8dc0.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0036_C39_S0036_SAM.mp3",
       "order": 36,
+      "id": "C39_0036",
       "speaker": "Sam",
-      "sentences": [
-        "remaining-chapter-039-p0015-s3"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0015-s3",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.46
-        },
-        {
-          "sentence": "remaining-chapter-039-p0015-s3",
-          "word": 1,
-          "start": 0.46,
-          "end": 0.6
-        },
-        {
-          "sentence": "remaining-chapter-039-p0015-s3",
-          "word": 2,
-          "start": 0.6,
-          "end": 0.8
-        },
-        {
-          "sentence": "remaining-chapter-039-p0015-s3",
-          "word": 3,
-          "start": 0.8,
-          "end": 1.08
-        }
-      ],
-      "original_duration": 1.8017,
-      "trim_start": 0.26,
-      "trim_end": 1.8017,
-      "duration": 1.5417,
-      "offset": 138.4264,
+      "speaker_id": "sam",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.416,
+      "trim_start": 0.0,
+      "trim_end": 1.416,
+      "duration": 1.416,
+      "offset": 124.944,
       "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0037_C39_S0037_LILY_057ca7539127.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0037_C39_S0037_LILY.mp3",
       "order": 37,
+      "id": "C39_0037",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0016-s1"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0016-s1",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.52
-        },
-        {
-          "sentence": "remaining-chapter-039-p0016-s1",
-          "word": 1,
-          "start": 0.52,
-          "end": 0.8
-        },
-        {
-          "sentence": "remaining-chapter-039-p0016-s1",
-          "word": 2,
-          "start": 0.8,
-          "end": 0.86
-        },
-        {
-          "sentence": "remaining-chapter-039-p0016-s1",
-          "word": 3,
-          "start": 0.86,
-          "end": 1.06
-        },
-        {
-          "sentence": "remaining-chapter-039-p0016-s1",
-          "word": 4,
-          "start": 1.06,
-          "end": 1.3
-        }
-      ],
-      "original_duration": 1.6973,
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.896,
       "trim_start": 0.0,
-      "trim_end": 1.53,
-      "duration": 1.53,
-      "offset": 139.9682,
+      "trim_end": 1.896,
+      "duration": 1.896,
+      "offset": 126.36,
       "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0038_C39_S0038_LILY_97542844e5dc.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0038_C39_S0038_LILY.mp3",
       "order": 38,
+      "id": "C39_0038",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0016-s2"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0016-s2",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.5
-        },
-        {
-          "sentence": "remaining-chapter-039-p0016-s2",
-          "word": 1,
-          "start": 0.5,
-          "end": 0.76
-        },
-        {
-          "sentence": "remaining-chapter-039-p0016-s2",
-          "word": 2,
-          "start": 0.76,
-          "end": 0.86
-        },
-        {
-          "sentence": "remaining-chapter-039-p0016-s2",
-          "word": 3,
-          "start": 0.86,
-          "end": 1.1
-        },
-        {
-          "sentence": "remaining-chapter-039-p0016-s2",
-          "word": 4,
-          "start": 1.2,
-          "end": 1.24
-        },
-        {
-          "sentence": "remaining-chapter-039-p0016-s2",
-          "word": 5,
-          "start": 1.24,
-          "end": 1.5
-        }
-      ],
-      "original_duration": 2.5071,
-      "trim_start": 0.23,
-      "trim_end": 1.97,
-      "duration": 1.74,
-      "offset": 141.4982,
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.896,
+      "trim_start": 0.0,
+      "trim_end": 1.896,
+      "duration": 1.896,
+      "offset": 128.256,
       "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0039_C39_S0039_LILY_7a9683aa99b2.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0039_C39_S0039_LILY.mp3",
       "order": 39,
+      "id": "C39_0039",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0016-s2"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0016-s2",
-          "word": 6,
-          "start": 0.0,
-          "end": 0.56
-        },
-        {
-          "sentence": "remaining-chapter-039-p0016-s2",
-          "word": 7,
-          "start": 0.56,
-          "end": 1.04
-        },
-        {
-          "sentence": "remaining-chapter-039-p0016-s2",
-          "word": 8,
-          "start": 1.04,
-          "end": 1.24
-        },
-        {
-          "sentence": "remaining-chapter-039-p0016-s2",
-          "word": 9,
-          "start": 1.24,
-          "end": 1.4
-        },
-        {
-          "sentence": "remaining-chapter-039-p0016-s2",
-          "word": 10,
-          "start": 1.4,
-          "end": 1.56
-        },
-        {
-          "sentence": "remaining-chapter-039-p0016-s2",
-          "word": 11,
-          "start": 1.56,
-          "end": 2.02
-        },
-        {
-          "sentence": "remaining-chapter-039-p0016-s2",
-          "word": 12,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0016-s2",
-          "word": 13,
-          "start": 2.54,
-          "end": 2.9
-        }
-      ],
-      "original_duration": 3.8132,
-      "trim_start": 0.14,
-      "trim_end": 3.25,
-      "duration": 3.11,
-      "offset": 143.2382,
-      "timing_coverage": 0.875
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.784,
+      "trim_start": 0.0,
+      "trim_end": 2.784,
+      "duration": 2.784,
+      "offset": 130.152,
+      "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0040_C39_S0040_LILY_08a08f5a0392.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0040_C39_S0040_LILY.mp3",
       "order": 40,
+      "id": "C39_0040",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0016-s3"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0016-s3",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.38
-        },
-        {
-          "sentence": "remaining-chapter-039-p0016-s3",
-          "word": 1,
-          "start": 0.38,
-          "end": 0.62
-        },
-        {
-          "sentence": "remaining-chapter-039-p0016-s3",
-          "word": 2,
-          "start": 0.62,
-          "end": 0.76
-        },
-        {
-          "sentence": "remaining-chapter-039-p0016-s3",
-          "word": 3,
-          "start": 0.76,
-          "end": 1.08
-        },
-        {
-          "sentence": "remaining-chapter-039-p0016-s3",
-          "word": 4,
-          "start": 1.08,
-          "end": 1.28
-        },
-        {
-          "sentence": "remaining-chapter-039-p0016-s3",
-          "word": 5,
-          "start": 1.28,
-          "end": 1.66
-        },
-        {
-          "sentence": "remaining-chapter-039-p0016-s3",
-          "word": 6,
-          "start": 1.66,
-          "end": 2.0
-        }
-      ],
-      "original_duration": 2.6116,
-      "trim_start": 0.19,
-      "trim_end": 2.6116,
-      "duration": 2.4216,
-      "offset": 146.3482,
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.824,
+      "trim_start": 0.0,
+      "trim_end": 1.824,
+      "duration": 1.824,
+      "offset": 132.936,
       "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0041_C39_S0041_LILY_2fa2998f3d87.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0041_C39_S0041_LILY.mp3",
       "order": 41,
+      "id": "C39_0041",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0017-s1"
-      ],
-      "words": [
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [
         {
-          "sentence": "remaining-chapter-039-p0017-s1",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.46
+          "type": "tearful_tremble",
+          "position": "inline",
+          "intensity": 0.55,
+          "note": "Subtle vocal fragility and moisture; restrained emotion rather than loud sobbing"
         },
         {
-          "sentence": "remaining-chapter-039-p0017-s1",
-          "word": 1,
-          "start": 0.46,
-          "end": 0.86
-        },
-        {
-          "sentence": "remaining-chapter-039-p0017-s1",
-          "word": 2,
-          "start": 1.26,
-          "end": 1.4
-        },
-        {
-          "sentence": "remaining-chapter-039-p0017-s1",
-          "word": 3,
-          "start": 1.4,
-          "end": 1.86
-        },
-        {
-          "sentence": "remaining-chapter-039-p0017-s1",
-          "word": 4,
-          "start": 1.86,
-          "end": 2.36
-        },
-        {
-          "sentence": "remaining-chapter-039-p0017-s1",
-          "word": 5,
-          "start": 2.72,
-          "end": 3.1
-        },
-        {
-          "sentence": "remaining-chapter-039-p0017-s1",
-          "word": 6,
-          "start": 3.1,
-          "end": 3.48
-        },
-        {
-          "sentence": "remaining-chapter-039-p0017-s1",
-          "word": 7,
-          "start": 3.48,
-          "end": 3.7
-        },
-        {
-          "sentence": "remaining-chapter-039-p0017-s1",
-          "word": 8,
-          "start": 3.7,
-          "end": 3.9
-        },
-        {
-          "sentence": "remaining-chapter-039-p0017-s1",
-          "word": 9,
-          "start": 3.9,
-          "end": 4.16
-        },
-        {
-          "sentence": "remaining-chapter-039-p0017-s1",
-          "word": 10,
-          "start": 4.16,
-          "end": 4.68
-        },
-        {
-          "sentence": "remaining-chapter-039-p0017-s1",
-          "word": 11,
-          "start": 4.68,
-          "end": 4.84
-        },
-        {
-          "sentence": "remaining-chapter-039-p0017-s1",
-          "word": 12,
-          "start": 4.84,
-          "end": 5.2
-        },
-        {
-          "sentence": "remaining-chapter-039-p0017-s1",
-          "word": 13,
-          "start": 5.2,
-          "end": 5.72
-        },
-        {
-          "sentence": "remaining-chapter-039-p0017-s1",
-          "word": 14,
-          "start": 6.12,
-          "end": 6.52
-        },
-        {
-          "sentence": "remaining-chapter-039-p0017-s1",
-          "word": 15,
-          "start": 6.52,
-          "end": 6.78
-        },
-        {
-          "sentence": "remaining-chapter-039-p0017-s1",
-          "word": 16,
-          "start": 6.78,
-          "end": 7.02
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
         }
       ],
-      "original_duration": 7.601,
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 7.584,
       "trim_start": 0.0,
-      "trim_end": 7.28,
-      "duration": 7.28,
-      "offset": 148.7698,
+      "trim_end": 7.584,
+      "duration": 7.584,
+      "offset": 134.76,
       "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0042_C39_S0042_LILY_d75df9c2a98d.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0042_C39_S0042_LILY.mp3",
       "order": 42,
+      "id": "C39_0042",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0017-s2"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0017-s2",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.82
-        },
-        {
-          "sentence": "remaining-chapter-039-p0017-s2",
-          "word": 1,
-          "start": 0.82,
-          "end": 1.3
-        },
-        {
-          "sentence": "remaining-chapter-039-p0017-s2",
-          "word": 2,
-          "start": 2.02,
-          "end": 2.16
-        },
-        {
-          "sentence": "remaining-chapter-039-p0017-s2",
-          "word": 3,
-          "start": 2.16,
-          "end": 2.6
-        },
-        {
-          "sentence": "remaining-chapter-039-p0017-s2",
-          "word": 4,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0017-s2",
-          "word": 5,
-          "start": 3.56,
-          "end": 3.7
-        },
-        {
-          "sentence": "remaining-chapter-039-p0017-s2",
-          "word": 6,
-          "start": 3.7,
-          "end": 4.14
-        }
-      ],
-      "original_duration": 4.8581,
-      "trim_start": 0.25,
-      "trim_end": 4.45,
-      "duration": 4.2,
-      "offset": 156.0498,
-      "timing_coverage": 0.8571
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 3.408,
+      "trim_start": 0.0,
+      "trim_end": 3.408,
+      "duration": 3.408,
+      "offset": 142.344,
+      "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0043_C39_S0043_SAM_30182b23c221.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0043_C39_S0043_SAM.mp3",
       "order": 43,
+      "id": "C39_0043",
       "speaker": "Sam",
-      "sentences": [
-        "remaining-chapter-039-p0017-s3"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0017-s3",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.42
-        },
-        {
-          "sentence": "remaining-chapter-039-p0017-s3",
-          "word": 1,
-          "start": 0.42,
-          "end": 0.8
-        },
-        {
-          "sentence": "remaining-chapter-039-p0017-s3",
-          "word": 2,
-          "start": 0.8,
-          "end": 0.98
-        },
-        {
-          "sentence": "remaining-chapter-039-p0017-s3",
-          "word": 3,
-          "start": 0.98,
-          "end": 1.18
-        },
-        {
-          "sentence": "remaining-chapter-039-p0017-s3",
-          "word": 4,
-          "start": 1.18,
-          "end": 1.46
-        }
-      ],
-      "original_duration": 1.8801,
-      "trim_start": 0.23,
-      "trim_end": 1.78,
-      "duration": 1.55,
-      "offset": 160.2498,
+      "speaker_id": "sam",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.728,
+      "trim_start": 0.0,
+      "trim_end": 1.728,
+      "duration": 1.728,
+      "offset": 145.752,
       "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0044_C39_S0044_SAM_cf30e8f34025.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0044_C39_S0044_SAM.mp3",
       "order": 44,
+      "id": "C39_0044",
       "speaker": "Sam",
-      "sentences": [
-        "remaining-chapter-039-p0017-s4"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0017-s4",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.44
-        },
-        {
-          "sentence": "remaining-chapter-039-p0017-s4",
-          "word": 1,
-          "start": 0.92,
-          "end": 1.18
-        },
-        {
-          "sentence": "remaining-chapter-039-p0017-s4",
-          "word": 2,
-          "start": 1.18,
-          "end": 1.28
-        },
-        {
-          "sentence": "remaining-chapter-039-p0017-s4",
-          "word": 3,
-          "start": 1.28,
-          "end": 1.68
-        },
-        {
-          "sentence": "remaining-chapter-039-p0017-s4",
-          "word": 4,
-          "start": 1.68,
-          "end": 1.84
-        },
-        {
-          "sentence": "remaining-chapter-039-p0017-s4",
-          "word": 5,
-          "start": 1.84,
-          "end": 2.06
-        },
-        {
-          "sentence": "remaining-chapter-039-p0017-s4",
-          "word": 6,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0017-s4",
-          "word": 7,
-          "start": 2.32,
-          "end": 2.5
-        },
-        {
-          "sentence": "remaining-chapter-039-p0017-s4",
-          "word": 8,
-          "start": 2.5,
-          "end": 3.02
-        },
-        {
-          "sentence": "remaining-chapter-039-p0017-s4",
-          "word": 9,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0017-s4",
-          "word": 10,
-          "start": 4.18,
-          "end": 4.56
-        }
-      ],
-      "original_duration": 5.1977,
-      "trim_start": 0.24,
-      "trim_end": 4.93,
-      "duration": 4.69,
-      "offset": 161.7998,
-      "timing_coverage": 0.8182
+      "speaker_id": "sam",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 4.464,
+      "trim_start": 0.0,
+      "trim_end": 4.464,
+      "duration": 4.464,
+      "offset": 147.48,
+      "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0045_C39_S0045_SAM_186374bc5248.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0045_C39_S0045_SAM.mp3",
       "order": 45,
+      "id": "C39_0045",
       "speaker": "Sam",
-      "sentences": [
-        "remaining-chapter-039-p0017-s5"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0017-s5",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.38
-        },
-        {
-          "sentence": "remaining-chapter-039-p0017-s5",
-          "word": 1,
-          "start": 0.38,
-          "end": 0.62
-        },
-        {
-          "sentence": "remaining-chapter-039-p0017-s5",
-          "word": 2,
-          "start": 0.62,
-          "end": 0.74
-        },
-        {
-          "sentence": "remaining-chapter-039-p0017-s5",
-          "word": 3,
-          "start": 0.74,
-          "end": 1.0
-        },
-        {
-          "sentence": "remaining-chapter-039-p0017-s5",
-          "word": 4,
-          "start": 1.0,
-          "end": 1.4
-        }
-      ],
-      "original_duration": 2.1414,
-      "trim_start": 0.22,
-      "trim_end": 2.1414,
-      "duration": 1.9214,
-      "offset": 166.4898,
+      "speaker_id": "sam",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.136,
+      "trim_start": 0.0,
+      "trim_end": 2.136,
+      "duration": 2.136,
+      "offset": 151.944,
       "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0046_C39_S0046_LILY_b047195c9a31.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0046_C39_S0046_LILY.mp3",
       "order": 46,
+      "id": "C39_0046",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0018-s1"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0018-s1",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.84
-        },
-        {
-          "sentence": "remaining-chapter-039-p0018-s1",
-          "word": 1,
-          "start": 0.84,
-          "end": 1.2
-        },
-        {
-          "sentence": "remaining-chapter-039-p0018-s1",
-          "word": 2,
-          "start": 1.2,
-          "end": 1.44
-        },
-        {
-          "sentence": "remaining-chapter-039-p0018-s1",
-          "word": 3,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0018-s1",
-          "word": 4,
-          "start": 1.82,
-          "end": 2.14
-        }
-      ],
-      "original_duration": 2.8989,
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.208,
       "trim_start": 0.0,
-      "trim_end": 2.54,
-      "duration": 2.54,
-      "offset": 168.4111,
-      "timing_coverage": 0.8
+      "trim_end": 2.208,
+      "duration": 2.208,
+      "offset": 154.08,
+      "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0047_C39_S0047_LILY_fcbd035137cb.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0047_C39_S0047_LILY.mp3",
       "order": 47,
+      "id": "C39_0047",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0018-s1"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0018-s1",
-          "word": 5,
-          "start": 0.0,
-          "end": 0.4
-        },
-        {
-          "sentence": "remaining-chapter-039-p0018-s1",
-          "word": 6,
-          "start": 0.4,
-          "end": 0.68
-        }
-      ],
-      "original_duration": 1.3577,
-      "trim_start": 0.19,
-      "trim_end": 1.0,
-      "duration": 0.81,
-      "offset": 170.9511,
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.008,
+      "trim_start": 0.0,
+      "trim_end": 1.008,
+      "duration": 1.008,
+      "offset": 156.288,
       "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0048_C39_S0048_LILY_e70cdcf86208.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0048_C39_S0048_LILY.mp3",
       "order": 48,
+      "id": "C39_0048",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0018-s2"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0018-s2",
-          "word": 0,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0018-s2",
-          "word": 1,
-          "start": 0.44,
-          "end": 0.58
-        },
-        {
-          "sentence": "remaining-chapter-039-p0018-s2",
-          "word": 2,
-          "start": 0.58,
-          "end": 0.82
-        },
-        {
-          "sentence": "remaining-chapter-039-p0018-s2",
-          "word": 3,
-          "start": 0.82,
-          "end": 0.94
-        },
-        {
-          "sentence": "remaining-chapter-039-p0018-s2",
-          "word": 4,
-          "start": 0.94,
-          "end": 1.38
-        }
-      ],
-      "original_duration": 1.9585,
-      "trim_start": 0.24,
-      "trim_end": 1.9585,
-      "duration": 1.7185,
-      "offset": 171.7611,
-      "timing_coverage": 0.8
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.824,
+      "trim_start": 0.0,
+      "trim_end": 1.824,
+      "duration": 1.824,
+      "offset": 157.296,
+      "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0049_C39_S0049_LILY_7542e12f0a8f.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0049_C39_S0049_LILY.mp3",
       "order": 49,
+      "id": "C39_0049",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0019-s1"
-      ],
-      "words": [
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [
         {
-          "sentence": "remaining-chapter-039-p0019-s1",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.6
-        },
-        {
-          "sentence": "remaining-chapter-039-p0019-s1",
-          "word": 1,
-          "start": 0.6,
-          "end": 0.98
-        },
-        {
-          "sentence": "remaining-chapter-039-p0019-s1",
-          "word": 2,
-          "start": 0.98,
-          "end": 1.42
-        },
-        {
-          "sentence": "remaining-chapter-039-p0019-s1",
-          "word": 3,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0019-s1",
-          "word": 4,
-          "start": 1.7,
-          "end": 1.92
-        },
-        {
-          "sentence": "remaining-chapter-039-p0019-s1",
-          "word": 5,
-          "start": 1.92,
-          "end": 2.32
-        },
-        {
-          "sentence": "remaining-chapter-039-p0019-s1",
-          "word": 6,
-          "start": 2.32,
-          "end": 2.64
-        },
-        {
-          "sentence": "remaining-chapter-039-p0019-s1",
-          "word": 7,
-          "start": 2.64,
-          "end": 2.94
-        },
-        {
-          "sentence": "remaining-chapter-039-p0019-s1",
-          "word": 8,
-          "start": 2.94,
-          "end": 3.14
-        },
-        {
-          "sentence": "remaining-chapter-039-p0019-s1",
-          "word": 9,
-          "start": 3.14,
-          "end": 3.72
-        },
-        {
-          "sentence": "remaining-chapter-039-p0019-s1",
-          "word": 10,
-          "start": 4.18,
-          "end": 4.46
-        },
-        {
-          "sentence": "remaining-chapter-039-p0019-s1",
-          "word": 11,
-          "start": 4.46,
-          "end": 4.66
-        },
-        {
-          "sentence": "remaining-chapter-039-p0019-s1",
-          "word": 12,
-          "start": 4.66,
-          "end": 4.9
-        },
-        {
-          "sentence": "remaining-chapter-039-p0019-s1",
-          "word": 13,
-          "start": 4.9,
-          "end": 5.18
-        },
-        {
-          "sentence": "remaining-chapter-039-p0019-s1",
-          "word": 14,
-          "start": 5.18,
-          "end": 5.58
-        },
-        {
-          "sentence": "remaining-chapter-039-p0019-s1",
-          "word": 15,
-          "start": 5.58,
-          "end": 5.8
-        },
-        {
-          "sentence": "remaining-chapter-039-p0019-s1",
-          "word": 16,
-          "start": 5.8,
-          "end": 6.06
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
         }
       ],
-      "original_duration": 6.7389,
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 5.736,
       "trim_start": 0.0,
-      "trim_end": 6.7389,
-      "duration": 6.7389,
-      "offset": 173.4796,
-      "timing_coverage": 0.9412
+      "trim_end": 5.736,
+      "duration": 5.736,
+      "offset": 159.12,
+      "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0050_C39_S0050_LILY_35fd562f51c5.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0050_C39_S0050_LILY.mp3",
       "order": 50,
+      "id": "C39_0050",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0020-s1"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0020-s1",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.42
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s1",
-          "word": 1,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s1",
-          "word": 2,
-          "start": 0.78,
-          "end": 0.88
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s1",
-          "word": 3,
-          "start": 0.88,
-          "end": 1.12
-        }
-      ],
-      "original_duration": 1.854,
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.008,
       "trim_start": 0.0,
-      "trim_end": 1.22,
-      "duration": 1.22,
-      "offset": 180.2185,
-      "timing_coverage": 0.75
+      "trim_end": 1.008,
+      "duration": 1.008,
+      "offset": 164.856,
+      "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0051_C39_S0051_LILY_f369b2d95621.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0051_C39_S0051_LILY.mp3",
       "order": 51,
+      "id": "C39_0051",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0020-s2"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0020-s2",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.88
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s2",
-          "word": 1,
-          "start": 0.88,
-          "end": 1.2
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s2",
-          "word": 2,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s2",
-          "word": 3,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s2",
-          "word": 4,
-          "start": 1.9,
-          "end": 2.14
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s2",
-          "word": 5,
-          "start": 2.14,
-          "end": 2.38
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s2",
-          "word": 6,
-          "start": 2.38,
-          "end": 2.7
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s2",
-          "word": 7,
-          "start": 2.7,
-          "end": 3.16
-        }
-      ],
-      "original_duration": 3.761,
-      "trim_start": 0.26,
-      "trim_end": 3.31,
-      "duration": 3.05,
-      "offset": 181.4385,
-      "timing_coverage": 0.75
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.208,
+      "trim_start": 0.0,
+      "trim_end": 2.208,
+      "duration": 2.208,
+      "offset": 165.864,
+      "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0052_C39_S0052_LILY_e7c024c93711.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0052_C39_S0052_LILY.mp3",
       "order": 52,
+      "id": "C39_0052",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0020-s3"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0020-s3",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.38
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s3",
-          "word": 1,
-          "start": 0.38,
-          "end": 0.7
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s3",
-          "word": 2,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s3",
-          "word": 3,
-          "start": 1.02,
-          "end": 1.42
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s3",
-          "word": 4,
-          "start": 2.1,
-          "end": 2.22
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s3",
-          "word": 5,
-          "start": 2.22,
-          "end": 2.44
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s3",
-          "word": 6,
-          "start": 2.44,
-          "end": 2.72
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s3",
-          "word": 7,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s3",
-          "word": 8,
-          "start": 3.0,
-          "end": 3.16
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s3",
-          "word": 9,
-          "start": 3.66,
-          "end": 3.86
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s3",
-          "word": 10,
-          "start": 3.86,
-          "end": 4.04
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s3",
-          "word": 11,
-          "start": 4.04,
-          "end": 4.38
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s3",
-          "word": 12,
-          "start": 4.38,
-          "end": 4.5
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s3",
-          "word": 13,
-          "start": 4.5,
-          "end": 4.72
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s3",
-          "word": 14,
-          "start": 4.72,
-          "end": 4.9
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s3",
-          "word": 15,
-          "start": 4.9,
-          "end": 5.26
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s3",
-          "word": 16,
-          "start": 5.26,
-          "end": 6.0
-        }
-      ],
-      "original_duration": 6.3993,
-      "trim_start": 0.21,
-      "trim_end": 6.14,
-      "duration": 5.93,
-      "offset": 184.4885,
-      "timing_coverage": 0.8824
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 5.256,
+      "trim_start": 0.0,
+      "trim_end": 5.256,
+      "duration": 5.256,
+      "offset": 168.072,
+      "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0053_C39_S0053_LILY_3afc298b9ada.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0053_C39_S0053_LILY.mp3",
       "order": 53,
+      "id": "C39_0053",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0020-s4"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0020-s4",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.42
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s4",
-          "word": 1,
-          "start": 0.42,
-          "end": 0.9
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s4",
-          "word": 2,
-          "start": 0.9,
-          "end": 1.32
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s4",
-          "word": 3,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s4",
-          "word": 4,
-          "start": 1.7,
-          "end": 1.86
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s4",
-          "word": 5,
-          "start": 1.86,
-          "end": 2.18
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s4",
-          "word": 6,
-          "start": 2.18,
-          "end": 2.48
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s4",
-          "word": 7,
-          "start": 2.48,
-          "end": 2.8
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s4",
-          "word": 8,
-          "start": 3.38,
-          "end": 3.62
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s4",
-          "word": 9,
-          "start": 3.62,
-          "end": 3.9
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s4",
-          "word": 10,
-          "start": 3.9,
-          "end": 4.22
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s4",
-          "word": 11,
-          "start": 4.22,
-          "end": 4.5
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s4",
-          "word": 12,
-          "start": 4.5,
-          "end": 4.74
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s4",
-          "word": 13,
-          "start": 4.74,
-          "end": 4.88
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s4",
-          "word": 14,
-          "start": 4.88,
-          "end": 5.42
-        }
-      ],
-      "original_duration": 5.8769,
-      "trim_start": 0.19,
-      "trim_end": 5.55,
-      "duration": 5.36,
-      "offset": 190.4185,
-      "timing_coverage": 0.9333
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 5.088,
+      "trim_start": 0.0,
+      "trim_end": 5.088,
+      "duration": 5.088,
+      "offset": 173.328,
+      "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0054_C39_S0054_LILY_56e9ca308199.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0054_C39_S0054_LILY.mp3",
       "order": 54,
+      "id": "C39_0054",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0020-s5"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0020-s5",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.56
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s5",
-          "word": 1,
-          "start": 0.56,
-          "end": 0.74
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s5",
-          "word": 2,
-          "start": 0.74,
-          "end": 0.9
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s5",
-          "word": 3,
-          "start": 0.9,
-          "end": 1.18
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s5",
-          "word": 4,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s5",
-          "word": 5,
-          "start": 1.48,
-          "end": 1.82
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s5",
-          "word": 6,
-          "start": 2.22,
-          "end": 2.38
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s5",
-          "word": 7,
-          "start": 2.38,
-          "end": 2.5
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s5",
-          "word": 8,
-          "start": 2.5,
-          "end": 2.6
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s5",
-          "word": 9,
-          "start": 2.6,
-          "end": 2.8
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s5",
-          "word": 10,
-          "start": 2.8,
-          "end": 3.06
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s5",
-          "word": 11,
-          "start": 3.06,
-          "end": 3.26
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s5",
-          "word": 12,
-          "start": 3.26,
-          "end": 3.62
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s5",
-          "word": 13,
-          "start": 3.62,
-          "end": 3.98
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s5",
-          "word": 14,
-          "start": 3.98,
-          "end": 4.56
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s5",
-          "word": 15,
-          "start": 4.88,
-          "end": 5.04
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s5",
-          "word": 16,
-          "start": 5.04,
-          "end": 5.22
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s5",
-          "word": 17,
-          "start": 5.22,
-          "end": 5.48
-        }
-      ],
-      "original_duration": 6.0858,
-      "trim_start": 0.23,
-      "trim_end": 5.67,
-      "duration": 5.44,
-      "offset": 195.7785,
-      "timing_coverage": 0.9444
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 6.288,
+      "trim_start": 0.0,
+      "trim_end": 6.288,
+      "duration": 6.288,
+      "offset": 178.416,
+      "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0055_C39_S0055_LILY_2d0aaf5c96ab.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0055_C39_S0055_LILY.mp3",
       "order": 55,
+      "id": "C39_0055",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0020-s6"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0020-s6",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.38
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s6",
-          "word": 1,
-          "start": 0.38,
-          "end": 0.58
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s6",
-          "word": 2,
-          "start": 0.58,
-          "end": 0.72
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s6",
-          "word": 3,
-          "start": 0.72,
-          "end": 0.86
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s6",
-          "word": 4,
-          "start": 0.86,
-          "end": 1.02
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s6",
-          "word": 5,
-          "start": 1.02,
-          "end": 1.14
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s6",
-          "word": 6,
-          "start": 1.14,
-          "end": 1.5
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s6",
-          "word": 7,
-          "start": 1.98,
-          "end": 2.1
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s6",
-          "word": 8,
-          "start": 2.1,
-          "end": 2.22
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s6",
-          "word": 9,
-          "start": 2.22,
-          "end": 2.56
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s6",
-          "word": 10,
-          "start": 2.56,
-          "end": 2.72
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s6",
-          "word": 11,
-          "start": 2.72,
-          "end": 2.94
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s6",
-          "word": 12,
-          "start": 2.94,
-          "end": 3.08
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s6",
-          "word": 13,
-          "start": 3.08,
-          "end": 3.18
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s6",
-          "word": 14,
-          "start": 3.18,
-          "end": 3.68
-        },
-        {
-          "sentence": "remaining-chapter-039-p0020-s6",
-          "word": 15,
-          "start": 3.68,
-          "end": 4.1
-        }
-      ],
-      "original_duration": 4.6491,
-      "trim_start": 0.06,
-      "trim_end": 4.6491,
-      "duration": 4.5891,
-      "offset": 201.2185,
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 4.608,
+      "trim_start": 0.0,
+      "trim_end": 4.608,
+      "duration": 4.608,
+      "offset": 184.704,
       "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0056_C39_S0056_LILY_aac30e12a0c5.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0056_C39_S0056_LILY.mp3",
       "order": 56,
+      "id": "C39_0056",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0021-s1"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0021-s1",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.7
-        },
-        {
-          "sentence": "remaining-chapter-039-p0021-s1",
-          "word": 1,
-          "start": 0.7,
-          "end": 1.02
-        },
-        {
-          "sentence": "remaining-chapter-039-p0021-s1",
-          "word": 2,
-          "start": 1.02,
-          "end": 1.36
-        },
-        {
-          "sentence": "remaining-chapter-039-p0021-s1",
-          "word": 3,
-          "start": 1.36,
-          "end": 1.58
-        },
-        {
-          "sentence": "remaining-chapter-039-p0021-s1",
-          "word": 4,
-          "start": 1.58,
-          "end": 2.12
-        },
-        {
-          "sentence": "remaining-chapter-039-p0021-s1",
-          "word": 5,
-          "start": 2.12,
-          "end": 2.36
-        },
-        {
-          "sentence": "remaining-chapter-039-p0021-s1",
-          "word": 6,
-          "start": 2.36,
-          "end": 2.52
-        },
-        {
-          "sentence": "remaining-chapter-039-p0021-s1",
-          "word": 7,
-          "start": 2.52,
-          "end": 2.86
-        }
-      ],
-      "original_duration": 3.6565,
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.616,
       "trim_start": 0.0,
-      "trim_end": 3.18,
-      "duration": 3.18,
-      "offset": 205.8077,
+      "trim_end": 2.616,
+      "duration": 2.616,
+      "offset": 189.312,
       "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0057_C39_S0057_SAM_2530fc11c7eb.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0057_C39_S0057_SAM.mp3",
       "order": 57,
+      "id": "C39_0057",
       "speaker": "Sam",
-      "sentences": [
-        "remaining-chapter-039-p0021-s2"
-      ],
-      "words": [
+      "speaker_id": "sam",
+      "emotion_preset": "defensive_sharp",
+      "paralinguistic": [
         {
-          "sentence": "remaining-chapter-039-p0021-s2",
-          "word": 0,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0021-s2",
-          "word": 1,
-          "start": 0.44,
-          "end": 1.06
-        },
-        {
-          "sentence": "remaining-chapter-039-p0021-s2",
-          "word": 2,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0021-s2",
-          "word": 3,
-          "start": 2.36,
-          "end": 2.48
-        },
-        {
-          "sentence": "remaining-chapter-039-p0021-s2",
-          "word": 4,
-          "start": 2.48,
-          "end": 2.64
-        },
-        {
-          "sentence": "remaining-chapter-039-p0021-s2",
-          "word": 5,
-          "start": 2.64,
-          "end": 2.98
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
         }
       ],
-      "original_duration": 3.7871,
-      "trim_start": 0.19,
-      "trim_end": 3.28,
-      "duration": 3.09,
-      "offset": 208.9877,
-      "timing_coverage": 0.6667
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.856,
+      "trim_start": 0.0,
+      "trim_end": 2.856,
+      "duration": 2.856,
+      "offset": 191.928,
+      "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0058_C39_S0058_SAM_578c8d087c85.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0058_C39_S0058_SAM.mp3",
       "order": 58,
+      "id": "C39_0058",
       "speaker": "Sam",
-      "sentences": [
-        "remaining-chapter-039-p0021-s3"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0021-s3",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.34
-        },
-        {
-          "sentence": "remaining-chapter-039-p0021-s3",
-          "word": 1,
-          "start": 0.34,
-          "end": 0.68
-        },
-        {
-          "sentence": "remaining-chapter-039-p0021-s3",
-          "word": 2,
-          "start": 0.68,
-          "end": 0.8
-        },
-        {
-          "sentence": "remaining-chapter-039-p0021-s3",
-          "word": 3,
-          "start": 0.8,
-          "end": 0.96
-        },
-        {
-          "sentence": "remaining-chapter-039-p0021-s3",
-          "word": 4,
-          "start": 0.96,
-          "end": 1.14
-        },
-        {
-          "sentence": "remaining-chapter-039-p0021-s3",
-          "word": 5,
-          "start": 1.14,
-          "end": 1.52
-        },
-        {
-          "sentence": "remaining-chapter-039-p0021-s3",
-          "word": 6,
-          "start": 1.52,
-          "end": 1.96
-        },
-        {
-          "sentence": "remaining-chapter-039-p0021-s3",
-          "word": 7,
-          "start": 1.96,
-          "end": 2.14
-        }
-      ],
-      "original_duration": 2.6899,
-      "trim_start": 0.19,
-      "trim_end": 2.34,
-      "duration": 2.15,
-      "offset": 212.0777,
+      "speaker_id": "sam",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.376,
+      "trim_start": 0.0,
+      "trim_end": 2.376,
+      "duration": 2.376,
+      "offset": 194.784,
       "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0059_C39_S0059_SAM_fc7060d42c57.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0059_C39_S0059_SAM.mp3",
       "order": 59,
+      "id": "C39_0059",
       "speaker": "Sam",
-      "sentences": [
-        "remaining-chapter-039-p0021-s4"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0021-s4",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.66
-        },
-        {
-          "sentence": "remaining-chapter-039-p0021-s4",
-          "word": 1,
-          "start": 0.66,
-          "end": 0.94
-        },
-        {
-          "sentence": "remaining-chapter-039-p0021-s4",
-          "word": 2,
-          "start": 0.94,
-          "end": 1.68
-        },
-        {
-          "sentence": "remaining-chapter-039-p0021-s4",
-          "word": 3,
-          "start": 1.68,
-          "end": 1.78
-        },
-        {
-          "sentence": "remaining-chapter-039-p0021-s4",
-          "word": 4,
-          "start": 1.78,
-          "end": 2.02
-        },
-        {
-          "sentence": "remaining-chapter-039-p0021-s4",
-          "word": 5,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0021-s4",
-          "word": 6,
-          "start": 2.2,
-          "end": 2.58
-        },
-        {
-          "sentence": "remaining-chapter-039-p0021-s4",
-          "word": 7,
-          "start": 2.58,
-          "end": 2.96
-        },
-        {
-          "sentence": "remaining-chapter-039-p0021-s4",
-          "word": 8,
-          "start": 2.96,
-          "end": 3.18
-        }
-      ],
-      "original_duration": 3.7348,
-      "trim_start": 0.11,
-      "trim_end": 3.45,
-      "duration": 3.34,
-      "offset": 214.2277,
-      "timing_coverage": 0.8889
+      "speaker_id": "sam",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 3.168,
+      "trim_start": 0.0,
+      "trim_end": 3.168,
+      "duration": 3.168,
+      "offset": 197.16,
+      "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0060_C39_S0060_SAM_f6cf6a6d07e3.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0060_C39_S0060_SAM.mp3",
       "order": 60,
+      "id": "C39_0060",
       "speaker": "Sam",
-      "sentences": [
-        "remaining-chapter-039-p0021-s5"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0021-s5",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.56
-        },
-        {
-          "sentence": "remaining-chapter-039-p0021-s5",
-          "word": 1,
-          "start": 0.56,
-          "end": 0.78
-        },
-        {
-          "sentence": "remaining-chapter-039-p0021-s5",
-          "word": 2,
-          "start": 0.78,
-          "end": 0.96
-        },
-        {
-          "sentence": "remaining-chapter-039-p0021-s5",
-          "word": 3,
-          "start": 0.96,
-          "end": 1.26
-        }
-      ],
-      "original_duration": 1.7234,
-      "trim_start": 0.29,
-      "trim_end": 1.53,
-      "duration": 1.24,
-      "offset": 217.5677,
+      "speaker_id": "sam",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.728,
+      "trim_start": 0.0,
+      "trim_end": 1.728,
+      "duration": 1.728,
+      "offset": 200.328,
       "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0061_C39_S0061_SAM_f9418dcd3a9e.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0061_C39_S0061_SAM.mp3",
       "order": 61,
+      "id": "C39_0061",
       "speaker": "Sam",
-      "sentences": [
-        "remaining-chapter-039-p0021-s6"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0021-s6",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.66
-        },
-        {
-          "sentence": "remaining-chapter-039-p0021-s6",
-          "word": 1,
-          "start": 0.66,
-          "end": 1.92
-        },
-        {
-          "sentence": "remaining-chapter-039-p0021-s6",
-          "word": 2,
-          "start": 2.88,
-          "end": 3.18
-        },
-        {
-          "sentence": "remaining-chapter-039-p0021-s6",
-          "word": 3,
-          "start": 3.18,
-          "end": 3.38
-        },
-        {
-          "sentence": "remaining-chapter-039-p0021-s6",
-          "word": 4,
-          "start": 3.38,
-          "end": 3.64
-        }
-      ],
-      "original_duration": 4.2573,
-      "trim_start": 0.23,
-      "trim_end": 3.9,
-      "duration": 3.67,
-      "offset": 218.8077,
+      "speaker_id": "sam",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.784,
+      "trim_start": 0.0,
+      "trim_end": 2.784,
+      "duration": 2.784,
+      "offset": 202.056,
       "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0062_C39_S0062_SAM_59c4aee88f75.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0062_C39_S0062_SAM.mp3",
       "order": 62,
+      "id": "C39_0062",
       "speaker": "Sam",
-      "sentences": [
-        "remaining-chapter-039-p0021-s7"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0021-s7",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.48
-        },
-        {
-          "sentence": "remaining-chapter-039-p0021-s7",
-          "word": 1,
-          "start": 0.48,
-          "end": 0.76
-        },
-        {
-          "sentence": "remaining-chapter-039-p0021-s7",
-          "word": 2,
-          "start": 0.76,
-          "end": 1.04
-        },
-        {
-          "sentence": "remaining-chapter-039-p0021-s7",
-          "word": 3,
-          "start": 1.04,
-          "end": 1.3
-        },
-        {
-          "sentence": "remaining-chapter-039-p0021-s7",
-          "word": 4,
-          "start": 1.3,
-          "end": 1.62
-        }
-      ],
-      "original_duration": 2.1675,
-      "trim_start": 0.21,
-      "trim_end": 1.85,
-      "duration": 1.64,
-      "offset": 222.4777,
+      "speaker_id": "sam",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.896,
+      "trim_start": 0.0,
+      "trim_end": 1.896,
+      "duration": 1.896,
+      "offset": 204.84,
       "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0063_C39_S0063_SAM_5d82dfeaffb2.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0063_C39_S0063_SAM.mp3",
       "order": 63,
+      "id": "C39_0063",
       "speaker": "Sam",
-      "sentences": [
-        "remaining-chapter-039-p0021-s8"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0021-s8",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.48
-        },
-        {
-          "sentence": "remaining-chapter-039-p0021-s8",
-          "word": 1,
-          "start": 0.48,
-          "end": 1.04
-        },
-        {
-          "sentence": "remaining-chapter-039-p0021-s8",
-          "word": 2,
-          "start": 1.04,
-          "end": 1.26
-        },
-        {
-          "sentence": "remaining-chapter-039-p0021-s8",
-          "word": 3,
-          "start": 1.26,
-          "end": 1.48
-        },
-        {
-          "sentence": "remaining-chapter-039-p0021-s8",
-          "word": 4,
-          "start": 1.48,
-          "end": 1.68
-        },
-        {
-          "sentence": "remaining-chapter-039-p0021-s8",
-          "word": 5,
-          "start": 1.68,
-          "end": 1.98
-        }
-      ],
-      "original_duration": 2.5332,
-      "trim_start": 0.13,
-      "trim_end": 2.5332,
-      "duration": 2.4032,
-      "offset": 224.1177,
+      "speaker_id": "sam",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.136,
+      "trim_start": 0.0,
+      "trim_end": 2.136,
+      "duration": 2.136,
+      "offset": 206.736,
       "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0064_C39_S0064_LILY_ac7354ada010.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0064_C39_S0064_LILY.mp3",
       "order": 64,
+      "id": "C39_0064",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0022-s1"
-      ],
-      "words": [
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [
         {
-          "sentence": "remaining-chapter-039-p0022-s1",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.52
-        },
-        {
-          "sentence": "remaining-chapter-039-p0022-s1",
-          "word": 1,
-          "start": 0.52,
-          "end": 1.0
-        },
-        {
-          "sentence": "remaining-chapter-039-p0022-s1",
-          "word": 2,
-          "start": 1.0,
-          "end": 1.68
-        },
-        {
-          "sentence": "remaining-chapter-039-p0022-s1",
-          "word": 3,
-          "start": 1.68,
-          "end": 2.0
-        },
-        {
-          "sentence": "remaining-chapter-039-p0022-s1",
-          "word": 4,
-          "start": 2.0,
-          "end": 2.38
+          "type": "tearful_tremble",
+          "position": "inline",
+          "intensity": 0.55,
+          "note": "Subtle vocal fragility and moisture; restrained emotion rather than loud sobbing"
         }
       ],
-      "original_duration": 3.2124,
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.304,
       "trim_start": 0.0,
-      "trim_end": 2.78,
-      "duration": 2.78,
-      "offset": 226.5209,
+      "trim_end": 2.304,
+      "duration": 2.304,
+      "offset": 208.872,
       "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0065_C39_S0065_SAM_7ede3f58ffbd.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0065_C39_S0065_SAM.mp3",
       "order": 65,
+      "id": "C39_0065",
       "speaker": "Sam",
-      "sentences": [
-        "remaining-chapter-039-p0022-s2"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0022-s2",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.5
-        },
-        {
-          "sentence": "remaining-chapter-039-p0022-s2",
-          "word": 1,
-          "start": 0.5,
-          "end": 0.6
-        },
-        {
-          "sentence": "remaining-chapter-039-p0022-s2",
-          "word": 2,
-          "start": 0.6,
-          "end": 0.78
-        },
-        {
-          "sentence": "remaining-chapter-039-p0022-s2",
-          "word": 3,
-          "start": 0.78,
-          "end": 0.98
-        },
-        {
-          "sentence": "remaining-chapter-039-p0022-s2",
-          "word": 4,
-          "start": 0.98,
-          "end": 1.32
-        },
-        {
-          "sentence": "remaining-chapter-039-p0022-s2",
-          "word": 5,
-          "start": 1.32,
-          "end": 1.7
-        },
-        {
-          "sentence": "remaining-chapter-039-p0022-s2",
-          "word": 6,
-          "start": 1.7,
-          "end": 1.9
-        }
-      ],
-      "original_duration": 2.6377,
-      "trim_start": 0.2,
-      "trim_end": 2.16,
-      "duration": 1.96,
-      "offset": 229.3009,
+      "speaker_id": "sam",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.856,
+      "trim_start": 0.0,
+      "trim_end": 2.856,
+      "duration": 2.856,
+      "offset": 211.176,
       "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0066_C39_S0066_SAM_60673d3459fa.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0066_C39_S0066_SAM.mp3",
       "order": 66,
+      "id": "C39_0066",
       "speaker": "Sam",
-      "sentences": [
-        "remaining-chapter-039-p0022-s3"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0022-s3",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.26
-        },
-        {
-          "sentence": "remaining-chapter-039-p0022-s3",
-          "word": 1,
-          "start": 0.26,
-          "end": 0.5
-        },
-        {
-          "sentence": "remaining-chapter-039-p0022-s3",
-          "word": 2,
-          "start": 0.5,
-          "end": 0.66
-        },
-        {
-          "sentence": "remaining-chapter-039-p0022-s3",
-          "word": 3,
-          "start": 0.66,
-          "end": 0.86
-        },
-        {
-          "sentence": "remaining-chapter-039-p0022-s3",
-          "word": 4,
-          "start": 0.86,
-          "end": 1.0
-        },
-        {
-          "sentence": "remaining-chapter-039-p0022-s3",
-          "word": 5,
-          "start": 1.0,
-          "end": 1.34
-        }
-      ],
-      "original_duration": 1.854,
-      "trim_start": 0.03,
-      "trim_end": 1.66,
-      "duration": 1.63,
-      "offset": 231.2609,
+      "speaker_id": "sam",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.968,
+      "trim_start": 0.0,
+      "trim_end": 1.968,
+      "duration": 1.968,
+      "offset": 214.032,
       "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0067_C39_S0067_SAM_07f4bb088683.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0067_C39_S0067_SAM.mp3",
       "order": 67,
+      "id": "C39_0067",
       "speaker": "Sam",
-      "sentences": [
-        "remaining-chapter-039-p0022-s4"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0022-s4",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.7
-        },
-        {
-          "sentence": "remaining-chapter-039-p0022-s4",
-          "word": 1,
-          "start": 0.7,
-          "end": 1.22
-        },
-        {
-          "sentence": "remaining-chapter-039-p0022-s4",
-          "word": 2,
-          "start": 1.22,
-          "end": 1.44
-        },
-        {
-          "sentence": "remaining-chapter-039-p0022-s4",
-          "word": 3,
-          "start": 1.44,
-          "end": 1.72
-        },
-        {
-          "sentence": "remaining-chapter-039-p0022-s4",
-          "word": 4,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0022-s4",
-          "word": 5,
-          "start": 2.0,
-          "end": 2.22
-        },
-        {
-          "sentence": "remaining-chapter-039-p0022-s4",
-          "word": 6,
-          "start": 2.22,
-          "end": 2.36
-        },
-        {
-          "sentence": "remaining-chapter-039-p0022-s4",
-          "word": 7,
-          "start": 2.36,
-          "end": 2.58
-        }
-      ],
-      "original_duration": 3.0556,
-      "trim_start": 0.15,
-      "trim_end": 3.0556,
-      "duration": 2.9056,
-      "offset": 232.8909,
-      "timing_coverage": 0.875
+      "speaker_id": "sam",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.376,
+      "trim_start": 0.0,
+      "trim_end": 2.376,
+      "duration": 2.376,
+      "offset": 216.0,
+      "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0068_C39_S0068_LILY_6e6447bd9a97.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0068_C39_S0068_LILY.mp3",
       "order": 68,
+      "id": "C39_0068",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0023-s1"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0023-s1",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.4
-        },
-        {
-          "sentence": "remaining-chapter-039-p0023-s1",
-          "word": 1,
-          "start": 0.4,
-          "end": 0.78
-        },
-        {
-          "sentence": "remaining-chapter-039-p0023-s1",
-          "word": 2,
-          "start": 0.78,
-          "end": 1.06
-        },
-        {
-          "sentence": "remaining-chapter-039-p0023-s1",
-          "word": 3,
-          "start": 1.06,
-          "end": 1.26
-        },
-        {
-          "sentence": "remaining-chapter-039-p0023-s1",
-          "word": 4,
-          "start": 1.26,
-          "end": 1.62
-        }
-      ],
-      "original_duration": 2.4548,
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.416,
       "trim_start": 0.0,
-      "trim_end": 2.16,
-      "duration": 2.16,
-      "offset": 235.7965,
+      "trim_end": 1.416,
+      "duration": 1.416,
+      "offset": 218.376,
       "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0069_C39_S0069_LILY_d5de31d48d18.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0069_C39_S0069_LILY.mp3",
       "order": 69,
+      "id": "C39_0069",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0023-s2"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0023-s2",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.42
-        },
-        {
-          "sentence": "remaining-chapter-039-p0023-s2",
-          "word": 1,
-          "start": 0.42,
-          "end": 0.56
-        },
-        {
-          "sentence": "remaining-chapter-039-p0023-s2",
-          "word": 2,
-          "start": 0.56,
-          "end": 0.66
-        },
-        {
-          "sentence": "remaining-chapter-039-p0023-s2",
-          "word": 3,
-          "start": 0.66,
-          "end": 0.94
-        },
-        {
-          "sentence": "remaining-chapter-039-p0023-s2",
-          "word": 4,
-          "start": 0.94,
-          "end": 1.46
-        },
-        {
-          "sentence": "remaining-chapter-039-p0023-s2",
-          "word": 5,
-          "start": 1.86,
-          "end": 2.24
-        },
-        {
-          "sentence": "remaining-chapter-039-p0023-s2",
-          "word": 6,
-          "start": 2.88,
-          "end": 3.06
-        },
-        {
-          "sentence": "remaining-chapter-039-p0023-s2",
-          "word": 7,
-          "start": 3.06,
-          "end": 3.2
-        },
-        {
-          "sentence": "remaining-chapter-039-p0023-s2",
-          "word": 8,
-          "start": 3.2,
-          "end": 3.54
-        },
-        {
-          "sentence": "remaining-chapter-039-p0023-s2",
-          "word": 9,
-          "start": 3.54,
-          "end": 4.12
-        }
-      ],
-      "original_duration": 4.5969,
-      "trim_start": 0.23,
-      "trim_end": 4.26,
-      "duration": 4.03,
-      "offset": 237.9565,
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 3.504,
+      "trim_start": 0.0,
+      "trim_end": 3.504,
+      "duration": 3.504,
+      "offset": 219.792,
       "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0070_C39_S0070_LILY_4419ef397e77.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0070_C39_S0070_LILY.mp3",
       "order": 70,
+      "id": "C39_0070",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0023-s3"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0023-s3",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.48
-        },
-        {
-          "sentence": "remaining-chapter-039-p0023-s3",
-          "word": 1,
-          "start": 0.48,
-          "end": 0.88
-        },
-        {
-          "sentence": "remaining-chapter-039-p0023-s3",
-          "word": 2,
-          "start": 0.88,
-          "end": 1.42
-        },
-        {
-          "sentence": "remaining-chapter-039-p0023-s3",
-          "word": 3,
-          "start": 1.42,
-          "end": 1.7
-        },
-        {
-          "sentence": "remaining-chapter-039-p0023-s3",
-          "word": 4,
-          "start": 1.7,
-          "end": 1.98
-        },
-        {
-          "sentence": "remaining-chapter-039-p0023-s3",
-          "word": 5,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0023-s3",
-          "word": 6,
-          "start": 2.06,
-          "end": 2.3
-        },
-        {
-          "sentence": "remaining-chapter-039-p0023-s3",
-          "word": 7,
-          "start": 2.8,
-          "end": 3.08
-        },
-        {
-          "sentence": "remaining-chapter-039-p0023-s3",
-          "word": 8,
-          "start": 3.08,
-          "end": 3.26
-        },
-        {
-          "sentence": "remaining-chapter-039-p0023-s3",
-          "word": 9,
-          "start": 3.26,
-          "end": 3.6
-        },
-        {
-          "sentence": "remaining-chapter-039-p0023-s3",
-          "word": 10,
-          "start": 4.1,
-          "end": 4.38
-        },
-        {
-          "sentence": "remaining-chapter-039-p0023-s3",
-          "word": 11,
-          "start": 4.38,
-          "end": 4.98
-        },
-        {
-          "sentence": "remaining-chapter-039-p0023-s3",
-          "word": 12,
-          "start": 4.98,
-          "end": 5.18
-        },
-        {
-          "sentence": "remaining-chapter-039-p0023-s3",
-          "word": 13,
-          "start": 5.18,
-          "end": 5.54
-        },
-        {
-          "sentence": "remaining-chapter-039-p0023-s3",
-          "word": 14,
-          "start": 5.54,
-          "end": 6.02
-        },
-        {
-          "sentence": "remaining-chapter-039-p0023-s3",
-          "word": 15,
-          "start": 6.02,
-          "end": 6.16
-        },
-        {
-          "sentence": "remaining-chapter-039-p0023-s3",
-          "word": 16,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0023-s3",
-          "word": 17,
-          "start": 6.52,
-          "end": 6.66
-        },
-        {
-          "sentence": "remaining-chapter-039-p0023-s3",
-          "word": 18,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0023-s3",
-          "word": 19,
-          "start": 6.88,
-          "end": 7.04
-        }
-      ],
-      "original_duration": 7.5487,
-      "trim_start": 0.24,
-      "trim_end": 7.5487,
-      "duration": 7.3087,
-      "offset": 241.9865,
-      "timing_coverage": 0.85
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 6.864,
+      "trim_start": 0.0,
+      "trim_end": 6.864,
+      "duration": 6.864,
+      "offset": 223.296,
+      "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0071_C39_S0071_SAM_1c6d4578d4ac.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0071_C39_S0071_SAM.mp3",
       "order": 71,
+      "id": "C39_0071",
       "speaker": "Sam",
-      "sentences": [
-        "remaining-chapter-039-p0024-s1"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0024-s1",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.74
-        }
-      ],
-      "original_duration": 1.3316,
+      "speaker_id": "sam",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 0.864,
       "trim_start": 0.0,
-      "trim_end": 1.0,
-      "duration": 1.0,
-      "offset": 249.2952,
+      "trim_end": 0.864,
+      "duration": 0.864,
+      "offset": 230.16,
       "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0072_C39_S0072_LILY_b5ee6dd3d0d7.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0072_C39_S0072_LILY.mp3",
       "order": 72,
+      "id": "C39_0072",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0024-s1"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0024-s1",
-          "word": 1,
-          "start": 0.0,
-          "end": 0.68
-        },
-        {
-          "sentence": "remaining-chapter-039-p0024-s1",
-          "word": 2,
-          "start": 0.68,
-          "end": 1.12
-        }
-      ],
-      "original_duration": 1.854,
-      "trim_start": 0.28,
-      "trim_end": 1.42,
-      "duration": 1.14,
-      "offset": 250.2952,
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.104,
+      "trim_start": 0.0,
+      "trim_end": 1.104,
+      "duration": 1.104,
+      "offset": 231.024,
       "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0073_C39_S0073_SAM_7201b1c34915.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0073_C39_S0073_SAM.mp3",
       "order": 73,
+      "id": "C39_0073",
       "speaker": "Sam",
-      "sentences": [
-        "remaining-chapter-039-p0024-s2"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0024-s2",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.72
-        },
-        {
-          "sentence": "remaining-chapter-039-p0024-s2",
-          "word": 1,
-          "start": 0.72,
-          "end": 0.98
-        },
-        {
-          "sentence": "remaining-chapter-039-p0024-s2",
-          "word": 2,
-          "start": 0.98,
-          "end": 1.16
-        },
-        {
-          "sentence": "remaining-chapter-039-p0024-s2",
-          "word": 3,
-          "start": 1.16,
-          "end": 1.5
-        },
-        {
-          "sentence": "remaining-chapter-039-p0024-s2",
-          "word": 4,
-          "start": 1.5,
-          "end": 1.66
-        },
-        {
-          "sentence": "remaining-chapter-039-p0024-s2",
-          "word": 5,
-          "start": 1.66,
-          "end": 1.92
-        },
-        {
-          "sentence": "remaining-chapter-039-p0024-s2",
-          "word": 6,
-          "start": 1.92,
-          "end": 2.26
-        },
-        {
-          "sentence": "remaining-chapter-039-p0024-s2",
-          "word": 7,
-          "start": 2.26,
-          "end": 2.6
-        },
-        {
-          "sentence": "remaining-chapter-039-p0024-s2",
-          "word": 8,
-          "start": 2.6,
-          "end": 3.02
-        }
-      ],
-      "original_duration": 3.6303,
-      "trim_start": 0.22,
-      "trim_end": 3.22,
-      "duration": 3.0,
-      "offset": 251.4352,
+      "speaker_id": "sam",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 3.168,
+      "trim_start": 0.0,
+      "trim_end": 3.168,
+      "duration": 3.168,
+      "offset": 232.128,
       "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0074_C39_S0074_SAM_82ba16613c17.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0074_C39_S0074_SAM.mp3",
       "order": 74,
+      "id": "C39_0074",
       "speaker": "Sam",
-      "sentences": [
-        "remaining-chapter-039-p0024-s3"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0024-s3",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.5
-        },
-        {
-          "sentence": "remaining-chapter-039-p0024-s3",
-          "word": 1,
-          "start": 0.5,
-          "end": 0.94
-        },
-        {
-          "sentence": "remaining-chapter-039-p0024-s3",
-          "word": 2,
-          "start": 0.94,
-          "end": 1.16
-        },
-        {
-          "sentence": "remaining-chapter-039-p0024-s3",
-          "word": 3,
-          "start": 1.16,
-          "end": 1.28
-        },
-        {
-          "sentence": "remaining-chapter-039-p0024-s3",
-          "word": 4,
-          "start": 1.28,
-          "end": 1.6
-        }
-      ],
-      "original_duration": 2.2197,
-      "trim_start": 0.22,
-      "trim_end": 2.2197,
-      "duration": 1.9997,
-      "offset": 254.4352,
+      "speaker_id": "sam",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.968,
+      "trim_start": 0.0,
+      "trim_end": 1.968,
+      "duration": 1.968,
+      "offset": 235.296,
       "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0075_C39_S0075_LILY_1f1f750a01b7.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0075_C39_S0075_LILY.mp3",
       "order": 75,
+      "id": "C39_0075",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0025-s1"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0025-s1",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.42
-        },
-        {
-          "sentence": "remaining-chapter-039-p0025-s1",
-          "word": 1,
-          "start": 0.42,
-          "end": 0.74
-        },
-        {
-          "sentence": "remaining-chapter-039-p0025-s1",
-          "word": 2,
-          "start": 0.74,
-          "end": 1.02
-        },
-        {
-          "sentence": "remaining-chapter-039-p0025-s1",
-          "word": 3,
-          "start": 1.02,
-          "end": 1.38
-        },
-        {
-          "sentence": "remaining-chapter-039-p0025-s1",
-          "word": 4,
-          "start": 1.38,
-          "end": 1.58
-        },
-        {
-          "sentence": "remaining-chapter-039-p0025-s1",
-          "word": 5,
-          "start": 1.58,
-          "end": 1.86
-        }
-      ],
-      "original_duration": 2.6116,
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.896,
       "trim_start": 0.0,
-      "trim_end": 2.6116,
-      "duration": 2.6116,
-      "offset": 256.4349,
+      "trim_end": 1.896,
+      "duration": 1.896,
+      "offset": 237.264,
       "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0076_C39_S0076_SAM_4876d946fbf5.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0076_C39_S0076_SAM.mp3",
       "order": 76,
+      "id": "C39_0076",
       "speaker": "Sam",
-      "sentences": [
-        "remaining-chapter-039-p0026-s1"
-      ],
-      "words": [
+      "speaker_id": "sam",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [
         {
-          "sentence": "remaining-chapter-039-p0026-s1",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.4
-        },
-        {
-          "sentence": "remaining-chapter-039-p0026-s1",
-          "word": 1,
-          "start": 0.4,
-          "end": 0.62
-        },
-        {
-          "sentence": "remaining-chapter-039-p0026-s1",
-          "word": 2,
-          "start": 0.62,
-          "end": 0.82
-        },
-        {
-          "sentence": "remaining-chapter-039-p0026-s1",
-          "word": 3,
-          "start": 0.82,
-          "end": 0.94
-        },
-        {
-          "sentence": "remaining-chapter-039-p0026-s1",
-          "word": 4,
-          "start": 0.94,
-          "end": 1.22
-        },
-        {
-          "sentence": "remaining-chapter-039-p0026-s1",
-          "word": 5,
-          "start": 1.62,
-          "end": 1.84
-        },
-        {
-          "sentence": "remaining-chapter-039-p0026-s1",
-          "word": 6,
-          "start": 1.84,
-          "end": 2.18
-        },
-        {
-          "sentence": "remaining-chapter-039-p0026-s1",
-          "word": 7,
-          "start": 2.18,
-          "end": 2.56
-        },
-        {
-          "sentence": "remaining-chapter-039-p0026-s1",
-          "word": 8,
-          "start": 2.56,
-          "end": 2.72
-        },
-        {
-          "sentence": "remaining-chapter-039-p0026-s1",
-          "word": 9,
-          "start": 3.72,
-          "end": 4.04
-        },
-        {
-          "sentence": "remaining-chapter-039-p0026-s1",
-          "word": 10,
-          "start": 4.04,
-          "end": 4.38
-        },
-        {
-          "sentence": "remaining-chapter-039-p0026-s1",
-          "word": 11,
-          "start": 4.38,
-          "end": 4.52
-        },
-        {
-          "sentence": "remaining-chapter-039-p0026-s1",
-          "word": 12,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0026-s1",
-          "word": 13,
-          "start": 4.72,
-          "end": 5.1
-        },
-        {
-          "sentence": "remaining-chapter-039-p0026-s1",
-          "word": 14,
-          "start": 5.1,
-          "end": 5.5
-        },
-        {
-          "sentence": "remaining-chapter-039-p0026-s1",
-          "word": 15,
-          "start": 5.5,
-          "end": 5.8
-        },
-        {
-          "sentence": "remaining-chapter-039-p0026-s1",
-          "word": 16,
-          "start": 5.8,
-          "end": 7.58
-        },
-        {
-          "sentence": "remaining-chapter-039-p0026-s1",
-          "word": 17,
-          "start": 5.8,
-          "end": 7.58
-        },
-        {
-          "sentence": "remaining-chapter-039-p0026-s1",
-          "word": 18,
-          "start": 7.58,
-          "end": 7.7
-        },
-        {
-          "sentence": "remaining-chapter-039-p0026-s1",
-          "word": 19,
-          "start": 7.7,
-          "end": 7.98
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
         }
       ],
-      "original_duration": 8.5414,
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 6.768,
       "trim_start": 0.0,
-      "trim_end": 8.16,
-      "duration": 8.16,
-      "offset": 259.0465,
-      "timing_coverage": 0.95
+      "trim_end": 6.768,
+      "duration": 6.768,
+      "offset": 239.16,
+      "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0077_C39_S0077_SAM_dad0916b1d3a.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0077_C39_S0077_SAM.mp3",
       "order": 77,
+      "id": "C39_0077",
       "speaker": "Sam",
-      "sentences": [
-        "remaining-chapter-039-p0026-s2"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0026-s2",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.46
-        },
-        {
-          "sentence": "remaining-chapter-039-p0026-s2",
-          "word": 1,
-          "start": 0.46,
-          "end": 0.8
-        },
-        {
-          "sentence": "remaining-chapter-039-p0026-s2",
-          "word": 2,
-          "start": 0.8,
-          "end": 1.04
-        },
-        {
-          "sentence": "remaining-chapter-039-p0026-s2",
-          "word": 3,
-          "start": 1.04,
-          "end": 1.24
-        }
-      ],
-      "original_duration": 1.7756,
-      "trim_start": 0.28,
-      "trim_end": 1.7756,
-      "duration": 1.4956,
-      "offset": 267.2065,
+      "speaker_id": "sam",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.656,
+      "trim_start": 0.0,
+      "trim_end": 1.656,
+      "duration": 1.656,
+      "offset": 245.928,
       "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0078_C39_S0078_LILY_467ce3ed6e95.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0078_C39_S0078_LILY.mp3",
       "order": 78,
+      "id": "C39_0078",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0027-s1"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0027-s1",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.44
-        },
-        {
-          "sentence": "remaining-chapter-039-p0027-s1",
-          "word": 1,
-          "start": 0.44,
-          "end": 0.58
-        },
-        {
-          "sentence": "remaining-chapter-039-p0027-s1",
-          "word": 2,
-          "start": 0.58,
-          "end": 0.82
-        },
-        {
-          "sentence": "remaining-chapter-039-p0027-s1",
-          "word": 3,
-          "start": 0.82,
-          "end": 1.2
-        },
-        {
-          "sentence": "remaining-chapter-039-p0027-s1",
-          "word": 4,
-          "start": 1.2,
-          "end": 1.48
-        },
-        {
-          "sentence": "remaining-chapter-039-p0027-s1",
-          "word": 5,
-          "start": 1.48,
-          "end": 1.96
-        }
-      ],
-      "original_duration": 2.7683,
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.896,
       "trim_start": 0.0,
-      "trim_end": 2.28,
-      "duration": 2.28,
-      "offset": 268.7021,
+      "trim_end": 1.896,
+      "duration": 1.896,
+      "offset": 247.584,
       "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0079_C39_S0079_LILY_7ad91d367586.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0079_C39_S0079_LILY.mp3",
       "order": 79,
+      "id": "C39_0079",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0027-s2"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0027-s2",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.42
-        },
-        {
-          "sentence": "remaining-chapter-039-p0027-s2",
-          "word": 1,
-          "start": 0.42,
-          "end": 0.74
-        },
-        {
-          "sentence": "remaining-chapter-039-p0027-s2",
-          "word": 2,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0027-s2",
-          "word": 3,
-          "start": 0.92,
-          "end": 1.28
-        },
-        {
-          "sentence": "remaining-chapter-039-p0027-s2",
-          "word": 4,
-          "start": 1.28,
-          "end": 1.64
-        },
-        {
-          "sentence": "remaining-chapter-039-p0027-s2",
-          "word": 5,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0027-s2",
-          "word": 6,
-          "start": 1.76,
-          "end": 2.04
-        },
-        {
-          "sentence": "remaining-chapter-039-p0027-s2",
-          "word": 7,
-          "start": 2.6,
-          "end": 2.82
-        },
-        {
-          "sentence": "remaining-chapter-039-p0027-s2",
-          "word": 8,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0027-s2",
-          "word": 9,
-          "start": 3.14,
-          "end": 3.32
-        },
-        {
-          "sentence": "remaining-chapter-039-p0027-s2",
-          "word": 10,
-          "start": 3.32,
-          "end": 3.72
-        }
-      ],
-      "original_duration": 4.414,
-      "trim_start": 0.15,
-      "trim_end": 4.05,
-      "duration": 3.9,
-      "offset": 270.9821,
-      "timing_coverage": 0.7273
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 3.408,
+      "trim_start": 0.0,
+      "trim_end": 3.408,
+      "duration": 3.408,
+      "offset": 249.48,
+      "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0080_C39_S0080_LILY_5773ff68782a.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0080_C39_S0080_LILY.mp3",
       "order": 80,
+      "id": "C39_0080",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0027-s3"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0027-s3",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.4
-        },
-        {
-          "sentence": "remaining-chapter-039-p0027-s3",
-          "word": 1,
-          "start": 0.4,
-          "end": 1.12
-        },
-        {
-          "sentence": "remaining-chapter-039-p0027-s3",
-          "word": 2,
-          "start": 1.52,
-          "end": 2.14
-        },
-        {
-          "sentence": "remaining-chapter-039-p0027-s3",
-          "word": 3,
-          "start": 2.14,
-          "end": 2.88
-        },
-        {
-          "sentence": "remaining-chapter-039-p0027-s3",
-          "word": 4,
-          "start": 2.88,
-          "end": 3.08
-        },
-        {
-          "sentence": "remaining-chapter-039-p0027-s3",
-          "word": 5,
-          "start": 3.08,
-          "end": 3.66
-        },
-        {
-          "sentence": "remaining-chapter-039-p0027-s3",
-          "word": 6,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0027-s3",
-          "word": 7,
-          "start": 3.92,
-          "end": 4.08
-        },
-        {
-          "sentence": "remaining-chapter-039-p0027-s3",
-          "word": 8,
-          "start": 4.08,
-          "end": 4.34
-        }
-      ],
-      "original_duration": 4.8058,
-      "trim_start": 0.19,
-      "trim_end": 4.8058,
-      "duration": 4.6158,
-      "offset": 274.8821,
-      "timing_coverage": 0.8889
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 3.336,
+      "trim_start": 0.0,
+      "trim_end": 3.336,
+      "duration": 3.336,
+      "offset": 252.888,
+      "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0081_C39_S0081_LILY_2aa83efbaa7a.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0081_C39_S0081_LILY.mp3",
       "order": 81,
+      "id": "C39_0081",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0028-s1"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0028-s1",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.48
-        },
-        {
-          "sentence": "remaining-chapter-039-p0028-s1",
-          "word": 1,
-          "start": 0.48,
-          "end": 1.08
-        },
-        {
-          "sentence": "remaining-chapter-039-p0028-s1",
-          "word": 2,
-          "start": 1.08,
-          "end": 1.22
-        },
-        {
-          "sentence": "remaining-chapter-039-p0028-s1",
-          "word": 3,
-          "start": 1.22,
-          "end": 1.36
-        },
-        {
-          "sentence": "remaining-chapter-039-p0028-s1",
-          "word": 4,
-          "start": 1.36,
-          "end": 1.74
-        }
-      ],
-      "original_duration": 2.5593,
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.488,
       "trim_start": 0.0,
-      "trim_end": 2.19,
-      "duration": 2.19,
-      "offset": 279.498,
+      "trim_end": 1.488,
+      "duration": 1.488,
+      "offset": 256.224,
       "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0082_C39_S0082_LILY_328b1c78ffb7.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0082_C39_S0082_LILY.mp3",
       "order": 82,
+      "id": "C39_0082",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0028-s2"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0028-s2",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.68
-        },
-        {
-          "sentence": "remaining-chapter-039-p0028-s2",
-          "word": 1,
-          "start": 0.68,
-          "end": 1.08
-        },
-        {
-          "sentence": "remaining-chapter-039-p0028-s2",
-          "word": 2,
-          "start": 1.08,
-          "end": 1.24
-        },
-        {
-          "sentence": "remaining-chapter-039-p0028-s2",
-          "word": 3,
-          "start": 1.24,
-          "end": 1.46
-        },
-        {
-          "sentence": "remaining-chapter-039-p0028-s2",
-          "word": 4,
-          "start": 1.46,
-          "end": 1.54
-        },
-        {
-          "sentence": "remaining-chapter-039-p0028-s2",
-          "word": 5,
-          "start": 1.54,
-          "end": 1.78
-        },
-        {
-          "sentence": "remaining-chapter-039-p0028-s2",
-          "word": 6,
-          "start": 2.12,
-          "end": 2.34
-        },
-        {
-          "sentence": "remaining-chapter-039-p0028-s2",
-          "word": 7,
-          "start": 2.34,
-          "end": 2.52
-        },
-        {
-          "sentence": "remaining-chapter-039-p0028-s2",
-          "word": 8,
-          "start": 2.52,
-          "end": 2.8
-        }
-      ],
-      "original_duration": 3.5258,
-      "trim_start": 0.24,
-      "trim_end": 3.08,
-      "duration": 2.84,
-      "offset": 281.688,
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.688,
+      "trim_start": 0.0,
+      "trim_end": 2.688,
+      "duration": 2.688,
+      "offset": 257.712,
       "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0083_C39_S0083_LILY_4b78cf21da65.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0083_C39_S0083_LILY.mp3",
       "order": 83,
+      "id": "C39_0083",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0028-s3"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0028-s3",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.92
-        },
-        {
-          "sentence": "remaining-chapter-039-p0028-s3",
-          "word": 1,
-          "start": 0.92,
-          "end": 1.1
-        },
-        {
-          "sentence": "remaining-chapter-039-p0028-s3",
-          "word": 2,
-          "start": 1.1,
-          "end": 1.44
-        },
-        {
-          "sentence": "remaining-chapter-039-p0028-s3",
-          "word": 3,
-          "start": 2.12,
-          "end": 2.42
-        },
-        {
-          "sentence": "remaining-chapter-039-p0028-s3",
-          "word": 4,
-          "start": 2.42,
-          "end": 2.6
-        },
-        {
-          "sentence": "remaining-chapter-039-p0028-s3",
-          "word": 5,
-          "start": 2.6,
-          "end": 2.98
-        },
-        {
-          "sentence": "remaining-chapter-039-p0028-s3",
-          "word": 6,
-          "start": 2.98,
-          "end": 3.1
-        },
-        {
-          "sentence": "remaining-chapter-039-p0028-s3",
-          "word": 7,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0028-s3",
-          "word": 8,
-          "start": 3.32,
-          "end": 3.54
-        }
-      ],
-      "original_duration": 4.1005,
-      "trim_start": 0.34,
-      "trim_end": 4.1005,
-      "duration": 3.7605,
-      "offset": 284.528,
-      "timing_coverage": 0.8889
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.856,
+      "trim_start": 0.0,
+      "trim_end": 2.856,
+      "duration": 2.856,
+      "offset": 260.4,
+      "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0084_C39_S0084_LILY_9ff8a5f2163c.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0084_C39_S0084_LILY.mp3",
       "order": 84,
+      "id": "C39_0084",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0029-s1"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0029-s1",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.52
-        },
-        {
-          "sentence": "remaining-chapter-039-p0029-s1",
-          "word": 1,
-          "start": 1.02,
-          "end": 1.18
-        },
-        {
-          "sentence": "remaining-chapter-039-p0029-s1",
-          "word": 2,
-          "start": 1.18,
-          "end": 1.78
-        },
-        {
-          "sentence": "remaining-chapter-039-p0029-s1",
-          "word": 3,
-          "start": 2.2,
-          "end": 2.52
-        },
-        {
-          "sentence": "remaining-chapter-039-p0029-s1",
-          "word": 4,
-          "start": null,
-          "end": null
-        },
-        {
-          "sentence": "remaining-chapter-039-p0029-s1",
-          "word": 5,
-          "start": 2.8,
-          "end": 3.28
-        },
-        {
-          "sentence": "remaining-chapter-039-p0029-s1",
-          "word": 6,
-          "start": 3.28,
-          "end": 3.88
-        },
-        {
-          "sentence": "remaining-chapter-039-p0029-s1",
-          "word": 7,
-          "start": 3.88,
-          "end": 4.14
-        },
-        {
-          "sentence": "remaining-chapter-039-p0029-s1",
-          "word": 8,
-          "start": 4.14,
-          "end": 4.24
-        },
-        {
-          "sentence": "remaining-chapter-039-p0029-s1",
-          "word": 9,
-          "start": 4.24,
-          "end": 4.6
-        }
-      ],
-      "original_duration": 5.3283,
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 4.944,
       "trim_start": 0.0,
-      "trim_end": 5.3283,
-      "duration": 5.3283,
-      "offset": 288.2885,
-      "timing_coverage": 0.9
+      "trim_end": 4.944,
+      "duration": 4.944,
+      "offset": 263.256,
+      "timing_coverage": 1.0
     },
     {
-      "src": "audio/ch39/clips/WYTT_C39_V06_0085_C39_S0085_LILY_cb029d9df246.mp3",
+      "src": "audio/ch39/clips/WYTT_C39_V06_0085_C39_S0085_LILY.mp3",
       "order": 85,
+      "id": "C39_0085",
       "speaker": "Lily / first-person narrator",
-      "sentences": [
-        "remaining-chapter-039-p0030-s1"
-      ],
-      "words": [
-        {
-          "sentence": "remaining-chapter-039-p0030-s1",
-          "word": 0,
-          "start": 0.0,
-          "end": 0.42
-        },
-        {
-          "sentence": "remaining-chapter-039-p0030-s1",
-          "word": 1,
-          "start": 0.42,
-          "end": 0.62
-        },
-        {
-          "sentence": "remaining-chapter-039-p0030-s1",
-          "word": 2,
-          "start": 0.62,
-          "end": 0.74
-        },
-        {
-          "sentence": "remaining-chapter-039-p0030-s1",
-          "word": 3,
-          "start": 0.74,
-          "end": 1.06
-        }
-      ],
-      "original_duration": 1.854,
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.416,
       "trim_start": 0.0,
-      "trim_end": 1.854,
-      "duration": 1.854,
-      "offset": 293.6168,
+      "trim_end": 1.416,
+      "duration": 1.416,
+      "offset": 268.2,
       "timing_coverage": 1.0
     }
   ]

@@ -129,8 +129,15 @@
     {
       "chapter": 39,
       "segments": 86,
-      "duration": 295.4708,
-      "word_timing_coverage": 0.9237,
+      "duration": 269.616,
+      "word_timing_coverage": 1.0,
+      "source_issues": []
+    },
+    {
+      "chapter": 43,
+      "segments": 54,
+      "duration": 231.144,
+      "word_timing_coverage": 1.0,
       "source_issues": []
     }
   ],
@@ -139,7 +146,6 @@
     40,
     41,
     42,
-    43,
     44,
     45,
     46

@@ -1,0 +1,1207 @@
+{
+  "chapter": 43,
+  "duration": 231.144,
+  "engine": "Qwen/Qwen3-TTS-12Hz-1.7B-Base (Voice Bible V07)",
+  "method": "Locked 8-actor create_voice_clone_prompt; independent 96kbps MP3s; V07 Director's Cut metadata",
+  "timing_coverage": 1.0,
+  "revision": "20261212-qwen3-v07",
+  "segments": [
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0000_C43_S0000_LILY.mp3",
+      "order": 0,
+      "id": "C43_0000",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 13.968,
+      "trim_start": 0.0,
+      "trim_end": 13.968,
+      "duration": 13.968,
+      "offset": 0.0,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0001_C43_S0001_LILY.mp3",
+      "order": 1,
+      "id": "C43_0001",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 5.328,
+      "trim_start": 0.0,
+      "trim_end": 5.328,
+      "duration": 5.328,
+      "offset": 13.968,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0002_C43_S0002_LILY.mp3",
+      "order": 2,
+      "id": "C43_0002",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 5.904,
+      "trim_start": 0.0,
+      "trim_end": 5.904,
+      "duration": 5.904,
+      "offset": 19.296,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0003_C43_S0003_LILY.mp3",
+      "order": 3,
+      "id": "C43_0003",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 7.824,
+      "trim_start": 0.0,
+      "trim_end": 7.824,
+      "duration": 7.824,
+      "offset": 25.2,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0004_C43_S0004_LILY.mp3",
+      "order": 4,
+      "id": "C43_0004",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 3.096,
+      "trim_start": 0.0,
+      "trim_end": 3.096,
+      "duration": 3.096,
+      "offset": 33.024,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0005_C43_S0005_LILY.mp3",
+      "order": 5,
+      "id": "C43_0005",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 10.368,
+      "trim_start": 0.0,
+      "trim_end": 10.368,
+      "duration": 10.368,
+      "offset": 36.12,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0006_C43_S0006_LILY.mp3",
+      "order": 6,
+      "id": "C43_0006",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 8.448,
+      "trim_start": 0.0,
+      "trim_end": 8.448,
+      "duration": 8.448,
+      "offset": 46.488,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0007_C43_S0007_LILY.mp3",
+      "order": 7,
+      "id": "C43_0007",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 4.704,
+      "trim_start": 0.0,
+      "trim_end": 4.704,
+      "duration": 4.704,
+      "offset": 54.936,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0008_C43_S0008_LILY.mp3",
+      "order": 8,
+      "id": "C43_0008",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.416,
+      "trim_start": 0.0,
+      "trim_end": 1.416,
+      "duration": 1.416,
+      "offset": 59.64,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0009_C43_S0009_LILY.mp3",
+      "order": 9,
+      "id": "C43_0009",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.488,
+      "trim_start": 0.0,
+      "trim_end": 1.488,
+      "duration": 1.488,
+      "offset": 61.056,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0010_C43_S0010_LILY.mp3",
+      "order": 10,
+      "id": "C43_0010",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 4.224,
+      "trim_start": 0.0,
+      "trim_end": 4.224,
+      "duration": 4.224,
+      "offset": 62.544,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0011_C43_S0011_LILY.mp3",
+      "order": 11,
+      "id": "C43_0011",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 3.888,
+      "trim_start": 0.0,
+      "trim_end": 3.888,
+      "duration": 3.888,
+      "offset": 66.768,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0012_C43_S0012_LILY.mp3",
+      "order": 12,
+      "id": "C43_0012",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 6.936,
+      "trim_start": 0.0,
+      "trim_end": 6.936,
+      "duration": 6.936,
+      "offset": 70.656,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0013_C43_S0013_LILY.mp3",
+      "order": 13,
+      "id": "C43_0013",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.376,
+      "trim_start": 0.0,
+      "trim_end": 2.376,
+      "duration": 2.376,
+      "offset": 77.592,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0014_C43_S0014_LILY.mp3",
+      "order": 14,
+      "id": "C43_0014",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 6.144,
+      "trim_start": 0.0,
+      "trim_end": 6.144,
+      "duration": 6.144,
+      "offset": 79.968,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0015_C43_S0015_LILY.mp3",
+      "order": 15,
+      "id": "C43_0015",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 5.808,
+      "trim_start": 0.0,
+      "trim_end": 5.808,
+      "duration": 5.808,
+      "offset": 86.112,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0016_C43_S0016_LILY.mp3",
+      "order": 16,
+      "id": "C43_0016",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.064,
+      "trim_start": 0.0,
+      "trim_end": 2.064,
+      "duration": 2.064,
+      "offset": 91.92,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0017_C43_S0017_LILY.mp3",
+      "order": 17,
+      "id": "C43_0017",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 8.784,
+      "trim_start": 0.0,
+      "trim_end": 8.784,
+      "duration": 8.784,
+      "offset": 93.984,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0018_C43_S0018_LILY.mp3",
+      "order": 18,
+      "id": "C43_0018",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 7.728,
+      "trim_start": 0.0,
+      "trim_end": 7.728,
+      "duration": 7.728,
+      "offset": 102.768,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0019_C43_S0019_LILY.mp3",
+      "order": 19,
+      "id": "C43_0019",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.544,
+      "trim_start": 0.0,
+      "trim_end": 2.544,
+      "duration": 2.544,
+      "offset": 110.496,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0020_C43_S0020_LILY.mp3",
+      "order": 20,
+      "id": "C43_0020",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.488,
+      "trim_start": 0.0,
+      "trim_end": 1.488,
+      "duration": 1.488,
+      "offset": 113.04,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0021_C43_S0021_LILY.mp3",
+      "order": 21,
+      "id": "C43_0021",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.304,
+      "trim_start": 0.0,
+      "trim_end": 2.304,
+      "duration": 2.304,
+      "offset": 114.528,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0022_C43_S0022_LILY.mp3",
+      "order": 22,
+      "id": "C43_0022",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.824,
+      "trim_start": 0.0,
+      "trim_end": 1.824,
+      "duration": 1.824,
+      "offset": 116.832,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0023_C43_S0023_LILY.mp3",
+      "order": 23,
+      "id": "C43_0023",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [
+        {
+          "type": "tearful_tremble",
+          "position": "inline",
+          "intensity": 0.55,
+          "note": "Subtle vocal fragility and moisture; restrained emotion rather than loud sobbing"
+        }
+      ],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 5.664,
+      "trim_start": 0.0,
+      "trim_end": 5.664,
+      "duration": 5.664,
+      "offset": 118.656,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0024_C43_S0024_LILY.mp3",
+      "order": 24,
+      "id": "C43_0024",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.824,
+      "trim_start": 0.0,
+      "trim_end": 1.824,
+      "duration": 1.824,
+      "offset": 124.32,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0025_C43_S0025_LILY.mp3",
+      "order": 25,
+      "id": "C43_0025",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.968,
+      "trim_start": 0.0,
+      "trim_end": 1.968,
+      "duration": 1.968,
+      "offset": 126.144,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0026_C43_S0026_LILY.mp3",
+      "order": 26,
+      "id": "C43_0026",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 4.848,
+      "trim_start": 0.0,
+      "trim_end": 4.848,
+      "duration": 4.848,
+      "offset": 128.112,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0027_C43_S0027_SAM.mp3",
+      "order": 27,
+      "id": "C43_0027",
+      "speaker": "Sam",
+      "speaker_id": "sam",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.176,
+      "trim_start": 0.0,
+      "trim_end": 1.176,
+      "duration": 1.176,
+      "offset": 132.96,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0028_C43_S0028_LILY.mp3",
+      "order": 28,
+      "id": "C43_0028",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
+        {
+          "type": "hushed_whisper",
+          "position": "inline",
+          "intensity": 0.6,
+          "note": "Close-mic hushed delivery, gentle breathiness"
+        }
+      ],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.248,
+      "trim_start": 0.0,
+      "trim_end": 1.248,
+      "duration": 1.248,
+      "offset": 134.136,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0029_C43_S0029_LILY.mp3",
+      "order": 29,
+      "id": "C43_0029",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.416,
+      "trim_start": 0.0,
+      "trim_end": 1.416,
+      "duration": 1.416,
+      "offset": 135.384,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0030_C43_S0030_LILY.mp3",
+      "order": 30,
+      "id": "C43_0030",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.008,
+      "trim_start": 0.0,
+      "trim_end": 1.008,
+      "duration": 1.008,
+      "offset": 136.8,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0031_C43_S0031_LILY.mp3",
+      "order": 31,
+      "id": "C43_0031",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.616,
+      "trim_start": 0.0,
+      "trim_end": 2.616,
+      "duration": 2.616,
+      "offset": 137.808,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0032_C43_S0032_LILY.mp3",
+      "order": 32,
+      "id": "C43_0032",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.584,
+      "trim_start": 0.0,
+      "trim_end": 1.584,
+      "duration": 1.584,
+      "offset": 140.424,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0033_C43_S0033_LILY.mp3",
+      "order": 33,
+      "id": "C43_0033",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 8.688,
+      "trim_start": 0.0,
+      "trim_end": 8.688,
+      "duration": 8.688,
+      "offset": 142.008,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0034_C43_S0034_LILY.mp3",
+      "order": 34,
+      "id": "C43_0034",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 3.648,
+      "trim_start": 0.0,
+      "trim_end": 3.648,
+      "duration": 3.648,
+      "offset": 150.696,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0035_C43_S0035_LILY.mp3",
+      "order": 35,
+      "id": "C43_0035",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 6.528,
+      "trim_start": 0.0,
+      "trim_end": 6.528,
+      "duration": 6.528,
+      "offset": 154.344,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0036_C43_S0036_LILY.mp3",
+      "order": 36,
+      "id": "C43_0036",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 4.536,
+      "trim_start": 0.0,
+      "trim_end": 4.536,
+      "duration": 4.536,
+      "offset": 160.872,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0037_C43_S0037_LILY.mp3",
+      "order": 37,
+      "id": "C43_0037",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.304,
+      "trim_start": 0.0,
+      "trim_end": 2.304,
+      "duration": 2.304,
+      "offset": 165.408,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0038_C43_S0038_LILY.mp3",
+      "order": 38,
+      "id": "C43_0038",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 3.648,
+      "trim_start": 0.0,
+      "trim_end": 3.648,
+      "duration": 3.648,
+      "offset": 167.712,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0039_C43_S0039_LILY.mp3",
+      "order": 39,
+      "id": "C43_0039",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.064,
+      "trim_start": 0.0,
+      "trim_end": 2.064,
+      "duration": 2.064,
+      "offset": 171.36,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0040_C43_S0040_LILY.mp3",
+      "order": 40,
+      "id": "C43_0040",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.968,
+      "trim_start": 0.0,
+      "trim_end": 1.968,
+      "duration": 1.968,
+      "offset": 173.424,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0041_C43_S0041_LILY.mp3",
+      "order": 41,
+      "id": "C43_0041",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 9.816,
+      "trim_start": 0.0,
+      "trim_end": 9.816,
+      "duration": 9.816,
+      "offset": 175.392,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0042_C43_S0042_LILY.mp3",
+      "order": 42,
+      "id": "C43_0042",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.448,
+      "trim_start": 0.0,
+      "trim_end": 2.448,
+      "duration": 2.448,
+      "offset": 185.208,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0043_C43_S0043_LILY.mp3",
+      "order": 43,
+      "id": "C43_0043",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 7.968,
+      "trim_start": 0.0,
+      "trim_end": 7.968,
+      "duration": 7.968,
+      "offset": 187.656,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0044_C43_S0044_LILY.mp3",
+      "order": 44,
+      "id": "C43_0044",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.584,
+      "trim_start": 0.0,
+      "trim_end": 1.584,
+      "duration": 1.584,
+      "offset": 195.624,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0045_C43_S0045_LILY.mp3",
+      "order": 45,
+      "id": "C43_0045",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.064,
+      "trim_start": 0.0,
+      "trim_end": 2.064,
+      "duration": 2.064,
+      "offset": 197.208,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0046_C43_S0046_LILY.mp3",
+      "order": 46,
+      "id": "C43_0046",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 6.048,
+      "trim_start": 0.0,
+      "trim_end": 6.048,
+      "duration": 6.048,
+      "offset": 199.272,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0047_C43_S0047_LILY.mp3",
+      "order": 47,
+      "id": "C43_0047",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 4.704,
+      "trim_start": 0.0,
+      "trim_end": 4.704,
+      "duration": 4.704,
+      "offset": 205.32,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0048_C43_S0048_LILY.mp3",
+      "order": 48,
+      "id": "C43_0048",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 4.608,
+      "trim_start": 0.0,
+      "trim_end": 4.608,
+      "duration": 4.608,
+      "offset": 210.024,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0049_C43_S0049_LILY.mp3",
+      "order": 49,
+      "id": "C43_0049",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 5.664,
+      "trim_start": 0.0,
+      "trim_end": 5.664,
+      "duration": 5.664,
+      "offset": 214.632,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0050_C43_S0050_LILY.mp3",
+      "order": 50,
+      "id": "C43_0050",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 3.096,
+      "trim_start": 0.0,
+      "trim_end": 3.096,
+      "duration": 3.096,
+      "offset": 220.296,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0051_C43_S0051_LILY.mp3",
+      "order": 51,
+      "id": "C43_0051",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.728,
+      "trim_start": 0.0,
+      "trim_end": 1.728,
+      "duration": 1.728,
+      "offset": 223.392,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0052_C43_S0052_LILY.mp3",
+      "order": 52,
+      "id": "C43_0052",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.928,
+      "trim_start": 0.0,
+      "trim_end": 2.928,
+      "duration": 2.928,
+      "offset": 225.12,
+      "timing_coverage": 1.0
+    },
+    {
+      "src": "audio/ch43/clips/WYTT_C43_V06_0053_C43_S0053_LILY.mp3",
+      "order": 53,
+      "id": "C43_0053",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 3.096,
+      "trim_start": 0.0,
+      "trim_end": 3.096,
+      "duration": 3.096,
+      "offset": 228.048,
+      "timing_coverage": 1.0
+    }
+  ]
+}
