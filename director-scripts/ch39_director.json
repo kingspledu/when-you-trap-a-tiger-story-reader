@@ -1,0 +1,2164 @@
+{
+  "schema_version": "V07-DIRECTORS-CUT",
+  "chapter": 39,
+  "title": "Chapter 39",
+  "emotional_arc": "Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve",
+  "default_ambience": "amb_relentless_rain_indoors",
+  "voice_bible_url": "https://kingspledu.github.io/when-you-trap-a-tiger-story-reader/voice-consistency/voice_bible.json",
+  "stats": {
+    "utterances": 86,
+    "speakers": {
+      "lily": 54,
+      "sam": 32
+    },
+    "emotions": {
+      "tearful_soft": 84,
+      "whisper_tender": 1,
+      "defensive_sharp": 1
+    },
+    "paralinguistic_utterances": 10,
+    "sfx_triggered_utterances": 0
+  },
+  "utterances": [
+    {
+      "id": "C39_0000",
+      "scene_id": "C39_S0000",
+      "filename": "WYTT_C39_V06_0000_C39_S0000_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "The rain is relentless.",
+      "spoken_text": "The rain is relentless.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0001",
+      "scene_id": "C39_S0001",
+      "filename": "WYTT_C39_V06_0001_C39_S0001_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "We can hardly see the road. ~ Sam drives slowly, leaning forward, gripping the steering wheel, squinting at the road ahead.",
+      "spoken_text": "We can hardly see the road. ~ Sam drives slowly, leaning forward, gripping the steering wheel, squinting at the road ahead.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0002",
+      "scene_id": "C39_S0002",
+      "filename": "WYTT_C39_V06_0002_C39_S0002_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "We inch forward—until Sam starts shaking.",
+      "spoken_text": "We inch forward—until Sam starts shaking.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: hesitant breath pause; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0003",
+      "scene_id": "C39_S0003",
+      "filename": "WYTT_C39_V06_0003_C39_S0003_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "She pulls the car over to the side of the road and parks.",
+      "spoken_text": "She pulls the car over to the side of the road and parks.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0004",
+      "scene_id": "C39_S0004",
+      "filename": "WYTT_C39_V06_0004_C39_S0004_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "We don’t make it far.",
+      "spoken_text": "We don’t make it far.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0005",
+      "scene_id": "C39_S0005",
+      "filename": "WYTT_C39_V06_0005_C39_S0005_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "We're just out of Halmoni’s driveway, right in front of the library.",
+      "spoken_text": "We're just out of Halmoni’s driveway, right in front of the library.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0006",
+      "scene_id": "C39_S0006",
+      "filename": "WYTT_C39_V06_0006_C39_S0006_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“What happened?”",
+      "spoken_text": "“What happened?”",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0007",
+      "scene_id": "C39_S0007",
+      "filename": "WYTT_C39_V06_0007_C39_S0007_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I ask.",
+      "spoken_text": "I ask.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0008",
+      "scene_id": "C39_S0008",
+      "filename": "WYTT_C39_V06_0008_C39_S0008_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "She’s still shaking.",
+      "spoken_text": "She’s still shaking.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0009",
+      "scene_id": "C39_S0009",
+      "filename": "WYTT_C39_V06_0009_C39_S0009_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "“I know Mom gets mad at me about\n\nnot driving, but every time I get in the car, I think about\n\nDad.”",
+      "spoken_text": "“I know Mom gets mad at me about not driving, but every time I get in the car, I think about Dad.”",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0010",
+      "scene_id": "C39_S0010",
+      "filename": "WYTT_C39_V06_0010_C39_S0010_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "We have to get to the hospital, and fast.",
+      "spoken_text": "We have to get to the hospital, and fast.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0011",
+      "scene_id": "C39_S0011",
+      "filename": "WYTT_C39_V06_0011_C39_S0011_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "But Sam won't\n\ndrive, and I won't force her to.",
+      "spoken_text": "But Sam won't drive, and I won't force her to.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0012",
+      "scene_id": "C39_S0012",
+      "filename": "WYTT_C39_V06_0012_C39_S0012_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Softly, so I can barely hear it, Sam says,",
+      "spoken_text": "Softly, so I can barely hear it, Sam says,",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
+        {
+          "type": "hushed_whisper",
+          "position": "inline",
+          "intensity": 0.6,
+          "note": "Close-mic hushed delivery, gentle breathiness"
+        }
+      ],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: hushed whisper; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0013",
+      "scene_id": "C39_S0013",
+      "filename": "WYTT_C39_V06_0013_C39_S0013_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "“I can't go through this again.",
+      "spoken_text": "“I can't go through this again.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0014",
+      "scene_id": "C39_S0014",
+      "filename": "WYTT_C39_V06_0014_C39_S0014_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "People always say someone lives on in your memory, but we can’t remember everything, and if we can’t keep the memory alive, then that’s it.",
+      "spoken_text": "People always say someone lives on in your memory, but we can’t remember everything, and if we can’t keep the memory alive, then that’s it.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0015",
+      "scene_id": "C39_S0015",
+      "filename": "WYTT_C39_V06_0015_C39_S0015_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "The person you loved is gone.”",
+      "spoken_text": "The person you loved is gone.”",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0016",
+      "scene_id": "C39_S0016",
+      "filename": "WYTT_C39_V06_0016_C39_S0016_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "What is left of someone when the memories fade? pq you carry a halmoni, or a dad, in your heart, even after you forget the stories—even if you never knew them?",
+      "spoken_text": "What is left of someone when the memories fade? pq you carry a halmoni, or a dad, in your heart, even after you forget the stories—even if you never knew them?",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: hesitant breath pause; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0017",
+      "scene_id": "C39_S0017",
+      "filename": "WYTT_C39_V06_0017_C39_S0017_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“l don’t remember Dad,”",
+      "spoken_text": "“l don’t remember Dad,”",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0018",
+      "scene_id": "C39_S0018",
+      "filename": "WYTT_C39_V06_0018_C39_S0018_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I tell her.",
+      "spoken_text": "I tell her.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0019",
+      "scene_id": "C39_S0019",
+      "filename": "WYTT_C39_V06_0019_C39_S0019_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "“But that’s not your fault.",
+      "spoken_text": "“But that’s not your fault.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0020",
+      "scene_id": "C39_S0020",
+      "filename": "WYTT_C39_V06_0020_C39_S0020_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "I'm the one who failed, because I was old enough to remember him.”",
+      "spoken_text": "I'm the one who failed, because I was old enough to remember him.”",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0021",
+      "scene_id": "C39_S0021",
+      "filename": "WYTT_C39_V06_0021_C39_S0021_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "She takes a shaky breath.",
+      "spoken_text": "She takes a shaky breath.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0022",
+      "scene_id": "C39_S0022",
+      "filename": "WYTT_C39_V06_0022_C39_S0022_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "“When Dad died, I made a list that I recited every night.",
+      "spoken_text": "“When Dad died, I made a list that I recited every night.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0023",
+      "scene_id": "C39_S0023",
+      "filename": "WYTT_C39_V06_0023_C39_S0023_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "The little things about him, you know?",
+      "spoken_text": "The little things about him, you know?",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0024",
+      "scene_id": "C39_S0024",
+      "filename": "WYTT_C39_V06_0024_C39_S0024_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "“Like, he cracked his knuckles constantly.",
+      "spoken_text": "“Like, he cracked his knuckles constantly.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0025",
+      "scene_id": "C39_S0025",
+      "filename": "WYTT_C39_V06_0025_C39_S0025_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "His eyes watered whenever he ate kimchi, but he still insisted on eating it.",
+      "spoken_text": "His eyes watered whenever he ate kimchi, but he still insisted on eating it.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0026",
+      "scene_id": "C39_S0026",
+      "filename": "WYTT_C39_V06_0026_C39_S0026_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "He read us his favorite picture books every night before bed, even when I got too old for them.”",
+      "spoken_text": "He read us his favorite picture books every night before bed, even when I got too old for them.”",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0027",
+      "scene_id": "C39_S0027",
+      "filename": "WYTT_C39_V06_0027_C39_S0027_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I stare at her.",
+      "spoken_text": "I stare at her.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0028",
+      "scene_id": "C39_S0028",
+      "filename": "WYTT_C39_V06_0028_C39_S0028_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "She’s never told me this before.",
+      "spoken_text": "She’s never told me this before.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0029",
+      "scene_id": "C39_S0029",
+      "filename": "WYTT_C39_V06_0029_C39_S0029_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "And I feel a flicker of recognition in my heart—like a tiger lifting its head inside me.",
+      "spoken_text": "And I feel a flicker of recognition in my heart—like a tiger lifting its head inside me.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: hesitant breath pause; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0030",
+      "scene_id": "C39_S0030",
+      "filename": "WYTT_C39_V06_0030_C39_S0030_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I remember Dad reading to us—If You Give a Mouse a Cookie, Where the Wild Things Are, Goodnight Moon.",
+      "spoken_text": "I remember Dad reading to us—If You Give a Mouse a Cookie, Where the Wild Things Are, Goodnight Moon.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: hesitant breath pause; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0031",
+      "scene_id": "C39_S0031",
+      "filename": "WYTT_C39_V06_0031_C39_S0031_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I feel the echo of his voice, lines from storybooks, hidden in my brain.",
+      "spoken_text": "I feel the echo of his voice, lines from storybooks, hidden in my brain.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0032",
+      "scene_id": "C39_S0032",
+      "filename": "WYTT_C39_V06_0032_C39_S0032_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Dad’s there, almost.",
+      "spoken_text": "Dad’s there, almost.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0033",
+      "scene_id": "C39_S0033",
+      "filename": "WYTT_C39_V06_0033_C39_S0033_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "“I was so afraid of forgetting something,”",
+      "spoken_text": "“I was so afraid of forgetting something,”",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0034",
+      "scene_id": "C39_S0034",
+      "filename": "WYTT_C39_V06_0034_C39_S0034_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Sam says, voice cracking.",
+      "spoken_text": "Sam says, voice cracking.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0035",
+      "scene_id": "C39_S0035",
+      "filename": "WYTT_C39_V06_0035_C39_S0035_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "“But of course I have.",
+      "spoken_text": "“But of course I have.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0036",
+      "scene_id": "C39_S0036",
+      "filename": "WYTT_C39_V06_0036_C39_S0036_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "I know I have.”",
+      "spoken_text": "I know I have.”",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0037",
+      "scene_id": "C39_S0037",
+      "filename": "WYTT_C39_V06_0037_C39_S0037_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“Why didn’t you tell me?",
+      "spoken_text": "“Why didn’t you tell me?",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0038",
+      "scene_id": "C39_S0038",
+      "filename": "WYTT_C39_V06_0038_C39_S0038_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "Why didn’t you share the list?”",
+      "spoken_text": "Why didn’t you share the list?”",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0039",
+      "scene_id": "C39_S0039",
+      "filename": "WYTT_C39_V06_0039_C39_S0039_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Maybe I could have known him, through Sam.",
+      "spoken_text": "Maybe I could have known him, through Sam.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0040",
+      "scene_id": "C39_S0040",
+      "filename": "WYTT_C39_V06_0040_C39_S0040_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I could have helped her remember him.",
+      "spoken_text": "I could have helped her remember him.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0041",
+      "scene_id": "C39_S0041",
+      "filename": "WYTT_C39_V06_0041_C39_S0041_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Then Sam, my fearless sister, my sister with the sharp teeth and sharper words—starts to cry.",
+      "spoken_text": "Then Sam, my fearless sister, my sister with the sharp teeth and sharper words—starts to cry.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [
+        {
+          "type": "tearful_tremble",
+          "position": "inline",
+          "intensity": 0.55,
+          "note": "Subtle vocal fragility and moisture; restrained emotion rather than loud sobbing"
+        },
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: tearful tremble, hesitant breath pause; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0042",
+      "scene_id": "C39_S0042",
+      "filename": "WYTT_C39_V06_0042_C39_S0042_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Soft first, a drizzle, then a storm.",
+      "spoken_text": "Soft first, a drizzle, then a storm.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0043",
+      "scene_id": "C39_S0043",
+      "filename": "WYTT_C39_V06_0043_C39_S0043_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "“I didn’t want to share.",
+      "spoken_text": "“I didn’t want to share.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0044",
+      "scene_id": "C39_S0044",
+      "filename": "WYTT_C39_V06_0044_C39_S0044_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "Like, if I told you all those Dad-stories, they’d disappear.",
+      "spoken_text": "Like, if I told you all those Dad-stories, they’d disappear.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0045",
+      "scene_id": "C39_S0045",
+      "filename": "WYTT_C39_V06_0045_C39_S0045_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "They wouldn’t be mine anymore.”",
+      "spoken_text": "They wouldn’t be mine anymore.”",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0046",
+      "scene_id": "C39_S0046",
+      "filename": "WYTT_C39_V06_0046_C39_S0046_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“Stories don’t belong to anybody,”",
+      "spoken_text": "“Stories don’t belong to anybody,”",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0047",
+      "scene_id": "C39_S0047",
+      "filename": "WYTT_C39_V06_0047_C39_S0047_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I say.",
+      "spoken_text": "I say.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0048",
+      "scene_id": "C39_S0048",
+      "filename": "WYTT_C39_V06_0048_C39_S0048_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“They’re meant to be told.”",
+      "spoken_text": "“They’re meant to be told.”",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0049",
+      "scene_id": "C39_S0049",
+      "filename": "WYTT_C39_V06_0049_C39_S0049_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Maybe it’s scary to tell stories and share their truths—but I’d rather face them than run.",
+      "spoken_text": "Maybe it’s scary to tell stories and share their truths—but I’d rather face them than run.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: hesitant breath pause; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0050",
+      "scene_id": "C39_S0050",
+      "filename": "WYTT_C39_V06_0050_C39_S0050_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I take a breath.",
+      "spoken_text": "I take a breath.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0051",
+      "scene_id": "C39_S0051",
+      "filename": "WYTT_C39_V06_0051_C39_S0051_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "It’s my turn to say a scary thing.",
+      "spoken_text": "It’s my turn to say a scary thing.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0052",
+      "scene_id": "C39_S0052",
+      "filename": "WYTT_C39_V06_0052_C39_S0052_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“I saw this tiger, and she spoke to me, and she told me she could heal Halmoni.",
+      "spoken_text": "“I saw this tiger, and she spoke to me, and she told me she could heal Halmoni.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0053",
+      "scene_id": "C39_S0053",
+      "filename": "WYTT_C39_V06_0053_C39_S0053_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "I really believed that the magic was real, but now I’m afraid that it wasn’t.",
+      "spoken_text": "I really believed that the magic was real, but now I’m afraid that it wasn’t.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0054",
+      "scene_id": "C39_S0054",
+      "filename": "WYTT_C39_V06_0054_C39_S0054_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "Maybe I was hoping too hard, and it was all just a mental stress reaction, like you said.",
+      "spoken_text": "Maybe I was hoping too hard, and it was all just a mental stress reaction, like you said.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0055",
+      "scene_id": "C39_S0055",
+      "filename": "WYTT_C39_V06_0055_C39_S0055_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "I thought I could be a hero, that I didn’t have to be a QAG anymore.”",
+      "spoken_text": "I thought I could be a hero, that I didn’t have to be a QAG anymore.”",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0056",
+      "scene_id": "C39_S0056",
+      "filename": "WYTT_C39_V06_0056_C39_S0056_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Sam wipes the black smudges from her face.",
+      "spoken_text": "Sam wipes the black smudges from her face.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0057",
+      "scene_id": "C39_S0057",
+      "filename": "WYTT_C39_V06_0057_C39_S0057_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "“The QAG thing . . . that was stupid.",
+      "spoken_text": "“The QAG thing . . . that was stupid.",
+      "emotion_preset": "defensive_sharp",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[defensive_sharp] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: hesitant breath pause; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0058",
+      "scene_id": "C39_S0058",
+      "filename": "WYTT_C39_V06_0058_C39_S0058_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "I shouldn’t have put that stereotype on you.",
+      "spoken_text": "I shouldn’t have put that stereotype on you.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0059",
+      "scene_id": "C39_S0059",
+      "filename": "WYTT_C39_V06_0059_C39_S0059_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "And I shouldn’t have said the tiger wasn’t real.",
+      "spoken_text": "And I shouldn’t have said the tiger wasn’t real.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0060",
+      "scene_id": "C39_S0060",
+      "filename": "WYTT_C39_V06_0060_C39_S0060_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "Maybe I was wrong.",
+      "spoken_text": "Maybe I was wrong.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0061",
+      "scene_id": "C39_S0061",
+      "filename": "WYTT_C39_V06_0061_C39_S0061_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "Maybe, somehow, it is real.",
+      "spoken_text": "Maybe, somehow, it is real.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0062",
+      "scene_id": "C39_S0062",
+      "filename": "WYTT_C39_V06_0062_C39_S0062_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "I want to believe that.",
+      "spoken_text": "I want to believe that.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0063",
+      "scene_id": "C39_S0063",
+      "filename": "WYTT_C39_V06_0063_C39_S0063_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "And maybe we have to believe.”",
+      "spoken_text": "And maybe we have to believe.”",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0064",
+      "scene_id": "C39_S0064",
+      "filename": "WYTT_C39_V06_0064_C39_S0064_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Her eyes shimmer with tears.",
+      "spoken_text": "Her eyes shimmer with tears.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [
+        {
+          "type": "tearful_tremble",
+          "position": "inline",
+          "intensity": 0.55,
+          "note": "Subtle vocal fragility and moisture; restrained emotion rather than loud sobbing"
+        }
+      ],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: tearful tremble; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0065",
+      "scene_id": "C39_S0065",
+      "filename": "WYTT_C39_V06_0065_C39_S0065_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "“That’s what I’ve always admired about you.",
+      "spoken_text": "“That’s what I’ve always admired about you.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0066",
+      "scene_id": "C39_S0066",
+      "filename": "WYTT_C39_V06_0066_C39_S0066_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "You don’t give up on magic.",
+      "spoken_text": "You don’t give up on magic.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0067",
+      "scene_id": "C39_S0067",
+      "filename": "WYTT_C39_V06_0067_C39_S0067_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "And I was wrong to tell you to.”",
+      "spoken_text": "And I was wrong to tell you to.”",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0068",
+      "scene_id": "C39_S0068",
+      "filename": "WYTT_C39_V06_0068_C39_S0068_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I stare out the windshield.",
+      "spoken_text": "I stare out the windshield.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0069",
+      "scene_id": "C39_S0069",
+      "filename": "WYTT_C39_V06_0069_C39_S0069_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "What would it Mean hope, now, at the very end?",
+      "spoken_text": "What would it Mean hope, now, at the very end?",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0070",
+      "scene_id": "C39_S0070",
+      "filename": "WYTT_C39_V06_0070_C39_S0070_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "When Sam can’t drive in the rain, and we're stuck, and Halmoni is dying and we cant get to her?",
+      "spoken_text": "When Sam can’t drive in the rain, and we're stuck, and Halmoni is dying and we cant get to her?",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0071",
+      "scene_id": "C39_S0071",
+      "filename": "WYTT_C39_V06_0071_C39_S0071_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "“Lily,”",
+      "spoken_text": "“Lily,”",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0072",
+      "scene_id": "C39_S0072",
+      "filename": "WYTT_C39_V06_0072_C39_S0072_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Sam says.",
+      "spoken_text": "Sam says.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0073",
+      "scene_id": "C39_S0073",
+      "filename": "WYTT_C39_V06_0073_C39_S0073_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "“Remember when you asked me about the tiger story?",
+      "spoken_text": "“Remember when you asked me about the tiger story?",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0074",
+      "scene_id": "C39_S0074",
+      "filename": "WYTT_C39_V06_0074_C39_S0074_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "About whether I would run?”",
+      "spoken_text": "About whether I would run?”",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0075",
+      "scene_id": "C39_S0075",
+      "filename": "WYTT_C39_V06_0075_C39_S0075_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I close my eyes and nod.",
+      "spoken_text": "I close my eyes and nod.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0076",
+      "scene_id": "C39_S0076",
+      "filename": "WYTT_C39_V06_0076_C39_S0076_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "“I want you to know, whenever we can’t run, whenever you have to stand and face it—I'll be here.",
+      "spoken_text": "“I want you to know, whenever we can’t run, whenever you have to stand and face it—I'll be here.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[tearful_soft] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: slow, lingering; vocal cues: hesitant breath pause; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0077",
+      "scene_id": "C39_S0077",
+      "filename": "WYTT_C39_V06_0077_C39_S0077_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "I'll stanq with you.”",
+      "spoken_text": "I'll stanq with you.”",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0078",
+      "scene_id": "C39_S0078",
+      "filename": "WYTT_C39_V06_0078_C39_S0078_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I get that filled-up feeling.",
+      "spoken_text": "I get that filled-up feeling.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0079",
+      "scene_id": "C39_S0079",
+      "filename": "WYTT_C39_V06_0079_C39_S0079_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "We are the sun and the moon, ready to be brave.",
+      "spoken_text": "We are the sun and the moon, ready to be brave.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0080",
+      "scene_id": "C39_S0080",
+      "filename": "WYTT_C39_V06_0080_C39_S0080_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "And sometimes, believing is the bravest thing of all.",
+      "spoken_text": "And sometimes, believing is the bravest thing of all.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0081",
+      "scene_id": "C39_S0081",
+      "filename": "WYTT_C39_V06_0081_C39_S0081_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "But none of that matters.",
+      "spoken_text": "But none of that matters.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0082",
+      "scene_id": "C39_S0082",
+      "filename": "WYTT_C39_V06_0082_C39_S0082_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Sam can’t drive in the rain, so we're stuck.",
+      "spoken_text": "Sam can’t drive in the rain, so we're stuck.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0083",
+      "scene_id": "C39_S0083",
+      "filename": "WYTT_C39_V06_0083_C39_S0083_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Halmoni is dying and we can’t get to her.",
+      "spoken_text": "Halmoni is dying and we can’t get to her.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0084",
+      "scene_id": "C39_S0084",
+      "filename": "WYTT_C39_V06_0084_C39_S0084_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Yes, we're trapped, but then something surfaces in my memory.",
+      "spoken_text": "Yes, we're trapped, but then something surfaces in my memory.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C39_0085",
+      "scene_id": "C39_S0085",
+      "filename": "WYTT_C39_V06_0085_C39_S0085_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I have an idea.",
+      "spoken_text": "I have an idea.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 1800,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_relentless_rain_indoors",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    }
+  ]
+}

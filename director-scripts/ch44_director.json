@@ -1,0 +1,1186 @@
+{
+  "schema_version": "V07-DIRECTORS-CUT",
+  "chapter": 44,
+  "title": "Chapter 44",
+  "emotional_arc": "Peaceful hospital room after the story — Halmoni smiling, gentle sighs, quiet bravery with Mom",
+  "default_ambience": "amb_hospital_room_warm",
+  "voice_bible_url": "https://kingspledu.github.io/when-you-trap-a-tiger-story-reader/voice-consistency/voice_bible.json",
+  "stats": {
+    "utterances": 47,
+    "speakers": {
+      "lily": 42,
+      "mom": 5
+    },
+    "emotions": {
+      "tearful_soft": 46,
+      "whisper_tender": 1
+    },
+    "paralinguistic_utterances": 5,
+    "sfx_triggered_utterances": 0
+  },
+  "utterances": [
+    {
+      "id": "C44_0000",
+      "scene_id": "C44_S0000",
+      "filename": "WYTT_C44_V06_0000_C44_S0000_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "When I finish my story, Halmoni is smiling.",
+      "spoken_text": "When I finish my story, Halmoni is smiling.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Peaceful hospital room after the story — Halmoni smiling, gentle sighs, quiet bravery with Mom.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C44_0001",
+      "scene_id": "C44_S0001",
+      "filename": "WYTT_C44_V06_0001_C44_S0001_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Her eyes are closed and her pulse flutters, barely anything anymore.",
+      "spoken_text": "Her eyes are closed and her pulse flutters, barely anything anymore.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Peaceful hospital room after the story — Halmoni smiling, gentle sighs, quiet bravery with Mom.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C44_0002",
+      "scene_id": "C44_S0002",
+      "filename": "WYTT_C44_V06_0002_C44_S0002_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“I love you,”",
+      "spoken_text": "“I love you,”",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Peaceful hospital room after the story — Halmoni smiling, gentle sighs, quiet bravery with Mom.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C44_0003",
+      "scene_id": "C44_S0003",
+      "filename": "WYTT_C44_V06_0003_C44_S0003_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I tell her..",
+      "spoken_text": "I tell her..",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Peaceful hospital room after the story — Halmoni smiling, gentle sighs, quiet bravery with Mom.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C44_0004",
+      "scene_id": "C44_S0004",
+      "filename": "WYTT_C44_V06_0004_C44_S0004_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I squeeze one of Halmoni’s hands.",
+      "spoken_text": "I squeeze one of Halmoni’s hands.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Peaceful hospital room after the story — Halmoni smiling, gentle sighs, quiet bravery with Mom.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C44_0005",
+      "scene_id": "C44_S0005",
+      "filename": "WYTT_C44_V06_0005_C44_S0005_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Sam squeezes the other.",
+      "spoken_text": "Sam squeezes the other.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Peaceful hospital room after the story — Halmoni smiling, gentle sighs, quiet bravery with Mom.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C44_0006",
+      "scene_id": "C44_S0006",
+      "filename": "WYTT_C44_V06_0006_C44_S0006_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Mom strokes her hair.",
+      "spoken_text": "Mom strokes her hair.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Peaceful hospital room after the story — Halmoni smiling, gentle sighs, quiet bravery with Mom.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C44_0007",
+      "scene_id": "C44_S0007",
+      "filename": "WYTT_C44_V06_0007_C44_S0007_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "This is the end.",
+      "spoken_text": "This is the end.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Peaceful hospital room after the story — Halmoni smiling, gentle sighs, quiet bravery with Mom.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C44_0008",
+      "scene_id": "C44_S0008",
+      "filename": "WYTT_C44_V06_0008_C44_S0008_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "But it doesn’t happen right away, not like in the movies.",
+      "spoken_text": "But it doesn’t happen right away, not like in the movies.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Peaceful hospital room after the story — Halmoni smiling, gentle sighs, quiet bravery with Mom.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C44_0009",
+      "scene_id": "C44_S0009",
+      "filename": "WYTT_C44_V06_0009_C44_S0009_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Over the next few hours, her breath becomes softer and softer.",
+      "spoken_text": "Over the next few hours, her breath becomes softer and softer.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Peaceful hospital room after the story — Halmoni smiling, gentle sighs, quiet bravery with Mom.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C44_0010",
+      "scene_id": "C44_S0010",
+      "filename": "WYTT_C44_V06_0010_C44_S0010_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "We watch as she fades.",
+      "spoken_text": "We watch as she fades.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Peaceful hospital room after the story — Halmoni smiling, gentle sighs, quiet bravery with Mom.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C44_0011",
+      "scene_id": "C44_S0011",
+      "filename": "WYTT_C44_V06_0011_C44_S0011_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“The stories were supposed to save her,”",
+      "spoken_text": "“The stories were supposed to save her,”",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Peaceful hospital room after the story — Halmoni smiling, gentle sighs, quiet bravery with Mom.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C44_0012",
+      "scene_id": "C44_S0012",
+      "filename": "WYTT_C44_V06_0012_C44_S0012_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I say in a small voice.",
+      "spoken_text": "I say in a small voice.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Peaceful hospital room after the story — Halmoni smiling, gentle sighs, quiet bravery with Mom.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C44_0013",
+      "scene_id": "C44_S0013",
+      "filename": "WYTT_C44_V06_0013_C44_S0013_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Mom makes a noise, and when I look at her, there are tears in her eyes.",
+      "spoken_text": "Mom makes a noise, and when I look at her, there are tears in her eyes.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [
+        {
+          "type": "tearful_tremble",
+          "position": "inline",
+          "intensity": 0.55,
+          "note": "Subtle vocal fragility and moisture; restrained emotion rather than loud sobbing"
+        }
+      ],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: tearful tremble; scene context: Peaceful hospital room after the story — Halmoni smiling, gentle sighs, quiet bravery with Mom.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C44_0014",
+      "scene_id": "C44_S0014",
+      "filename": "WYTT_C44_V06_0014_C44_S0014_MOM.wav",
+      "speaker_id": "mom",
+      "speaker_raw": "Joan / Mom",
+      "kind": "dialogue",
+      "display_text": "“They did save her, Lily.",
+      "spoken_text": "“They did save her, Lily.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] soft, soothing, maternal warmth (warm mezzo-soprano) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Peaceful hospital room after the story — Halmoni smiling, gentle sighs, quiet bravery with Mom.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C44_0015",
+      "scene_id": "C44_S0015",
+      "filename": "WYTT_C44_V06_0015_C44_S0015_MOM.wav",
+      "speaker_id": "mom",
+      "speaker_raw": "Joan / Mom",
+      "kind": "dialogue",
+      "display_text": "They reminded her that the world is big.",
+      "spoken_text": "They reminded her that the world is big.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] soft, soothing, maternal warmth (warm mezzo-soprano) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Peaceful hospital room after the story — Halmoni smiling, gentle sighs, quiet bravery with Mom.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C44_0016",
+      "scene_id": "C44_S0016",
+      "filename": "WYTT_C44_V06_0016_C44_S0016_MOM.wav",
+      "speaker_id": "mom",
+      "speaker_raw": "Joan / Mom",
+      "kind": "dialogue",
+      "display_text": "That she could be anything, That she was everything to us.”",
+      "spoken_text": "That she could be anything, That she was everything to us.”",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] soft, soothing, maternal warmth (warm mezzo-soprano) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Peaceful hospital room after the story — Halmoni smiling, gentle sighs, quiet bravery with Mom.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C44_0017",
+      "scene_id": "C44_S0017",
+      "filename": "WYTT_C44_V06_0017_C44_S0017_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Halmoni looks so pale, lying on the bed.",
+      "spoken_text": "Halmoni looks so pale, lying on the bed.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Peaceful hospital room after the story — Halmoni smiling, gentle sighs, quiet bravery with Mom.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C44_0018",
+      "scene_id": "C44_S0018",
+      "filename": "WYTT_C44_V06_0018_C44_S0018_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "So help. less.",
+      "spoken_text": "So help. less.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Peaceful hospital room after the story — Halmoni smiling, gentle sighs, quiet bravery with Mom.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C44_0019",
+      "scene_id": "C44_S0019",
+      "filename": "WYTT_C44_V06_0019_C44_S0019_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“I'm scared,”",
+      "spoken_text": "“I'm scared,”",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Peaceful hospital room after the story — Halmoni smiling, gentle sighs, quiet bravery with Mom.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C44_0020",
+      "scene_id": "C44_S0020",
+      "filename": "WYTT_C44_V06_0020_C44_S0020_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I say.",
+      "spoken_text": "I say.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Peaceful hospital room after the story — Halmoni smiling, gentle sighs, quiet bravery with Mom.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C44_0021",
+      "scene_id": "C44_S0021",
+      "filename": "WYTT_C44_V06_0021_C44_S0021_MOM.wav",
+      "speaker_id": "mom",
+      "speaker_raw": "Joan / Mom",
+      "kind": "dialogue",
+      "display_text": "“I know,”",
+      "spoken_text": "“I know,”",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] soft, soothing, maternal warmth (warm mezzo-soprano) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Peaceful hospital room after the story — Halmoni smiling, gentle sighs, quiet bravery with Mom.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C44_0022",
+      "scene_id": "C44_S0022",
+      "filename": "WYTT_C44_V06_0022_C44_S0022_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Mom says,",
+      "spoken_text": "Mom says,",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Peaceful hospital room after the story — Halmoni smiling, gentle sighs, quiet bravery with Mom.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C44_0023",
+      "scene_id": "C44_S0023",
+      "filename": "WYTT_C44_V06_0023_C44_S0023_MOM.wav",
+      "speaker_id": "mom",
+      "speaker_raw": "Joan / Mom",
+      "kind": "dialogue",
+      "display_text": "“but you're not alone.”",
+      "spoken_text": "“but you're not alone.”",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] soft, soothing, maternal warmth (warm mezzo-soprano) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Peaceful hospital room after the story — Halmoni smiling, gentle sighs, quiet bravery with Mom.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C44_0024",
+      "scene_id": "C44_S0024",
+      "filename": "WYTT_C44_V06_0024_C44_S0024_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Sam reaches up to unclasp the pendant.",
+      "spoken_text": "Sam reaches up to unclasp the pendant.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Peaceful hospital room after the story — Halmoni smiling, gentle sighs, quiet bravery with Mom.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C44_0025",
+      "scene_id": "C44_S0025",
+      "filename": "WYTT_C44_V06_0025_C44_S0025_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "She takes it in her palm, presses it into mine, and intertwines our fingers.",
+      "spoken_text": "She takes it in her palm, presses it into mine, and intertwines our fingers.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Peaceful hospital room after the story — Halmoni smiling, gentle sighs, quiet bravery with Mom.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C44_0026",
+      "scene_id": "C44_S0026",
+      "filename": "WYTT_C44_V06_0026_C44_S0026_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Together we hold our little piece of magic—our piece of Halmoni.",
+      "spoken_text": "Together we hold our little piece of magic—our piece of Halmoni.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: hesitant breath pause; scene context: Peaceful hospital room after the story — Halmoni smiling, gentle sighs, quiet bravery with Mom.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C44_0027",
+      "scene_id": "C44_S0027",
+      "filename": "WYTT_C44_V06_0027_C44_S0027_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“It's okay,”",
+      "spoken_text": "“It's okay,”",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Peaceful hospital room after the story — Halmoni smiling, gentle sighs, quiet bravery with Mom.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C44_0028",
+      "scene_id": "C44_S0028",
+      "filename": "WYTT_C44_V06_0028_C44_S0028_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I whisper, leaning so close to Halmoni that my lips brush her ear.",
+      "spoken_text": "I whisper, leaning so close to Halmoni that my lips brush her ear.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
+        {
+          "type": "hushed_whisper",
+          "position": "inline",
+          "intensity": 0.6,
+          "note": "Close-mic hushed delivery, gentle breathiness"
+        }
+      ],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: hushed whisper; scene context: Peaceful hospital room after the story — Halmoni smiling, gentle sighs, quiet bravery with Mom.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C44_0029",
+      "scene_id": "C44_S0029",
+      "filename": "WYTT_C44_V06_0029_C44_S0029_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I close my eyes and breathe.",
+      "spoken_text": "I close my eyes and breathe.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Peaceful hospital room after the story — Halmoni smiling, gentle sighs, quiet bravery with Mom.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C44_0030",
+      "scene_id": "C44_S0030",
+      "filename": "WYTT_C44_V06_0030_C44_S0030_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Sometimes, the bravest thing is to stop running.",
+      "spoken_text": "Sometimes, the bravest thing is to stop running.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Peaceful hospital room after the story — Halmoni smiling, gentle sighs, quiet bravery with Mom.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C44_0031",
+      "scene_id": "C44_S0031",
+      "filename": "WYTT_C44_V06_0031_C44_S0031_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“It’s okay if you go.",
+      "spoken_text": "“It’s okay if you go.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Peaceful hospital room after the story — Halmoni smiling, gentle sighs, quiet bravery with Mom.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C44_0032",
+      "scene_id": "C44_S0032",
+      "filename": "WYTT_C44_V06_0032_C44_S0032_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "We will be all right.”",
+      "spoken_text": "We will be all right.”",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Peaceful hospital room after the story — Halmoni smiling, gentle sighs, quiet bravery with Mom.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C44_0033",
+      "scene_id": "C44_S0033",
+      "filename": "WYTT_C44_V06_0033_C44_S0033_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I don’t know, for sure, if she hears me.",
+      "spoken_text": "I don’t know, for sure, if she hears me.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Peaceful hospital room after the story — Halmoni smiling, gentle sighs, quiet bravery with Mom.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C44_0034",
+      "scene_id": "C44_S0034",
+      "filename": "WYTT_C44_V06_0034_C44_S0034_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "But I think she does.",
+      "spoken_text": "But I think she does.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Peaceful hospital room after the story — Halmoni smiling, gentle sighs, quiet bravery with Mom.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C44_0035",
+      "scene_id": "C44_S0035",
+      "filename": "WYTT_C44_V06_0035_C44_S0035_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "The room seems to sigh in relief.",
+      "spoken_text": "The room seems to sigh in relief.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [
+        {
+          "type": "gentle_sigh",
+          "position": "before",
+          "intensity": 0.45,
+          "note": "Soft audible exhale before speaking"
+        }
+      ],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: gentle sigh; scene context: Peaceful hospital room after the story — Halmoni smiling, gentle sighs, quiet bravery with Mom.",
+      "pacing": {
+        "pause_before_ms": 180,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C44_0036",
+      "scene_id": "C44_S0036",
+      "filename": "WYTT_C44_V06_0036_C44_S0036_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I look up, and the world outside is dark, but through the window, two small spots of light blink back at me.",
+      "spoken_text": "I look up, and the world outside is dark, but through the window, two small spots of light blink back at me.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Peaceful hospital room after the story — Halmoni smiling, gentle sighs, quiet bravery with Mom.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C44_0037",
+      "scene_id": "C44_S0037",
+      "filename": "WYTT_C44_V06_0037_C44_S0037_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "It's hard to see.",
+      "spoken_text": "It's hard to see.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Peaceful hospital room after the story — Halmoni smiling, gentle sighs, quiet bravery with Mom.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C44_0038",
+      "scene_id": "C44_S0038",
+      "filename": "WYTT_C44_V06_0038_C44_S0038_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "It’s hard to know for sure.",
+      "spoken_text": "It’s hard to know for sure.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Peaceful hospital room after the story — Halmoni smiling, gentle sighs, quiet bravery with Mom.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C44_0039",
+      "scene_id": "C44_S0039",
+      "filename": "WYTT_C44_V06_0039_C44_S0039_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "It could be the reflection of the machines inside, or it could be tiger eyes, staring back at me.",
+      "spoken_text": "It could be the reflection of the machines inside, or it could be tiger eyes, staring back at me.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Peaceful hospital room after the story — Halmoni smiling, gentle sighs, quiet bravery with Mom.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C44_0040",
+      "scene_id": "C44_S0040",
+      "filename": "WYTT_C44_V06_0040_C44_S0040_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I watch them, my heart clenching tight like a little fist. } And then they disappear, blinking closed.",
+      "spoken_text": "I watch them, my heart clenching tight like a little fist. } And then they disappear, blinking closed.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Peaceful hospital room after the story — Halmoni smiling, gentle sighs, quiet bravery with Mom.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C44_0041",
+      "scene_id": "C44_S0041",
+      "filename": "WYTT_C44_V06_0041_C44_S0041_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Something opens up inside me, a hole that wasn’t there before.",
+      "spoken_text": "Something opens up inside me, a hole that wasn’t there before.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Peaceful hospital room after the story — Halmoni smiling, gentle sighs, quiet bravery with Mom.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C44_0042",
+      "scene_id": "C44_S0042",
+      "filename": "WYTT_C44_V06_0042_C44_S0042_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "An emptiness and a loss, but also . . . space.",
+      "spoken_text": "An emptiness and a loss, but also . . . space.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: hesitant breath pause; scene context: Peaceful hospital room after the story — Halmoni smiling, gentle sighs, quiet bravery with Mom.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C44_0043",
+      "scene_id": "C44_S0043",
+      "filename": "WYTT_C44_V06_0043_C44_S0043_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "An open jar, a release.",
+      "spoken_text": "An open jar, a release.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Peaceful hospital room after the story — Halmoni smiling, gentle sighs, quiet bravery with Mom.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C44_0044",
+      "scene_id": "C44_S0044",
+      "filename": "WYTT_C44_V06_0044_C44_S0044_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I lean my head against Halmoni’s heart, and I sit in that small room with my family.",
+      "spoken_text": "I lean my head against Halmoni’s heart, and I sit in that small room with my family.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Peaceful hospital room after the story — Halmoni smiling, gentle sighs, quiet bravery with Mom.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C44_0045",
+      "scene_id": "C44_S0045",
+      "filename": "WYTT_C44_V06_0045_C44_S0045_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "When Halmoni finally does go, I know she’s ready.",
+      "spoken_text": "When Halmoni finally does go, I know she’s ready.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Peaceful hospital room after the story — Halmoni smiling, gentle sighs, quiet bravery with Mom.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C44_0046",
+      "scene_id": "C44_S0046",
+      "filename": "WYTT_C44_V06_0046_C44_S0046_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "She has always been brave.",
+      "spoken_text": "She has always been brave.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Peaceful hospital room after the story — Halmoni smiling, gentle sighs, quiet bravery with Mom.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 1800,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_warm",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    }
+  ]
+}

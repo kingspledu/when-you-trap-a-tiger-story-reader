@@ -1,0 +1,1814 @@
+{
+  "schema_version": "V07-DIRECTORS-CUT",
+  "chapter": 42,
+  "title": "Chapter 42",
+  "emotional_arc": "Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story",
+  "default_ambience": "amb_hospital_room_quiet",
+  "voice_bible_url": "https://kingspledu.github.io/when-you-trap-a-tiger-story-reader/voice-consistency/voice_bible.json",
+  "stats": {
+    "utterances": 71,
+    "speakers": {
+      "lily": 41,
+      "hospital_nurse": 4,
+      "mom": 6,
+      "halmoni": 20
+    },
+    "emotions": {
+      "whisper_tender": 67,
+      "tense_urgent": 2,
+      "tearful_soft": 1,
+      "warm_chuckle": 1
+    },
+    "paralinguistic_utterances": 11,
+    "sfx_triggered_utterances": 2
+  },
+  "utterances": [
+    {
+      "id": "C42_0000",
+      "scene_id": "C42_S0000",
+      "filename": "WYTT_C42_V06_0000_C42_S0000_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "The nurse leads me down the white hallways again, and I have to hurry to keep up with her.",
+      "spoken_text": "The nurse leads me down the white hallways again, and I have to hurry to keep up with her.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 180,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": "sfx_footsteps_hallway",
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0001",
+      "scene_id": "C42_S0001",
+      "filename": "WYTT_C42_V06_0001_C42_S0001_NURSE.wav",
+      "speaker_id": "hospital_nurse",
+      "speaker_raw": "Hospital nurse",
+      "kind": "dialogue",
+      "display_text": "“I'm really sorry,”",
+      "spoken_text": "“I'm really sorry,”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] crisp, attentive, polite, quiet clinical poise (clear mid-range) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0002",
+      "scene_id": "C42_S0002",
+      "filename": "WYTT_C42_V06_0002_C42_S0002_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "she says once we reach the door.",
+      "spoken_text": "she says once we reach the door.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0003",
+      "scene_id": "C42_S0003",
+      "filename": "WYTT_C42_V06_0003_C42_S0003_NURSE.wav",
+      "speaker_id": "hospital_nurse",
+      "speaker_raw": "Hospital nurse",
+      "kind": "dialogue",
+      "display_text": "“I still remember when I said goodbye to my grandmother.",
+      "spoken_text": "“I still remember when I said goodbye to my grandmother.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] crisp, attentive, polite, quiet clinical poise (clear mid-range) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0004",
+      "scene_id": "C42_S0004",
+      "filename": "WYTT_C42_V06_0004_C42_S0004_NURSE.wav",
+      "speaker_id": "hospital_nurse",
+      "speaker_raw": "Hospital nurse",
+      "kind": "dialogue",
+      "display_text": "It’s so hard.",
+      "spoken_text": "It’s so hard.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] crisp, attentive, polite, quiet clinical poise (clear mid-range) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0005",
+      "scene_id": "C42_S0005",
+      "filename": "WYTT_C42_V06_0005_C42_S0005_NURSE.wav",
+      "speaker_id": "hospital_nurse",
+      "speaker_raw": "Hospital nurse",
+      "kind": "dialogue",
+      "display_text": "But I'm praying for you, honey.”",
+      "spoken_text": "But I'm praying for you, honey.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] crisp, attentive, polite, quiet clinical poise (clear mid-range) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0006",
+      "scene_id": "C42_S0006",
+      "filename": "WYTT_C42_V06_0006_C42_S0006_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "i\n\nMom sees us and runs over.",
+      "spoken_text": "i Mom sees us and runs over.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0007",
+      "scene_id": "C42_S0007",
+      "filename": "WYTT_C42_V06_0007_C42_S0007_MOM.wav",
+      "speaker_id": "mom",
+      "speaker_raw": "Joan / Mom",
+      "kind": "dialogue",
+      "display_text": "“Lily.",
+      "spoken_text": "“Lily.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] soft, soothing, maternal warmth (warm mezzo-soprano) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0008",
+      "scene_id": "C42_S0008",
+      "filename": "WYTT_C42_V06_0008_C42_S0008_MOM.wav",
+      "speaker_id": "mom",
+      "speaker_raw": "Joan / Mom",
+      "kind": "dialogue",
+      "display_text": "You scared me!",
+      "spoken_text": "You scared me!",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [
+        {
+          "type": "urgent_projection",
+          "position": "inline",
+          "intensity": 0.75,
+          "note": "Elevated vocal projection and sharp urgency"
+        }
+      ],
+      "act4_direction": "[tense_urgent] soft, soothing, maternal warmth (warm mezzo-soprano) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: urgent projection; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0009",
+      "scene_id": "C42_S0009",
+      "filename": "WYTT_C42_V06_0009_C42_S0009_MOM.wav",
+      "speaker_id": "mom",
+      "speaker_raw": "Joan / Mom",
+      "kind": "dialogue",
+      "display_text": "You can’t run off like that!",
+      "spoken_text": "You can’t run off like that!",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [
+        {
+          "type": "urgent_projection",
+          "position": "inline",
+          "intensity": 0.75,
+          "note": "Elevated vocal projection and sharp urgency"
+        }
+      ],
+      "act4_direction": "[tense_urgent] soft, soothing, maternal warmth (warm mezzo-soprano) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: urgent projection; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0010",
+      "scene_id": "C42_S0010",
+      "filename": "WYTT_C42_V06_0010_C42_S0010_MOM.wav",
+      "speaker_id": "mom",
+      "speaker_raw": "Joan / Mom",
+      "kind": "dialogue",
+      "display_text": "Especially not now.”",
+      "spoken_text": "Especially not now.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] soft, soothing, maternal warmth (warm mezzo-soprano) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0011",
+      "scene_id": "C42_S0011",
+      "filename": "WYTT_C42_V06_0011_C42_S0011_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "She pulls my head toward her and breathes me in.",
+      "spoken_text": "She pulls my head toward her and breathes me in.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0012",
+      "scene_id": "C42_S0012",
+      "filename": "WYTT_C42_V06_0012_C42_S0012_MOM.wav",
+      "speaker_id": "mom",
+      "speaker_raw": "Joan / Mom",
+      "kind": "dialogue",
+      "display_text": "“Okay.",
+      "spoken_text": "“Okay.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] soft, soothing, maternal warmth (warm mezzo-soprano) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0013",
+      "scene_id": "C42_S0013",
+      "filename": "WYTT_C42_V06_0013_C42_S0013_MOM.wav",
+      "speaker_id": "mom",
+      "speaker_raw": "Joan / Mom",
+      "kind": "dialogue",
+      "display_text": "Halmoni wants to talk to you.”",
+      "spoken_text": "Halmoni wants to talk to you.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] soft, soothing, maternal warmth (warm mezzo-soprano) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0014",
+      "scene_id": "C42_S0014",
+      "filename": "WYTT_C42_V06_0014_C42_S0014_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "My mind swirls with the tiger's words.",
+      "spoken_text": "My mind swirls with the tiger's words.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0015",
+      "scene_id": "C42_S0015",
+      "filename": "WYTT_C42_V06_0015_C42_S0015_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I take a breath and I step inside, toward Halmoni.",
+      "spoken_text": "I take a breath and I step inside, toward Halmoni.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0016",
+      "scene_id": "C42_S0016",
+      "filename": "WYTT_C42_V06_0016_C42_S0016_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Sam stands.",
+      "spoken_text": "Sam stands.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0017",
+      "scene_id": "C42_S0017",
+      "filename": "WYTT_C42_V06_0017_C42_S0017_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "She doesn’t bother wiping away tears, but she rubs my arm as she passes and leaves the room.",
+      "spoken_text": "She doesn’t bother wiping away tears, but she rubs my arm as she passes and leaves the room.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [
+        {
+          "type": "tearful_tremble",
+          "position": "inline",
+          "intensity": 0.55,
+          "note": "Subtle vocal fragility and moisture; restrained emotion rather than loud sobbing"
+        }
+      ],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: tearful tremble; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0018",
+      "scene_id": "C42_S0018",
+      "filename": "WYTT_C42_V06_0018_C42_S0018_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Then it’s just me and Halmoni and the hospital machines, ‘beeping next to us.",
+      "spoken_text": "Then it’s just me and Halmoni and the hospital machines, ‘beeping next to us.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 180,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": "sfx_hospital_monitor_soft_beep",
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0019",
+      "scene_id": "C42_S0019",
+      "filename": "WYTT_C42_V06_0019_C42_S0019_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I half-moon my palms with my fingernails, and I sit op, the gray hospital chair beside the bed.",
+      "spoken_text": "I half-moon my palms with my fingernails, and I sit op, the gray hospital chair beside the bed.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0020",
+      "scene_id": "C42_S0020",
+      "filename": "WYTT_C42_V06_0020_C42_S0020_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "It's scratchy, ang the fabric skritch-skritches against my thighs.",
+      "spoken_text": "It's scratchy, ang the fabric skritch-skritches against my thighs.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0021",
+      "scene_id": "C42_S0021",
+      "filename": "WYTT_C42_V06_0021_C42_S0021_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "“Lily Bean.”",
+      "spoken_text": "“Lily Bean.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0022",
+      "scene_id": "C42_S0022",
+      "filename": "WYTT_C42_V06_0022_C42_S0022_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Halmoni’s hand twitches in a way that seems almost inhuman.",
+      "spoken_text": "Halmoni’s hand twitches in a way that seems almost inhuman.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0023",
+      "scene_id": "C42_S0023",
+      "filename": "WYTT_C42_V06_0023_C42_S0023_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "That seems wrong.",
+      "spoken_text": "That seems wrong.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0024",
+      "scene_id": "C42_S0024",
+      "filename": "WYTT_C42_V06_0024_C42_S0024_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "And I'm scared and sad, and a piece of me wants to turn away.",
+      "spoken_text": "And I'm scared and sad, and a piece of me wants to turn away.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0025",
+      "scene_id": "C42_S0025",
+      "filename": "WYTT_C42_V06_0025_C42_S0025_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "But I grab her hand, and those feelings don’t disappear, and I realize there's love there, too, and that’s stronger than anything else.",
+      "spoken_text": "But I grab her hand, and those feelings don’t disappear, and I realize there's love there, too, and that’s stronger than anything else.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0026",
+      "scene_id": "C42_S0026",
+      "filename": "WYTT_C42_V06_0026_C42_S0026_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "“I am seeing the truth,”",
+      "spoken_text": "“I am seeing the truth,”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0027",
+      "scene_id": "C42_S0027",
+      "filename": "WYTT_C42_V06_0027_C42_S0027_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Halmoni says.",
+      "spoken_text": "Halmoni says.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0028",
+      "scene_id": "C42_S0028",
+      "filename": "WYTT_C42_V06_0028_C42_S0028_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "“I see my mother.",
+      "spoken_text": "“I see my mother.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0029",
+      "scene_id": "C42_S0029",
+      "filename": "WYTT_C42_V06_0029_C42_S0029_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "My umma.",
+      "spoken_text": "My umma.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0030",
+      "scene_id": "C42_S0030",
+      "filename": "WYTT_C42_V06_0030_C42_S0030_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "She finally find me.”",
+      "spoken_text": "She finally find me.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0031",
+      "scene_id": "C42_S0031",
+      "filename": "WYTT_C42_V06_0031_C42_S0031_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“Halmoni,”",
+      "spoken_text": "“Halmoni,”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0032",
+      "scene_id": "C42_S0032",
+      "filename": "WYTT_C42_V06_0032_C42_S0032_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I whisper,",
+      "spoken_text": "I whisper,",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
+        {
+          "type": "hushed_whisper",
+          "position": "inline",
+          "intensity": 0.6,
+          "note": "Close-mic hushed delivery, gentle breathiness"
+        }
+      ],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: hushed whisper; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0033",
+      "scene_id": "C42_S0033",
+      "filename": "WYTT_C42_V06_0033_C42_S0033_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“I think I saw her, too.”",
+      "spoken_text": "“I think I saw her, too.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
+        {
+          "type": "hushed_whisper",
+          "position": "inline",
+          "intensity": 0.6,
+          "note": "Close-mic hushed delivery, gentle breathiness"
+        }
+      ],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: hushed whisper; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0034",
+      "scene_id": "C42_S0034",
+      "filename": "WYTT_C42_V06_0034_C42_S0034_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Halmoni smiles.",
+      "spoken_text": "Halmoni smiles.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0035",
+      "scene_id": "C42_S0035",
+      "filename": "WYTT_C42_V06_0035_C42_S0035_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "“You always see, Little Egg.",
+      "spoken_text": "“You always see, Little Egg.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [
+        {
+          "type": "smiling_voice",
+          "position": "before",
+          "intensity": 0.35,
+          "note": "Warm smile carried into the start of the spoken line"
+        }
+      ],
+      "act4_direction": "[warm_chuckle] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: steady, conversational; vocal cues: smiling voice; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 180,
+        "pause_after_ms": 320,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0036",
+      "scene_id": "C42_S0036",
+      "filename": "WYTT_C42_V06_0036_C42_S0036_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "That is you power.”",
+      "spoken_text": "That is you power.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0037",
+      "scene_id": "C42_S0037",
+      "filename": "WYTT_C42_V06_0037_C42_S0037_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "My chest hurts, but I squeeze her hand, tracing her life line with my thumb.",
+      "spoken_text": "My chest hurts, but I squeeze her hand, tracing her life line with my thumb.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0038",
+      "scene_id": "C42_S0038",
+      "filename": "WYTT_C42_V06_0038_C42_S0038_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "“All my life, I spend so much time, so much energy, hiding my heart.",
+      "spoken_text": "“All my life, I spend so much time, so much energy, hiding my heart.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0039",
+      "scene_id": "C42_S0039",
+      "filename": "WYTT_C42_V06_0039_C42_S0039_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "I am scare of tigers.",
+      "spoken_text": "I am scare of tigers.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0040",
+      "scene_id": "C42_S0040",
+      "filename": "WYTT_C42_V06_0040_C42_S0040_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "But more, I am scare of the tiger in me,”",
+      "spoken_text": "But more, I am scare of the tiger in me,”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0041",
+      "scene_id": "C42_S0041",
+      "filename": "WYTT_C42_V06_0041_C42_S0041_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "she says.",
+      "spoken_text": "she says.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0042",
+      "scene_id": "C42_S0042",
+      "filename": "WYTT_C42_V06_0042_C42_S0042_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "“I thought I have to hide my words, because my English not so good.",
+      "spoken_text": "“I thought I have to hide my words, because my English not so good.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0043",
+      "scene_id": "C42_S0043",
+      "filename": "WYTT_C42_V06_0043_C42_S0043_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "I thought I have to hide my heart, because I feel too much.",
+      "spoken_text": "I thought I have to hide my heart, because I feel too much.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0044",
+      "scene_id": "C42_S0044",
+      "filename": "WYTT_C42_V06_0044_C42_S0044_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "And I thought I have to hide my story, because I think if I tell it, it is who I am forever.”",
+      "spoken_text": "And I thought I have to hide my story, because I think if I tell it, it is who I am forever.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0045",
+      "scene_id": "C42_S0045",
+      "filename": "WYTT_C42_V06_0045_C42_S0045_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "She takes a shallow breath.",
+      "spoken_text": "She takes a shallow breath.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0046",
+      "scene_id": "C42_S0046",
+      "filename": "WYTT_C42_V06_0046_C42_S0046_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "“But when I keep it tight-tight, it eat me up.",
+      "spoken_text": "“But when I keep it tight-tight, it eat me up.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0047",
+      "scene_id": "C42_S0047",
+      "filename": "WYTT_C42_V06_0047_C42_S0047_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "I don’t see the love, all around me.”",
+      "spoken_text": "I don’t see the love, all around me.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0048",
+      "scene_id": "C42_S0048",
+      "filename": "WYTT_C42_V06_0048_C42_S0048_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Hope rages inside me, even though I try to stop it.",
+      "spoken_text": "Hope rages inside me, even though I try to stop it.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0049",
+      "scene_id": "C42_S0049",
+      "filename": "WYTT_C42_V06_0049_C42_S0049_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Even though I know how dangerous it is.",
+      "spoken_text": "Even though I know how dangerous it is.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0050",
+      "scene_id": "C42_S0050",
+      "filename": "WYTT_C42_V06_0050_C42_S0050_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“Maybe everything can be okay, now that you realize that.",
+      "spoken_text": "“Maybe everything can be okay, now that you realize that.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0051",
+      "scene_id": "C42_S0051",
+      "filename": "WYTT_C42_V06_0051_C42_S0051_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "You can heal now.”",
+      "spoken_text": "You can heal now.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0052",
+      "scene_id": "C42_S0052",
+      "filename": "WYTT_C42_V06_0052_C42_S0052_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "“I am ready now.”",
+      "spoken_text": "“I am ready now.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0053",
+      "scene_id": "C42_S0053",
+      "filename": "WYTT_C42_V06_0053_C42_S0053_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "My throat feels swollen shut.",
+      "spoken_text": "My throat feels swollen shut.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0054",
+      "scene_id": "C42_S0054",
+      "filename": "WYTT_C42_V06_0054_C42_S0054_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“I'm not.”",
+      "spoken_text": "“I'm not.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0055",
+      "scene_id": "C42_S0055",
+      "filename": "WYTT_C42_V06_0055_C42_S0055_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "She closes her eyes.",
+      "spoken_text": "She closes her eyes.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0056",
+      "scene_id": "C42_S0056",
+      "filename": "WYTT_C42_V06_0056_C42_S0056_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "“Sometime, the strongest thing is to stop running.",
+      "spoken_text": "“Sometime, the strongest thing is to stop running.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0057",
+      "scene_id": "C42_S0057",
+      "filename": "WYTT_C42_V06_0057_C42_S0057_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "To say, I am not afraid of tigers.",
+      "spoken_text": "To say, I am not afraid of tigers.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0058",
+      "scene_id": "C42_S0058",
+      "filename": "WYTT_C42_V06_0058_C42_S0058_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "I am not afraid to die.”",
+      "spoken_text": "I am not afraid to die.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0059",
+      "scene_id": "C42_S0059",
+      "filename": "WYTT_C42_V06_0059_C42_S0059_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "But I'm so afraid.",
+      "spoken_text": "But I'm so afraid.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0060",
+      "scene_id": "C42_S0060",
+      "filename": "WYTT_C42_V06_0060_C42_S0060_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "For a fraction of a second, I see a flash of a tiger's face beneath her expression—\n\nIt's gone almost as soon as I see it, but I know what I saw.",
+      "spoken_text": "For a fraction of a second, I see a flash of a tiger's face beneath her expression— It's gone almost as soon as I see it, but I know what I saw.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: hesitant breath pause; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0061",
+      "scene_id": "C42_S0061",
+      "filename": "WYTT_C42_V06_0061_C42_S0061_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "It’s the fierceness in her, the courage she'll have in her next chapter. : She will be brave.",
+      "spoken_text": "It’s the fierceness in her, the courage she'll have in her next chapter. : She will be brave.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0062",
+      "scene_id": "C42_S0062",
+      "filename": "WYTT_C42_V06_0062_C42_S0062_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Sam and Mom come back then, and Sam sits on the\n\nother side of the bed and holds Halmoni’s other hand.",
+      "spoken_text": "Sam and Mom come back then, and Sam sits on the other side of the bed and holds Halmoni’s other hand.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0063",
+      "scene_id": "C42_S0063",
+      "filename": "WYTT_C42_V06_0063_C42_S0063_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Mom walks over and rubs my back.",
+      "spoken_text": "Mom walks over and rubs my back.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0064",
+      "scene_id": "C42_S0064",
+      "filename": "WYTT_C42_V06_0064_C42_S0064_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "With her eyes still closed and her lips lifted into the\n\nsmallest smile, Halmoni says, whisper-fierce,",
+      "spoken_text": "With her eyes still closed and her lips lifted into the smallest smile, Halmoni says, whisper-fierce,",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
+        {
+          "type": "hushed_whisper",
+          "position": "inline",
+          "intensity": 0.6,
+          "note": "Close-mic hushed delivery, gentle breathiness"
+        }
+      ],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: hushed whisper; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0065",
+      "scene_id": "C42_S0065",
+      "filename": "WYTT_C42_V06_0065_C42_S0065_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "“Tell me a\n\nstory.”",
+      "spoken_text": "“Tell me a story.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
+        {
+          "type": "smiling_voice",
+          "position": "before",
+          "intensity": 0.35,
+          "note": "Warm smile carried into the start of the spoken line"
+        },
+        {
+          "type": "hushed_whisper",
+          "position": "inline",
+          "intensity": 0.6,
+          "note": "Close-mic hushed delivery, gentle breathiness"
+        }
+      ],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: smiling voice, hushed whisper; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 180,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0066",
+      "scene_id": "C42_S0066",
+      "filename": "WYTT_C42_V06_0066_C42_S0066_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Sam looks at me and reaches up with one hand.",
+      "spoken_text": "Sam looks at me and reaches up with one hand.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0067",
+      "scene_id": "C42_S0067",
+      "filename": "WYTT_C42_V06_0067_C42_S0067_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "She makes a grasping motion, as if she’s plucking a star\n\nfrom the sky, and holds it out to me.",
+      "spoken_text": "She makes a grasping motion, as if she’s plucking a star from the sky, and holds it out to me.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0068",
+      "scene_id": "C42_S0068",
+      "filename": "WYTT_C42_V06_0068_C42_S0068_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "At the edges of my mind, a story starts to form—_ it comes together from mist and shadow.",
+      "spoken_text": "At the edges of my mind, a story starts to form—_ it comes together from mist and shadow.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: hesitant breath pause; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0069",
+      "scene_id": "C42_S0069",
+      "filename": "WYTT_C42_V06_0069_C42_S0069_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "It takes shape.",
+      "spoken_text": "It takes shape.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C42_0070",
+      "scene_id": "C42_S0070",
+      "filename": "WYTT_C42_V06_0070_C42_S0070_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I scoot toward Halmoni—\n\ncloser—\n\ncloser—\n\nand I begin.",
+      "spoken_text": "I scoot toward Halmoni— closer— closer— and I begin.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: hesitant breath pause; scene context: Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 1800,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    }
+  ]
+}

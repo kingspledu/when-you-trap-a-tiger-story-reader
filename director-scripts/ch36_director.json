@@ -1,0 +1,2017 @@
+{
+  "schema_version": "V07-DIRECTORS-CUT",
+  "chapter": 36,
+  "title": "Chapter 36",
+  "emotional_arc": "Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering",
+  "default_ambience": "amb_attic_rain_soft",
+  "voice_bible_url": "https://kingspledu.github.io/when-you-trap-a-tiger-story-reader/voice-consistency/voice_bible.json",
+  "stats": {
+    "utterances": 79,
+    "speakers": {
+      "lily": 72,
+      "sam": 7
+    },
+    "emotions": {
+      "tense_urgent": 76,
+      "whisper_tender": 1,
+      "defensive_sharp": 2
+    },
+    "paralinguistic_utterances": 13,
+    "sfx_triggered_utterances": 4
+  },
+  "utterances": [
+    {
+      "id": "C36_0000",
+      "scene_id": "C36_S0000",
+      "filename": "WYTT_C36_V06_0000_C36_S0000_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I walk up to the attic room, holding the little blue jar in my hands.",
+      "spoken_text": "I walk up to the attic room, holding the little blue jar in my hands.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 180,
+        "pause_after_ms": 420,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": "sfx_footsteps_hallway",
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0001",
+      "scene_id": "C36_S0001",
+      "filename": "WYTT_C36_V06_0001_C36_S0001_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "The jar feels heavy.",
+      "spoken_text": "The jar feels heavy.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0002",
+      "scene_id": "C36_S0002",
+      "filename": "WYTT_C36_V06_0002_C36_S0002_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I feel heavy.",
+      "spoken_text": "I feel heavy.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0003",
+      "scene_id": "C36_S0003",
+      "filename": "WYTT_C36_V06_0003_C36_S0003_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I'was brave.",
+      "spoken_text": "I'was brave.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0004",
+      "scene_id": "C36_S0004",
+      "filename": "WYTT_C36_V06_0004_C36_S0004_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I was strong.",
+      "spoken_text": "I was strong.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0005",
+      "scene_id": "C36_S0005",
+      "filename": "WYTT_C36_V06_0005_C36_S0005_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "And now it’s all for nothing?",
+      "spoken_text": "And now it’s all for nothing?",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0006",
+      "scene_id": "C36_S0006",
+      "filename": "WYTT_C36_V06_0006_C36_S0006_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "The tiger is gone, and - Halmoni is done.",
+      "spoken_text": "The tiger is gone, and - Halmoni is done.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0007",
+      "scene_id": "C36_S0007",
+      "filename": "WYTT_C36_V06_0007_C36_S0007_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "How can I fight so hard if she has already given up?",
+      "spoken_text": "How can I fight so hard if she has already given up?",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0008",
+      "scene_id": "C36_S0008",
+      "filename": "WYTT_C36_V06_0008_C36_S0008_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“Where are you?”",
+      "spoken_text": "“Where are you?”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0009",
+      "scene_id": "C36_S0009",
+      "filename": "WYTT_C36_V06_0009_C36_S0009_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I whisper when I reach the top of the stairs.",
+      "spoken_text": "I whisper when I reach the top of the stairs.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
+        {
+          "type": "hushed_whisper",
+          "position": "inline",
+          "intensity": 0.6,
+          "note": "Close-mic hushed delivery, gentle breathiness"
+        }
+      ],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: hushed whisper; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0010",
+      "scene_id": "C36_S0010",
+      "filename": "WYTT_C36_V06_0010_C36_S0010_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Sam snuck out again tonight.",
+      "spoken_text": "Sam snuck out again tonight.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0011",
+      "scene_id": "C36_S0011",
+      "filename": "WYTT_C36_V06_0011_C36_S0011_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "The room feels quiet without her snores.",
+      "spoken_text": "The room feels quiet without her snores.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0012",
+      "scene_id": "C36_S0012",
+      "filename": "WYTT_C36_V06_0012_C36_S0012_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "The house feels big without the tiger.",
+      "spoken_text": "The house feels big without the tiger.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0013",
+      "scene_id": "C36_S0013",
+      "filename": "WYTT_C36_V06_0013_C36_S0013_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "When I get no response, I pull the two empty star jars out from under my bed, gathering the three of them in my arms.",
+      "spoken_text": "When I get no response, I pull the two empty star jars out from under my bed, gathering the three of them in my arms.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0014",
+      "scene_id": "C36_S0014",
+      "filename": "WYTT_C36_V06_0014_C36_S0014_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "My heart thumps in my chest.",
+      "spoken_text": "My heart thumps in my chest.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0015",
+      "scene_id": "C36_S0015",
+      "filename": "WYTT_C36_V06_0015_C36_S0015_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "And the walls around me seem to thump as well—an angry pounding sound. like the whole house is mad at Halmoni.",
+      "spoken_text": "And the walls around me seem to thump as well—an angry pounding sound. like the whole house is mad at Halmoni.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: hesitant breath pause; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0016",
+      "scene_id": "C36_S0016",
+      "filename": "WYTT_C36_V06_0016_C36_S0016_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“I brought these to you,”",
+      "spoken_text": "“I brought these to you,”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0017",
+      "scene_id": "C36_S0017",
+      "filename": "WYTT_C36_V06_0017_C36_S0017_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I call out to a tiger who isn’t there.",
+      "spoken_text": "I call out to a tiger who isn’t there.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0018",
+      "scene_id": "C36_S0018",
+      "filename": "WYTT_C36_V06_0018_C36_S0018_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“You said you would help.”",
+      "spoken_text": "“You said you would help.”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0019",
+      "scene_id": "C36_S0019",
+      "filename": "WYTT_C36_V06_0019_C36_S0019_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Silence, still, except for the pounding, and I'm gq angry.",
+      "spoken_text": "Silence, still, except for the pounding, and I'm gq angry.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0020",
+      "scene_id": "C36_S0020",
+      "filename": "WYTT_C36_V06_0020_C36_S0020_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Louder, I shout,",
+      "spoken_text": "Louder, I shout,",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [
+        {
+          "type": "urgent_projection",
+          "position": "inline",
+          "intensity": 0.75,
+          "note": "Elevated vocal projection and sharp urgency"
+        }
+      ],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: urgent projection; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0021",
+      "scene_id": "C36_S0021",
+      "filename": "WYTT_C36_V06_0021_C36_S0021_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“How could you disappear?",
+      "spoken_text": "“How could you disappear?",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0022",
+      "scene_id": "C36_S0022",
+      "filename": "WYTT_C36_V06_0022_C36_S0022_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "How could you just leave me alone?”",
+      "spoken_text": "How could you just leave me alone?”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0023",
+      "scene_id": "C36_S0023",
+      "filename": "WYTT_C36_V06_0023_C36_S0023_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "The thumping around me gets louder, coming from the window now, and I turn, expecting the tiger—but it’s Sam.",
+      "spoken_text": "The thumping around me gets louder, coming from the window now, and I turn, expecting the tiger—but it’s Sam.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: hesitant breath pause; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0024",
+      "scene_id": "C36_S0024",
+      "filename": "WYTT_C36_V06_0024_C36_S0024_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Her head pops up outside the window, and she hoists herself inside, red faced and panting.",
+      "spoken_text": "Her head pops up outside the window, and she hoists herself inside, red faced and panting.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0025",
+      "scene_id": "C36_S0025",
+      "filename": "WYTT_C36_V06_0025_C36_S0025_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I realize that the thumping was her, climbing up the rope.",
+      "spoken_text": "I realize that the thumping was her, climbing up the rope.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0026",
+      "scene_id": "C36_S0026",
+      "filename": "WYTT_C36_V06_0026_C36_S0026_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "She slings her backpack off her shoulders, dumping it onto the floor.",
+      "spoken_text": "She slings her backpack off her shoulders, dumping it onto the floor.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0027",
+      "scene_id": "C36_S0027",
+      "filename": "WYTT_C36_V06_0027_C36_S0027_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "It’s not zipped properly, and a plastic bag slides out.",
+      "spoken_text": "It’s not zipped properly, and a plastic bag slides out.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0028",
+      "scene_id": "C36_S0028",
+      "filename": "WYTT_C36_V06_0028_C36_S0028_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "It seems like it’s filled with rice, but in the moonlight, I can’t exactly tell.",
+      "spoken_text": "It seems like it’s filled with rice, but in the moonlight, I can’t exactly tell.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0029",
+      "scene_id": "C36_S0029",
+      "filename": "WYTT_C36_V06_0029_C36_S0029_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Sam catches her breath.",
+      "spoken_text": "Sam catches her breath.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0030",
+      "scene_id": "C36_S0030",
+      "filename": "WYTT_C36_V06_0030_C36_S0030_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "“I told you.",
+      "spoken_text": "“I told you.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0031",
+      "scene_id": "C36_S0031",
+      "filename": "WYTT_C36_V06_0031_C36_S0031_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "I just had to get out.",
+      "spoken_text": "I just had to get out.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0032",
+      "scene_id": "C36_S0032",
+      "filename": "WYTT_C36_V06_0032_C36_S0032_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "I'm not leaving you.”",
+      "spoken_text": "I'm not leaving you.”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0033",
+      "scene_id": "C36_S0033",
+      "filename": "WYTT_C36_V06_0033_C36_S0033_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“I wasn't talking to you,”",
+      "spoken_text": "“I wasn't talking to you,”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0034",
+      "scene_id": "C36_S0034",
+      "filename": "WYTT_C36_V06_0034_C36_S0034_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I say.",
+      "spoken_text": "I say.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0035",
+      "scene_id": "C36_S0035",
+      "filename": "WYTT_C36_V06_0035_C36_S0035_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "She squints and then tilts her head, staring at the jars in my arms.",
+      "spoken_text": "She squints and then tilts her head, staring at the jars in my arms.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0036",
+      "scene_id": "C36_S0036",
+      "filename": "WYTT_C36_V06_0036_C36_S0036_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "“Where'd you get those vases?”",
+      "spoken_text": "“Where'd you get those vases?”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0037",
+      "scene_id": "C36_S0037",
+      "filename": "WYTT_C36_V06_0037_C36_S0037_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“They aren’t vases.",
+      "spoken_text": "“They aren’t vases.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0038",
+      "scene_id": "C36_S0038",
+      "filename": "WYTT_C36_V06_0038_C36_S0038_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "They're...”",
+      "spoken_text": "They're...”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: hesitant breath pause; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0039",
+      "scene_id": "C36_S0039",
+      "filename": "WYTT_C36_V06_0039_C36_S0039_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "She raises an eyebrow and gives me a look like I am the strangest little kid ever.",
+      "spoken_text": "She raises an eyebrow and gives me a look like I am the strangest little kid ever.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0040",
+      "scene_id": "C36_S0040",
+      "filename": "WYTT_C36_V06_0040_C36_S0040_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“Never mind.”",
+      "spoken_text": "“Never mind.”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0041",
+      "scene_id": "C36_S0041",
+      "filename": "WYTT_C36_V06_0041_C36_S0041_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Honestly: How dare she come in now?",
+      "spoken_text": "Honestly: How dare she come in now?",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0042",
+      "scene_id": "C36_S0042",
+      "filename": "WYTT_C36_V06_0042_C36_S0042_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "How dare she shrug and look at these jars like whatever?",
+      "spoken_text": "How dare she shrug and look at these jars like whatever?",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0043",
+      "scene_id": "C36_S0043",
+      "filename": "WYTT_C36_V06_0043_C36_S0043_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "How dare she act so careless when I care so much?",
+      "spoken_text": "How dare she act so careless when I care so much?",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0044",
+      "scene_id": "C36_S0044",
+      "filename": "WYTT_C36_V06_0044_C36_S0044_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I don’t exactly plan to do this.",
+      "spoken_text": "I don’t exactly plan to do this.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0045",
+      "scene_id": "C36_S0045",
+      "filename": "WYTT_C36_V06_0045_C36_S0045_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I don’t really think it through.",
+      "spoken_text": "I don’t really think it through.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0046",
+      "scene_id": "C36_S0046",
+      "filename": "WYTT_C36_V06_0046_C36_S0046_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "But.",
+      "spoken_text": "But.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0047",
+      "scene_id": "C36_S0047",
+      "filename": "WYTT_C36_V06_0047_C36_S0047_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I take the green jar and throw it, and it explodes against the wall.",
+      "spoken_text": "I take the green jar and throw it, and it explodes against the wall.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0048",
+      "scene_id": "C36_S0048",
+      "filename": "WYTT_C36_V06_0048_C36_S0048_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "She shrieks.",
+      "spoken_text": "She shrieks.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0049",
+      "scene_id": "C36_S0049",
+      "filename": "WYTT_C36_V06_0049_C36_S0049_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "“What are you doing?”",
+      "spoken_text": "“What are you doing?”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0050",
+      "scene_id": "C36_S0050",
+      "filename": "WYTT_C36_V06_0050_C36_S0050_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "And you know what?",
+      "spoken_text": "And you know what?",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0051",
+      "scene_id": "C36_S0051",
+      "filename": "WYTT_C36_V06_0051_C36_S0051_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "It feels good to break it.",
+      "spoken_text": "It feels good to break it.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0052",
+      "scene_id": "C36_S0052",
+      "filename": "WYTT_C36_V06_0052_C36_S0052_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "It’s just too much—all that hope and fear and strength and power.",
+      "spoken_text": "It’s just too much—all that hope and fear and strength and power.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: hesitant breath pause; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0053",
+      "scene_id": "C36_S0053",
+      "filename": "WYTT_C36_V06_0053_C36_S0053_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "All those stories, and consequences, and uncertainty.",
+      "spoken_text": "All those stories, and consequences, and uncertainty.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0054",
+      "scene_id": "C36_S0054",
+      "filename": "WYTT_C36_V06_0054_C36_S0054_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "It’s all too much to keep bottled up inside me.",
+      "spoken_text": "It’s all too much to keep bottled up inside me.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0055",
+      "scene_id": "C36_S0055",
+      "filename": "WYTT_C36_V06_0055_C36_S0055_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I lift the tall, thin jar—and I throw it against the wall, watching with relief as that one shatters, too.",
+      "spoken_text": "I lift the tall, thin jar—and I throw it against the wall, watching with relief as that one shatters, too.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [
+        {
+          "type": "sharp_inhale_gasp",
+          "position": "before",
+          "intensity": 0.65,
+          "note": "Brief startled intake of breath / tight chest tension"
+        },
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: sharp inhale gasp, hesitant breath pause; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 180,
+        "pause_after_ms": 620,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": "sfx_glass_jar_shatter",
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0056",
+      "scene_id": "C36_S0056",
+      "filename": "WYTT_C36_V06_0056_C36_S0056_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "“Stop,”",
+      "spoken_text": "“Stop,”",
+      "emotion_preset": "defensive_sharp",
+      "paralinguistic": [],
+      "act4_direction": "[defensive_sharp] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0057",
+      "scene_id": "C36_S0057",
+      "filename": "WYTT_C36_V06_0057_C36_S0057_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Sam shouts.",
+      "spoken_text": "Sam shouts.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [
+        {
+          "type": "urgent_projection",
+          "position": "inline",
+          "intensity": 0.75,
+          "note": "Elevated vocal projection and sharp urgency"
+        }
+      ],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: urgent projection; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0058",
+      "scene_id": "C36_S0058",
+      "filename": "WYTT_C36_V06_0058_C36_S0058_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "“STOP.”",
+      "spoken_text": "“STOP.”",
+      "emotion_preset": "defensive_sharp",
+      "paralinguistic": [],
+      "act4_direction": "[defensive_sharp] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0059",
+      "scene_id": "C36_S0059",
+      "filename": "WYTT_C36_V06_0059_C36_S0059_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“I was trying to help her,”",
+      "spoken_text": "“I was trying to help her,”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0060",
+      "scene_id": "C36_S0060",
+      "filename": "WYTT_C36_V06_0060_C36_S0060_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "someone shouts, way too loud, and I realize it’s me, but it doesn’t sound like me.",
+      "spoken_text": "someone shouts, way too loud, and I realize it’s me, but it doesn’t sound like me.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [
+        {
+          "type": "urgent_projection",
+          "position": "inline",
+          "intensity": 0.75,
+          "note": "Elevated vocal projection and sharp urgency"
+        }
+      ],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: urgent projection; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0061",
+      "scene_id": "C36_S0061",
+      "filename": "WYTT_C36_V06_0061_C36_S0061_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "It’s like I am possessed.",
+      "spoken_text": "It’s like I am possessed.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0062",
+      "scene_id": "C36_S0062",
+      "filename": "WYTT_C36_V06_0062_C36_S0062_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Or cursed.",
+      "spoken_text": "Or cursed.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0063",
+      "scene_id": "C36_S0063",
+      "filename": "WYTT_C36_V06_0063_C36_S0063_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Or something.",
+      "spoken_text": "Or something.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0064",
+      "scene_id": "C36_S0064",
+      "filename": "WYTT_C36_V06_0064_C36_S0064_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Iam thunder and lightning.",
+      "spoken_text": "Iam thunder and lightning.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 180,
+        "pause_after_ms": 520,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": "sfx_distant_thunder_roll",
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0065",
+      "scene_id": "C36_S0065",
+      "filename": "WYTT_C36_V06_0065_C36_S0065_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I am out of control.",
+      "spoken_text": "I am out of control.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0066",
+      "scene_id": "C36_S0066",
+      "filename": "WYTT_C36_V06_0066_C36_S0066_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "The only jar left is the little blue one—the last one.",
+      "spoken_text": "The only jar left is the little blue one—the last one.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: hesitant breath pause; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0067",
+      "scene_id": "C36_S0067",
+      "filename": "WYTT_C36_V06_0067_C36_S0067_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "The jar that’s still filled with the final story.",
+      "spoken_text": "The jar that’s still filled with the final story.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0068",
+      "scene_id": "C36_S0068",
+      "filename": "WYTT_C36_V06_0068_C36_S0068_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "It's my last chance.",
+      "spoken_text": "It's my last chance.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0069",
+      "scene_id": "C36_S0069",
+      "filename": "WYTT_C36_V06_0069_C36_S0069_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "It’s Halmoni’s last chance.",
+      "spoken_text": "It’s Halmoni’s last chance.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0070",
+      "scene_id": "C36_S0070",
+      "filename": "WYTT_C36_V06_0070_C36_S0070_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I have to get it to the tiger before it’s too late.",
+      "spoken_text": "I have to get it to the tiger before it’s too late.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0071",
+      "scene_id": "C36_S0071",
+      "filename": "WYTT_C36_V06_0071_C36_S0071_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Except\n\nmaybe—the thing is—what if—it’s already too late?",
+      "spoken_text": "Except maybe—the thing is—what if—it’s already too late?",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: hesitant breath pause; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0072",
+      "scene_id": "C36_S0072",
+      "filename": "WYTT_C36_V06_0072_C36_S0072_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "And what if none of this ever meant anything in the\n\nfirst place?",
+      "spoken_text": "And what if none of this ever meant anything in the first place?",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0073",
+      "scene_id": "C36_S0073",
+      "filename": "WYTT_C36_V06_0073_C36_S0073_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "What if impossible things—talking tigers, trapping stars, saving your halmoni—really are impos. sible?",
+      "spoken_text": "What if impossible things—talking tigers, trapping stars, saving your halmoni—really are impos. sible?",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: hesitant breath pause; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0074",
+      "scene_id": "C36_S0074",
+      "filename": "WYTT_C36_V06_0074_C36_S0074_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Maybe all of this was just a mugwort dream or a men. tal stress reaction after all.",
+      "spoken_text": "Maybe all of this was just a mugwort dream or a men. tal stress reaction after all.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0075",
+      "scene_id": "C36_S0075",
+      "filename": "WYTT_C36_V06_0075_C36_S0075_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Maybe jars are just jars.",
+      "spoken_text": "Maybe jars are just jars.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0076",
+      "scene_id": "C36_S0076",
+      "filename": "WYTT_C36_V06_0076_C36_S0076_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Maybe I wanted it to be okay so badly that I made everything up.",
+      "spoken_text": "Maybe I wanted it to be okay so badly that I made everything up.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0077",
+      "scene_id": "C36_S0077",
+      "filename": "WYTT_C36_V06_0077_C36_S0077_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I throw the last star jar.",
+      "spoken_text": "I throw the last star jar.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C36_0078",
+      "scene_id": "C36_S0078",
+      "filename": "WYTT_C36_V06_0078_C36_S0078_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "It shatters.",
+      "spoken_text": "It shatters.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [
+        {
+          "type": "sharp_inhale_gasp",
+          "position": "before",
+          "intensity": 0.65,
+          "note": "Brief startled intake of breath / tight chest tension"
+        }
+      ],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: sharp inhale gasp; scene context: Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering.",
+      "pacing": {
+        "pause_before_ms": 180,
+        "pause_after_ms": 1800,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_attic_rain_soft",
+        "sfx_before": null,
+        "sfx_after": "sfx_glass_jar_shatter",
+        "tiger_reverb_bus": false
+      }
+    }
+  ]
+}

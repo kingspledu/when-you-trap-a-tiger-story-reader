@@ -1,0 +1,2232 @@
+{
+  "schema_version": "V07-DIRECTORS-CUT",
+  "chapter": 38,
+  "title": "Chapter 38",
+  "emotional_arc": "Panic and urgency in the storm — Lily, Sam, and Mom scrambling together",
+  "default_ambience": "amb_storm_night_house",
+  "voice_bible_url": "https://kingspledu.github.io/when-you-trap-a-tiger-story-reader/voice-consistency/voice_bible.json",
+  "stats": {
+    "utterances": 89,
+    "speakers": {
+      "mom": 4,
+      "lily": 69,
+      "sam": 16
+    },
+    "emotions": {
+      "tense_urgent": 83,
+      "whisper_tender": 3,
+      "tearful_soft": 1,
+      "defensive_sharp": 2
+    },
+    "paralinguistic_utterances": 10,
+    "sfx_triggered_utterances": 3
+  },
+  "utterances": [
+    {
+      "id": "C38_0000",
+      "scene_id": "C38_S0000",
+      "filename": "WYTT_C38_V06_0000_C38_S0000_MOM.wav",
+      "speaker_id": "mom",
+      "speaker_raw": "Joan / Mom",
+      "kind": "dialogue",
+      "display_text": "“Sam,”",
+      "spoken_text": "“Sam,”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] soft, soothing, maternal warmth (warm mezzo-soprano) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0001",
+      "scene_id": "C38_S0001",
+      "filename": "WYTT_C38_V06_0001_C38_S0001_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Mom barks.",
+      "spoken_text": "Mom barks.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0002",
+      "scene_id": "C38_S0002",
+      "filename": "WYTT_C38_V06_0002_C38_S0002_MOM.wav",
+      "speaker_id": "mom",
+      "speaker_raw": "Joan / Mom",
+      "kind": "dialogue",
+      "display_text": "“Phone.”",
+      "spoken_text": "“Phone.”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] soft, soothing, maternal warmth (warm mezzo-soprano) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0003",
+      "scene_id": "C38_S0003",
+      "filename": "WYTT_C38_V06_0003_C38_S0003_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Sam fumbles in her pocket, hands shaking as she passes the phone to Mom.",
+      "spoken_text": "Sam fumbles in her pocket, hands shaking as she passes the phone to Mom.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0004",
+      "scene_id": "C38_S0004",
+      "filename": "WYTT_C38_V06_0004_C38_S0004_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Then she kneels beside Halmoni.",
+      "spoken_text": "Then she kneels beside Halmoni.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0005",
+      "scene_id": "C38_S0005",
+      "filename": "WYTT_C38_V06_0005_C38_S0005_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I stand, staring at the Halmoni-heap, watching Sam check her pulse.",
+      "spoken_text": "I stand, staring at the Halmoni-heap, watching Sam check her pulse.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0006",
+      "scene_id": "C38_S0006",
+      "filename": "WYTT_C38_V06_0006_C38_S0006_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "It's hard to breathe.",
+      "spoken_text": "It's hard to breathe.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0007",
+      "scene_id": "C38_S0007",
+      "filename": "WYTT_C38_V06_0007_C38_S0007_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I know now: The moment when everything really falls apart—it’s not during the big explosion.",
+      "spoken_text": "I know now: The moment when everything really falls apart—it’s not during the big explosion.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: hesitant breath pause; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0008",
+      "scene_id": "C38_S0008",
+      "filename": "WYTT_C38_V06_0008_C38_S0008_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "It’s in the quiet right after.",
+      "spoken_text": "It’s in the quiet right after.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0009",
+      "scene_id": "C38_S0009",
+      "filename": "WYTT_C38_V06_0009_C38_S0009_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "And the feeling is not a shattering.",
+      "spoken_text": "And the feeling is not a shattering.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [
+        {
+          "type": "sharp_inhale_gasp",
+          "position": "before",
+          "intensity": 0.65,
+          "note": "Brief startled intake of breath / tight chest tension"
+        }
+      ],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: sharp inhale gasp; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 180,
+        "pause_after_ms": 620,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": "sfx_glass_jar_shatter",
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0010",
+      "scene_id": "C38_S0010",
+      "filename": "WYTT_C38_V06_0010_C38_S0010_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Not quite.",
+      "spoken_text": "Not quite.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0011",
+      "scene_id": "C38_S0011",
+      "filename": "WYTT_C38_V06_0011_C38_S0011_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "It’s more of a crumbling.",
+      "spoken_text": "It’s more of a crumbling.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0012",
+      "scene_id": "C38_S0012",
+      "filename": "WYTT_C38_V06_0012_C38_S0012_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Like I'm still trying to hold my heart together, but the tighter I squeeze, the faster it breaks apart. :\n\nCrumble, crumble, until there’s nothing but tiny pieces,\n\nscraps of feeling that I can’t put back together.",
+      "spoken_text": "Like I'm still trying to hold my heart together, but the tighter I squeeze, the faster it breaks apart. : Crumble, crumble, until there’s nothing but tiny pieces, scraps of feeling that I can’t put back together.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0013",
+      "scene_id": "C38_S0013",
+      "filename": "WYTT_C38_V06_0013_C38_S0013_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I cross my arms around myself as Mom calls 911.",
+      "spoken_text": "I cross my arms around myself as Mom calls 911.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0014",
+      "scene_id": "C38_S0014",
+      "filename": "WYTT_C38_V06_0014_C38_S0014_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "She recites Halmoni’s address and says, Yes, yes, yes, please.",
+      "spoken_text": "She recites Halmoni’s address and says, Yes, yes, yes, please.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0015",
+      "scene_id": "C38_S0015",
+      "filename": "WYTT_C38_V06_0015_C38_S0015_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Please.",
+      "spoken_text": "Please.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0016",
+      "scene_id": "C38_S0016",
+      "filename": "WYTT_C38_V06_0016_C38_S0016_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Her voice is breathless, and as soon as she hangs up, she drops to the floor, tossing the phone to the side and throwing her arms over Halmoni, murmuring something I can’t hear.",
+      "spoken_text": "Her voice is breathless, and as soon as she hangs up, she drops to the floor, tossing the phone to the side and throwing her arms over Halmoni, murmuring something I can’t hear.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
+        {
+          "type": "hushed_whisper",
+          "position": "inline",
+          "intensity": 0.6,
+          "note": "Close-mic hushed delivery, gentle breathiness"
+        }
+      ],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: hushed whisper; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0017",
+      "scene_id": "C38_S0017",
+      "filename": "WYTT_C38_V06_0017_C38_S0017_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I inch closer, trying to catch her words—but I am afraiq to get too close.",
+      "spoken_text": "I inch closer, trying to catch her words—but I am afraiq to get too close.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: hesitant breath pause; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0018",
+      "scene_id": "C38_S0018",
+      "filename": "WYTT_C38_V06_0018_C38_S0018_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Sam looks up at me, and Mom's words blur together, I'm sorry I'm sorryl'msorry.",
+      "spoken_text": "Sam looks up at me, and Mom's words blur together, I'm sorry I'm sorryl'msorry.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0019",
+      "scene_id": "C38_S0019",
+      "filename": "WYTT_C38_V06_0019_C38_S0019_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "This is my fault.",
+      "spoken_text": "This is my fault.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0020",
+      "scene_id": "C38_S0020",
+      "filename": "WYTT_C38_V06_0020_C38_S0020_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I shouldn’t have stressed Halmoni out.",
+      "spoken_text": "I shouldn’t have stressed Halmoni out.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0021",
+      "scene_id": "C38_S0021",
+      "filename": "WYTT_C38_V06_0021_C38_S0021_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Halmoni’s allowed to have moments of weakness, of wanting to give up, but I should have been strong.",
+      "spoken_text": "Halmoni’s allowed to have moments of weakness, of wanting to give up, but I should have been strong.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0022",
+      "scene_id": "C38_S0022",
+      "filename": "WYTT_C38_V06_0022_C38_S0022_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "When the paramedics arrive, they sweep Halmoni onto a stretcher and out of the attic, out of the house, down the forever steps.",
+      "spoken_text": "When the paramedics arrive, they sweep Halmoni onto a stretcher and out of the attic, out of the house, down the forever steps.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0023",
+      "scene_id": "C38_S0023",
+      "filename": "WYTT_C38_V06_0023_C38_S0023_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Sam and I follow Mom into the living room, but she stops us.",
+      "spoken_text": "Sam and I follow Mom into the living room, but she stops us.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0024",
+      "scene_id": "C38_S0024",
+      "filename": "WYTT_C38_V06_0024_C38_S0024_MOM.wav",
+      "speaker_id": "mom",
+      "speaker_raw": "Joan / Mom",
+      "kind": "dialogue",
+      "display_text": "“Wait here,”",
+      "spoken_text": "“Wait here,”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] soft, soothing, maternal warmth (warm mezzo-soprano) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0025",
+      "scene_id": "C38_S0025",
+      "filename": "WYTT_C38_V06_0025_C38_S0025_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "she says to Sam.",
+      "spoken_text": "she says to Sam.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0026",
+      "scene_id": "C38_S0026",
+      "filename": "WYTT_C38_V06_0026_C38_S0026_MOM.wav",
+      "speaker_id": "mom",
+      "speaker_raw": "Joan / Mom",
+      "kind": "dialogue",
+      "display_text": "“Watch your sister.”",
+      "spoken_text": "“Watch your sister.”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] soft, soothing, maternal warmth (warm mezzo-soprano) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0027",
+      "scene_id": "C38_S0027",
+      "filename": "WYTT_C38_V06_0027_C38_S0027_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Then she runs outside, after Halmoni—and they are gone, carried away by flashing lights and sirens.",
+      "spoken_text": "Then she runs outside, after Halmoni—and they are gone, carried away by flashing lights and sirens.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: hesitant breath pause; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0028",
+      "scene_id": "C38_S0028",
+      "filename": "WYTT_C38_V06_0028_C38_S0028_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Sam and I are left with silence.",
+      "spoken_text": "Sam and I are left with silence.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0029",
+      "scene_id": "C38_S0029",
+      "filename": "WYTT_C38_V06_0029_C38_S0029_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "We stand with our arms wrapped around ourselves, staring out the window at the empty street.",
+      "spoken_text": "We stand with our arms wrapped around ourselves, staring out the window at the empty street.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0030",
+      "scene_id": "C38_S0030",
+      "filename": "WYTT_C38_V06_0030_C38_S0030_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "“Our family is broken,”",
+      "spoken_text": "“Our family is broken,”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0031",
+      "scene_id": "C38_S0031",
+      "filename": "WYTT_C38_V06_0031_C38_S0031_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Sam says.",
+      "spoken_text": "Sam says.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0032",
+      "scene_id": "C38_S0032",
+      "filename": "WYTT_C38_V06_0032_C38_S0032_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I broke it, I do not say.",
+      "spoken_text": "I broke it, I do not say.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0033",
+      "scene_id": "C38_S0033",
+      "filename": "WYTT_C38_V06_0033_C38_S0033_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“Is she going to be okay?”",
+      "spoken_text": "“Is she going to be okay?”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0034",
+      "scene_id": "C38_S0034",
+      "filename": "WYTT_C38_V06_0034_C38_S0034_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I ask instead.",
+      "spoken_text": "I ask instead.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0035",
+      "scene_id": "C38_S0035",
+      "filename": "WYTT_C38_V06_0035_C38_S0035_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "The rain beats against the windows.",
+      "spoken_text": "The rain beats against the windows.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0036",
+      "scene_id": "C38_S0036",
+      "filename": "WYTT_C38_V06_0036_C38_S0036_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "When Sam finally does speak, there's a hint of tears in her eyes, shining like stars.",
+      "spoken_text": "When Sam finally does speak, there's a hint of tears in her eyes, shining like stars.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [
+        {
+          "type": "tearful_tremble",
+          "position": "inline",
+          "intensity": 0.55,
+          "note": "Subtle vocal fragility and moisture; restrained emotion rather than loud sobbing"
+        }
+      ],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: tearful tremble; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0037",
+      "scene_id": "C38_S0037",
+      "filename": "WYTT_C38_V06_0037_C38_S0037_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "“What if this is my fault?”",
+      "spoken_text": "“What if this is my fault?”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0038",
+      "scene_id": "C38_S0038",
+      "filename": "WYTT_C38_V06_0038_C38_S0038_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "What do you mean?”",
+      "spoken_text": "What do you mean?”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0039",
+      "scene_id": "C38_S0039",
+      "filename": "WYTT_C38_V06_0039_C38_S0039_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "She’s not the one who broke the jars.",
+      "spoken_text": "She’s not the one who broke the jars.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0040",
+      "scene_id": "C38_S0040",
+      "filename": "WYTT_C38_V06_0040_C38_S0040_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "“I said I hoped she would die soon.",
+      "spoken_text": "“I said I hoped she would die soon.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0041",
+      "scene_id": "C38_S0041",
+      "filename": "WYTT_C38_V06_0041_C38_S0041_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "I didn’t knock on wood.”",
+      "spoken_text": "I didn’t knock on wood.”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 180,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": "sfx_gentle_door_knock",
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0042",
+      "scene_id": "C38_S0042",
+      "filename": "WYTT_C38_V06_0042_C38_S0042_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Her chest shudders.",
+      "spoken_text": "Her chest shudders.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0043",
+      "scene_id": "C38_S0043",
+      "filename": "WYTT_C38_V06_0043_C38_S0043_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "“But I didn’t mean it.",
+      "spoken_text": "“But I didn’t mean it.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0044",
+      "scene_id": "C38_S0044",
+      "filename": "WYTT_C38_V06_0044_C38_S0044_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "I tried to undo it.",
+      "spoken_text": "I tried to undo it.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0045",
+      "scene_id": "C38_S0045",
+      "filename": "WYTT_C38_V06_0045_C38_S0045_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "I've been scattering rice at night because Halmoni said it could protect us, but it didn’t work.”",
+      "spoken_text": "I've been scattering rice at night because Halmoni said it could protect us, but it didn’t work.”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0046",
+      "scene_id": "C38_S0046",
+      "filename": "WYTT_C38_V06_0046_C38_S0046_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "My heart squeezes.",
+      "spoken_text": "My heart squeezes.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0047",
+      "scene_id": "C38_S0047",
+      "filename": "WYTT_C38_V06_0047_C38_S0047_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "The rice—in Sam’s backpack, spilled on the floor—it makes sense now.",
+      "spoken_text": "The rice—in Sam’s backpack, spilled on the floor—it makes sense now.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: hesitant breath pause; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0048",
+      "scene_id": "C38_S0048",
+      "filename": "WYTT_C38_V06_0048_C38_S0048_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "That's where she was going at night.",
+      "spoken_text": "That's where she was going at night.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0049",
+      "scene_id": "C38_S0049",
+      "filename": "WYTT_C38_V06_0049_C38_S0049_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Sam still believed, even when she tried not to.",
+      "spoken_text": "Sam still believed, even when she tried not to.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0050",
+      "scene_id": "C38_S0050",
+      "filename": "WYTT_C38_V06_0050_C38_S0050_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I didn’t realize she was hoping, too. ;",
+      "spoken_text": "I didn’t realize she was hoping, too. ;",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0051",
+      "scene_id": "C38_S0051",
+      "filename": "WYTT_C38_V06_0051_C38_S0051_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“It wasn’t you,”",
+      "spoken_text": "“It wasn’t you,”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0052",
+      "scene_id": "C38_S0052",
+      "filename": "WYTT_C38_V06_0052_C38_S0052_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I whisper.",
+      "spoken_text": "I whisper.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
+        {
+          "type": "hushed_whisper",
+          "position": "inline",
+          "intensity": 0.6,
+          "note": "Close-mic hushed delivery, gentle breathiness"
+        }
+      ],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: hushed whisper; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0053",
+      "scene_id": "C38_S0053",
+      "filename": "WYTT_C38_V06_0053_C38_S0053_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“It wasn’t your fault.”",
+      "spoken_text": "“It wasn’t your fault.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
+        {
+          "type": "hushed_whisper",
+          "position": "inline",
+          "intensity": 0.6,
+          "note": "Close-mic hushed delivery, gentle breathiness"
+        }
+      ],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: hushed whisper; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0054",
+      "scene_id": "C38_S0054",
+      "filename": "WYTT_C38_V06_0054_C38_S0054_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "She rubs her hands over her face.",
+      "spoken_text": "She rubs her hands over her face.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0055",
+      "scene_id": "C38_S0055",
+      "filename": "WYTT_C38_V06_0055_C38_S0055_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "“We should go, , right?",
+      "spoken_text": "“We should go, , right?",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0056",
+      "scene_id": "C38_S0056",
+      "filename": "WYTT_C38_V06_0056_C38_S0056_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "Follow them to the hospital?”",
+      "spoken_text": "Follow them to the hospital?”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0057",
+      "scene_id": "C38_S0057",
+      "filename": "WYTT_C38_V06_0057_C38_S0057_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "But following them seems like admitting: this is the end.",
+      "spoken_text": "But following them seems like admitting: this is the end.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0058",
+      "scene_id": "C38_S0058",
+      "filename": "WYTT_C38_V06_0058_C38_S0058_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“Mom told us to stay here,”",
+      "spoken_text": "“Mom told us to stay here,”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0059",
+      "scene_id": "C38_S0059",
+      "filename": "WYTT_C38_V06_0059_C38_S0059_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I say.",
+      "spoken_text": "I say.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0060",
+      "scene_id": "C38_S0060",
+      "filename": "WYTT_C38_V06_0060_C38_S0060_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Sam ignores me.",
+      "spoken_text": "Sam ignores me.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0061",
+      "scene_id": "C38_S0061",
+      "filename": "WYTT_C38_V06_0061_C38_S0061_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "“I'll call Jensen.",
+      "spoken_text": "“I'll call Jensen.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0062",
+      "scene_id": "C38_S0062",
+      "filename": "WYTT_C38_V06_0062_C38_S0062_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "She'll drive us.”",
+      "spoken_text": "She'll drive us.”",
+      "emotion_preset": "defensive_sharp",
+      "paralinguistic": [],
+      "act4_direction": "[defensive_sharp] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0063",
+      "scene_id": "C38_S0063",
+      "filename": "WYTT_C38_V06_0063_C38_S0063_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“Jensen?”",
+      "spoken_text": "“Jensen?”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0064",
+      "scene_id": "C38_S0064",
+      "filename": "WYTT_C38_V06_0064_C38_S0064_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I ask, completely confused.",
+      "spoken_text": "I ask, completely confused.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0065",
+      "scene_id": "C38_S0065",
+      "filename": "WYTT_C38_V06_0065_C38_S0065_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Jensen's nice\n\nand all, but she barely knows us, and it’s the middle of\n\nthe night.",
+      "spoken_text": "Jensen's nice and all, but she barely knows us, and it’s the middle of the night.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0066",
+      "scene_id": "C38_S0066",
+      "filename": "WYTT_C38_V06_0066_C38_S0066_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Sam calls, but she gets voice mail and hangs up.",
+      "spoken_text": "Sam calls, but she gets voice mail and hangs up.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0067",
+      "scene_id": "C38_S0067",
+      "filename": "WYTT_C38_V06_0067_C38_S0067_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "“She's\n\nprobably still driving.",
+      "spoken_text": "“She's probably still driving.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0068",
+      "scene_id": "C38_S0068",
+      "filename": "WYTT_C38_V06_0068_C38_S0068_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "She never checks her phone when\n\nshe drives.”",
+      "spoken_text": "She never checks her phone when she drives.”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0069",
+      "scene_id": "C38_S0069",
+      "filename": "WYTT_C38_V06_0069_C38_S0069_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“Why would Jensen be driving?",
+      "spoken_text": "“Why would Jensen be driving?",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0070",
+      "scene_id": "C38_S0070",
+      "filename": "WYTT_C38_V06_0070_C38_S0070_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "She's probably sleeping.”",
+      "spoken_text": "She's probably sleeping.”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0071",
+      "scene_id": "C38_S0071",
+      "filename": "WYTT_C38_V06_0071_C38_S0071_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "“She was helping me scatter the rice,”",
+      "spoken_text": "“She was helping me scatter the rice,”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0072",
+      "scene_id": "C38_S0072",
+      "filename": "WYTT_C38_V06_0072_C38_S0072_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Sam says.",
+      "spoken_text": "Sam says.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0073",
+      "scene_id": "C38_S0073",
+      "filename": "WYTT_C38_V06_0073_C38_S0073_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "“She's been helping me.”",
+      "spoken_text": "“She's been helping me.”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0074",
+      "scene_id": "C38_S0074",
+      "filename": "WYTT_C38_V06_0074_C38_S0074_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“Oh.”",
+      "spoken_text": "“Oh.”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0075",
+      "scene_id": "C38_S0075",
+      "filename": "WYTT_C38_V06_0075_C38_S0075_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "All this was happening and I had no idea.",
+      "spoken_text": "All this was happening and I had no idea.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0076",
+      "scene_id": "C38_S0076",
+      "filename": "WYTT_C38_V06_0076_C38_S0076_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Sam stares out the window, at the rain.",
+      "spoken_text": "Sam stares out the window, at the rain.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0077",
+      "scene_id": "C38_S0077",
+      "filename": "WYTT_C38_V06_0077_C38_S0077_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "“Lily, I think I have to drive us?”",
+      "spoken_text": "“Lily, I think I have to drive us?”",
+      "emotion_preset": "defensive_sharp",
+      "paralinguistic": [],
+      "act4_direction": "[defensive_sharp] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0078",
+      "scene_id": "C38_S0078",
+      "filename": "WYTT_C38_V06_0078_C38_S0078_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“You don’t have to if you're scared,”",
+      "spoken_text": "“You don’t have to if you're scared,”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0079",
+      "scene_id": "C38_S0079",
+      "filename": "WYTT_C38_V06_0079_C38_S0079_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I say.",
+      "spoken_text": "I say.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0080",
+      "scene_id": "C38_S0080",
+      "filename": "WYTT_C38_V06_0080_C38_S0080_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“But if you're ready . . . yeah, I think we should go to her.”",
+      "spoken_text": "“But if you're ready . . . yeah, I think we should go to her.”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: hesitant breath pause; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0081",
+      "scene_id": "C38_S0081",
+      "filename": "WYTT_C38_V06_0081_C38_S0081_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I know Sam's as scared as I am.",
+      "spoken_text": "I know Sam's as scared as I am.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0082",
+      "scene_id": "C38_S0082",
+      "filename": "WYTT_C38_V06_0082_C38_S0082_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "But I know she’ll be brave anyway, because she’s my sister.",
+      "spoken_text": "But I know she’ll be brave anyway, because she’s my sister.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0083",
+      "scene_id": "C38_S0083",
+      "filename": "WYTT_C38_V06_0083_C38_S0083_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Sam swallows.",
+      "spoken_text": "Sam swallows.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0084",
+      "scene_id": "C38_S0084",
+      "filename": "WYTT_C38_V06_0084_C38_S0084_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“Are you ready?”",
+      "spoken_text": "“Are you ready?”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0085",
+      "scene_id": "C38_S0085",
+      "filename": "WYTT_C38_V06_0085_C38_S0085_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Inod. |\n\nSam grabs Mom's car keys from the kitchen counter.",
+      "spoken_text": "Inod. | Sam grabs Mom's car keys from the kitchen counter.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0086",
+      "scene_id": "C38_S0086",
+      "filename": "WYTT_C38_V06_0086_C38_S0086_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I throw the front door open, and the storm welcomes us with a howl.",
+      "spoken_text": "I throw the front door open, and the storm welcomes us with a howl.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 180,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": "sfx_wooden_door_open_cc0",
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0087",
+      "scene_id": "C38_S0087",
+      "filename": "WYTT_C38_V06_0087_C38_S0087_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Then we run down the stairs.",
+      "spoken_text": "Then we run down the stairs.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C38_0088",
+      "scene_id": "C38_S0088",
+      "filename": "WYTT_C38_V06_0088_C38_S0088_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Down and down, together.",
+      "spoken_text": "Down and down, together.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Panic and urgency in the storm — Lily, Sam, and Mom scrambling together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 1800,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_night_house",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    }
+  ]
+}

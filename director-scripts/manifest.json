@@ -1,0 +1,191 @@
+{
+  "schema_version": "V07-DIRECTORS-CUT",
+  "project": "When You Trap a Tiger — Full Regeneration Range (Ch 35–46)",
+  "voice_bible_url": "https://kingspledu.github.io/when-you-trap-a-tiger-story-reader/voice-consistency/voice_bible.json",
+  "total_chapters": 12,
+  "total_utterances": 1006,
+  "total_paralinguistic_utterances": 129,
+  "total_sfx_utterances": 28,
+  "chapters": [
+    {
+      "chapter": 35,
+      "title": "Chapter 35",
+      "file": "ch35_director.json",
+      "emotional_arc": "Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go",
+      "default_ambience": "amb_halmoni_house_evening",
+      "utterances": 162,
+      "paralinguistic_utterances": 17,
+      "sfx_triggered_utterances": 2,
+      "speakers": [
+        "lily",
+        "halmoni"
+      ]
+    },
+    {
+      "chapter": 36,
+      "title": "Chapter 36",
+      "file": "ch36_director.json",
+      "emotional_arc": "Attic room with the blue star jar — mounting tension between Lily and Sam culminating in the jar shattering",
+      "default_ambience": "amb_attic_rain_soft",
+      "utterances": 79,
+      "paralinguistic_utterances": 13,
+      "sfx_triggered_utterances": 4,
+      "speakers": [
+        "lily",
+        "sam"
+      ]
+    },
+    {
+      "chapter": 37,
+      "title": "Chapter 37",
+      "file": "ch37_director.json",
+      "emotional_arc": "Astronomy memory interrupted by sudden medical crisis — Halmoni collapses",
+      "default_ambience": "amb_house_rain_tense",
+      "utterances": 26,
+      "paralinguistic_utterances": 6,
+      "sfx_triggered_utterances": 4,
+      "speakers": [
+        "lily",
+        "mom",
+        "halmoni"
+      ]
+    },
+    {
+      "chapter": 38,
+      "title": "Chapter 38",
+      "file": "ch38_director.json",
+      "emotional_arc": "Panic and urgency in the storm — Lily, Sam, and Mom scrambling together",
+      "default_ambience": "amb_storm_night_house",
+      "utterances": 89,
+      "paralinguistic_utterances": 10,
+      "sfx_triggered_utterances": 3,
+      "speakers": [
+        "mom",
+        "lily",
+        "sam"
+      ]
+    },
+    {
+      "chapter": 39,
+      "title": "Chapter 39",
+      "file": "ch39_director.json",
+      "emotional_arc": "Relentless rain indoors — grief, tears, sisterly vulnerability, ending with a spark of resolve",
+      "default_ambience": "amb_relentless_rain_indoors",
+      "utterances": 86,
+      "paralinguistic_utterances": 10,
+      "sfx_triggered_utterances": 0,
+      "speakers": [
+        "lily",
+        "sam"
+      ]
+    },
+    {
+      "chapter": 40,
+      "title": "Chapter 40",
+      "file": "ch40_director.json",
+      "emotional_arc": "Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm",
+      "default_ambience": "amb_storm_woods_rain",
+      "utterances": 113,
+      "paralinguistic_utterances": 14,
+      "sfx_triggered_utterances": 3,
+      "speakers": [
+        "lily",
+        "sam",
+        "tiger"
+      ]
+    },
+    {
+      "chapter": 41,
+      "title": "Chapter 41",
+      "file": "ch41_director.json",
+      "emotional_arc": "Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily",
+      "default_ambience": "amb_hospital_hallway_rain",
+      "utterances": 118,
+      "paralinguistic_utterances": 10,
+      "sfx_triggered_utterances": 2,
+      "speakers": [
+        "lily",
+        "sam",
+        "mom",
+        "halmoni",
+        "tiger",
+        "hospital_nurse"
+      ]
+    },
+    {
+      "chapter": 42,
+      "title": "Chapter 42",
+      "file": "ch42_director.json",
+      "emotional_arc": "Quiet hospital room beside Halmoni — tender warmth, soft chuckles through tears, Lily begins her story",
+      "default_ambience": "amb_hospital_room_quiet",
+      "utterances": 71,
+      "paralinguistic_utterances": 11,
+      "sfx_triggered_utterances": 2,
+      "speakers": [
+        "lily",
+        "hospital_nurse",
+        "mom",
+        "halmoni"
+      ]
+    },
+    {
+      "chapter": 43,
+      "title": "Chapter 43",
+      "file": "ch43_director.json",
+      "emotional_arc": "Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous",
+      "default_ambience": "amb_mythic_starlight_wind",
+      "utterances": 54,
+      "paralinguistic_utterances": 9,
+      "sfx_triggered_utterances": 0,
+      "speakers": [
+        "lily",
+        "sam"
+      ]
+    },
+    {
+      "chapter": 44,
+      "title": "Chapter 44",
+      "file": "ch44_director.json",
+      "emotional_arc": "Peaceful hospital room after the story — Halmoni smiling, gentle sighs, quiet bravery with Mom",
+      "default_ambience": "amb_hospital_room_warm",
+      "utterances": 47,
+      "paralinguistic_utterances": 5,
+      "sfx_triggered_utterances": 0,
+      "speakers": [
+        "lily",
+        "mom"
+      ]
+    },
+    {
+      "chapter": 45,
+      "title": "Chapter 45",
+      "file": "ch45_director.json",
+      "emotional_arc": "Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together",
+      "default_ambience": "amb_home_rain_clearing",
+      "utterances": 65,
+      "paralinguistic_utterances": 7,
+      "sfx_triggered_utterances": 8,
+      "speakers": [
+        "lily",
+        "sam",
+        "mom"
+      ]
+    },
+    {
+      "chapter": 46,
+      "title": "Chapter 46",
+      "file": "ch46_director.json",
+      "emotional_arc": "Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility",
+      "default_ambience": "amb_sunbeam_warm_breeze",
+      "utterances": 96,
+      "paralinguistic_utterances": 17,
+      "sfx_triggered_utterances": 0,
+      "speakers": [
+        "lily",
+        "joe",
+        "ricky",
+        "sam"
+      ]
+    }
+  ]
+}

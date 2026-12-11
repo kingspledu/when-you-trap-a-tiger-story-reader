@@ -1,0 +1,2837 @@
+{
+  "schema_version": "V07-DIRECTORS-CUT",
+  "chapter": 40,
+  "title": "Chapter 40",
+  "emotional_arc": "Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm",
+  "default_ambience": "amb_storm_woods_rain",
+  "voice_bible_url": "https://kingspledu.github.io/when-you-trap-a-tiger-story-reader/voice-consistency/voice_bible.json",
+  "stats": {
+    "utterances": 113,
+    "speakers": {
+      "lily": 96,
+      "sam": 12,
+      "tiger": 5
+    },
+    "emotions": {
+      "tense_urgent": 103,
+      "defensive_sharp": 2,
+      "whisper_tender": 2,
+      "mythical_solemn": 5,
+      "tearful_soft": 1
+    },
+    "paralinguistic_utterances": 14,
+    "sfx_triggered_utterances": 3
+  },
+  "utterances": [
+    {
+      "id": "C40_0000",
+      "scene_id": "C40_S0000",
+      "filename": "WYTT_C40_V06_0000_C40_S0000_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Ricky said to go to a place that tigers like.",
+      "spoken_text": "Ricky said to go to a place that tigers like.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0001",
+      "scene_id": "C40_S0001",
+      "filename": "WYTT_C40_V06_0001_C40_S0001_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Halmoni said she went where tigers kept their stories.",
+      "spoken_text": "Halmoni said she went where tigers kept their stories.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0002",
+      "scene_id": "C40_S0002",
+      "filename": "WYTT_C40_V06_0002_C40_S0002_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "And when I was making the mud pudding, the tiger said that the library was her favorite place.",
+      "spoken_text": "And when I was making the mud pudding, the tiger said that the library was her favorite place.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0003",
+      "scene_id": "C40_S0003",
+      "filename": "WYTT_C40_V06_0003_C40_S0003_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "The library, a home for stories.",
+      "spoken_text": "The library, a home for stories.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0004",
+      "scene_id": "C40_S0004",
+      "filename": "WYTT_C40_V06_0004_C40_S0004_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“Wait here,”",
+      "spoken_text": "“Wait here,”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0005",
+      "scene_id": "C40_S0005",
+      "filename": "WYTT_C40_V06_0005_C40_S0005_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I tell Sam.",
+      "spoken_text": "I tell Sam.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0006",
+      "scene_id": "C40_S0006",
+      "filename": "WYTT_C40_V06_0006_C40_S0006_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Then I fly out of the car and run toward the library.",
+      "spoken_text": "Then I fly out of the car and run toward the library.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0007",
+      "scene_id": "C40_S0007",
+      "filename": "WYTT_C40_V06_0007_C40_S0007_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "The door is locked.",
+      "spoken_text": "The door is locked.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0008",
+      "scene_id": "C40_S0008",
+      "filename": "WYTT_C40_V06_0008_C40_S0008_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Because it’s the middle of the night, so of course.",
+      "spoken_text": "Because it’s the middle of the night, so of course.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0009",
+      "scene_id": "C40_S0009",
+      "filename": "WYTT_C40_V06_0009_C40_S0009_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "But I won’t let that stop me.",
+      "spoken_text": "But I won’t let that stop me.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0010",
+      "scene_id": "C40_S0010",
+      "filename": "WYTT_C40_V06_0010_C40_S0010_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Not now.",
+      "spoken_text": "Not now.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0011",
+      "scene_id": "C40_S0011",
+      "filename": "WYTT_C40_V06_0011_C40_S0011_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I try one of the windows, but it doesn’t open.",
+      "spoken_text": "I try one of the windows, but it doesn’t open.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0012",
+      "scene_id": "C40_S0012",
+      "filename": "WYTT_C40_V06_0012_C40_S0012_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "And I feel hopeless until I remember: Mom, outside Halmoni’s house.",
+      "spoken_text": "And I feel hopeless until I remember: Mom, outside Halmoni’s house.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0013",
+      "scene_id": "C40_S0013",
+      "filename": "WYTT_C40_V06_0013_C40_S0013_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "It’s a long shot, I know, but I tap the side of the pane, run my hands over the windowsill, and thump a fist right below the glass.\n\n] hold my breath and think, Please.",
+      "spoken_text": "It’s a long shot, I know, but I tap the side of the pane, run my hands over the windowsill, and thump a fist right below the glass. ] hold my breath and think, Please.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0014",
+      "scene_id": "C40_S0014",
+      "filename": "WYTT_C40_V06_0014_C40_S0014_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Then I push,\n\nLike a miracle, the window opens.",
+      "spoken_text": "Then I push, Like a miracle, the window opens.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0015",
+      "scene_id": "C40_S0015",
+      "filename": "WYTT_C40_V06_0015_C40_S0015_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Sam shouts my name, and I spin around to see p, or standing behind me.",
+      "spoken_text": "Sam shouts my name, and I spin around to see p, or standing behind me.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [
+        {
+          "type": "urgent_projection",
+          "position": "inline",
+          "intensity": 0.75,
+          "note": "Elevated vocal projection and sharp urgency"
+        }
+      ],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: urgent projection; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0016",
+      "scene_id": "C40_S0016",
+      "filename": "WYTT_C40_V06_0016_C40_S0016_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“I told you to wait in the car.”",
+      "spoken_text": "“I told you to wait in the car.”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0017",
+      "scene_id": "C40_S0017",
+      "filename": "WYTT_C40_V06_0017_C40_S0017_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "\"\n\nShe bug-eyes me.",
+      "spoken_text": "\" She bug-eyes me.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0018",
+      "scene_id": "C40_S0018",
+      "filename": "WYTT_C40_V06_0018_C40_S0018_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "“Are you kidding?",
+      "spoken_text": "“Are you kidding?",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0019",
+      "scene_id": "C40_S0019",
+      "filename": "WYTT_C40_V06_0019_C40_S0019_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "You're breaking into the library and I'm supposed to wait in the car?”",
+      "spoken_text": "You're breaking into the library and I'm supposed to wait in the car?”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0020",
+      "scene_id": "C40_S0020",
+      "filename": "WYTT_C40_V06_0020_C40_S0020_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“Please, I just—I need to do this on my own.",
+      "spoken_text": "“Please, I just—I need to do this on my own.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: hesitant breath pause; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0021",
+      "scene_id": "C40_S0021",
+      "filename": "WYTT_C40_V06_0021_C40_S0021_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "It won't take very long.”",
+      "spoken_text": "It won't take very long.”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0022",
+      "scene_id": "C40_S0022",
+      "filename": "WYTT_C40_V06_0022_C40_S0022_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "She shakes her head slowly.",
+      "spoken_text": "She shakes her head slowly.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0023",
+      "scene_id": "C40_S0023",
+      "filename": "WYTT_C40_V06_0023_C40_S0023_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "“If I just sit by while you ’ break into a building, I'm basically the worst older sister of all time—\"",
+      "spoken_text": "“If I just sit by while you ’ break into a building, I'm basically the worst older sister of all time—\"",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[tense_urgent] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: hesitant breath pause; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0024",
+      "scene_id": "C40_S0024",
+      "filename": "WYTT_C40_V06_0024_C40_S0024_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I lean forward and squeeze her in a hug, and she’s so surprised she stops talking.",
+      "spoken_text": "I lean forward and squeeze her in a hug, and she’s so surprised she stops talking.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0025",
+      "scene_id": "C40_S0025",
+      "filename": "WYTT_C40_V06_0025_C40_S0025_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“You're the best sister.",
+      "spoken_text": "“You're the best sister.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0026",
+      "scene_id": "C40_S0026",
+      "filename": "WYTT_C40_V06_0026_C40_S0026_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "But I need you to wait in the car and be ready to go.",
+      "spoken_text": "But I need you to wait in the car and be ready to go.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0027",
+      "scene_id": "C40_S0027",
+      "filename": "WYTT_C40_V06_0027_C40_S0027_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "Just trust me.”",
+      "spoken_text": "Just trust me.”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0028",
+      "scene_id": "C40_S0028",
+      "filename": "WYTT_C40_V06_0028_C40_S0028_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "She runs her hand through her hair.",
+      "spoken_text": "She runs her hand through her hair.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0029",
+      "scene_id": "C40_S0029",
+      "filename": "WYTT_C40_V06_0029_C40_S0029_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "“Oh my god.",
+      "spoken_text": "“Oh my god.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0030",
+      "scene_id": "C40_S0030",
+      "filename": "WYTT_C40_V06_0030_C40_S0030_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "Okay.",
+      "spoken_text": "Okay.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0031",
+      "scene_id": "C40_S0031",
+      "filename": "WYTT_C40_V06_0031_C40_S0031_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "Okay, fine.",
+      "spoken_text": "Okay, fine.",
+      "emotion_preset": "defensive_sharp",
+      "paralinguistic": [],
+      "act4_direction": "[defensive_sharp] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0032",
+      "scene_id": "C40_S0032",
+      "filename": "WYTT_C40_V06_0032_C40_S0032_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "I will be your getaway driver, even though you realize I can’t drive in the rain.”",
+      "spoken_text": "I will be your getaway driver, even though you realize I can’t drive in the rain.”",
+      "emotion_preset": "defensive_sharp",
+      "paralinguistic": [],
+      "act4_direction": "[defensive_sharp] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 180,
+        "pause_after_ms": 320,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": "sfx_car_rain_wipers",
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0033",
+      "scene_id": "C40_S0033",
+      "filename": "WYTT_C40_V06_0033_C40_S0033_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“Thank you,”",
+      "spoken_text": "“Thank you,”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0034",
+      "scene_id": "C40_S0034",
+      "filename": "WYTT_C40_V06_0034_C40_S0034_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I say, and then I pull myself up and through the window, tumbling into the library.",
+      "spoken_text": "I say, and then I pull myself up and through the window, tumbling into the library.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0035",
+      "scene_id": "C40_S0035",
+      "filename": "WYTT_C40_V06_0035_C40_S0035_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“Please be in here,”",
+      "spoken_text": "“Please be in here,”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0036",
+      "scene_id": "C40_S0036",
+      "filename": "WYTT_C40_V06_0036_C40_S0036_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I whisper once I'm inside.",
+      "spoken_text": "I whisper once I'm inside.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
+        {
+          "type": "hushed_whisper",
+          "position": "inline",
+          "intensity": 0.6,
+          "note": "Close-mic hushed delivery, gentle breathiness"
+        }
+      ],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: hushed whisper; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0037",
+      "scene_id": "C40_S0037",
+      "filename": "WYTT_C40_V06_0037_C40_S0037_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "It's dark, but I am Little Eggi.",
+      "spoken_text": "It's dark, but I am Little Eggi.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0038",
+      "scene_id": "C40_S0038",
+      "filename": "WYTT_C40_V06_0038_C40_S0038_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I am the sun, and the. dark doesn’t scare me anymore.",
+      "spoken_text": "I am the sun, and the. dark doesn’t scare me anymore.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0039",
+      "scene_id": "C40_S0039",
+      "filename": "WYTT_C40_V06_0039_C40_S0039_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "\" I weave through the stacks.",
+      "spoken_text": "\" I weave through the stacks.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0040",
+      "scene_id": "C40_S0040",
+      "filename": "WYTT_C40_V06_0040_C40_S0040_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“Hello?”",
+      "spoken_text": "“Hello?”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0041",
+      "scene_id": "C40_S0041",
+      "filename": "WYTT_C40_V06_0041_C40_S0041_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "My chest clenches because I thought the tiger would be here.",
+      "spoken_text": "My chest clenches because I thought the tiger would be here.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0042",
+      "scene_id": "C40_S0042",
+      "filename": "WYTT_C40_V06_0042_C40_S0042_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I was so sure.",
+      "spoken_text": "I was so sure.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0043",
+      "scene_id": "C40_S0043",
+      "filename": "WYTT_C40_V06_0043_C40_S0043_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Yet, the library is silent.",
+      "spoken_text": "Yet, the library is silent.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0044",
+      "scene_id": "C40_S0044",
+      "filename": "WYTT_C40_V06_0044_C40_S0044_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“Hello!”",
+      "spoken_text": "“Hello!”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [
+        {
+          "type": "urgent_projection",
+          "position": "inline",
+          "intensity": 0.75,
+          "note": "Elevated vocal projection and sharp urgency"
+        }
+      ],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: urgent projection; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0045",
+      "scene_id": "C40_S0045",
+      "filename": "WYTT_C40_V06_0045_C40_S0045_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I call again.",
+      "spoken_text": "I call again.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0046",
+      "scene_id": "C40_S0046",
+      "filename": "WYTT_C40_V06_0046_C40_S0046_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "The quiet is so loud I can’t stand it.",
+      "spoken_text": "The quiet is so loud I can’t stand it.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0047",
+      "scene_id": "C40_S0047",
+      "filename": "WYTT_C40_V06_0047_C40_S0047_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I sweep all the books off the nearest shelf, and they crash to the ground.",
+      "spoken_text": "I sweep all the books off the nearest shelf, and they crash to the ground.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0048",
+      "scene_id": "C40_S0048",
+      "filename": "WYTT_C40_V06_0048_C40_S0048_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“Please just come out!",
+      "spoken_text": "“Please just come out!",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [
+        {
+          "type": "urgent_projection",
+          "position": "inline",
+          "intensity": 0.75,
+          "note": "Elevated vocal projection and sharp urgency"
+        }
+      ],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: urgent projection; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0049",
+      "scene_id": "C40_S0049",
+      "filename": "WYTT_C40_V06_0049_C40_S0049_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "I need your help!”",
+      "spoken_text": "I need your help!”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [
+        {
+          "type": "urgent_projection",
+          "position": "inline",
+          "intensity": 0.75,
+          "note": "Elevated vocal projection and sharp urgency"
+        }
+      ],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: urgent projection; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0050",
+      "scene_id": "C40_S0050",
+      "filename": "WYTT_C40_V06_0050_C40_S0050_TIGER.wav",
+      "speaker_id": "tiger",
+      "speaker_raw": "Female tiger",
+      "kind": "dialogue",
+      "display_text": "“All right, fine.”",
+      "spoken_text": "“All right, fine.”",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] velvet-smooth, silky, hypnotic, eerie ancient presence (deep resonant low register) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": true
+      }
+    },
+    {
+      "id": "C40_0051",
+      "scene_id": "C40_S0051",
+      "filename": "WYTT_C40_V06_0051_C40_S0051_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "It’s her voice, and I spin around to see my tiger lying in a corner, head resting on her paws.",
+      "spoken_text": "It’s her voice, and I spin around to see my tiger lying in a corner, head resting on her paws.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0052",
+      "scene_id": "C40_S0052",
+      "filename": "WYTT_C40_V06_0052_C40_S0052_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“You’re here,”",
+      "spoken_text": "“You’re here,”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0053",
+      "scene_id": "C40_S0053",
+      "filename": "WYTT_C40_V06_0053_C40_S0053_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I breathe.",
+      "spoken_text": "I breathe.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0054",
+      "scene_id": "C40_S0054",
+      "filename": "WYTT_C40_V06_0054_C40_S0054_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I feel ridiculous, like I could almost cry.",
+      "spoken_text": "I feel ridiculous, like I could almost cry.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [
+        {
+          "type": "tearful_tremble",
+          "position": "inline",
+          "intensity": 0.55,
+          "note": "Subtle vocal fragility and moisture; restrained emotion rather than loud sobbing"
+        }
+      ],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: tearful tremble; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0055",
+      "scene_id": "C40_S0055",
+      "filename": "WYTT_C40_V06_0055_C40_S0055_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "She’s a terrifying beast, but it feels so good to see her.",
+      "spoken_text": "She’s a terrifying beast, but it feels so good to see her.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0056",
+      "scene_id": "C40_S0056",
+      "filename": "WYTT_C40_V06_0056_C40_S0056_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "There’s still hope.",
+      "spoken_text": "There’s still hope.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0057",
+      "scene_id": "C40_S0057",
+      "filename": "WYTT_C40_V06_0057_C40_S0057_TIGER.wav",
+      "speaker_id": "tiger",
+      "speaker_raw": "Female tiger",
+      "kind": "dialogue",
+      "display_text": "“You owe me an apology,”",
+      "spoken_text": "“You owe me an apology,”",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] velvet-smooth, silky, hypnotic, eerie ancient presence (deep resonant low register) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": true
+      }
+    },
+    {
+      "id": "C40_0058",
+      "scene_id": "C40_S0058",
+      "filename": "WYTT_C40_V06_0058_C40_S0058_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "she says.",
+      "spoken_text": "she says.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0059",
+      "scene_id": "C40_S0059",
+      "filename": "WYTT_C40_V06_0059_C40_S0059_TIGER.wav",
+      "speaker_id": "tiger",
+      "speaker_raw": "Female tiger",
+      "kind": "dialogue",
+      "display_text": "“I am not a monster.",
+      "spoken_text": "“I am not a monster.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] velvet-smooth, silky, hypnotic, eerie ancient presence (deep resonant low register) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": true
+      }
+    },
+    {
+      "id": "C40_0060",
+      "scene_id": "C40_S0060",
+      "filename": "WYTT_C40_V06_0060_C40_S0060_TIGER.wav",
+      "speaker_id": "tiger",
+      "speaker_raw": "Female tiger",
+      "kind": "dialogue",
+      "display_text": "You cannot wish me away like a bad dream.”",
+      "spoken_text": "You cannot wish me away like a bad dream.”",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] velvet-smooth, silky, hypnotic, eerie ancient presence (deep resonant low register) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": true
+      }
+    },
+    {
+      "id": "C40_0061",
+      "scene_id": "C40_S0061",
+      "filename": "WYTT_C40_V06_0061_C40_S0061_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“I’m sorry,”",
+      "spoken_text": "“I’m sorry,”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0062",
+      "scene_id": "C40_S0062",
+      "filename": "WYTT_C40_V06_0062_C40_S0062_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I say.",
+      "spoken_text": "I say.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0063",
+      "scene_id": "C40_S0063",
+      "filename": "WYTT_C40_V06_0063_C40_S0063_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“I don’t know if you’re good or bad, and I don’t know if I’m doing the right thing.”",
+      "spoken_text": "“I don’t know if you’re good or bad, and I don’t know if I’m doing the right thing.”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0064",
+      "scene_id": "C40_S0064",
+      "filename": "WYTT_C40_V06_0064_C40_S0064_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I’m going off a hunch—an idea that’s just barely formed—a spark, a hope.",
+      "spoken_text": "I’m going off a hunch—an idea that’s just barely formed—a spark, a hope.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: hesitant breath pause; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0065",
+      "scene_id": "C40_S0065",
+      "filename": "WYTT_C40_V06_0065_C40_S0065_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "But I decide to be brave.",
+      "spoken_text": "But I decide to be brave.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0066",
+      "scene_id": "C40_S0066",
+      "filename": "WYTT_C40_V06_0066_C40_S0066_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“I noticed something, when I saw you that night after the grocery store.",
+      "spoken_text": "“I noticed something, when I saw you that night after the grocery store.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0067",
+      "scene_id": "C40_S0067",
+      "filename": "WYTT_C40_V06_0067_C40_S0067_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "I didn’t really think about it before, but . . . it seemed like the rain wasn’t falling around you.",
+      "spoken_text": "I didn’t really think about it before, but . . . it seemed like the rain wasn’t falling around you.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: hesitant breath pause; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0068",
+      "scene_id": "C40_S0068",
+      "filename": "WYTT_C40_V06_0068_C40_S0068_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "And I thought you were there to hurt Halmoni, but now I think . . . maybe you were standing there to guide us home.”",
+      "spoken_text": "And I thought you were there to hurt Halmoni, but now I think . . . maybe you were standing there to guide us home.”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: hesitant breath pause; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0069",
+      "scene_id": "C40_S0069",
+      "filename": "WYTT_C40_V06_0069_C40_S0069_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "When she doesn’t respond, I swallow hard and add,",
+      "spoken_text": "When she doesn’t respond, I swallow hard and add,",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0070",
+      "scene_id": "C40_S0070",
+      "filename": "WYTT_C40_V06_0070_C40_S0070_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“And I really hope I’m right.",
+      "spoken_text": "“And I really hope I’m right.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0071",
+      "scene_id": "C40_S0071",
+      "filename": "WYTT_C40_V06_0071_C40_S0071_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "I really hope you have that magic.",
+      "spoken_text": "I really hope you have that magic.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0072",
+      "scene_id": "C40_S0072",
+      "filename": "WYTT_C40_V06_0072_C40_S0072_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "Because I need your help.”",
+      "spoken_text": "Because I need your help.”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0073",
+      "scene_id": "C40_S0073",
+      "filename": "WYTT_C40_V06_0073_C40_S0073_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "She stands slowly, and I think I hear her bones creak, but it could be the trees outside, whipping in the storm.",
+      "spoken_text": "She stands slowly, and I think I hear her bones creak, but it could be the trees outside, whipping in the storm.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0074",
+      "scene_id": "C40_S0074",
+      "filename": "WYTT_C40_V06_0074_C40_S0074_TIGER.wav",
+      "speaker_id": "tiger",
+      "speaker_raw": "Female tiger",
+      "kind": "dialogue",
+      "display_text": "“Follow me,”",
+      "spoken_text": "“Follow me,”",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] velvet-smooth, silky, hypnotic, eerie ancient presence (deep resonant low register) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": true
+      }
+    },
+    {
+      "id": "C40_0075",
+      "scene_id": "C40_S0075",
+      "filename": "WYTT_C40_V06_0075_C40_S0075_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "she says.",
+      "spoken_text": "she says.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0076",
+      "scene_id": "C40_S0076",
+      "filename": "WYTT_C40_V06_0076_C40_S0076_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "And she leads me through the stacks, out of the library.",
+      "spoken_text": "And she leads me through the stacks, out of the library.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0077",
+      "scene_id": "C40_S0077",
+      "filename": "WYTT_C40_V06_0077_C40_S0077_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I run back to the car, slam the door, and fasten my seat belt.",
+      "spoken_text": "I run back to the car, slam the door, and fasten my seat belt.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0078",
+      "scene_id": "C40_S0078",
+      "filename": "WYTT_C40_V06_0078_C40_S0078_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“I think she wants us to follow,”",
+      "spoken_text": "“I think she wants us to follow,”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0079",
+      "scene_id": "C40_S0079",
+      "filename": "WYTT_C40_V06_0079_C40_S0079_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I say.",
+      "spoken_text": "I say.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0080",
+      "scene_id": "C40_S0080",
+      "filename": "WYTT_C40_V06_0080_C40_S0080_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Outside, the tiger steps in front of our car and turns, slowly, until she’s facing away from us.",
+      "spoken_text": "Outside, the tiger steps in front of our car and turns, slowly, until she’s facing away from us.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 180,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": "sfx_tiger_low_presence_rumble",
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0081",
+      "scene_id": "C40_S0081",
+      "filename": "WYTT_C40_V06_0081_C40_S0081_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Her tail flick. flicks low to the ground, almost kissing the pavement.",
+      "spoken_text": "Her tail flick. flicks low to the ground, almost kissing the pavement.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0082",
+      "scene_id": "C40_S0082",
+      "filename": "WYTT_C40_V06_0082_C40_S0082_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Then she steps forward, moving in slow motion like she has all the time in the world, one claw, one paw, one leg at a time.",
+      "spoken_text": "Then she steps forward, moving in slow motion like she has all the time in the world, one claw, one paw, one leg at a time.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0083",
+      "scene_id": "C40_S0083",
+      "filename": "WYTT_C40_V06_0083_C40_S0083_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "As she walks, the rain lessens behind her.",
+      "spoken_text": "As she walks, the rain lessens behind her.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0084",
+      "scene_id": "C40_S0084",
+      "filename": "WYTT_C40_V06_0084_C40_S0084_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "It doesn’t stop completely, but now the rain is just a drizzle.",
+      "spoken_text": "It doesn’t stop completely, but now the rain is just a drizzle.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0085",
+      "scene_id": "C40_S0085",
+      "filename": "WYTT_C40_V06_0085_C40_S0085_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Everywhere around us, the rain is still heavy, except for the path the tiger clears.",
+      "spoken_text": "Everywhere around us, the rain is still heavy, except for the path the tiger clears.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0086",
+      "scene_id": "C40_S0086",
+      "filename": "WYTT_C40_V06_0086_C40_S0086_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I don’t understand weather patterns.",
+      "spoken_text": "I don’t understand weather patterns.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0087",
+      "scene_id": "C40_S0087",
+      "filename": "WYTT_C40_V06_0087_C40_S0087_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Maybe this can be explained away by clouds and wind and whatever.",
+      "spoken_text": "Maybe this can be explained away by clouds and wind and whatever.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0088",
+      "scene_id": "C40_S0088",
+      "filename": "WYTT_C40_V06_0088_C40_S0088_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "But this feels like something different.",
+      "spoken_text": "But this feels like something different.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0089",
+      "scene_id": "C40_S0089",
+      "filename": "WYTT_C40_V06_0089_C40_S0089_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "This feels like magic.",
+      "spoken_text": "This feels like magic.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0090",
+      "scene_id": "C40_S0090",
+      "filename": "WYTT_C40_V06_0090_C40_S0090_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "“She, who?",
+      "spoken_text": "“She, who?",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0091",
+      "scene_id": "C40_S0091",
+      "filename": "WYTT_C40_V06_0091_C40_S0091_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "What's happening?”",
+      "spoken_text": "What's happening?”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0092",
+      "scene_id": "C40_S0092",
+      "filename": "WYTT_C40_V06_0092_C40_S0092_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Sam breathes, eyes wide.",
+      "spoken_text": "Sam breathes, eyes wide.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0093",
+      "scene_id": "C40_S0093",
+      "filename": "WYTT_C40_V06_0093_C40_S0093_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "She may not see the tiger, but she sees the drizzly path, cleared just for us.",
+      "spoken_text": "She may not see the tiger, but she sees the drizzly path, cleared just for us.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0094",
+      "scene_id": "C40_S0094",
+      "filename": "WYTT_C40_V06_0094_C40_S0094_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "“Is it the tiger?”",
+      "spoken_text": "“Is it the tiger?”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0095",
+      "scene_id": "C40_S0095",
+      "filename": "WYTT_C40_V06_0095_C40_S0095_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I hesitate, then nod.",
+      "spoken_text": "I hesitate, then nod.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0096",
+      "scene_id": "C40_S0096",
+      "filename": "WYTT_C40_V06_0096_C40_S0096_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "“I don’t see her,”",
+      "spoken_text": "“I don’t see her,”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0097",
+      "scene_id": "C40_S0097",
+      "filename": "WYTT_C40_V06_0097_C40_S0097_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "she whispers.",
+      "spoken_text": "she whispers.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
+        {
+          "type": "hushed_whisper",
+          "position": "inline",
+          "intensity": 0.6,
+          "note": "Close-mic hushed delivery, gentle breathiness"
+        }
+      ],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: hushed whisper; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0098",
+      "scene_id": "C40_S0098",
+      "filename": "WYTT_C40_V06_0098_C40_S0098_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "There's disbelief and fear in her voice—but underneath it all, a hint of longing.",
+      "spoken_text": "There's disbelief and fear in her voice—but underneath it all, a hint of longing.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: hesitant breath pause; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0099",
+      "scene_id": "C40_S0099",
+      "filename": "WYTT_C40_V06_0099_C40_S0099_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "She tugs at her white streak and pushes it behind her ear.",
+      "spoken_text": "She tugs at her white streak and pushes it behind her ear.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0100",
+      "scene_id": "C40_S0100",
+      "filename": "WYTT_C40_V06_0100_C40_S0100_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "“Why don’t I see her?”",
+      "spoken_text": "“Why don’t I see her?”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0101",
+      "scene_id": "C40_S0101",
+      "filename": "WYTT_C40_V06_0101_C40_S0101_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I never understood it before—why Sam was so angry about all Halmoni’s traditions.",
+      "spoken_text": "I never understood it before—why Sam was so angry about all Halmoni’s traditions.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: hesitant breath pause; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0102",
+      "scene_id": "C40_S0102",
+      "filename": "WYTT_C40_V06_0102_C40_S0102_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "About the magic.",
+      "spoken_text": "About the magic.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0103",
+      "scene_id": "C40_S0103",
+      "filename": "WYTT_C40_V06_0103_C40_S0103_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "But now I think it’s because she wanted, so badly, to be a part of it.",
+      "spoken_text": "But now I think it’s because she wanted, so badly, to be a part of it.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0104",
+      "scene_id": "C40_S0104",
+      "filename": "WYTT_C40_V06_0104_C40_S0104_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "And maybe she was afraid she couldn’t be, so she pushed it all away.",
+      "spoken_text": "And maybe she was afraid she couldn’t be, so she pushed it all away.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0105",
+      "scene_id": "C40_S0105",
+      "filename": "WYTT_C40_V06_0105_C40_S0105_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I reach up to unclasp my pendant, then lean over to fasten it around her neck.",
+      "spoken_text": "I reach up to unclasp my pendant, then lean over to fasten it around her neck.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0106",
+      "scene_id": "C40_S0106",
+      "filename": "WYTT_C40_V06_0106_C40_S0106_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Extra protection.",
+      "spoken_text": "Extra protection.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0107",
+      "scene_id": "C40_S0107",
+      "filename": "WYTT_C40_V06_0107_C40_S0107_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Extra love.",
+      "spoken_text": "Extra love.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0108",
+      "scene_id": "C40_S0108",
+      "filename": "WYTT_C40_V06_0108_C40_S0108_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Just in case.",
+      "spoken_text": "Just in case.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0109",
+      "scene_id": "C40_S0109",
+      "filename": "WYTT_C40_V06_0109_C40_S0109_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“We’ll be okay,”",
+      "spoken_text": "“We’ll be okay,”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0110",
+      "scene_id": "C40_S0110",
+      "filename": "WYTT_C40_V06_0110_C40_S0110_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I tell her.",
+      "spoken_text": "I tell her.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0111",
+      "scene_id": "C40_S0111",
+      "filename": "WYTT_C40_V06_0111_C40_S0111_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“Sometimes, believing is the bravest thing of all.",
+      "spoken_text": "“Sometimes, believing is the bravest thing of all.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C40_0112",
+      "scene_id": "C40_S0112",
+      "filename": "WYTT_C40_V06_0112_C40_S0112_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "Now drive.”",
+      "spoken_text": "Now drive.”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Stormy woods and car — Female Tiger returns in full mythical power as Sam drives into the storm.",
+      "pacing": {
+        "pause_before_ms": 180,
+        "pause_after_ms": 1800,
+        "energy": 5
+      },
+      "sound_design": {
+        "ambience_id": "amb_storm_woods_rain",
+        "sfx_before": "sfx_car_rain_wipers",
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    }
+  ]
+}

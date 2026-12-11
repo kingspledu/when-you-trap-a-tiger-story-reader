@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>연출 대본 검수실 (Ch 35–46 V07 Director's Cut) · When You Trap a Tiger</title>
+  <style>
+    :root {
+      --bg: #0f1713;
+      --panel: #15211b;
+      --panel-2: #1c2c24;
+      --border: #2c4337;
+      --text: #eef3ef;
+      --muted: #9eb3a7;
+      --accent: #e5a93c;
+      --ok: #34d399;
+      --info: #38bdf8;
+      --pink: #f472b6;
+      --violet: #a78bfa;
+      --orange: #fb923c;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Pretendard", "Segoe UI", system-ui, sans-serif;
+      background: radial-gradient(circle at top right, #1f3328, var(--bg) 58%);
+      color: var(--text);
+      min-height: 100vh;
+      padding-bottom: 64px;
+    }
+    .container { max-width: 1140px; margin: 0 auto; padding: 26px 20px; }
+    .nav-bar {
+      display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between;
+      margin-bottom: 20px; padding-bottom: 14px; border-bottom: 1px solid var(--border);
+    }
+    .nav-links { display: flex; flex-wrap: wrap; gap: 8px; }
+    .nav-links a {
+      text-decoration: none; color: var(--text); background: var(--panel-2);
+      border: 1px solid var(--border); padding: 7px 13px; border-radius: 999px; font-size: 0.84rem; font-weight: 600;
+    }
+    .nav-links a.active { background: var(--accent); color: #121a15; border-color: transparent; }
+    h1 { margin: 0 0 6px; font-size: 1.5rem; letter-spacing: -0.02em; }
+    .sub { margin: 0; color: var(--muted); font-size: 0.88rem; line-height: 1.5; }
+    .ch-strip {
+      display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 14px;
+    }
+    .ch-btn {
+      border: 1px solid var(--border); background: var(--panel); color: var(--text);
+      padding: 8px 12px; border-radius: 10px; font-size: 0.82rem; font-weight: 700; cursor: pointer;
+    }
+    .ch-btn.active { background: var(--accent); color: #121a15; border-color: transparent; }
+    .arc-box {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 14px;
+      padding: 14px 16px; margin-bottom: 14px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px;
+    }
+    .filter-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+    button.btn {
+      border: 1px solid var(--border); background: var(--panel-2); color: var(--text);
+      padding: 7px 12px; border-radius: 8px; font-size: 0.8rem; font-weight: 700; cursor: pointer;
+    }
+    button.btn.primary { background: var(--accent); color: #121a15; border-color: transparent; }
+    button.btn.on { background: var(--ok); color: #052e16; border-color: transparent; }
+    .utt-list { display: flex; flex-direction: column; gap: 10px; }
+    .utt-card {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px;
+    }
+    .meta { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 8px; font-size: 0.76rem; }
+    .spk { padding: 2px 9px; border-radius: 999px; font-weight: 800; color: #0b0e14; }
+    .spk-lily { background: var(--info); }
+    .spk-halmoni { background: #fbbf24; }
+    .spk-sam { background: var(--pink); }
+    .spk-mom { background: var(--violet); }
+    .spk-tiger { background: var(--orange); }
+    .spk-hospital_nurse { background: #6ee7b7; }
+    .spk-joe { background: #cbd5e1; }
+    .spk-ricky { background: #fde047; }
+    .pill { padding: 2px 8px; border-radius: 999px; background: rgba(255,255,255,0.08); color: var(--muted); font-weight: 700; }
+    .pill.emo { background: rgba(167, 139, 250, 0.18); color: #ddd6fe; }
+    .pill.para { background: rgba(244, 114, 182, 0.18); color: #fbcfe8; }
+    .pill.sfx { background: rgba(251, 191, 36, 0.2); color: #fde68a; }
+    .pill.amb { background: rgba(56, 189, 248, 0.15); color: #bae6fd; }
+    .text-line { font-size: 0.96rem; line-height: 1.55; margin-bottom: 8px; }
+    .dir-box {
+      font-size: 0.8rem; color: #a7f3d0; background: #0c1410; border: 1px solid #22382c;
+      border-radius: 8px; padding: 7px 10px; line-height: 1.45;
+    }
+    .para-detail {
+      margin-top: 6px; font-size: 0.78rem; color: #fbcfe8;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav class="nav-bar" aria-label="리더 이동">
+      <div class="nav-links">
+        <a href="../volume-1/">📖 1–10장</a>
+        <a href="../volume-2/">📖 11–20장</a>
+        <a href="../volume-3/">📖 21–29장</a>
+        <a href="../voice-consistency/">🎙️ 성우 일관성 바이블</a>
+        <a class="active" href="./">🎬 연출 대본 (Ch 35–46)</a>
+      </div>
+      <div class="nav-links">
+        <a href="./manifest.json" target="_blank">🤖 manifest.json (AI 참조용)</a>
+      </div>
+    </nav>
+
+    <header>
+      <h1>🎬 V07 Director's Cut 연출 대본 검수실 (Ch 35–46 · 1,006발화)</h1>
+      <p id="grandSummary" class="sub">로딩 중...</p>
+    </header>
+
+    <div id="chStrip" class="ch-strip"></div>
+
+    <div class="arc-box">
+      <div>
+        <div id="chTitle" style="font-weight:800; font-size:1.05rem;">Chapter 35</div>
+        <div id="chArc" style="font-size:0.84rem; color:var(--muted); margin-top:4px;"></div>
+      </div>
+      <div style="display:flex; gap:8px; flex-wrap:wrap;">
+        <button id="copyChBtn" class="btn primary">📋 이 챕터 JSON 복사</button>
+        <a id="openChJson" class="btn" href="./ch35_director.json" target="_blank" style="text-decoration:none;">{ } 원본 JSON</a>
+      </div>
+    </div>
+
+    <div id="filterBar" class="filter-bar"></div>
+    <div id="uttList" class="utt-list">로딩 중...</div>
+  </div>
+
+  <script>
+    const state = { manifest: null, currentCh: 35, chData: null, filter: "ALL" };
+
+    async function loadChapter(ch) {
+      state.currentCh = ch;
+      state.filter = "ALL";
+      document.querySelectorAll(".ch-btn").forEach(b => b.classList.toggle("active", Number(b.dataset.ch) === ch));
+      const res = await fetch(`./ch${ch}_director.json`);
+      state.chData = await res.json();
+      document.getElementById("chTitle").textContent =
+        `Chapter ${ch} (${state.chData.stats.utterances}발화 · 준언어 ${state.chData.stats.paralinguistic_utterances} · SFX ${state.chData.stats.sfx_triggered_utterances})`;
+      document.getElementById("chArc").textContent =
+        `배경 앰비언스: ${state.chData.default_ambience} | 감정선: ${state.chData.emotional_arc}`;
+      document.getElementById("openChJson").href = `./ch${ch}_director.json`;
+      renderFilters();
+      renderUtterances();
+    }
+
+    function renderFilters() {
+      const fBar = document.getElementById("filterBar");
+      fBar.innerHTML = "";
+      const spks = Object.keys(state.chData.stats.speakers);
+      const items = [
+        ["ALL", `전체 (${state.chData.stats.utterances})`],
+        ["PARA", `😂 웃음·한숨·울먹임·호흡 (${state.chData.stats.paralinguistic_utterances})`],
+        ["SFX", `🔔 SFX 큐만 보기 (${state.chData.stats.sfx_triggered_utterances})`],
+        ...spks.map(s => [s, `${s} (${state.chData.stats.speakers[s]})`])
+      ];
+      for (const [key, label] of items) {
+        const b = document.createElement("button");
+        b.className = `btn ${state.filter === key ? "on" : ""}`;
+        b.textContent = label;
+        b.addEventListener("click", () => { state.filter = key; renderFilters(); renderUtterances(); });
+        fBar.appendChild(b);
+      }
+    }
+
+    function renderUtterances() {
+      const list = document.getElementById("uttList");
+      list.innerHTML = "";
+      const rows = state.chData.utterances.filter(u => {
+        if (state.filter === "ALL") return true;
+        if (state.filter === "PARA") return u.paralinguistic && u.paralinguistic.length > 0;
+        if (state.filter === "SFX") return Boolean(u.sound_design.sfx_before || u.sound_design.sfx_after);
+        return u.speaker_id === state.filter;
+      });
+
+      if (!rows.length) {
+        list.innerHTML = `<div class="utt-card" style="color:var(--muted);">선택한 필터에 해당하는 발화가 없습니다.</div>`;
+        return;
+      }
+
+      for (const u of rows) {
+        const paraBadges = (u.paralinguistic || []).map(p => `<span class="pill para">🎭 ${p.type} (${p.position})</span>`).join("");
+        const paraDetails = (u.paralinguistic || []).map(p => `• <b>${p.type}</b> [${p.position}, 강도 ${p.intensity}]: ${p.note}`).join("<br/>");
+        const div = document.createElement("div");
+        div.className = "utt-card";
+        div.innerHTML = `
+          <div class="meta">
+            <span class="spk spk-${u.speaker_id}">${u.speaker_id}</span>
+            <span class="pill">${u.id} · ${u.kind}</span>
+            <span class="pill emo">${u.emotion_preset}</span>
+            ${paraBadges}
+            ${u.sound_design.sfx_before ? `<span class="pill sfx">▶ 앞 SFX: ${u.sound_design.sfx_before}</span>` : ""}
+            ${u.sound_design.sfx_after ? `<span class="pill sfx">◀ 뒤 SFX: ${u.sound_design.sfx_after}</span>` : ""}
+            ${u.sound_design.tiger_reverb_bus ? `<span class="pill sfx">🐯 호랑이 리버브 버스</span>` : ""}
+            <span class="pill">⏱ ${u.pacing.pause_before_ms}ms / ${u.pacing.pause_after_ms}ms · E${u.pacing.energy}</span>
+          </div>
+          <div class="text-line">${u.spoken_text}</div>
+          <div class="dir-box">🎬 ${u.act4_direction}</div>
+          ${paraDetails ? `<div class="para-detail">${paraDetails}</div>` : ""}
+        `;
+        list.appendChild(div);
+      }
+    }
+
+    document.getElementById("copyChBtn").addEventListener("click", async () => {
+      await navigator.clipboard.writeText(JSON.stringify(state.chData, null, 2));
+      alert(`Chapter ${state.currentCh} 연출 대본 JSON이 클립보드에 복사되었습니다!`);
+    });
+
+    async function init() {
+      const res = await fetch("./manifest.json");
+      state.manifest = await res.json();
+      document.getElementById("grandSummary").textContent =
+        `총 ${state.manifest.total_chapters}개 챕터 · ${state.manifest.total_utterances}개 발화 · 준언어(웃음/한숨/울먹임/호흡) ${state.manifest.total_paralinguistic_utterances}건 · SFX 큐 ${state.manifest.total_sfx_utterances}건 · 확정 8인 Voice Bible 100% 연동`;
+
+      const strip = document.getElementById("chStrip");
+      for (const c of state.manifest.chapters) {
+        const b = document.createElement("button");
+        b.className = "ch-btn";
+        b.dataset.ch = c.chapter;
+        b.textContent = `Ch ${c.chapter} (${c.utterances})`;
+        b.addEventListener("click", () => loadChapter(c.chapter));
+        strip.appendChild(b);
+      }
+      loadChapter(35);
+    }
+    init();
+  </script>
+</body>
+</html>

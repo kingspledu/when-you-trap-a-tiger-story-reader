@@ -1,0 +1,689 @@
+{
+  "schema_version": "V07-DIRECTORS-CUT",
+  "chapter": 37,
+  "title": "Chapter 37",
+  "emotional_arc": "Astronomy memory interrupted by sudden medical crisis — Halmoni collapses",
+  "default_ambience": "amb_house_rain_tense",
+  "voice_bible_url": "https://kingspledu.github.io/when-you-trap-a-tiger-story-reader/voice-consistency/voice_bible.json",
+  "stats": {
+    "utterances": 26,
+    "speakers": {
+      "lily": 24,
+      "mom": 1,
+      "halmoni": 1
+    },
+    "emotions": {
+      "tense_urgent": 26
+    },
+    "paralinguistic_utterances": 6,
+    "sfx_triggered_utterances": 4
+  },
+  "utterances": [
+    {
+      "id": "C37_0000",
+      "scene_id": "C37_S0000",
+      "filename": "WYTT_C37_V06_0000_C37_S0000_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Back in fifth grade, during our astronomy unit, we learned about stars and galaxies and black holes.",
+      "spoken_text": "Back in fifth grade, during our astronomy unit, we learned about stars and galaxies and black holes.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Astronomy memory interrupted by sudden medical crisis — Halmoni collapses.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_house_rain_tense",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C37_0001",
+      "scene_id": "C37_S0001",
+      "filename": "WYTT_C37_V06_0001_C37_S0001_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "But my favorite thing was the supernova—a star exploding, bigger than we could ever imagine.",
+      "spoken_text": "But my favorite thing was the supernova—a star exploding, bigger than we could ever imagine.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: hesitant breath pause; scene context: Astronomy memory interrupted by sudden medical crisis — Halmoni collapses.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_house_rain_tense",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C37_0002",
+      "scene_id": "C37_S0002",
+      "filename": "WYTT_C37_V06_0002_C37_S0002_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "An infinite, powerful force, like the sun swallowing itself whole.",
+      "spoken_text": "An infinite, powerful force, like the sun swallowing itself whole.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Astronomy memory interrupted by sudden medical crisis — Halmoni collapses.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_house_rain_tense",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C37_0003",
+      "scene_id": "C37_S0003",
+      "filename": "WYTT_C37_V06_0003_C37_S0003_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Here, now, I create my own.",
+      "spoken_text": "Here, now, I create my own.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Astronomy memory interrupted by sudden medical crisis — Halmoni collapses.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_house_rain_tense",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C37_0004",
+      "scene_id": "C37_S0004",
+      "filename": "WYTT_C37_V06_0004_C37_S0004_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Shattering against the wall, the blue jar becomes a supernova.",
+      "spoken_text": "Shattering against the wall, the blue jar becomes a supernova.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [
+        {
+          "type": "sharp_inhale_gasp",
+          "position": "before",
+          "intensity": 0.65,
+          "note": "Brief startled intake of breath / tight chest tension"
+        }
+      ],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: sharp inhale gasp; scene context: Astronomy memory interrupted by sudden medical crisis — Halmoni collapses.",
+      "pacing": {
+        "pause_before_ms": 180,
+        "pause_after_ms": 620,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_house_rain_tense",
+        "sfx_before": null,
+        "sfx_after": "sfx_glass_jar_shatter",
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C37_0005",
+      "scene_id": "C37_S0005",
+      "filename": "WYTT_C37_V06_0005_C37_S0005_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I can’t contain myself.",
+      "spoken_text": "I can’t contain myself.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Astronomy memory interrupted by sudden medical crisis — Halmoni collapses.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_house_rain_tense",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C37_0006",
+      "scene_id": "C37_S0006",
+      "filename": "WYTT_C37_V06_0006_C37_S0006_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "All that fear, all that anger, all that lost hope—\n\nSomeone grabs my arm, and I look up to see Mom.",
+      "spoken_text": "All that fear, all that anger, all that lost hope— Someone grabs my arm, and I look up to see Mom.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: hesitant breath pause; scene context: Astronomy memory interrupted by sudden medical crisis — Halmoni collapses.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_house_rain_tense",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C37_0007",
+      "scene_id": "C37_S0007",
+      "filename": "WYTT_C37_V06_0007_C37_S0007_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Her eyes are scared, but then she wraps me up, holds me to her and keeps me from falling to pieces.",
+      "spoken_text": "Her eyes are scared, but then she wraps me up, holds me to her and keeps me from falling to pieces.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Astronomy memory interrupted by sudden medical crisis — Halmoni collapses.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_house_rain_tense",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C37_0008",
+      "scene_id": "C37_S0008",
+      "filename": "WYTT_C37_V06_0008_C37_S0008_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Sam presses herself against the wall, face pale.",
+      "spoken_text": "Sam presses herself against the wall, face pale.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Astronomy memory interrupted by sudden medical crisis — Halmoni collapses.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_house_rain_tense",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C37_0009",
+      "scene_id": "C37_S0009",
+      "filename": "WYTT_C37_V06_0009_C37_S0009_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I won-\n\nder what she sees, looking at me.",
+      "spoken_text": "I won- der what she sees, looking at me.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Astronomy memory interrupted by sudden medical crisis — Halmoni collapses.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_house_rain_tense",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C37_0010",
+      "scene_id": "C37_S0010",
+      "filename": "WYTT_C37_V06_0010_C37_S0010_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Not a QAG anymore,\n\nbut what?",
+      "spoken_text": "Not a QAG anymore, but what?",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Astronomy memory interrupted by sudden medical crisis — Halmoni collapses.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_house_rain_tense",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C37_0011",
+      "scene_id": "C37_S0011",
+      "filename": "WYTT_C37_V06_0011_C37_S0011_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "A wild girl, maybe.",
+      "spoken_text": "A wild girl, maybe.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Astronomy memory interrupted by sudden medical crisis — Halmoni collapses.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_house_rain_tense",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C37_0012",
+      "scene_id": "C37_S0012",
+      "filename": "WYTT_C37_V06_0012_C37_S0012_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Half tiger.",
+      "spoken_text": "Half tiger.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Astronomy memory interrupted by sudden medical crisis — Halmoni collapses.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_house_rain_tense",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C37_0013",
+      "scene_id": "C37_S0013",
+      "filename": "WYTT_C37_V06_0013_C37_S0013_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "The thunder and lightning are gone, and only the r is left.",
+      "spoken_text": "The thunder and lightning are gone, and only the r is left.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Astronomy memory interrupted by sudden medical crisis — Halmoni collapses.",
+      "pacing": {
+        "pause_before_ms": 180,
+        "pause_after_ms": 420,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_house_rain_tense",
+        "sfx_before": "sfx_distant_thunder_roll",
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C37_0014",
+      "scene_id": "C37_S0014",
+      "filename": "WYTT_C37_V06_0014_C37_S0014_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I gasp for air.",
+      "spoken_text": "I gasp for air.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [
+        {
+          "type": "sharp_inhale_gasp",
+          "position": "before",
+          "intensity": 0.65,
+          "note": "Brief startled intake of breath / tight chest tension"
+        }
+      ],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: sharp inhale gasp; scene context: Astronomy memory interrupted by sudden medical crisis — Halmoni collapses.",
+      "pacing": {
+        "pause_before_ms": 180,
+        "pause_after_ms": 520,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_house_rain_tense",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C37_0015",
+      "scene_id": "C37_S0015",
+      "filename": "WYTT_C37_V06_0015_C37_S0015_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“I wanted to help.",
+      "spoken_text": "“I wanted to help.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Astronomy memory interrupted by sudden medical crisis — Halmoni collapses.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_house_rain_tense",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C37_0016",
+      "scene_id": "C37_S0016",
+      "filename": "WYTT_C37_V06_0016_C37_S0016_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "I wanted to believe.”",
+      "spoken_text": "I wanted to believe.”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Astronomy memory interrupted by sudden medical crisis — Halmoni collapses.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_house_rain_tense",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C37_0017",
+      "scene_id": "C37_S0017",
+      "filename": "WYTT_C37_V06_0017_C37_S0017_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": ":\n\nMom squeezes me tight, and I try to shove her away, She holds me tighter, and I push harder—and then I stop pushing.",
+      "spoken_text": ": Mom squeezes me tight, and I try to shove her away, She holds me tighter, and I push harder—and then I stop pushing.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: hesitant breath pause; scene context: Astronomy memory interrupted by sudden medical crisis — Halmoni collapses.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_house_rain_tense",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C37_0018",
+      "scene_id": "C37_S0018",
+      "filename": "WYTT_C37_V06_0018_C37_S0018_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I let her hold me.",
+      "spoken_text": "I let her hold me.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Astronomy memory interrupted by sudden medical crisis — Halmoni collapses.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_house_rain_tense",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C37_0019",
+      "scene_id": "C37_S0019",
+      "filename": "WYTT_C37_V06_0019_C37_S0019_MOM.wav",
+      "speaker_id": "mom",
+      "speaker_raw": "Joan / Mom",
+      "kind": "dialogue",
+      "display_text": "“It’s okay,”",
+      "spoken_text": "“It’s okay,”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] soft, soothing, maternal warmth (warm mezzo-soprano) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Astronomy memory interrupted by sudden medical crisis — Halmoni collapses.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_house_rain_tense",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C37_0020",
+      "scene_id": "C37_S0020",
+      "filename": "WYTT_C37_V06_0020_C37_S0020_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "she says.",
+      "spoken_text": "she says.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Astronomy memory interrupted by sudden medical crisis — Halmoni collapses.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_house_rain_tense",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C37_0021",
+      "scene_id": "C37_S0021",
+      "filename": "WYTT_C37_V06_0021_C37_S0021_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Footsteps thud up the stairs, and Halmoni appears in the doorway.",
+      "spoken_text": "Footsteps thud up the stairs, and Halmoni appears in the doorway.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Astronomy memory interrupted by sudden medical crisis — Halmoni collapses.",
+      "pacing": {
+        "pause_before_ms": 180,
+        "pause_after_ms": 420,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_house_rain_tense",
+        "sfx_before": "sfx_footsteps_hallway",
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C37_0022",
+      "scene_id": "C37_S0022",
+      "filename": "WYTT_C37_V06_0022_C37_S0022_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "She looks pale, as withered as dried mugwort, and she shakes, unsteady on her feet.",
+      "spoken_text": "She looks pale, as withered as dried mugwort, and she shakes, unsteady on her feet.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Astronomy memory interrupted by sudden medical crisis — Halmoni collapses.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_house_rain_tense",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C37_0023",
+      "scene_id": "C37_S0023",
+      "filename": "WYTT_C37_V06_0023_C37_S0023_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "“Girls,”",
+      "spoken_text": "“Girls,”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Astronomy memory interrupted by sudden medical crisis — Halmoni collapses.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_house_rain_tense",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C37_0024",
+      "scene_id": "C37_S0024",
+      "filename": "WYTT_C37_V06_0024_C37_S0024_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "she breathes.",
+      "spoken_text": "she breathes.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: clean natural breath; scene context: Astronomy memory interrupted by sudden medical crisis — Halmoni collapses.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_house_rain_tense",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C37_0025",
+      "scene_id": "C37_S0025",
+      "filename": "WYTT_C37_V06_0025_C37_S0025_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "And she collapses.",
+      "spoken_text": "And she collapses.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [
+        {
+          "type": "sharp_inhale_gasp",
+          "position": "before",
+          "intensity": 0.65,
+          "note": "Brief startled intake of breath / tight chest tension"
+        }
+      ],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: sharp inhale gasp; scene context: Astronomy memory interrupted by sudden medical crisis — Halmoni collapses.",
+      "pacing": {
+        "pause_before_ms": 180,
+        "pause_after_ms": 1800,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_house_rain_tense",
+        "sfx_before": null,
+        "sfx_after": "sfx_body_collapse_thud",
+        "tiger_reverb_bus": false
+      }
+    }
+  ]
+}

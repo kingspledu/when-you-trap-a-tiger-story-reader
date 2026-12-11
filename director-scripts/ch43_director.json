@@ -1,0 +1,1383 @@
+{
+  "schema_version": "V07-DIRECTORS-CUT",
+  "chapter": 43,
+  "title": "Chapter 43",
+  "emotional_arc": "Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous",
+  "default_ambience": "amb_mythic_starlight_wind",
+  "voice_bible_url": "https://kingspledu.github.io/when-you-trap-a-tiger-story-reader/voice-consistency/voice_bible.json",
+  "stats": {
+    "utterances": 54,
+    "speakers": {
+      "lily": 53,
+      "sam": 1
+    },
+    "emotions": {
+      "mythical_solemn": 52,
+      "tearful_soft": 1,
+      "whisper_tender": 1
+    },
+    "paralinguistic_utterances": 9,
+    "sfx_triggered_utterances": 0
+  },
+  "utterances": [
+    {
+      "id": "C43_0000",
+      "scene_id": "C43_S0000",
+      "filename": "WYTT_C43_V06_0000_C43_S0000_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "x Long, long ago, when tiger drank the stars, ten thousand suns and ten thousand moons after a girl stole stories from tigers—two little girls lived with their halmoni in a house on a hill.",
+      "spoken_text": "Long, long ago, when tiger drank the stars, ten thousand suns and ten thousand moons after a girl stole stories from tigers—two little girls lived with their halmoni in a house on a hill.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[mythical_solemn] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: hesitant breath pause; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0001",
+      "scene_id": "C43_S0001",
+      "filename": "WYTT_C43_V06_0001_C43_S0001_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "They were sisters, one with long black braids, one with dark eye makeup.",
+      "spoken_text": "They were sisters, one with long black braids, one with dark eye makeup.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0002",
+      "scene_id": "C43_S0002",
+      "filename": "WYTT_C43_V06_0002_C43_S0002_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Once, they'd shared everything, but over time, they'd grown apart—grown alone.",
+      "spoken_text": "Once, they'd shared everything, but over time, they'd grown apart—grown alone.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[mythical_solemn] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: hesitant breath pause; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0003",
+      "scene_id": "C43_S0003",
+      "filename": "WYTT_C43_V06_0003_C43_S0003_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "One day, the halmoni went to the village to buy rice and Happy Nut crackers for her girls, but she got trapped in traffic.",
+      "spoken_text": "One day, the halmoni went to the village to buy rice and Happy Nut crackers for her girls, but she got trapped in traffic.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0004",
+      "scene_id": "C43_S0004",
+      "filename": "WYTT_C43_V06_0004_C43_S0004_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "She got home late, much later than usual.",
+      "spoken_text": "She got home late, much later than usual.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0005",
+      "scene_id": "C43_S0005",
+      "filename": "WYTT_C43_V06_0005_C43_S0005_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "The sky was dark that night—rain clouds covered the stars—and when the halmoni passed by the windows, her shadow shifted, taking the shape of a tiger.",
+      "spoken_text": "The sky was dark that night—rain clouds covered the stars—and when the halmoni passed by the windows, her shadow shifted, taking the shape of a tiger.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[mythical_solemn] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: hesitant breath pause; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0006",
+      "scene_id": "C43_S0006",
+      "filename": "WYTT_C43_V06_0006_C43_S0006_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "It may have been a trick of the dark, but they could not tell. = Tadle girls, the halmoni said, let me in.",
+      "spoken_text": "It may have been a trick of the dark, but they could not tell. = Tadle girls, the halmoni said, let me in.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0007",
+      "scene_id": "C43_S0007",
+      "filename": "WYTT_C43_V06_0007_C43_S0007_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "The sisters peeked through the window, but thay night, their halmoni looked different.",
+      "spoken_text": "The sisters peeked through the window, but thay night, their halmoni looked different.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0008",
+      "scene_id": "C43_S0008",
+      "filename": "WYTT_C43_V06_0008_C43_S0008_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "She was transformed.",
+      "spoken_text": "She was transformed.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0009",
+      "scene_id": "C43_S0009",
+      "filename": "WYTT_C43_V06_0009_C43_S0009_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "The sisters were afraid.",
+      "spoken_text": "The sisters were afraid.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0010",
+      "scene_id": "C43_S0010",
+      "filename": "WYTT_C43_V06_0010_C43_S0010_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "They didn't know what to do, g,, they tried to change her back.",
+      "spoken_text": "They didn't know what to do, g,, they tried to change her back.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0011",
+      "scene_id": "C43_S0011",
+      "filename": "WYTT_C43_V06_0011_C43_S0011_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Unya scattered the rice, and Eggi spilled the stars.",
+      "spoken_text": "Unya scattered the rice, and Eggi spilled the stars.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0012",
+      "scene_id": "C43_S0012",
+      "filename": "WYTT_C43_V06_0012_C43_S0012_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "They tried everything, but nothing workeq,\n\nFinally, when there was nothing left but the end of the story.",
+      "spoken_text": "They tried everything, but nothing workeq, Finally, when there was nothing left but the end of the story.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0013",
+      "scene_id": "C43_S0013",
+      "filename": "WYTT_C43_V06_0013_C43_S0013_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "A sky god saw them and took pity.",
+      "spoken_text": "A sky god saw them and took pity.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0014",
+      "scene_id": "C43_S0014",
+      "filename": "WYTT_C43_V06_0014_C43_S0014_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "See, centuries before, a different sky god had created 4 tiger-girl who walked both worlds.",
+      "spoken_text": "See, centuries before, a different sky god had created 4 tiger-girl who walked both worlds.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0015",
+      "scene_id": "C43_S0015",
+      "filename": "WYTT_C43_V06_0015_C43_S0015_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Even the gods make mistakes, but as it turned out, the mistake hadn't been the tiger-girl at all.",
+      "spoken_text": "Even the gods make mistakes, but as it turned out, the mistake hadn't been the tiger-girl at all.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0016",
+      "scene_id": "C43_S0016",
+      "filename": "WYTT_C43_V06_0016_C43_S0016_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "The mistake was making her choose.",
+      "spoken_text": "The mistake was making her choose.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0017",
+      "scene_id": "C43_S0017",
+      "filename": "WYTT_C43_V06_0017_C43_S0017_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "The mistake was creating a world where she had to hide—where she was afraid to be everything at once, fierce and kind, soft and strong.",
+      "spoken_text": "The mistake was creating a world where she had to hide—where she was afraid to be everything at once, fierce and kind, soft and strong.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[mythical_solemn] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: hesitant breath pause; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0018",
+      "scene_id": "C43_S0018",
+      "filename": "WYTT_C43_V06_0018_C43_S0018_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "But that was an old god, with old ways, and the new god recognized her family—her great-granddaughters.",
+      "spoken_text": "But that was an old god, with old ways, and the new god recognized her family—her great-granddaughters.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[mythical_solemn] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: hesitant breath pause; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0019",
+      "scene_id": "C43_S0019",
+      "filename": "WYTT_C43_V06_0019_C43_S0019_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "So she dropped a staircase for Little Egg.",
+      "spoken_text": "So she dropped a staircase for Little Egg.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0020",
+      "scene_id": "C43_S0020",
+      "filename": "WYTT_C43_V06_0020_C43_S0020_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "And a rope for Unya.",
+      "spoken_text": "And a rope for Unya.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0021",
+      "scene_id": "C43_S0021",
+      "filename": "WYTT_C43_V06_0021_C43_S0021_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Come, said the new sky god.",
+      "spoken_text": "Come, said the new sky god.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0022",
+      "scene_id": "C43_S0022",
+      "filename": "WYTT_C43_V06_0022_C43_S0022_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "There is something I want you to see.",
+      "spoken_text": "There is something I want you to see.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0023",
+      "scene_id": "C43_S0023",
+      "filename": "WYTT_C43_V06_0023_C43_S0023_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "In the hospital room, I taste salt, and I realize I'm crying.",
+      "spoken_text": "In the hospital room, I taste salt, and I realize I'm crying.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [
+        {
+          "type": "tearful_tremble",
+          "position": "inline",
+          "intensity": 0.55,
+          "note": "Subtle vocal fragility and moisture; restrained emotion rather than loud sobbing"
+        }
+      ],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: tearful tremble; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0024",
+      "scene_id": "C43_S0024",
+      "filename": "WYTT_C43_V06_0024_C43_S0024_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I look up and see Sam.",
+      "spoken_text": "I look up and see Sam.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0025",
+      "scene_id": "C43_S0025",
+      "filename": "WYTT_C43_V06_0025_C43_S0025_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I feel Mom's touch on my back.",
+      "spoken_text": "I feel Mom's touch on my back.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0026",
+      "scene_id": "C43_S0026",
+      "filename": "WYTT_C43_V06_0026_C43_S0026_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Beneath my fingertips, Halmoni’s pulse gets weaker, fading away.",
+      "spoken_text": "Beneath my fingertips, Halmoni’s pulse gets weaker, fading away.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0027",
+      "scene_id": "C43_S0027",
+      "filename": "WYTT_C43_V06_0027_C43_S0027_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "“Keep going,”",
+      "spoken_text": "“Keep going,”",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0028",
+      "scene_id": "C43_S0028",
+      "filename": "WYTT_C43_V06_0028_C43_S0028_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Sam whispers.",
+      "spoken_text": "Sam whispers.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
+        {
+          "type": "hushed_whisper",
+          "position": "inline",
+          "intensity": 0.6,
+          "note": "Close-mic hushed delivery, gentle breathiness"
+        }
+      ],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: hushed whisper; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0029",
+      "scene_id": "C43_S0029",
+      "filename": "WYTT_C43_V06_0029_C43_S0029_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "The seconds swell.",
+      "spoken_text": "The seconds swell.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0030",
+      "scene_id": "C43_S0030",
+      "filename": "WYTT_C43_V06_0030_C43_S0030_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I take a breath.",
+      "spoken_text": "I take a breath.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0031",
+      "scene_id": "C43_S0031",
+      "filename": "WYTT_C43_V06_0031_C43_S0031_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "There are so many ndings to choose from.",
+      "spoken_text": "There are so many ndings to choose from.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0032",
+      "scene_id": "C43_S0032",
+      "filename": "WYTT_C43_V06_0032_C43_S0032_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "And I find mine.",
+      "spoken_text": "And I find mine.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0033",
+      "scene_id": "C43_S0033",
+      "filename": "WYTT_C43_V06_0033_C43_S0033_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Together, the two sisters climbed up and up, and when they reached the sky god, a sky tiger, she showed them a galaxy filled with jars.",
+      "spoken_text": "Together, the two sisters climbed up and up, and when they reached the sky god, a sky tiger, she showed them a galaxy filled with jars.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0034",
+      "scene_id": "C43_S0034",
+      "filename": "WYTT_C43_V06_0034_C43_S0034_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Some jars had been carried across the world, long hidden.",
+      "spoken_text": "Some jars had been carried across the world, long hidden.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0035",
+      "scene_id": "C43_S0035",
+      "filename": "WYTT_C43_V06_0035_C43_S0035_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Others had traveled across the sea, to a flea market by the coast, hoping to find their family.",
+      "spoken_text": "Others had traveled across the sea, to a flea market by the coast, hoping to find their family.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0036",
+      "scene_id": "C43_S0036",
+      "filename": "WYTT_C43_V06_0036_C43_S0036_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "And all of these jars released the truth and longing and love.",
+      "spoken_text": "And all of these jars released the truth and longing and love.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0037",
+      "scene_id": "C43_S0037",
+      "filename": "WYTT_C43_V06_0037_C43_S0037_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Open them, the tiger said.",
+      "spoken_text": "Open them, the tiger said.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0038",
+      "scene_id": "C43_S0038",
+      "filename": "WYTT_C43_V06_0038_C43_S0038_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "The girls were scared, but they were brave, too.",
+      "spoken_text": "The girls were scared, but they were brave, too.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0039",
+      "scene_id": "C43_S0039",
+      "filename": "WYTT_C43_V06_0039_C43_S0039_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "They believed in hope.",
+      "spoken_text": "They believed in hope.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0040",
+      "scene_id": "C43_S0040",
+      "filename": "WYTT_C43_V06_0040_C43_S0040_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "They opened the jars and stories.",
+      "spoken_text": "They opened the jars and stories.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0041",
+      "scene_id": "C43_S0041",
+      "filename": "WYTT_C43_V06_0041_C43_S0041_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Some were scary, some were sad, but the girls only felt proud, because this was the story of their family—generations of women who'd fought for their hearts.",
+      "spoken_text": "Some were scary, some were sad, but the girls only felt proud, because this was the story of their family—generations of women who'd fought for their hearts.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[mythical_solemn] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: hesitant breath pause; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0042",
+      "scene_id": "C43_S0042",
+      "filename": "WYTT_C43_V06_0042_C43_S0042_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Women who could be every-\n\nthing and anything.",
+      "spoken_text": "Women who could be every- thing and anything.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0043",
+      "scene_id": "C43_S0043",
+      "filename": "WYTT_C43_V06_0043_C43_S0043_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Now you can tell your own star stories, the sky tiger\n\ntold them, her voice skritching like coarse fabric against their\n\nears.",
+      "spoken_text": "Now you can tell your own star stories, the sky tiger told them, her voice skritching like coarse fabric against their ears.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0044",
+      "scene_id": "C43_S0044",
+      "filename": "WYTT_C43_V06_0044_C43_S0044_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Light is not limited.",
+      "spoken_text": "Light is not limited.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0045",
+      "scene_id": "C43_S0045",
+      "filename": "WYTT_C43_V06_0045_C43_S0045_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "So the sisters began to speak.",
+      "spoken_text": "So the sisters began to speak.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0046",
+      "scene_id": "C43_S0046",
+      "filename": "WYTT_C43_V06_0046_C43_S0046_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "They told stories of their\n\nhalmoni, who always wore sequins, and always saw her\n\ngranddaughters.",
+      "spoken_text": "They told stories of their halmoni, who always wore sequins, and always saw her granddaughters.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0047",
+      "scene_id": "C43_S0047",
+      "filename": "WYTT_C43_V06_0047_C43_S0047_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Who risked everything for happiness) a\n\ndid anything to protect her family.",
+      "spoken_text": "Who risked everything for happiness) a did anything to protect her family.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0048",
+      "scene_id": "C43_S0048",
+      "filename": "WYTT_C43_V06_0048_C43_S0048_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Who believed in invisible\n\nthings—like spirits and magic and love.",
+      "spoken_text": "Who believed in invisible things—like spirits and magic and love.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[mythical_solemn] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: hesitant breath pause; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0049",
+      "scene_id": "C43_S0049",
+      "filename": "WYTT_C43_V06_0049_C43_S0049_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "The girls talked about their halmoni, who'd taught I,, to see the world, and to see themselves.",
+      "spoken_text": "The girls talked about their halmoni, who'd taught I,, to see the world, and to see themselves.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0050",
+      "scene_id": "C43_S0050",
+      "filename": "WYTT_C43_V06_0050_C43_S0050_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "\"\n\nAs they spoke, they filled the sky with stars.",
+      "spoken_text": "\" As they spoke, they filled the sky with stars.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0051",
+      "scene_id": "C43_S0051",
+      "filename": "WYTT_C43_V06_0051_C43_S0051_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "The Sisters lit the world.",
+      "spoken_text": "The Sisters lit the world.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0052",
+      "scene_id": "C43_S0052",
+      "filename": "WYTT_C43_V06_0052_C43_S0052_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "And in the light, they found their way back home.",
+      "spoken_text": "And in the light, they found their way back home.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C43_0053",
+      "scene_id": "C43_S0053",
+      "filename": "WYTT_C43_V06_0053_C43_S0053_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "In the light, they saw: They were not alone.",
+      "spoken_text": "In the light, they saw: They were not alone.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Lily tells the mythic folktale of the tiger who drank the stars — lyrical, timeless, luminous.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 1800,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_mythic_starlight_wind",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    }
+  ]
+}

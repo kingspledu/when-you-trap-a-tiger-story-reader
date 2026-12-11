@@ -1,0 +1,2455 @@
+{
+  "schema_version": "V07-DIRECTORS-CUT",
+  "chapter": 46,
+  "title": "Chapter 46",
+  "emotional_arc": "Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility",
+  "default_ambience": "amb_sunbeam_warm_breeze",
+  "voice_bible_url": "https://kingspledu.github.io/when-you-trap-a-tiger-story-reader/voice-consistency/voice_bible.json",
+  "stats": {
+    "utterances": 96,
+    "speakers": {
+      "lily": 79,
+      "joe": 6,
+      "ricky": 5,
+      "sam": 6
+    },
+    "emotions": {
+      "warm_chuckle": 94,
+      "whisper_tender": 1,
+      "tense_urgent": 1
+    },
+    "paralinguistic_utterances": 17,
+    "sfx_triggered_utterances": 0
+  },
+  "utterances": [
+    {
+      "id": "C46_0000",
+      "scene_id": "C46_S0000",
+      "filename": "WYTT_C46_V06_0000_C46_S0000_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Ricky and Jensen have spread the word.",
+      "spoken_text": "Ricky and Jensen have spread the word.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0001",
+      "scene_id": "C46_S0001",
+      "filename": "WYTT_C46_V06_0001_C46_S0001_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Nearly the whole town comes to the library for Halmoni’s kosa.",
+      "spoken_text": "Nearly the whole town comes to the library for Halmoni’s kosa.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0002",
+      "scene_id": "C46_S0002",
+      "filename": "WYTT_C46_V06_0002_C46_S0002_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Halmoni’s friends fill the room with food and stories.",
+      "spoken_text": "Halmoni’s friends fill the room with food and stories.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0003",
+      "scene_id": "C46_S0003",
+      "filename": "WYTT_C46_V06_0003_C46_S0003_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "People come up to us, tell us how sorry they are, how much they loved her—people we don’t even know, people Halmoni helped or healed.",
+      "spoken_text": "People come up to us, tell us how sorry they are, how much they loved her—people we don’t even know, people Halmoni helped or healed.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: hesitant breath pause; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0004",
+      "scene_id": "C46_S0004",
+      "filename": "WYTT_C46_V06_0004_C46_S0004_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Joe finds me, and at first I apologize.",
+      "spoken_text": "Joe finds me, and at first I apologize.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0005",
+      "scene_id": "C46_S0005",
+      "filename": "WYTT_C46_V06_0005_C46_S0005_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "He isn’t charging for the bake-sale-turned-kosa, of course.",
+      "spoken_text": "He isn’t charging for the bake-sale-turned-kosa, of course.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0006",
+      "scene_id": "C46_S0006",
+      "filename": "WYTT_C46_V06_0006_C46_S0006_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "So the whole plan to save the library is ruined.",
+      "spoken_text": "So the whole plan to save the library is ruined.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0007",
+      "scene_id": "C46_S0007",
+      "filename": "WYTT_C46_V06_0007_C46_S0007_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“I know we were supposed to raise money,”",
+      "spoken_text": "“I know we were supposed to raise money,”",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0008",
+      "scene_id": "C46_S0008",
+      "filename": "WYTT_C46_V06_0008_C46_S0008_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I say.",
+      "spoken_text": "I say.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0009",
+      "scene_id": "C46_S0009",
+      "filename": "WYTT_C46_V06_0009_C46_S0009_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Joe shakes his head.",
+      "spoken_text": "Joe shakes his head.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0010",
+      "scene_id": "C46_S0010",
+      "filename": "WYTT_C46_V06_0010_C46_S0010_JOE.wav",
+      "speaker_id": "joe",
+      "speaker_raw": "Joe",
+      "kind": "dialogue",
+      "display_text": "“This wasn't for money.",
+      "spoken_text": "“This wasn't for money.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] easygoing, steady, down-to-earth (warm mid-baritone) delivering spoken dialogue; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0011",
+      "scene_id": "C46_S0011",
+      "filename": "WYTT_C46_V06_0011_C46_S0011_JOE.wav",
+      "speaker_id": "joe",
+      "speaker_raw": "Joe",
+      "kind": "dialogue",
+      "display_text": "This was for community.",
+      "spoken_text": "This was for community.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] easygoing, steady, down-to-earth (warm mid-baritone) delivering spoken dialogue; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0012",
+      "scene_id": "C46_S0012",
+      "filename": "WYTT_C46_V06_0012_C46_S0012_JOE.wav",
+      "speaker_id": "joe",
+      "speaker_raw": "Joe",
+      "kind": "dialogue",
+      "display_text": "Though maybe later we can discuss the break-in.”",
+      "spoken_text": "Though maybe later we can discuss the break-in.”",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] easygoing, steady, down-to-earth (warm mid-baritone) delivering spoken dialogue; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0013",
+      "scene_id": "C46_S0013",
+      "filename": "WYTT_C46_V06_0013_C46_S0013_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "My cheeks get hot.",
+      "spoken_text": "My cheeks get hot.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0014",
+      "scene_id": "C46_S0014",
+      "filename": "WYTT_C46_V06_0014_C46_S0014_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“How'd you know about that?”",
+      "spoken_text": "“How'd you know about that?”",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0015",
+      "scene_id": "C46_S0015",
+      "filename": "WYTT_C46_V06_0015_C46_S0015_JOE.wav",
+      "speaker_id": "joe",
+      "speaker_raw": "Joe",
+      "kind": "dialogue",
+      "display_text": "“Intuition,”",
+      "spoken_text": "“Intuition,”",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] easygoing, steady, down-to-earth (warm mid-baritone) delivering spoken dialogue; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0016",
+      "scene_id": "C46_S0016",
+      "filename": "WYTT_C46_V06_0016_C46_S0016_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "he replies.",
+      "spoken_text": "he replies.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0017",
+      "scene_id": "C46_S0017",
+      "filename": "WYTT_C46_V06_0017_C46_S0017_JOE.wav",
+      "speaker_id": "joe",
+      "speaker_raw": "Joe",
+      "kind": "dialogue",
+      "display_text": "“And the kid-sized muddy, footprints everywhere.”",
+      "spoken_text": "“And the kid-sized muddy, footprints everywhere.”",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] easygoing, steady, down-to-earth (warm mid-baritone) delivering spoken dialogue; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0018",
+      "scene_id": "C46_S0018",
+      "filename": "WYTT_C46_V06_0018_C46_S0018_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“Oh.”",
+      "spoken_text": "“Oh.”",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0019",
+      "scene_id": "C46_S0019",
+      "filename": "WYTT_C46_V06_0019_C46_S0019_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I kind of forgot about that.",
+      "spoken_text": "I kind of forgot about that.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0020",
+      "scene_id": "C46_S0020",
+      "filename": "WYTT_C46_V06_0020_C46_S0020_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "But his mustache twitches, and he smiles softly.",
+      "spoken_text": "But his mustache twitches, and he smiles softly.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
+        {
+          "type": "hushed_whisper",
+          "position": "inline",
+          "intensity": 0.6,
+          "note": "Close-mic hushed delivery, gentle breathiness"
+        }
+      ],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: hushed whisper; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0021",
+      "scene_id": "C46_S0021",
+      "filename": "WYTT_C46_V06_0021_C46_S0021_JOE.wav",
+      "speaker_id": "joe",
+      "speaker_raw": "Joe",
+      "kind": "dialogue",
+      "display_text": "“Heartbreak is often messy.”",
+      "spoken_text": "“Heartbreak is often messy.”",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [
+        {
+          "type": "smiling_voice",
+          "position": "before",
+          "intensity": 0.35,
+          "note": "Warm smile carried into the start of the spoken line"
+        }
+      ],
+      "act4_direction": "[warm_chuckle] easygoing, steady, down-to-earth (warm mid-baritone) delivering spoken dialogue; pacing: steady, conversational; vocal cues: smiling voice; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 180,
+        "pause_after_ms": 320,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0022",
+      "scene_id": "C46_S0022",
+      "filename": "WYTT_C46_V06_0022_C46_S0022_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "He hands me a cookie, ang I thank him.",
+      "spoken_text": "He hands me a cookie, ang I thank him.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0023",
+      "scene_id": "C46_S0023",
+      "filename": "WYTT_C46_V06_0023_C46_S0023_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Across the library, Mom talks to a few adults I don’t recognize, and Sam finds her way to Jensen.",
+      "spoken_text": "Across the library, Mom talks to a few adults I don’t recognize, and Sam finds her way to Jensen.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0024",
+      "scene_id": "C46_S0024",
+      "filename": "WYTT_C46_V06_0024_C46_S0024_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Jensen takes Sam in her arms and kisses the top of her head, and Sam leans against Jensen's neck.",
+      "spoken_text": "Jensen takes Sam in her arms and kisses the top of her head, and Sam leans against Jensen's neck.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0025",
+      "scene_id": "C46_S0025",
+      "filename": "WYTT_C46_V06_0025_C46_S0025_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "There's a love between them that confuses me for a moment.",
+      "spoken_text": "There's a love between them that confuses me for a moment.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0026",
+      "scene_id": "C46_S0026",
+      "filename": "WYTT_C46_V06_0026_C46_S0026_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "And suddenly it all makes sense.",
+      "spoken_text": "And suddenly it all makes sense.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0027",
+      "scene_id": "C46_S0027",
+      "filename": "WYTT_C46_V06_0027_C46_S0027_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Sam’s weirdness when she first saw Jensen.",
+      "spoken_text": "Sam’s weirdness when she first saw Jensen.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0028",
+      "scene_id": "C46_S0028",
+      "filename": "WYTT_C46_V06_0028_C46_S0028_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "The nervousness when Sam asked me about her later.",
+      "spoken_text": "The nervousness when Sam asked me about her later.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0029",
+      "scene_id": "C46_S0029",
+      "filename": "WYTT_C46_V06_0029_C46_S0029_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "The way Jensen helped Sam scatter rice, the way Sam tried to call her for help.",
+      "spoken_text": "The way Jensen helped Sam scatter rice, the way Sam tried to call her for help.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0030",
+      "scene_id": "C46_S0030",
+      "filename": "WYTT_C46_V06_0030_C46_S0030_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "They're a couple.",
+      "spoken_text": "They're a couple.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0031",
+      "scene_id": "C46_S0031",
+      "filename": "WYTT_C46_V06_0031_C46_S0031_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I'm stunned, even though now it seems obvious.",
+      "spoken_text": "I'm stunned, even though now it seems obvious.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0032",
+      "scene_id": "C46_S0032",
+      "filename": "WYTT_C46_V06_0032_C46_S0032_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "They're a good match.",
+      "spoken_text": "They're a good match.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0033",
+      "scene_id": "C46_S0033",
+      "filename": "WYTT_C46_V06_0033_C46_S0033_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Jensen is nice, and Sam is soft with her, and they fit.",
+      "spoken_text": "Jensen is nice, and Sam is soft with her, and they fit.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0034",
+      "scene_id": "C46_S0034",
+      "filename": "WYTT_C46_V06_0034_C46_S0034_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "On the other side of the library, I see Ricky with his friends.",
+      "spoken_text": "On the other side of the library, I see Ricky with his friends.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0035",
+      "scene_id": "C46_S0035",
+      "filename": "WYTT_C46_V06_0035_C46_S0035_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "They all wave to me, and Ricky abandons them for a moment, walking up to me with a wicker basket in his arms.",
+      "spoken_text": "They all wave to me, and Ricky abandons them for a moment, walking up to me with a wicker basket in his arms.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0036",
+      "scene_id": "C46_S0036",
+      "filename": "WYTT_C46_V06_0036_C46_S0036_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "He’s wearing a black bowler hat today, a glamorous one that Halmoni would have loved. ;",
+      "spoken_text": "He’s wearing a black bowler hat today, a glamorous one that Halmoni would have loved. ;",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0037",
+      "scene_id": "C46_S0037",
+      "filename": "WYTT_C46_V06_0037_C46_S0037_RICKY.wav",
+      "speaker_id": "ricky",
+      "speaker_raw": "Ricky",
+      "kind": "dialogue",
+      "display_text": "“Chocolate muffins,”",
+      "spoken_text": "“Chocolate muffins,”",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] cheerful, energetic, clear (youthful bright boy) delivering spoken dialogue; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0038",
+      "scene_id": "C46_S0038",
+      "filename": "WYTT_C46_V06_0038_C46_S0038_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "he explains.",
+      "spoken_text": "he explains.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0039",
+      "scene_id": "C46_S0039",
+      "filename": "WYTT_C46_V06_0039_C46_S0039_RICKY.wav",
+      "speaker_id": "ricky",
+      "speaker_raw": "Ricky",
+      "kind": "dialogue",
+      "display_text": "“Joe gave me his recipe.”",
+      "spoken_text": "“Joe gave me his recipe.”",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] cheerful, energetic, clear (youthful bright boy) delivering spoken dialogue; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0040",
+      "scene_id": "C46_S0040",
+      "filename": "WYTT_C46_V06_0040_C46_S0040_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "And then, with a tilted smile:",
+      "spoken_text": "And then, with a tilted smile",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0041",
+      "scene_id": "C46_S0041",
+      "filename": "WYTT_C46_V06_0041_C46_S0041_RICKY.wav",
+      "speaker_id": "ricky",
+      "speaker_raw": "Ricky",
+      "kind": "dialogue",
+      "display_text": "“I promise, no mud.”",
+      "spoken_text": "“I promise, no mud.”",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [
+        {
+          "type": "smiling_voice",
+          "position": "before",
+          "intensity": 0.35,
+          "note": "Warm smile carried into the start of the spoken line"
+        }
+      ],
+      "act4_direction": "[warm_chuckle] cheerful, energetic, clear (youthful bright boy) delivering spoken dialogue; pacing: steady, conversational; vocal cues: smiling voice; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 180,
+        "pause_after_ms": 320,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0042",
+      "scene_id": "C46_S0042",
+      "filename": "WYTT_C46_V06_0042_C46_S0042_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "He holds out the basket, the great-grandson of a tiger punter offering baked goods to the great-granddaughter of a tiger god:\n\nI accept it, and warmth spreads up my fingertips and through my body.",
+      "spoken_text": "He holds out the basket, the great-grandson of a tiger punter offering baked goods to the great-granddaughter of a tiger god: I accept it, and warmth spreads up my fingertips and through my body.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0043",
+      "scene_id": "C46_S0043",
+      "filename": "WYTT_C46_V06_0043_C46_S0043_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "A small part of me perks up, smiles.",
+      "spoken_text": "A small part of me perks up, smiles.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0044",
+      "scene_id": "C46_S0044",
+      "filename": "WYTT_C46_V06_0044_C46_S0044_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "And I'm not sure the smile reaches my face, but maybe this is how healing starts—small bits of happiness waking up inside you, until maybe one day it spreads through your whole self.",
+      "spoken_text": "And I'm not sure the smile reaches my face, but maybe this is how healing starts—small bits of happiness waking up inside you, until maybe one day it spreads through your whole self.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: hesitant breath pause; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0045",
+      "scene_id": "C46_S0045",
+      "filename": "WYTT_C46_V06_0045_C46_S0045_RICKY.wav",
+      "speaker_id": "ricky",
+      "speaker_raw": "Ricky",
+      "kind": "dialogue",
+      "display_text": "“I passed my language arts test,”",
+      "spoken_text": "“I passed my language arts test,”",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [
+        {
+          "type": "smiling_voice",
+          "position": "before",
+          "intensity": 0.35,
+          "note": "Warm smile carried into the start of the spoken line"
+        }
+      ],
+      "act4_direction": "[warm_chuckle] cheerful, energetic, clear (youthful bright boy) delivering spoken dialogue; pacing: steady, conversational; vocal cues: smiling voice; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 180,
+        "pause_after_ms": 320,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0046",
+      "scene_id": "C46_S0046",
+      "filename": "WYTT_C46_V06_0046_C46_S0046_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "he says.",
+      "spoken_text": "he says.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0047",
+      "scene_id": "C46_S0047",
+      "filename": "WYTT_C46_V06_0047_C46_S0047_RICKY.wav",
+      "speaker_id": "ricky",
+      "speaker_raw": "Ricky",
+      "kind": "dialogue",
+      "display_text": "“So we'll be in the same grade in the fall.”",
+      "spoken_text": "“So we'll be in the same grade in the fall.”",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] cheerful, energetic, clear (youthful bright boy) delivering spoken dialogue; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0048",
+      "scene_id": "C46_S0048",
+      "filename": "WYTT_C46_V06_0048_C46_S0048_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I smile, for real this time.",
+      "spoken_text": "I smile, for real this time.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0049",
+      "scene_id": "C46_S0049",
+      "filename": "WYTT_C46_V06_0049_C46_S0049_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“That's great, Ricky.”",
+      "spoken_text": "“That's great, Ricky.”",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [
+        {
+          "type": "smiling_voice",
+          "position": "before",
+          "intensity": 0.35,
+          "note": "Warm smile carried into the start of the spoken line"
+        }
+      ],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: steady, conversational; vocal cues: smiling voice; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 180,
+        "pause_after_ms": 320,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0050",
+      "scene_id": "C46_S0050",
+      "filename": "WYTT_C46_V06_0050_C46_S0050_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "He grins, and when I excuse myself, he gets it.",
+      "spoken_text": "He grins, and when I excuse myself, he gets it.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0051",
+      "scene_id": "C46_S0051",
+      "filename": "WYTT_C46_V06_0051_C46_S0051_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "He knows I'm not ready for a full conversation yet.",
+      "spoken_text": "He knows I'm not ready for a full conversation yet.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0052",
+      "scene_id": "C46_S0052",
+      "filename": "WYTT_C46_V06_0052_C46_S0052_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I slip out the heavy front doors and sit on the steps, cradling the muffins on my lap.",
+      "spoken_text": "I slip out the heavy front doors and sit on the steps, cradling the muffins on my lap.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0053",
+      "scene_id": "C46_S0053",
+      "filename": "WYTT_C46_V06_0053_C46_S0053_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I think about our conversation before, about learning who you are, even in not-you situations.",
+      "spoken_text": "I think about our conversation before, about learning who you are, even in not-you situations.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0054",
+      "scene_id": "C46_S0054",
+      "filename": "WYTT_C46_V06_0054_C46_S0054_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I've been doing that, pushing back the edges of me—trying to find the\n\nborders—and I'm realizing that I'm so much more than I\n\nthought.",
+      "spoken_text": "I've been doing that, pushing back the edges of me—trying to find the borders—and I'm realizing that I'm so much more than I thought.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: hesitant breath pause; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0055",
+      "scene_id": "C46_S0055",
+      "filename": "WYTT_C46_V06_0055_C46_S0055_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Right now, I feel infinite.",
+      "spoken_text": "Right now, I feel infinite.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0056",
+      "scene_id": "C46_S0056",
+      "filename": "WYTT_C46_V06_0056_C46_S0056_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I take a bite of a muffin—and then cough, spitting it\n\ninto my palm.",
+      "spoken_text": "I take a bite of a muffin—and then cough, spitting it into my palm.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: hesitant breath pause; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0057",
+      "scene_id": "C46_S0057",
+      "filename": "WYTT_C46_V06_0057_C46_S0057_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Salt.",
+      "spoken_text": "Salt.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0058",
+      "scene_id": "C46_S0058",
+      "filename": "WYTT_C46_V06_0058_C46_S0058_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Ricky must have mixed the sugar up\n\nwith the salt.",
+      "spoken_text": "Ricky must have mixed the sugar up with the salt.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0059",
+      "scene_id": "C46_S0059",
+      "filename": "WYTT_C46_V06_0059_C46_S0059_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "The unexpected flavor shocks a laugh out of me.",
+      "spoken_text": "The unexpected flavor shocks a laugh out of me.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [
+        {
+          "type": "soft_chuckle",
+          "position": "inline",
+          "intensity": 0.45,
+          "note": "Natural light chuckle/smile audible in vocal tone without overacting"
+        }
+      ],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: soft chuckle; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0060",
+      "scene_id": "C46_S0060",
+      "filename": "WYTT_C46_V06_0060_C46_S0060_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "“Can I sit?”",
+      "spoken_text": "“Can I sit?”",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [
+        {
+          "type": "smiling_voice",
+          "position": "before",
+          "intensity": 0.35,
+          "note": "Warm smile carried into the start of the spoken line"
+        }
+      ],
+      "act4_direction": "[warm_chuckle] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: steady, conversational; vocal cues: smiling voice; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 180,
+        "pause_after_ms": 320,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0061",
+      "scene_id": "C46_S0061",
+      "filename": "WYTT_C46_V06_0061_C46_S0061_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "someone asks.",
+      "spoken_text": "someone asks.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0062",
+      "scene_id": "C46_S0062",
+      "filename": "WYTT_C46_V06_0062_C46_S0062_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "At first, I think the voice is the tiger's.",
+      "spoken_text": "At first, I think the voice is the tiger's.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0063",
+      "scene_id": "C46_S0063",
+      "filename": "WYTT_C46_V06_0063_C46_S0063_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I keep expecting to hear her, or catch a glimpse of her out of the corner of my eye.",
+      "spoken_text": "I keep expecting to hear her, or catch a glimpse of her out of the corner of my eye.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0064",
+      "scene_id": "C46_S0064",
+      "filename": "WYTT_C46_V06_0064_C46_S0064_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "But I also know, deep down—she’s gone.",
+      "spoken_text": "But I also know, deep down—she’s gone.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: hesitant breath pause; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0065",
+      "scene_id": "C46_S0065",
+      "filename": "WYTT_C46_V06_0065_C46_S0065_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "When I turn, I see Sam, who sits down next to me without waiting for a response.",
+      "spoken_text": "When I turn, I see Sam, who sits down next to me without waiting for a response.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0066",
+      "scene_id": "C46_S0066",
+      "filename": "WYTT_C46_V06_0066_C46_S0066_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "She reaches into the basket, grabbing a muffin without asking.",
+      "spoken_text": "She reaches into the basket, grabbing a muffin without asking.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0067",
+      "scene_id": "C46_S0067",
+      "filename": "WYTT_C46_V06_0067_C46_S0067_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“I wouldn’t—\"",
+      "spoken_text": "“I wouldn’t—\"",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: steady, conversational; vocal cues: hesitant breath pause; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0068",
+      "scene_id": "C46_S0068",
+      "filename": "WYTT_C46_V06_0068_C46_S0068_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I say, but it’s too late.",
+      "spoken_text": "I say, but it’s too late.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0069",
+      "scene_id": "C46_S0069",
+      "filename": "WYTT_C46_V06_0069_C46_S0069_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Sam's already choking on her bite, spitting her own mouthful into her palm.",
+      "spoken_text": "Sam's already choking on her bite, spitting her own mouthful into her palm.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [
+        {
+          "type": "sharp_inhale_gasp",
+          "position": "before",
+          "intensity": 0.65,
+          "note": "Brief startled intake of breath / tight chest tension"
+        }
+      ],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: sharp inhale gasp; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 180,
+        "pause_after_ms": 420,
+        "energy": 4
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0070",
+      "scene_id": "C46_S0070",
+      "filename": "WYTT_C46_V06_0070_C46_S0070_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "She stares at me, and I laugh, and she laughs—\n\nAnd then we stop, abruptly, dumping the chewed-up muffins back into the basket.",
+      "spoken_text": "She stares at me, and I laugh, and she laughs— And then we stop, abruptly, dumping the chewed-up muffins back into the basket.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [
+        {
+          "type": "soft_chuckle",
+          "position": "inline",
+          "intensity": 0.45,
+          "note": "Natural light chuckle/smile audible in vocal tone without overacting"
+        },
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: soft chuckle, hesitant breath pause; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0071",
+      "scene_id": "C46_S0071",
+      "filename": "WYTT_C46_V06_0071_C46_S0071_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "It feels wrong, to be happy right now.",
+      "spoken_text": "It feels wrong, to be happy right now.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0072",
+      "scene_id": "C46_S0072",
+      "filename": "WYTT_C46_V06_0072_C46_S0072_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“Does it get easier?”",
+      "spoken_text": "“Does it get easier?”",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0073",
+      "scene_id": "C46_S0073",
+      "filename": "WYTT_C46_V06_0073_C46_S0073_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I ask.",
+      "spoken_text": "I ask.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0074",
+      "scene_id": "C46_S0074",
+      "filename": "WYTT_C46_V06_0074_C46_S0074_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“Does the sadness go away?”",
+      "spoken_text": "“Does the sadness go away?”",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0075",
+      "scene_id": "C46_S0075",
+      "filename": "WYTT_C46_V06_0075_C46_S0075_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Sam stares ahead.",
+      "spoken_text": "Sam stares ahead.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0076",
+      "scene_id": "C46_S0076",
+      "filename": "WYTT_C46_V06_0076_C46_S0076_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "“The sadness fades, yeah.",
+      "spoken_text": "“The sadness fades, yeah.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0077",
+      "scene_id": "C46_S0077",
+      "filename": "WYTT_C46_V06_0077_C46_S0077_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "Eventually.",
+      "spoken_text": "Eventually.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0078",
+      "scene_id": "C46_S0078",
+      "filename": "WYTT_C46_V06_0078_C46_S0078_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "But the missing . . .",
+      "spoken_text": "But the missing . . .",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[warm_chuckle] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: steady, conversational; vocal cues: hesitant breath pause; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0079",
+      "scene_id": "C46_S0079",
+      "filename": "WYTT_C46_V06_0079_C46_S0079_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "I don’t know if that ever does.”",
+      "spoken_text": "I don’t know if that ever does.”",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0080",
+      "scene_id": "C46_S0080",
+      "filename": "WYTT_C46_V06_0080_C46_S0080_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I press my thumb against my palm, and when I close my eyes, I can almost imagine it’s Halmoni, tracing my life line, telling me everything is going to be okay.",
+      "spoken_text": "I press my thumb against my palm, and when I close my eyes, I can almost imagine it’s Halmoni, tracing my life line, telling me everything is going to be okay.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0081",
+      "scene_id": "C46_S0081",
+      "filename": "WYTT_C46_V06_0081_C46_S0081_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "The evening air heats my skin.",
+      "spoken_text": "The evening air heats my skin.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0082",
+      "scene_id": "C46_S0082",
+      "filename": "WYTT_C46_V06_0082_C46_S0082_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "It finally feels like August, and I fill my lungs with warmth.",
+      "spoken_text": "It finally feels like August, and I fill my lungs with warmth.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0083",
+      "scene_id": "C46_S0083",
+      "filename": "WYTT_C46_V06_0083_C46_S0083_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Sam scoots closer, until our arms touch.",
+      "spoken_text": "Sam scoots closer, until our arms touch.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0084",
+      "scene_id": "C46_S0084",
+      "filename": "WYTT_C46_V06_0084_C46_S0084_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "In the sky, the sun is setting, and the moon peeks over the trees.",
+      "spoken_text": "In the sky, the sun is setting, and the moon peeks over the trees.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0085",
+      "scene_id": "C46_S0085",
+      "filename": "WYTT_C46_V06_0085_C46_S0085_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "“Will you tell me another story?”",
+      "spoken_text": "“Will you tell me another story?”",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0086",
+      "scene_id": "C46_S0086",
+      "filename": "WYTT_C46_V06_0086_C46_S0086_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "she asks.",
+      "spoken_text": "she asks.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0087",
+      "scene_id": "C46_S0087",
+      "filename": "WYTT_C46_V06_0087_C46_S0087_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I breathe in.",
+      "spoken_text": "I breathe in.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0088",
+      "scene_id": "C46_S0088",
+      "filename": "WYTT_C46_V06_0088_C46_S0088_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "The seconds swell.",
+      "spoken_text": "The seconds swell.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0089",
+      "scene_id": "C46_S0089",
+      "filename": "WYTT_C46_V06_0089_C46_S0089_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I find my voice.",
+      "spoken_text": "I find my voice.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0090",
+      "scene_id": "C46_S0090",
+      "filename": "WYTT_C46_V06_0090_C46_S0090_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“Long, long ago ...,”",
+      "spoken_text": "“Long, long ago ...,”",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: steady, conversational; vocal cues: hesitant breath pause; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0091",
+      "scene_id": "C46_S0091",
+      "filename": "WYTT_C46_V06_0091_C46_S0091_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I begin.",
+      "spoken_text": "I begin.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0092",
+      "scene_id": "C46_S0092",
+      "filename": "WYTT_C46_V06_0092_C46_S0092_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I don’t yet know the ending, but I will face my story as it changes and grows.",
+      "spoken_text": "I don’t yet know the ending, but I will face my story as it changes and grows.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0093",
+      "scene_id": "C46_S0093",
+      "filename": "WYTT_C46_V06_0093_C46_S0093_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Because of Halmoni, I can be brave.",
+      "spoken_text": "Because of Halmoni, I can be brave.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0094",
+      "scene_id": "C46_S0094",
+      "filename": "WYTT_C46_V06_0094_C46_S0094_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I can be anything.",
+      "spoken_text": "I can be anything.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C46_0095",
+      "scene_id": "C46_S0095",
+      "filename": "WYTT_C46_V06_0095_C46_S0095_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I am a girl who sees invisible things, but I am not invisible.",
+      "spoken_text": "I am a girl who sees invisible things, but I am not invisible.",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [],
+      "act4_direction": "[warm_chuckle] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Warm community gathering in Sunbeam — Joe, Ricky, and Sam bring laughter, warmth, and Lily steps into visibility.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 1800,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_sunbeam_warm_breeze",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    }
+  ]
+}

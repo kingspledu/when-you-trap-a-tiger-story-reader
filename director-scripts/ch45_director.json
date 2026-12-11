@@ -1,0 +1,1634 @@
+{
+  "schema_version": "V07-DIRECTORS-CUT",
+  "chapter": 45,
+  "title": "Chapter 45",
+  "emotional_arc": "Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together",
+  "default_ambience": "amb_home_rain_clearing",
+  "voice_bible_url": "https://kingspledu.github.io/when-you-trap-a-tiger-story-reader/voice-consistency/voice_bible.json",
+  "stats": {
+    "utterances": 65,
+    "speakers": {
+      "lily": 53,
+      "sam": 4,
+      "mom": 8
+    },
+    "emotions": {
+      "neutral": 63,
+      "whisper_tender": 1,
+      "tearful_soft": 1
+    },
+    "paralinguistic_utterances": 7,
+    "sfx_triggered_utterances": 8
+  },
+  "utterances": [
+    {
+      "id": "C45_0000",
+      "scene_id": "C45_S0000",
+      "filename": "WYTT_C45_V06_0000_C45_S0000_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "The basement is flooded.",
+      "spoken_text": "The basement is flooded.",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 180,
+        "pause_after_ms": 520,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": "sfx_water_drip_basement",
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0001",
+      "scene_id": "C45_S0001",
+      "filename": "WYTT_C45_V06_0001_C45_S0001_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "The first night, after we return to Halmoni’s house, Mom throws the basement door open and shakes her head.",
+      "spoken_text": "The first night, after we return to Halmoni’s house, Mom throws the basement door open and shakes her head.",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 180,
+        "pause_after_ms": 420,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": "sfx_wooden_door_open_cc0",
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0002",
+      "scene_id": "C45_S0002",
+      "filename": "WYTT_C45_V06_0002_C45_S0002_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Water laps at the steps.",
+      "spoken_text": "Water laps at the steps.",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 180,
+        "pause_after_ms": 520,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": "sfx_water_drip_basement",
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0003",
+      "scene_id": "C45_S0003",
+      "filename": "WYTT_C45_V06_0003_C45_S0003_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "The boxes that Ricky and I worked so hard to stack slowly disintegrate into mush.",
+      "spoken_text": "The boxes that Ricky and I worked so hard to stack slowly disintegrate into mush.",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0004",
+      "scene_id": "C45_S0004",
+      "filename": "WYTT_C45_V06_0004_C45_S0004_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Mom stares at the water for a long, long time before calling someone to get it fixed.",
+      "spoken_text": "Mom stares at the water for a long, long time before calling someone to get it fixed.",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 180,
+        "pause_after_ms": 420,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": "sfx_water_drip_basement",
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0005",
+      "scene_id": "C45_S0005",
+      "filename": "WYTT_C45_V06_0005_C45_S0005_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "The second night, Mom decides to sleep in Halmoni’s room.",
+      "spoken_text": "The second night, Mom decides to sleep in Halmoni’s room.",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0006",
+      "scene_id": "C45_S0006",
+      "filename": "WYTT_C45_V06_0006_C45_S0006_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Sam lies awake, biting her fingernails.",
+      "spoken_text": "Sam lies awake, biting her fingernails.",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0007",
+      "scene_id": "C45_S0007",
+      "filename": "WYTT_C45_V06_0007_C45_S0007_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "And the rest of the house goes quiet.",
+      "spoken_text": "And the rest of the house goes quiet.",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0008",
+      "scene_id": "C45_S0008",
+      "filename": "WYTT_C45_V06_0008_C45_S0008_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "The floorboards don’t whine beneath my feet.",
+      "spoken_text": "The floorboards don’t whine beneath my feet.",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0009",
+      "scene_id": "C45_S0009",
+      "filename": "WYTT_C45_V06_0009_C45_S0009_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "The doors don’t sing.",
+      "spoken_text": "The doors don’t sing.",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0010",
+      "scene_id": "C45_S0010",
+      "filename": "WYTT_C45_V06_0010_C45_S0010_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Without Halmoni, the house is just a house.",
+      "spoken_text": "Without Halmoni, the house is just a house.",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0011",
+      "scene_id": "C45_S0011",
+      "filename": "WYTT_C45_V06_0011_C45_S0011_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "A too-quiet, too-empty house that none of us know how to live in.",
+      "spoken_text": "A too-quiet, too-empty house that none of us know how to live in.",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0012",
+      "scene_id": "C45_S0012",
+      "filename": "WYTT_C45_V06_0012_C45_S0012_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "The days pass quietly.",
+      "spoken_text": "The days pass quietly.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
+        {
+          "type": "hushed_whisper",
+          "position": "inline",
+          "intensity": 0.6,
+          "note": "Close-mic hushed delivery, gentle breathiness"
+        }
+      ],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: hushed whisper; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0013",
+      "scene_id": "C45_S0013",
+      "filename": "WYTT_C45_V06_0013_C45_S0013_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "The hours go blurry.",
+      "spoken_text": "The hours go blurry.",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0014",
+      "scene_id": "C45_S0014",
+      "filename": "WYTT_C45_V06_0014_C45_S0014_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Ricky texts me a continuous stream of his favorite ods, trying to cheer me up.",
+      "spoken_text": "Ricky texts me a continuous stream of his favorite ods, trying to cheer me up.",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0015",
+      "scene_id": "C45_S0015",
+      "filename": "WYTT_C45_V06_0015_C45_S0015_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "And on the seventh night, fter one official week, he texts: rice cakes.",
+      "spoken_text": "And on the seventh night, fter one official week, he texts: rice cakes.",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0016",
+      "scene_id": "C45_S0016",
+      "filename": "WYTT_C45_V06_0016_C45_S0016_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "When I read the words, the threat of tears burns behind my eyes: I almost turn my phone off and hide beneath my covers.",
+      "spoken_text": "When I read the words, the threat of tears burns behind my eyes: I almost turn my phone off and hide beneath my covers.",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [
+        {
+          "type": "tearful_tremble",
+          "position": "inline",
+          "intensity": 0.55,
+          "note": "Subtle vocal fragility and moisture; restrained emotion rather than loud sobbing"
+        }
+      ],
+      "act4_direction": "[tearful_soft] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: tearful tremble; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0017",
+      "scene_id": "C45_S0017",
+      "filename": "WYTT_C45_V06_0017_C45_S0017_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "But his text reminds me of something.",
+      "spoken_text": "But his text reminds me of something.",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0018",
+      "scene_id": "C45_S0018",
+      "filename": "WYTT_C45_V06_0018_C45_S0018_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "An important date rattles around in my head.",
+      "spoken_text": "An important date rattles around in my head.",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0019",
+      "scene_id": "C45_S0019",
+      "filename": "WYTT_C45_V06_0019_C45_S0019_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "On my phone, I check the calendar, and I see: tomorrow is the bake sale.",
+      "spoken_text": "On my phone, I check the calendar, and I see: tomorrow is the bake sale.",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0020",
+      "scene_id": "C45_S0020",
+      "filename": "WYTT_C45_V06_0020_C45_S0020_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Ihave an idea, and for the first time all week, the heaviness in my chest lifts a little.",
+      "spoken_text": "Ihave an idea, and for the first time all week, the heaviness in my chest lifts a little.",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0021",
+      "scene_id": "C45_S0021",
+      "filename": "WYTT_C45_V06_0021_C45_S0021_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I tell Ricky my plan, then text Jensen before throwing my blankets back.",
+      "spoken_text": "I tell Ricky my plan, then text Jensen before throwing my blankets back.",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0022",
+      "scene_id": "C45_S0022",
+      "filename": "WYTT_C45_V06_0022_C45_S0022_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I run down the attic steps, not bothering with invisibility.",
+      "spoken_text": "I run down the attic steps, not bothering with invisibility.",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0023",
+      "scene_id": "C45_S0023",
+      "filename": "WYTT_C45_V06_0023_C45_S0023_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Banging around the kitchen, gathering pots and pans, I fill our home with noise.",
+      "spoken_text": "Banging around the kitchen, gathering pots and pans, I fill our home with noise.",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 180,
+        "pause_after_ms": 420,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": "sfx_kitchen_soft_prep",
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0024",
+      "scene_id": "C45_S0024",
+      "filename": "WYTT_C45_V06_0024_C45_S0024_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "The house begins to wake.",
+      "spoken_text": "The house begins to wake.",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0025",
+      "scene_id": "C45_S0025",
+      "filename": "WYTT_C45_V06_0025_C45_S0025_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Mom comes into the kitchen, with Sam trailing her.",
+      "spoken_text": "Mom comes into the kitchen, with Sam trailing her.",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 180,
+        "pause_after_ms": 420,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": "sfx_kitchen_soft_prep",
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0026",
+      "scene_id": "C45_S0026",
+      "filename": "WYTT_C45_V06_0026_C45_S0026_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "“What are you doing?”",
+      "spoken_text": "“What are you doing?”",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0027",
+      "scene_id": "C45_S0027",
+      "filename": "WYTT_C45_V06_0027_C45_S0027_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Sam blinks.",
+      "spoken_text": "Sam blinks.",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0028",
+      "scene_id": "C45_S0028",
+      "filename": "WYTT_C45_V06_0028_C45_S0028_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“Rice cakes.",
+      "spoken_text": "“Rice cakes.",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0029",
+      "scene_id": "C45_S0029",
+      "filename": "WYTT_C45_V06_0029_C45_S0029_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "For the bake sale.”",
+      "spoken_text": "For the bake sale.”",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0030",
+      "scene_id": "C45_S0030",
+      "filename": "WYTT_C45_V06_0030_C45_S0030_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Sam's confused, but Mom doesn’t question it.",
+      "spoken_text": "Sam's confused, but Mom doesn’t question it.",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0031",
+      "scene_id": "C45_S0031",
+      "filename": "WYTT_C45_V06_0031_C45_S0031_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "She walks\n\nover to me and starts pulling ingredients off the shelf—\n\na jar of mochi flour, a box of sugar, adzuki bean paste.",
+      "spoken_text": "She walks over to me and starts pulling ingredients off the shelf— a jar of mochi flour, a box of sugar, adzuki bean paste.",
+      "emotion_preset": "neutral",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[neutral] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: hesitant breath pause; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 180,
+        "pause_after_ms": 420,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": "sfx_kitchen_soft_prep",
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0032",
+      "scene_id": "C45_S0032",
+      "filename": "WYTT_C45_V06_0032_C45_S0032_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Sam says,",
+      "spoken_text": "Sam says,",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0033",
+      "scene_id": "C45_S0033",
+      "filename": "WYTT_C45_V06_0033_C45_S0033_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "“We don’t have to do the bake sale.”",
+      "spoken_text": "“We don’t have to do the bake sale.”",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0034",
+      "scene_id": "C45_S0034",
+      "filename": "WYTT_C45_V06_0034_C45_S0034_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“We don’t have to,”",
+      "spoken_text": "“We don’t have to,”",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0035",
+      "scene_id": "C45_S0035",
+      "filename": "WYTT_C45_V06_0035_C45_S0035_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I say, looking between her and\n\nMom.",
+      "spoken_text": "I say, looking between her and Mom.",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0036",
+      "scene_id": "C45_S0036",
+      "filename": "WYTT_C45_V06_0036_C45_S0036_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“But . . . maybe we should.",
+      "spoken_text": "“But . . . maybe we should.",
+      "emotion_preset": "neutral",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[neutral] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: steady, conversational; vocal cues: hesitant breath pause; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0037",
+      "scene_id": "C45_S0037",
+      "filename": "WYTT_C45_V06_0037_C45_S0037_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "All that food.",
+      "spoken_text": "All that food.",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0038",
+      "scene_id": "C45_S0038",
+      "filename": "WYTT_C45_V06_0038_C45_S0038_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "All those\n\npeople.",
+      "spoken_text": "All those people.",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0039",
+      "scene_id": "C45_S0039",
+      "filename": "WYTT_C45_V06_0039_C45_S0039_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "It’ll be like . . .”",
+      "spoken_text": "It’ll be like . . .”",
+      "emotion_preset": "neutral",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[neutral] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: steady, conversational; vocal cues: hesitant breath pause; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0040",
+      "scene_id": "C45_S0040",
+      "filename": "WYTT_C45_V06_0040_C45_S0040_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Understanding settles on Sam’s face, and her eyes\n\nache with grief.",
+      "spoken_text": "Understanding settles on Sam’s face, and her eyes ache with grief.",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0041",
+      "scene_id": "C45_S0041",
+      "filename": "WYTT_C45_V06_0041_C45_S0041_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "“Like a kosa.”",
+      "spoken_text": "“Like a kosa.”",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0042",
+      "scene_id": "C45_S0042",
+      "filename": "WYTT_C45_V06_0042_C45_S0042_MOM.wav",
+      "speaker_id": "mom",
+      "speaker_raw": "Joan / Mom",
+      "kind": "dialogue",
+      "display_text": "“ At the library,”",
+      "spoken_text": "“ At the library,”",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] soft, soothing, maternal warmth (warm mezzo-soprano) delivering spoken dialogue; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0043",
+      "scene_id": "C45_S0043",
+      "filename": "WYTT_C45_V06_0043_C45_S0043_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Mom says.",
+      "spoken_text": "Mom says.",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0044",
+      "scene_id": "C45_S0044",
+      "filename": "WYTT_C45_V06_0044_C45_S0044_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "For a moment, she looks too pained to speak, but she does.",
+      "spoken_text": "For a moment, she looks too pained to speak, but she does.",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0045",
+      "scene_id": "C45_S0045",
+      "filename": "WYTT_C45_V06_0045_C45_S0045_MOM.wav",
+      "speaker_id": "mom",
+      "speaker_raw": "Joan / Mom",
+      "kind": "dialogue",
+      "display_text": "“The library was one of Halmoni’s projects, so many years ago.",
+      "spoken_text": "“The library was one of Halmoni’s projects, so many years ago.",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] soft, soothing, maternal warmth (warm mezzo-soprano) delivering spoken dialogue; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0046",
+      "scene_id": "C45_S0046",
+      "filename": "WYTT_C45_V06_0046_C45_S0046_MOM.wav",
+      "speaker_id": "mom",
+      "speaker_raw": "Joan / Mom",
+      "kind": "dialogue",
+      "display_text": "She painted it bright colors and added cheesy posters.",
+      "spoken_text": "She painted it bright colors and added cheesy posters.",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] soft, soothing, maternal warmth (warm mezzo-soprano) delivering spoken dialogue; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0047",
+      "scene_id": "C45_S0047",
+      "filename": "WYTT_C45_V06_0047_C45_S0047_MOM.wav",
+      "speaker_id": "mom",
+      "speaker_raw": "Joan / Mom",
+      "kind": "dialogue",
+      "display_text": "She always wanted it to be a special place.”",
+      "spoken_text": "She always wanted it to be a special place.”",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] soft, soothing, maternal warmth (warm mezzo-soprano) delivering spoken dialogue; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0048",
+      "scene_id": "C45_S0048",
+      "filename": "WYTT_C45_V06_0048_C45_S0048_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I stare at her, wondering how, all this time, I never knew.",
+      "spoken_text": "I stare at her, wondering how, all this time, I never knew.",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0049",
+      "scene_id": "C45_S0049",
+      "filename": "WYTT_C45_V06_0049_C45_S0049_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "But I don’t have much time to process that, because Sam asks Mom,",
+      "spoken_text": "But I don’t have much time to process that, because Sam asks Mom,",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0050",
+      "scene_id": "C45_S0050",
+      "filename": "WYTT_C45_V06_0050_C45_S0050_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "“Do you know how to make the rice cakes?”",
+      "spoken_text": "“Do you know how to make the rice cakes?”",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0051",
+      "scene_id": "C45_S0051",
+      "filename": "WYTT_C45_V06_0051_C45_S0051_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Mom nods, but a bit of panic slips into her voice.",
+      "spoken_text": "Mom nods, but a bit of panic slips into her voice.",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0052",
+      "scene_id": "C45_S0052",
+      "filename": "WYTT_C45_V06_0052_C45_S0052_MOM.wav",
+      "speaker_id": "mom",
+      "speaker_raw": "Joan / Mom",
+      "kind": "dialogue",
+      "display_text": "“Uh, I think.",
+      "spoken_text": "“Uh, I think.",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] soft, soothing, maternal warmth (warm mezzo-soprano) delivering spoken dialogue; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0053",
+      "scene_id": "C45_S0053",
+      "filename": "WYTT_C45_V06_0053_C45_S0053_MOM.wav",
+      "speaker_id": "mom",
+      "speaker_raw": "Joan / Mom",
+      "kind": "dialogue",
+      "display_text": "Maybe.",
+      "spoken_text": "Maybe.",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] soft, soothing, maternal warmth (warm mezzo-soprano) delivering spoken dialogue; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0054",
+      "scene_id": "C45_S0054",
+      "filename": "WYTT_C45_V06_0054_C45_S0054_MOM.wav",
+      "speaker_id": "mom",
+      "speaker_raw": "Joan / Mom",
+      "kind": "dialogue",
+      "display_text": "Vaguely.”",
+      "spoken_text": "Vaguely.”",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] soft, soothing, maternal warmth (warm mezzo-soprano) delivering spoken dialogue; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0055",
+      "scene_id": "C45_S0055",
+      "filename": "WYTT_C45_V06_0055_C45_S0055_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "And then, softer,",
+      "spoken_text": "And then, softer,",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0056",
+      "scene_id": "C45_S0056",
+      "filename": "WYTT_C45_V06_0056_C45_S0056_MOM.wav",
+      "speaker_id": "mom",
+      "speaker_raw": "Joan / Mom",
+      "kind": "dialogue",
+      "display_text": "“I never thought to ask.”",
+      "spoken_text": "“I never thought to ask.”",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] soft, soothing, maternal warmth (warm mezzo-soprano) delivering spoken dialogue; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0057",
+      "scene_id": "C45_S0057",
+      "filename": "WYTT_C45_V06_0057_C45_S0057_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I think of the time when I asked Halmoni for her recipe—she said later.",
+      "spoken_text": "I think of the time when I asked Halmoni for her recipe—she said later.",
+      "emotion_preset": "neutral",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[neutral] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: hesitant breath pause; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0058",
+      "scene_id": "C45_S0058",
+      "filename": "WYTT_C45_V06_0058_C45_S0058_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "And now it’s too late.",
+      "spoken_text": "And now it’s too late.",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0059",
+      "scene_id": "C45_S0059",
+      "filename": "WYTT_C45_V06_0059_C45_S0059_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "But Mom looks hopeful, and I take a breath.",
+      "spoken_text": "But Mom looks hopeful, and I take a breath.",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0060",
+      "scene_id": "C45_S0060",
+      "filename": "WYTT_C45_V06_0060_C45_S0060_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“It's okay,”",
+      "spoken_text": "“It's okay,”",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0061",
+      "scene_id": "C45_S0061",
+      "filename": "WYTT_C45_V06_0061_C45_S0061_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I say.",
+      "spoken_text": "I say.",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0062",
+      "scene_id": "C45_S0062",
+      "filename": "WYTT_C45_V06_0062_C45_S0062_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“Even if things aren't perfect, they can still be good.”",
+      "spoken_text": "“Even if things aren't perfect, they can still be good.”",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0063",
+      "scene_id": "C45_S0063",
+      "filename": "WYTT_C45_V06_0063_C45_S0063_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Mom squeezes my shoulder, and we begin, measuring flour and coconut milk based on what feels right.",
+      "spoken_text": "Mom squeezes my shoulder, and we begin, measuring flour and coconut milk based on what feels right.",
+      "emotion_preset": "neutral",
+      "paralinguistic": [],
+      "act4_direction": "[neutral] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: clean natural breath; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C45_0064",
+      "scene_id": "C45_S0064",
+      "filename": "WYTT_C45_V06_0064_C45_S0064_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "And cooking together, mashing our hands into mochi batter— that feels right. :",
+      "spoken_text": "And cooking together, mashing our hands into mochi batter— that feels right.",
+      "emotion_preset": "neutral",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[neutral] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: steady, conversational; vocal cues: hesitant breath pause; scene context: Home after the flood — quiet healing as Lily, Sam, and Mom clean up and make mochi together.",
+      "pacing": {
+        "pause_before_ms": 180,
+        "pause_after_ms": 1800,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_home_rain_clearing",
+        "sfx_before": "sfx_kitchen_soft_prep",
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    }
+  ]
+}

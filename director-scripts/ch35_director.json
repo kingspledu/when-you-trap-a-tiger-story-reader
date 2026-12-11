@@ -1,0 +1,4030 @@
+{
+  "schema_version": "V07-DIRECTORS-CUT",
+  "chapter": 35,
+  "title": "Chapter 35",
+  "emotional_arc": "Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go",
+  "default_ambience": "amb_halmoni_house_evening",
+  "voice_bible_url": "https://kingspledu.github.io/when-you-trap-a-tiger-story-reader/voice-consistency/voice_bible.json",
+  "stats": {
+    "utterances": 162,
+    "speakers": {
+      "lily": 112,
+      "halmoni": 50
+    },
+    "emotions": {
+      "whisper_tender": 158,
+      "tense_urgent": 4
+    },
+    "paralinguistic_utterances": 17,
+    "sfx_triggered_utterances": 2
+  },
+  "utterances": [
+    {
+      "id": "C35_0000",
+      "scene_id": "C35_S0000",
+      "filename": "WYTT_C35_V06_0000_C35_S0000_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "The tiger isn’t there.",
+      "spoken_text": "The tiger isn’t there.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0001",
+      "scene_id": "C35_S0001",
+      "filename": "WYTT_C35_V06_0001_C35_S0001_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I'm standing in the basement, in the middle of the night, but again—it’s completely empty.",
+      "spoken_text": "I'm standing in the basement, in the middle of the night, but again—it’s completely empty.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: hesitant breath pause; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0002",
+      "scene_id": "C35_S0002",
+      "filename": "WYTT_C35_V06_0002_C35_S0002_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“Where are you?”",
+      "spoken_text": "“Where are you?”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0003",
+      "scene_id": "C35_S0003",
+      "filename": "WYTT_C35_V06_0003_C35_S0003_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I hiss.",
+      "spoken_text": "I hiss.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0004",
+      "scene_id": "C35_S0004",
+      "filename": "WYTT_C35_V06_0004_C35_S0004_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I get nothing in response.",
+      "spoken_text": "I get nothing in response.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0005",
+      "scene_id": "C35_S0005",
+      "filename": "WYTT_C35_V06_0005_C35_S0005_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "In my hands I hold the final star jar, and I don’t know what to do.",
+      "spoken_text": "In my hands I hold the final star jar, and I don’t know what to do.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0006",
+      "scene_id": "C35_S0006",
+      "filename": "WYTT_C35_V06_0006_C35_S0006_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I'm so close, but I can’t save Halmoni without the tiger, and the tiger is nowhere to be found.",
+      "spoken_text": "I'm so close, but I can’t save Halmoni without the tiger, and the tiger is nowhere to be found.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0007",
+      "scene_id": "C35_S0007",
+      "filename": "WYTT_C35_V06_0007_C35_S0007_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "This isn’t how stories are supposed to end—right before the hero saves the day.",
+      "spoken_text": "This isn’t how stories are supposed to end—right before the hero saves the day.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: hesitant breath pause; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0008",
+      "scene_id": "C35_S0008",
+      "filename": "WYTT_C35_V06_0008_C35_S0008_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "This isn’t fair.",
+      "spoken_text": "This isn’t fair.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0009",
+      "scene_id": "C35_S0009",
+      "filename": "WYTT_C35_V06_0009_C35_S0009_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I consider what Ricky said, about going to the tiger, but where would that be?",
+      "spoken_text": "I consider what Ricky said, about going to the tiger, but where would that be?",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0010",
+      "scene_id": "C35_S0010",
+      "filename": "WYTT_C35_V06_0010_C35_S0010_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "This tiger did just walk into my house.",
+      "spoken_text": "This tiger did just walk into my house.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0011",
+      "scene_id": "C35_S0011",
+      "filename": "WYTT_C35_V06_0011_C35_S0011_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Where else would she go?",
+      "spoken_text": "Where else would she go?",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0012",
+      "scene_id": "C35_S0012",
+      "filename": "WYTT_C35_V06_0012_C35_S0012_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Frustrated, I leave the basement, and I'm just tiptoeing past the bathroom when I hear a familiar noise.",
+      "spoken_text": "Frustrated, I leave the basement, and I'm just tiptoeing past the bathroom when I hear a familiar noise.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0013",
+      "scene_id": "C35_S0013",
+      "filename": "WYTT_C35_V06_0013_C35_S0013_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "A sound like rolling thunder.",
+      "spoken_text": "A sound like rolling thunder.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 180,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": "sfx_distant_thunder_roll",
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0014",
+      "scene_id": "C35_S0014",
+      "filename": "WYTT_C35_V06_0014_C35_S0014_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I push the bathroom door open and see Halmoni.",
+      "spoken_text": "I push the bathroom door open and see Halmoni.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 180,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": "sfx_wooden_door_open_cc0",
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0015",
+      "scene_id": "C35_S0015",
+      "filename": "WYTT_C35_V06_0015_C35_S0015_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "She's sick again, but she flushes the toilet, lowers the lid, and sits on top of it.",
+      "spoken_text": "She's sick again, but she flushes the toilet, lowers the lid, and sits on top of it.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0016",
+      "scene_id": "C35_S0016",
+      "filename": "WYTT_C35_V06_0016_C35_S0016_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "“Come to me,”",
+      "spoken_text": "“Come to me,”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0017",
+      "scene_id": "C35_S0017",
+      "filename": "WYTT_C35_V06_0017_C35_S0017_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "she says, so I do.",
+      "spoken_text": "she says, so I do.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0018",
+      "scene_id": "C35_S0018",
+      "filename": "WYTT_C35_V06_0018_C35_S0018_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I set the star jar on the floor and I perch next to her on the tub.",
+      "spoken_text": "I set the star jar on the floor and I perch next to her on the tub.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0019",
+      "scene_id": "C35_S0019",
+      "filename": "WYTT_C35_V06_0019_C35_S0019_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "“I hear about the mud,”",
+      "spoken_text": "“I hear about the mud,”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0020",
+      "scene_id": "C35_S0020",
+      "filename": "WYTT_C35_V06_0020_C35_S0020_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "she says, as she dabs a wad of toilet paper at her lips.",
+      "spoken_text": "she says, as she dabs a wad of toilet paper at her lips.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0021",
+      "scene_id": "C35_S0021",
+      "filename": "WYTT_C35_V06_0021_C35_S0021_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I shake my head, ready to be done with the whole mud thing.",
+      "spoken_text": "I shake my head, ready to be done with the whole mud thing.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0022",
+      "scene_id": "C35_S0022",
+      "filename": "WYTT_C35_V06_0022_C35_S0022_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“I already apologized to Ricky.",
+      "spoken_text": "“I already apologized to Ricky.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0023",
+      "scene_id": "C35_S0023",
+      "filename": "WYTT_C35_V06_0023_C35_S0023_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "It’s fine.”",
+      "spoken_text": "It’s fine.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0024",
+      "scene_id": "C35_S0024",
+      "filename": "WYTT_C35_V06_0024_C35_S0024_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "She sighs.",
+      "spoken_text": "She sighs.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
+        {
+          "type": "gentle_sigh",
+          "position": "before",
+          "intensity": 0.45,
+          "note": "Soft audible exhale before speaking"
+        }
+      ],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: gentle sigh; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 180,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0025",
+      "scene_id": "C35_S0025",
+      "filename": "WYTT_C35_V06_0025_C35_S0025_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "“You are little mini-me.",
+      "spoken_text": "“You are little mini-me.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
+        {
+          "type": "gentle_sigh",
+          "position": "before",
+          "intensity": 0.45,
+          "note": "Soft audible exhale before speaking"
+        }
+      ],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: gentle sigh; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 180,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0026",
+      "scene_id": "C35_S0026",
+      "filename": "WYTT_C35_V06_0026_C35_S0026_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "I don’t think that so good.”",
+      "spoken_text": "I don’t think that so good.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0027",
+      "scene_id": "C35_S0027",
+      "filename": "WYTT_C35_V06_0027_C35_S0027_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“But I want to be like you.”",
+      "spoken_text": "“But I want to be like you.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0028",
+      "scene_id": "C35_S0028",
+      "filename": "WYTT_C35_V06_0028_C35_S0028_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "She balls the toilet paper up in her rice-paper hands.",
+      "spoken_text": "She balls the toilet paper up in her rice-paper hands.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0029",
+      "scene_id": "C35_S0029",
+      "filename": "WYTT_C35_V06_0029_C35_S0029_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "“Halmoni make mistakes sometime.",
+      "spoken_text": "“Halmoni make mistakes sometime.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0030",
+      "scene_id": "C35_S0030",
+      "filename": "WYTT_C35_V06_0030_C35_S0030_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "My life not good to follow.",
+      "spoken_text": "My life not good to follow.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0031",
+      "scene_id": "C35_S0031",
+      "filename": "WYTT_C35_V06_0031_C35_S0031_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "Your life better.”",
+      "spoken_text": "Your life better.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0032",
+      "scene_id": "C35_S0032",
+      "filename": "WYTT_C35_V06_0032_C35_S0032_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“But—\"",
+      "spoken_text": "“But—\"",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: hesitant breath pause; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0033",
+      "scene_id": "C35_S0033",
+      "filename": "WYTT_C35_V06_0033_C35_S0033_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "“No, no,”",
+      "spoken_text": "“No, no,”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0034",
+      "scene_id": "C35_S0034",
+      "filename": "WYTT_C35_V06_0034_C35_S0034_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "she interrupts.",
+      "spoken_text": "she interrupts.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0035",
+      "scene_id": "C35_S0035",
+      "filename": "WYTT_C35_V06_0035_C35_S0035_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "“Lily, my life long, long ago is growing up in a small village, so poor.",
+      "spoken_text": "“Lily, my life long, long ago is growing up in a small village, so poor.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0036",
+      "scene_id": "C35_S0036",
+      "filename": "WYTT_C35_V06_0036_C35_S0036_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "We have no money.",
+      "spoken_text": "We have no money.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0037",
+      "scene_id": "C35_S0037",
+      "filename": "WYTT_C35_V06_0037_C35_S0037_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "We have no food.",
+      "spoken_text": "We have no food.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0038",
+      "scene_id": "C35_S0038",
+      "filename": "WYTT_C35_V06_0038_C35_S0038_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "My mom leave country when I so little, and as soon as I can, I come here to find her.",
+      "spoken_text": "My mom leave country when I so little, and as soon as I can, I come here to find her.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0039",
+      "scene_id": "C35_S0039",
+      "filename": "WYTT_C35_V06_0039_C35_S0039_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "But I never do.",
+      "spoken_text": "But I never do.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0040",
+      "scene_id": "C35_S0040",
+      "filename": "WYTT_C35_V06_0040_C35_S0040_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "That is a sad story, Little Egg.”",
+      "spoken_text": "That is a sad story, Little Egg.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0041",
+      "scene_id": "C35_S0041",
+      "filename": "WYTT_C35_V06_0041_C35_S0041_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Gently, I take the toilet paper from her hands and toss it into the trash can.",
+      "spoken_text": "Gently, I take the toilet paper from her hands and toss it into the trash can.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0042",
+      "scene_id": "C35_S0042",
+      "filename": "WYTT_C35_V06_0042_C35_S0042_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“That's why you stole from the tigers.",
+      "spoken_text": "“That's why you stole from the tigers.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0043",
+      "scene_id": "C35_S0043",
+      "filename": "WYTT_C35_V06_0043_C35_S0043_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "That’s why you hid your stories away, because they were sad to think about.”",
+      "spoken_text": "That’s why you hid your stories away, because they were sad to think about.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0044",
+      "scene_id": "C35_S0044",
+      "filename": "WYTT_C35_V06_0044_C35_S0044_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "She looks down at her empty hands, so delicate and fragile. she’s lost so much weight.",
+      "spoken_text": "She looks down at her empty hands, so delicate and fragile. she’s lost so much weight.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0045",
+      "scene_id": "C35_S0045",
+      "filename": "WYTT_C35_V06_0045_C35_S0045_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "There's not much of her left.",
+      "spoken_text": "There's not much of her left.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0046",
+      "scene_id": "C35_S0046",
+      "filename": "WYTT_C35_V06_0046_C35_S0046_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "“Lily, when I tell my story, I am sad.",
+      "spoken_text": "“Lily, when I tell my story, I am sad.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0047",
+      "scene_id": "C35_S0047",
+      "filename": "WYTT_C35_V06_0047_C35_S0047_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "So much of our family story is sad.",
+      "spoken_text": "So much of our family story is sad.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0048",
+      "scene_id": "C35_S0048",
+      "filename": "WYTT_C35_V06_0048_C35_S0048_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "And more than that: so much of Korean people story is sad.",
+      "spoken_text": "And more than that: so much of Korean people story is sad.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0049",
+      "scene_id": "C35_S0049",
+      "filename": "WYTT_C35_V06_0049_C35_S0049_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "Long, long ago, Japan and United States people do wrong things to our country.",
+      "spoken_text": "Long, long ago, Japan and United States people do wrong things to our country.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0050",
+      "scene_id": "C35_S0050",
+      "filename": "WYTT_C35_V06_0050_C35_S0050_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "But I don’t want to give you sad, angry stories.",
+      "spoken_text": "But I don’t want to give you sad, angry stories.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0051",
+      "scene_id": "C35_S0051",
+      "filename": "WYTT_C35_V06_0051_C35_S0051_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "I don’t want to pass you those bad feelings.”",
+      "spoken_text": "I don’t want to pass you those bad feelings.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0052",
+      "scene_id": "C35_S0052",
+      "filename": "WYTT_C35_V06_0052_C35_S0052_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Listening to her talk, I realize there is so much of the world that I don’t know.",
+      "spoken_text": "Listening to her talk, I realize there is so much of the world that I don’t know.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0053",
+      "scene_id": "C35_S0053",
+      "filename": "WYTT_C35_V06_0053_C35_S0053_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "So much of my history, and so much of me.",
+      "spoken_text": "So much of my history, and so much of me.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0054",
+      "scene_id": "C35_S0054",
+      "filename": "WYTT_C35_V06_0054_C35_S0054_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "But I will learn it.",
+      "spoken_text": "But I will learn it.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0055",
+      "scene_id": "C35_S0055",
+      "filename": "WYTT_C35_V06_0055_C35_S0055_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Because even though the tiger's stories upset me, I'm\n\nglad I heard them.",
+      "spoken_text": "Because even though the tiger's stories upset me, I'm glad I heard them.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0056",
+      "scene_id": "C35_S0056",
+      "filename": "WYTT_C35_V06_0056_C35_S0056_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "They made me feel like the world is\n\nhuge, and I'm filled up with it.",
+      "spoken_text": "They made me feel like the world is huge, and I'm filled up with it.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0057",
+      "scene_id": "C35_S0057",
+      "filename": "WYTT_C35_V06_0057_C35_S0057_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Like I could hear the stars,\n\nand listen.",
+      "spoken_text": "Like I could hear the stars, and listen.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0058",
+      "scene_id": "C35_S0058",
+      "filename": "WYTT_C35_V06_0058_C35_S0058_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "So maybe Halmoni is wrong about hiding the sad\n\nthings.",
+      "spoken_text": "So maybe Halmoni is wrong about hiding the sad things.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0059",
+      "scene_id": "C35_S0059",
+      "filename": "WYTT_C35_V06_0059_C35_S0059_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I've never thought she was wrong before.",
+      "spoken_text": "I've never thought she was wrong before.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0060",
+      "scene_id": "C35_S0060",
+      "filename": "WYTT_C35_V06_0060_C35_S0060_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“But,\n\nHalmoni, maybe keeping those stories secret is the bad\n\nthing.",
+      "spoken_text": "“But, Halmoni, maybe keeping those stories secret is the bad thing.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0061",
+      "scene_id": "C35_S0061",
+      "filename": "WYTT_C35_V06_0061_C35_S0061_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "Because all those things still happened, even if you\n\ndon’t talk about it.",
+      "spoken_text": "Because all those things still happened, even if you don’t talk about it.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0062",
+      "scene_id": "C35_S0062",
+      "filename": "WYTT_C35_V06_0062_C35_S0062_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "And hiding it doesn't erase the past—it\n\nonly bottles it up.”",
+      "spoken_text": "And hiding it doesn't erase the past—it only bottles it up.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: hesitant breath pause; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0063",
+      "scene_id": "C35_S0063",
+      "filename": "WYTT_C35_V06_0063_C35_S0063_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "She rubs my shoulder.",
+      "spoken_text": "She rubs my shoulder.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0064",
+      "scene_id": "C35_S0064",
+      "filename": "WYTT_C35_V06_0064_C35_S0064_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "“I think: better to forget.”",
+      "spoken_text": "“I think: better to forget.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0065",
+      "scene_id": "C35_S0065",
+      "filename": "WYTT_C35_V06_0065_C35_S0065_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“No, Halmoni, l want to hear your stories.",
+      "spoken_text": "“No, Halmoni, l want to hear your stories.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0066",
+      "scene_id": "C35_S0066",
+      "filename": "WYTT_C35_V06_0066_C35_S0066_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "If you didn’t tell me the story about the stars and how you found the tiger caves—\"",
+      "spoken_text": "If you didn’t tell me the story about the stars and how you found the tiger caves—\"",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: hesitant breath pause; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0067",
+      "scene_id": "C35_S0067",
+      "filename": "WYTT_C35_V06_0067_C35_S0067_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I pause as something dawns on me.",
+      "spoken_text": "I pause as something dawns on me.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0068",
+      "scene_id": "C35_S0068",
+      "filename": "WYTT_C35_V06_0068_C35_S0068_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“Wait, how did you find the tigers?",
+      "spoken_text": "“Wait, how did you find the tigers?",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0069",
+      "scene_id": "C35_S0069",
+      "filename": "WYTT_C35_V06_0069_C35_S0069_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "How did you know where to go—where the tigers like to be?”",
+      "spoken_text": "How did you know where to go—where the tigers like to be?”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: hesitant breath pause; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0070",
+      "scene_id": "C35_S0070",
+      "filename": "WYTT_C35_V06_0070_C35_S0070_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "“I go where they Keep their stories.",
+      "spoken_text": "“I go where they Keep their stories.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0071",
+      "scene_id": "C35_S0071",
+      "filename": "WYTT_C35_V06_0071_C35_S0071_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "At top of mountain.”",
+      "spoken_text": "At top of mountain.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0072",
+      "scene_id": "C35_S0072",
+      "filename": "WYTT_C35_V06_0072_C35_S0072_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I blow out a hot breath.",
+      "spoken_text": "I blow out a hot breath.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0073",
+      "scene_id": "C35_S0073",
+      "filename": "WYTT_C35_V06_0073_C35_S0073_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Siberia.",
+      "spoken_text": "Siberia.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0074",
+      "scene_id": "C35_S0074",
+      "filename": "WYTT_C35_V06_0074_C35_S0074_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "The top of a mountain.",
+      "spoken_text": "The top of a mountain.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0075",
+      "scene_id": "C35_S0075",
+      "filename": "WYTT_C35_V06_0075_C35_S0075_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "None of that helps me.",
+      "spoken_text": "None of that helps me.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0076",
+      "scene_id": "C35_S0076",
+      "filename": "WYTT_C35_V06_0076_C35_S0076_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I scoot closer to her, desperation roiling inside me. :",
+      "spoken_text": "I scoot closer to her, desperation roiling inside me.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0077",
+      "scene_id": "C35_S0077",
+      "filename": "WYTT_C35_V06_0077_C35_S0077_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“The tiger came to me, Halmoni.",
+      "spoken_text": "“The tiger came to me, Halmoni.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0078",
+      "scene_id": "C35_S0078",
+      "filename": "WYTT_C35_V06_0078_C35_S0078_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "And she said if I freed all the stories, if I opened all the star jars, then you'd be okay again.”",
+      "spoken_text": "And she said if I freed all the stories, if I opened all the star jars, then you'd be okay again.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0079",
+      "scene_id": "C35_S0079",
+      "filename": "WYTT_C35_V06_0079_C35_S0079_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Her forehead crinkles.",
+      "spoken_text": "Her forehead crinkles.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0080",
+      "scene_id": "C35_S0080",
+      "filename": "WYTT_C35_V06_0080_C35_S0080_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "“What you saying, ‘star jar’?”",
+      "spoken_text": "“What you saying, ‘star jar’?”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0081",
+      "scene_id": "C35_S0081",
+      "filename": "WYTT_C35_V06_0081_C35_S0081_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“This.”",
+      "spoken_text": "“This.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0082",
+      "scene_id": "C35_S0082",
+      "filename": "WYTT_C35_V06_0082_C35_S0082_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I spring up and lift the jar off the ground, holding it out to her.",
+      "spoken_text": "I spring up and lift the jar off the ground, holding it out to her.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0083",
+      "scene_id": "C35_S0083",
+      "filename": "WYTT_C35_V06_0083_C35_S0083_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“The jars you put the stars in, when you stole them from the tigers.”",
+      "spoken_text": "“The jars you put the stars in, when you stole them from the tigers.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0084",
+      "scene_id": "C35_S0084",
+      "filename": "WYTT_C35_V06_0084_C35_S0084_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "She shakes her head and does that squint, like when she’s lost something in her memory and can’t find it.",
+      "spoken_text": "She shakes her head and does that squint, like when she’s lost something in her memory and can’t find it.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0085",
+      "scene_id": "C35_S0085",
+      "filename": "WYTT_C35_V06_0085_C35_S0085_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "“No, little one.",
+      "spoken_text": "“No, little one.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0086",
+      "scene_id": "C35_S0086",
+      "filename": "WYTT_C35_V06_0086_C35_S0086_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "I think I get those here, from fly market.”",
+      "spoken_text": "I think I get those here, from fly market.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0087",
+      "scene_id": "C35_S0087",
+      "filename": "WYTT_C35_V06_0087_C35_S0087_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“Fly market?”",
+      "spoken_text": "“Fly market?”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0088",
+      "scene_id": "C35_S0088",
+      "filename": "WYTT_C35_V06_0088_C35_S0088_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I blink, trying to decipher her words.",
+      "spoken_text": "I blink, trying to decipher her words.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0089",
+      "scene_id": "C35_S0089",
+      "filename": "WYTT_C35_V06_0089_C35_S0089_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "And then,",
+      "spoken_text": "And then,",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0090",
+      "scene_id": "C35_S0090",
+      "filename": "WYTT_C35_V06_0090_C35_S0090_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“You mean flea market?",
+      "spoken_text": "“You mean flea market?",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0091",
+      "scene_id": "C35_S0091",
+      "filename": "WYTT_C35_V06_0091_C35_S0091_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "You found them at a flea market?",
+      "spoken_text": "You found them at a flea market?",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0092",
+      "scene_id": "C35_S0092",
+      "filename": "WYTT_C35_V06_0092_C35_S0092_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "In Sunbeam?”",
+      "spoken_text": "In Sunbeam?”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0093",
+      "scene_id": "C35_S0093",
+      "filename": "WYTT_C35_V06_0093_C35_S0093_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "She nods.",
+      "spoken_text": "She nods.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0094",
+      "scene_id": "C35_S0094",
+      "filename": "WYTT_C35_V06_0094_C35_S0094_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "“Yes, yes.",
+      "spoken_text": "“Yes, yes.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0095",
+      "scene_id": "C35_S0095",
+      "filename": "WYTT_C35_V06_0095_C35_S0095_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "Flea market.",
+      "spoken_text": "Flea market.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0096",
+      "scene_id": "C35_S0096",
+      "filename": "WYTT_C35_V06_0096_C35_S0096_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "One by the coast.”",
+      "spoken_text": "One by the coast.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0097",
+      "scene_id": "C35_S0097",
+      "filename": "WYTT_C35_V06_0097_C35_S0097_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“No,”",
+      "spoken_text": "“No,”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0098",
+      "scene_id": "C35_S0098",
+      "filename": "WYTT_C35_V06_0098_C35_S0098_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I say, holding the star jar closer to her face, like I can force her to remember.",
+      "spoken_text": "I say, holding the star jar closer to her face, like I can force her to remember.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0099",
+      "scene_id": "C35_S0099",
+      "filename": "WYTT_C35_V06_0099_C35_S0099_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“They're from Korea.",
+      "spoken_text": "“They're from Korea.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0100",
+      "scene_id": "C35_S0100",
+      "filename": "WYTT_C35_V06_0100_C35_S0100_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "You hid magical star stories in them.",
+      "spoken_text": "You hid magical star stories in them.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0101",
+      "scene_id": "C35_S0101",
+      "filename": "WYTT_C35_V06_0101_C35_S0101_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "And you hid them in the boxes.",
+      "spoken_text": "And you hid them in the boxes.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0102",
+      "scene_id": "C35_S0102",
+      "filename": "WYTT_C35_V06_0102_C35_S0102_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "That’s why you were so nervous about moving the boxes . . . because the jars are magic.”",
+      "spoken_text": "That’s why you were so nervous about moving the boxes . . . because the jars are magic.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: hesitant breath pause; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0103",
+      "scene_id": "C35_S0103",
+      "filename": "WYTT_C35_V06_0103_C35_S0103_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "“Everything a little bit magic,”",
+      "spoken_text": "“Everything a little bit magic,”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0104",
+      "scene_id": "C35_S0104",
+      "filename": "WYTT_C35_V06_0104_C35_S0104_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Halmoni says, slowly.",
+      "spoken_text": "Halmoni says, slowly.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0105",
+      "scene_id": "C35_S0105",
+      "filename": "WYTT_C35_V06_0105_C35_S0105_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "“But those just jars.”",
+      "spoken_text": "“But those just jars.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0106",
+      "scene_id": "C35_S0106",
+      "filename": "WYTT_C35_V06_0106_C35_S0106_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I shake my head.",
+      "spoken_text": "I shake my head.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0107",
+      "scene_id": "C35_S0107",
+      "filename": "WYTT_C35_V06_0107_C35_S0107_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Maybe she’s having one of her forgetting episodes, because this doesn’t make sense.",
+      "spoken_text": "Maybe she’s having one of her forgetting episodes, because this doesn’t make sense.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0108",
+      "scene_id": "C35_S0108",
+      "filename": "WYTT_C35_V06_0108_C35_S0108_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“These star jars are magic.",
+      "spoken_text": "“These star jars are magic.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0109",
+      "scene_id": "C35_S0109",
+      "filename": "WYTT_C35_V06_0109_C35_S0109_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "They have to be.”",
+      "spoken_text": "They have to be.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0110",
+      "scene_id": "C35_S0110",
+      "filename": "WYTT_C35_V06_0110_C35_S0110_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "“Lily Bean,”",
+      "spoken_text": "“Lily Bean,”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0111",
+      "scene_id": "C35_S0111",
+      "filename": "WYTT_C35_V06_0111_C35_S0111_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "she murmurs.",
+      "spoken_text": "she murmurs.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
+        {
+          "type": "hushed_whisper",
+          "position": "inline",
+          "intensity": 0.6,
+          "note": "Close-mic hushed delivery, gentle breathiness"
+        }
+      ],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: hushed whisper; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0112",
+      "scene_id": "C35_S0112",
+      "filename": "WYTT_C35_V06_0112_C35_S0112_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Her eyes are clear.",
+      "spoken_text": "Her eyes are clear.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0113",
+      "scene_id": "C35_S0113",
+      "filename": "WYTT_C35_V06_0113_C35_S0113_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "This isn’t like her other episodes, where she looked all foggy, but I don’t understand.",
+      "spoken_text": "This isn’t like her other episodes, where she looked all foggy, but I don’t understand.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0114",
+      "scene_id": "C35_S0114",
+      "filename": "WYTT_C35_V06_0114_C35_S0114_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I don’t get how this is possible.",
+      "spoken_text": "I don’t get how this is possible.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0115",
+      "scene_id": "C35_S0115",
+      "filename": "WYTT_C35_V06_0115_C35_S0115_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“I opened the first two jars, and the tiger told me the stories,”",
+      "spoken_text": "“I opened the first two jars, and the tiger told me the stories,”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0116",
+      "scene_id": "C35_S0116",
+      "filename": "WYTT_C35_V06_0116_C35_S0116_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I say.",
+      "spoken_text": "I say.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0117",
+      "scene_id": "C35_S0117",
+      "filename": "WYTT_C35_V06_0117_C35_S0117_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“There’s just one left, and once I get to the end, you’ll be healed.",
+      "spoken_text": "“There’s just one left, and once I get to the end, you’ll be healed.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0118",
+      "scene_id": "C35_S0118",
+      "filename": "WYTT_C35_V06_0118_C35_S0118_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "I can save you.”",
+      "spoken_text": "I can save you.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0119",
+      "scene_id": "C35_S0119",
+      "filename": "WYTT_C35_V06_0119_C35_S0119_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "“Aii-yah.”",
+      "spoken_text": "“Aii-yah.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0120",
+      "scene_id": "C35_S0120",
+      "filename": "WYTT_C35_V06_0120_C35_S0120_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "She takes my hand in hers, rubbing my life line, like she always does.",
+      "spoken_text": "She takes my hand in hers, rubbing my life line, like she always does.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0121",
+      "scene_id": "C35_S0121",
+      "filename": "WYTT_C35_V06_0121_C35_S0121_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "“Lily Bean, I don’t need saving.",
+      "spoken_text": "“Lily Bean, I don’t need saving.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0122",
+      "scene_id": "C35_S0122",
+      "filename": "WYTT_C35_V06_0122_C35_S0122_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "I not scare anymore.”",
+      "spoken_text": "I not scare anymore.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0123",
+      "scene_id": "C35_S0123",
+      "filename": "WYTT_C35_V06_0123_C35_S0123_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“But this will work.",
+      "spoken_text": "“But this will work.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0124",
+      "scene_id": "C35_S0124",
+      "filename": "WYTT_C35_V06_0124_C35_S0124_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "The tiger said—”",
+      "spoken_text": "The tiger said—”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: hesitant breath pause; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0125",
+      "scene_id": "C35_S0125",
+      "filename": "WYTT_C35_V06_0125_C35_S0125_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "“Tigers speak in tricky ways.",
+      "spoken_text": "“Tigers speak in tricky ways.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0126",
+      "scene_id": "C35_S0126",
+      "filename": "WYTT_C35_V06_0126_C35_S0126_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "Not always meaning what we want.”",
+      "spoken_text": "Not always meaning what we want.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0127",
+      "scene_id": "C35_S0127",
+      "filename": "WYTT_C35_V06_0127_C35_S0127_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I shake my head, because I don’t want her to speak in confusing, tiger-like riddles.",
+      "spoken_text": "I shake my head, because I don’t want her to speak in confusing, tiger-like riddles.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0128",
+      "scene_id": "C35_S0128",
+      "filename": "WYTT_C35_V06_0128_C35_S0128_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I want her to listen.",
+      "spoken_text": "I want her to listen.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0129",
+      "scene_id": "C35_S0129",
+      "filename": "WYTT_C35_V06_0129_C35_S0129_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“You don’t get it.",
+      "spoken_text": "“You don’t get it.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0130",
+      "scene_id": "C35_S0130",
+      "filename": "WYTT_C35_V06_0130_C35_S0130_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "This is your last chance.",
+      "spoken_text": "This is your last chance.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0131",
+      "scene_id": "C35_S0131",
+      "filename": "WYTT_C35_V06_0131_C35_S0131_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "I have to do this.",
+      "spoken_text": "I have to do this.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0132",
+      "scene_id": "C35_S0132",
+      "filename": "WYTT_C35_V06_0132_C35_S0132_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "You have to get better.”",
+      "spoken_text": "You have to get better.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0133",
+      "scene_id": "C35_S0133",
+      "filename": "WYTT_C35_V06_0133_C35_S0133_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Her eyes are so dark, so shadowed.",
+      "spoken_text": "Her eyes are so dark, so shadowed.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0134",
+      "scene_id": "C35_S0134",
+      "filename": "WYTT_C35_V06_0134_C35_S0134_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "“No, you stop.",
+      "spoken_text": "“No, you stop.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0135",
+      "scene_id": "C35_S0135",
+      "filename": "WYTT_C35_V06_0135_C35_S0135_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "You listen.",
+      "spoken_text": "You listen.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0136",
+      "scene_id": "C35_S0136",
+      "filename": "WYTT_C35_V06_0136_C35_S0136_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "This is end, Lily.",
+      "spoken_text": "This is end, Lily.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0137",
+      "scene_id": "C35_S0137",
+      "filename": "WYTT_C35_V06_0137_C35_S0137_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "This my time.”",
+      "spoken_text": "This my time.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0138",
+      "scene_id": "C35_S0138",
+      "filename": "WYTT_C35_V06_0138_C35_S0138_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“You can’t just give up, though!”",
+      "spoken_text": "“You can’t just give up, though!”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [
+        {
+          "type": "urgent_projection",
+          "position": "inline",
+          "intensity": 0.75,
+          "note": "Elevated vocal projection and sharp urgency"
+        }
+      ],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: urgent projection; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0139",
+      "scene_id": "C35_S0139",
+      "filename": "WYTT_C35_V06_0139_C35_S0139_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I yank my hand away from her.",
+      "spoken_text": "I yank my hand away from her.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0140",
+      "scene_id": "C35_S0140",
+      "filename": "WYTT_C35_V06_0140_C35_S0140_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "She can’t pretend to comfort me, when she’s really saying horrible things.",
+      "spoken_text": "She can’t pretend to comfort me, when she’s really saying horrible things.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0141",
+      "scene_id": "C35_S0141",
+      "filename": "WYTT_C35_V06_0141_C35_S0141_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "She looks down.",
+      "spoken_text": "She looks down.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0142",
+      "scene_id": "C35_S0142",
+      "filename": "WYTT_C35_V06_0142_C35_S0142_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "“When I younger and missing my mom, I use to think she is a monster for leaving me.",
+      "spoken_text": "“When I younger and missing my mom, I use to think she is a monster for leaving me.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0143",
+      "scene_id": "C35_S0143",
+      "filename": "WYTT_C35_V06_0143_C35_S0143_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "I used to be so mad.",
+      "spoken_text": "I used to be so mad.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0144",
+      "scene_id": "C35_S0144",
+      "filename": "WYTT_C35_V06_0144_C35_S0144_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "But now I understand.",
+      "spoken_text": "But now I understand.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0145",
+      "scene_id": "C35_S0145",
+      "filename": "WYTT_C35_V06_0145_C35_S0145_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "Sometime you have to leave you little ones, even though you don’t want to.",
+      "spoken_text": "Sometime you have to leave you little ones, even though you don’t want to.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0146",
+      "scene_id": "C35_S0146",
+      "filename": "WYTT_C35_V06_0146_C35_S0146_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "Sometime you know it is time.”",
+      "spoken_text": "Sometime you know it is time.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0147",
+      "scene_id": "C35_S0147",
+      "filename": "WYTT_C35_V06_0147_C35_S0147_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“But it’s not time!”",
+      "spoken_text": "“But it’s not time!”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [
+        {
+          "type": "urgent_projection",
+          "position": "inline",
+          "intensity": 0.75,
+          "note": "Elevated vocal projection and sharp urgency"
+        }
+      ],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: urgent projection; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0148",
+      "scene_id": "C35_S0148",
+      "filename": "WYTT_C35_V06_0148_C35_S0148_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "My voice cracks, but I shout anyway.",
+      "spoken_text": "My voice cracks, but I shout anyway.",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [
+        {
+          "type": "urgent_projection",
+          "position": "inline",
+          "intensity": 0.75,
+          "note": "Elevated vocal projection and sharp urgency"
+        }
+      ],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: brisk, urgent; vocal cues: urgent projection; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0149",
+      "scene_id": "C35_S0149",
+      "filename": "WYTT_C35_V06_0149_C35_S0149_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“You have to keep fighting!",
+      "spoken_text": "“You have to keep fighting!",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [
+        {
+          "type": "urgent_projection",
+          "position": "inline",
+          "intensity": 0.75,
+          "note": "Elevated vocal projection and sharp urgency"
+        }
+      ],
+      "act4_direction": "[tense_urgent] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: urgent projection; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0150",
+      "scene_id": "C35_S0150",
+      "filename": "WYTT_C35_V06_0150_C35_S0150_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "You're supposed to be strong.”",
+      "spoken_text": "You're supposed to be strong.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0151",
+      "scene_id": "C35_S0151",
+      "filename": "WYTT_C35_V06_0151_C35_S0151_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Halmoni winces, like our conversation physically pains her.",
+      "spoken_text": "Halmoni winces, like our conversation physically pains her.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0152",
+      "scene_id": "C35_S0152",
+      "filename": "WYTT_C35_V06_0152_C35_S0152_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "“There is too much fighting already.",
+      "spoken_text": "“There is too much fighting already.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0153",
+      "scene_id": "C35_S0153",
+      "filename": "WYTT_C35_V06_0153_C35_S0153_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "No more of that.”",
+      "spoken_text": "No more of that.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0154",
+      "scene_id": "C35_S0154",
+      "filename": "WYTT_C35_V06_0154_C35_S0154_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I' squeeze my eyes so tightly that I see stars, exploding behind my eyelids.",
+      "spoken_text": "I' squeeze my eyes so tightly that I see stars, exploding behind my eyelids.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0155",
+      "scene_id": "C35_S0155",
+      "filename": "WYTT_C35_V06_0155_C35_S0155_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“But I've been working so hard.",
+      "spoken_text": "“But I've been working so hard.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0156",
+      "scene_id": "C35_S0156",
+      "filename": "WYTT_C35_V06_0156_C35_S0156_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "I'm so close.",
+      "spoken_text": "I'm so close.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0157",
+      "scene_id": "C35_S0157",
+      "filename": "WYTT_C35_V06_0157_C35_S0157_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "There has to be a point to all of this.",
+      "spoken_text": "There has to be a point to all of this.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0158",
+      "scene_id": "C35_S0158",
+      "filename": "WYTT_C35_V06_0158_C35_S0158_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "There has to be a happy ending. . . .”",
+      "spoken_text": "There has to be a happy ending. . . .”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: hesitant breath pause; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0159",
+      "scene_id": "C35_S0159",
+      "filename": "WYTT_C35_V06_0159_C35_S0159_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "“Go to bed, little one,”",
+      "spoken_text": "“Go to bed, little one,”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0160",
+      "scene_id": "C35_S0160",
+      "filename": "WYTT_C35_V06_0160_C35_S0160_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "she says softly.",
+      "spoken_text": "she says softly.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
+        {
+          "type": "hushed_whisper",
+          "position": "inline",
+          "intensity": 0.6,
+          "note": "Close-mic hushed delivery, gentle breathiness"
+        }
+      ],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: hushed whisper; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C35_0161",
+      "scene_id": "C35_S0161",
+      "filename": "WYTT_C35_V06_0161_C35_S0161_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "“No more.”",
+      "spoken_text": "“No more.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Quiet evening at Halmoni's house — Lily pleads to save Halmoni while Halmoni gently prepares to let go.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 1800,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_halmoni_house_evening",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    }
+  ]
+}

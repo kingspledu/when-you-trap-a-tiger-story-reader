@@ -1,0 +1,2930 @@
+{
+  "schema_version": "V07-DIRECTORS-CUT",
+  "chapter": 41,
+  "title": "Chapter 41",
+  "emotional_arc": "Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily",
+  "default_ambience": "amb_hospital_hallway_rain",
+  "voice_bible_url": "https://kingspledu.github.io/when-you-trap-a-tiger-story-reader/voice-consistency/voice_bible.json",
+  "stats": {
+    "utterances": 118,
+    "speakers": {
+      "lily": 88,
+      "sam": 4,
+      "mom": 7,
+      "halmoni": 2,
+      "tiger": 14,
+      "hospital_nurse": 3
+    },
+    "emotions": {
+      "whisper_tender": 103,
+      "mythical_solemn": 14,
+      "tense_urgent": 1
+    },
+    "paralinguistic_utterances": 10,
+    "sfx_triggered_utterances": 2
+  },
+  "utterances": [
+    {
+      "id": "C41_0000",
+      "scene_id": "C41_S0000",
+      "filename": "WYTT_C41_V06_0000_C41_S0000_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "My tiger leads us to the hospital.",
+      "spoken_text": "My tiger leads us to the hospital.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0001",
+      "scene_id": "C41_S0001",
+      "filename": "WYTT_C41_V06_0001_C41_S0001_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "“That was . . .",
+      "spoken_text": "“That was . . .",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[whisper_tender] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: slow, lingering; vocal cues: hesitant breath pause; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0002",
+      "scene_id": "C41_S0002",
+      "filename": "WYTT_C41_V06_0002_C41_S0002_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "You are . . . ,”",
+      "spoken_text": "You are . . . ,”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[whisper_tender] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: slow, lingering; vocal cues: hesitant breath pause; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0003",
+      "scene_id": "C41_S0003",
+      "filename": "WYTT_C41_V06_0003_C41_S0003_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Sam says as she parks, but she shakes her head.",
+      "spoken_text": "Sam says as she parks, but she shakes her head.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0004",
+      "scene_id": "C41_S0004",
+      "filename": "WYTT_C41_V06_0004_C41_S0004_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "There's no time.",
+      "spoken_text": "There's no time.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0005",
+      "scene_id": "C41_S0005",
+      "filename": "WYTT_C41_V06_0005_C41_S0005_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "We run out of the car, past the tiger, and in through the automatic sliding doors.",
+      "spoken_text": "We run out of the car, past the tiger, and in through the automatic sliding doors.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0006",
+      "scene_id": "C41_S0006",
+      "filename": "WYTT_C41_V06_0006_C41_S0006_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Hospitals are cold and bright.",
+      "spoken_text": "Hospitals are cold and bright.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0007",
+      "scene_id": "C41_S0007",
+      "filename": "WYTT_C41_V06_0007_C41_S0007_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "The smell of rubbing alcohol stings my nose, like it’s trying to disinfect my nostrils.",
+      "spoken_text": "The smell of rubbing alcohol stings my nose, like it’s trying to disinfect my nostrils.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0008",
+      "scene_id": "C41_S0008",
+      "filename": "WYTT_C41_V06_0008_C41_S0008_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "In here, everything is clean, controlled.",
+      "spoken_text": "In here, everything is clean, controlled.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0009",
+      "scene_id": "C41_S0009",
+      "filename": "WYTT_C41_V06_0009_C41_S0009_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "The outside is wild with rain and wind and tigers, but inside, nature can’t touch us.",
+      "spoken_text": "The outside is wild with rain and wind and tigers, but inside, nature can’t touch us.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0010",
+      "scene_id": "C41_S0010",
+      "filename": "WYTT_C41_V06_0010_C41_S0010_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Sam talks to somebody at the front desk of the emergency room, and a nurse takes us through the hospital, twisting and turning through white hallways.",
+      "spoken_text": "Sam talks to somebody at the front desk of the emergency room, and a nurse takes us through the hospital, twisting and turning through white hallways.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0011",
+      "scene_id": "C41_S0011",
+      "filename": "WYTT_C41_V06_0011_C41_S0011_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Then she drops us off at Halmoni’s room.",
+      "spoken_text": "Then she drops us off at Halmoni’s room.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0012",
+      "scene_id": "C41_S0012",
+      "filename": "WYTT_C41_V06_0012_C41_S0012_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Mom lies with Halmoni on the bed, curled up next to her.",
+      "spoken_text": "Mom lies with Halmoni on the bed, curled up next to her.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0013",
+      "scene_id": "C41_S0013",
+      "filename": "WYTT_C41_V06_0013_C41_S0013_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "She's blocking our view of Halmoni, but I hear her whisper,",
+      "spoken_text": "She's blocking our view of Halmoni, but I hear her whisper,",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
+        {
+          "type": "hushed_whisper",
+          "position": "inline",
+          "intensity": 0.6,
+          "note": "Close-mic hushed delivery, gentle breathiness"
+        }
+      ],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: hushed whisper; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0014",
+      "scene_id": "C41_S0014",
+      "filename": "WYTT_C41_V06_0014_C41_S0014_MOM.wav",
+      "speaker_id": "mom",
+      "speaker_raw": "Joan / Mom",
+      "kind": "dialogue",
+      "display_text": "“I’ll give you whatever you want.",
+      "spoken_text": "“I’ll give you whatever you want.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
+        {
+          "type": "hushed_whisper",
+          "position": "inline",
+          "intensity": 0.6,
+          "note": "Close-mic hushed delivery, gentle breathiness"
+        }
+      ],
+      "act4_direction": "[whisper_tender] soft, soothing, maternal warmth (warm mezzo-soprano) delivering spoken dialogue; pacing: slow, lingering; vocal cues: hushed whisper; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0015",
+      "scene_id": "C41_S0015",
+      "filename": "WYTT_C41_V06_0015_C41_S0015_MOM.wav",
+      "speaker_id": "mom",
+      "speaker_raw": "Joan / Mom",
+      "kind": "dialogue",
+      "display_text": "Just don’t take her.",
+      "spoken_text": "Just don’t take her.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] soft, soothing, maternal warmth (warm mezzo-soprano) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0016",
+      "scene_id": "C41_S0016",
+      "filename": "WYTT_C41_V06_0016_C41_S0016_MOM.wav",
+      "speaker_id": "mom",
+      "speaker_raw": "Joan / Mom",
+      "kind": "dialogue",
+      "display_text": "Not yet.”",
+      "spoken_text": "Not yet.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] soft, soothing, maternal warmth (warm mezzo-soprano) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0017",
+      "scene_id": "C41_S0017",
+      "filename": "WYTT_C41_V06_0017_C41_S0017_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I don’t know if she’s praying to a god or a tiger or something in between.",
+      "spoken_text": "I don’t know if she’s praying to a god or a tiger or something in between.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0018",
+      "scene_id": "C41_S0018",
+      "filename": "WYTT_C41_V06_0018_C41_S0018_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Sam knocks on the open door, and when Mom looks up, I expect anger.",
+      "spoken_text": "Sam knocks on the open door, and when Mom looks up, I expect anger.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 180,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": "sfx_gentle_door_knock",
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0019",
+      "scene_id": "C41_S0019",
+      "filename": "WYTT_C41_V06_0019_C41_S0019_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "She told us to stay home, and Sam drove here with only a learner’s permit.",
+      "spoken_text": "She told us to stay home, and Sam drove here with only a learner’s permit.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0020",
+      "scene_id": "C41_S0020",
+      "filename": "WYTT_C41_V06_0020_C41_S0020_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "We broke the law, and worse—we broke Mom's rule.",
+      "spoken_text": "We broke the law, and worse—we broke Mom's rule.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: hesitant breath pause; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0021",
+      "scene_id": "C41_S0021",
+      "filename": "WYTT_C41_V06_0021_C41_S0021_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "But Mom's too tired for scolding.",
+      "spoken_text": "But Mom's too tired for scolding.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0022",
+      "scene_id": "C41_S0022",
+      "filename": "WYTT_C41_V06_0022_C41_S0022_MOM.wav",
+      "speaker_id": "mom",
+      "speaker_raw": "Joan / Mom",
+      "kind": "dialogue",
+      "display_text": "“I was going to call you girls soon.",
+      "spoken_text": "“I was going to call you girls soon.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] soft, soothing, maternal warmth (warm mezzo-soprano) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0023",
+      "scene_id": "C41_S0023",
+      "filename": "WYTT_C41_V06_0023_C41_S0023_MOM.wav",
+      "speaker_id": "mom",
+      "speaker_raw": "Joan / Mom",
+      "kind": "dialogue",
+      "display_text": "It doesn’t look good.”",
+      "spoken_text": "It doesn’t look good.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] soft, soothing, maternal warmth (warm mezzo-soprano) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0024",
+      "scene_id": "C41_S0024",
+      "filename": "WYTT_C41_V06_0024_C41_S0024_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I want to ask her what that means, but I also don’t want to know.",
+      "spoken_text": "I want to ask her what that means, but I also don’t want to know.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0025",
+      "scene_id": "C41_S0025",
+      "filename": "WYTT_C41_V06_0025_C41_S0025_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "And also, I think I do know.",
+      "spoken_text": "And also, I think I do know.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0026",
+      "scene_id": "C41_S0026",
+      "filename": "WYTT_C41_V06_0026_C41_S0026_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "She motions Sam and me into the room, but I stay in the doorway.",
+      "spoken_text": "She motions Sam and me into the room, but I stay in the doorway.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0027",
+      "scene_id": "C41_S0027",
+      "filename": "WYTT_C41_V06_0027_C41_S0027_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Halmoni looks small in the hospital bed, pale against\n\nthe light blue blanket.",
+      "spoken_text": "Halmoni looks small in the hospital bed, pale against the light blue blanket.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0028",
+      "scene_id": "C41_S0028",
+      "filename": "WYTT_C41_V06_0028_C41_S0028_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "She wears a thin oxygen tube, but\n\nwith her sequined head scarf, she’s glamorous, even now.",
+      "spoken_text": "She wears a thin oxygen tube, but with her sequined head scarf, she’s glamorous, even now.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0029",
+      "scene_id": "C41_S0029",
+      "filename": "WYTT_C41_V06_0029_C41_S0029_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Even when she looks sick.",
+      "spoken_text": "Even when she looks sick.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0030",
+      "scene_id": "C41_S0030",
+      "filename": "WYTT_C41_V06_0030_C41_S0030_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "No.",
+      "spoken_text": "No.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0031",
+      "scene_id": "C41_S0031",
+      "filename": "WYTT_C41_V06_0031_C41_S0031_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Sick is not the right word.",
+      "spoken_text": "Sick is not the right word.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0032",
+      "scene_id": "C41_S0032",
+      "filename": "WYTT_C41_V06_0032_C41_S0032_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Sick is Halmoni throwing up in the bathroom.",
+      "spoken_text": "Sick is Halmoni throwing up in the bathroom.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0033",
+      "scene_id": "C41_S0033",
+      "filename": "WYTT_C41_V06_0033_C41_S0033_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Sick is\n\nSam's pink nose when she has the flu.",
+      "spoken_text": "Sick is Sam's pink nose when she has the flu.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0034",
+      "scene_id": "C41_S0034",
+      "filename": "WYTT_C41_V06_0034_C41_S0034_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Sick is my sore,\n\nswollen throat when I got strep.",
+      "spoken_text": "Sick is my sore, swollen throat when I got strep.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0035",
+      "scene_id": "C41_S0035",
+      "filename": "WYTT_C41_V06_0035_C41_S0035_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "This is not sick.",
+      "spoken_text": "This is not sick.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0036",
+      "scene_id": "C41_S0036",
+      "filename": "WYTT_C41_V06_0036_C41_S0036_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "This is not getting better.",
+      "spoken_text": "This is not getting better.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0037",
+      "scene_id": "C41_S0037",
+      "filename": "WYTT_C41_V06_0037_C41_S0037_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Halmoni looks like she’s dying.",
+      "spoken_text": "Halmoni looks like she’s dying.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0038",
+      "scene_id": "C41_S0038",
+      "filename": "WYTT_C41_V06_0038_C41_S0038_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "And I'm not ready.",
+      "spoken_text": "And I'm not ready.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0039",
+      "scene_id": "C41_S0039",
+      "filename": "WYTT_C41_V06_0039_C41_S0039_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I take a step backward, but Halmoni opens her eyes and sees us.",
+      "spoken_text": "I take a step backward, but Halmoni opens her eyes and sees us.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0040",
+      "scene_id": "C41_S0040",
+      "filename": "WYTT_C41_V06_0040_C41_S0040_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "“Sam,”",
+      "spoken_text": "“Sam,”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0041",
+      "scene_id": "C41_S0041",
+      "filename": "WYTT_C41_V06_0041_C41_S0041_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "she says.",
+      "spoken_text": "she says.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0042",
+      "scene_id": "C41_S0042",
+      "filename": "WYTT_C41_V06_0042_C41_S0042_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Her voice is small,",
+      "spoken_text": "Her voice is small,",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0043",
+      "scene_id": "C41_S0043",
+      "filename": "WYTT_C41_V06_0043_C41_S0043_HALMONI.wav",
+      "speaker_id": "halmoni",
+      "speaker_raw": "Ae-Cha / Halmoni",
+      "kind": "dialogue",
+      "display_text": "“I talk to Sam first.”",
+      "spoken_text": "“I talk to Sam first.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] gently raspy, fragile yet deeply warm, storytelling resonance (soft low-mid elderly) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0044",
+      "scene_id": "C41_S0044",
+      "filename": "WYTT_C41_V06_0044_C41_S0044_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Sam's voice is a squeak.",
+      "spoken_text": "Sam's voice is a squeak.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0045",
+      "scene_id": "C41_S0045",
+      "filename": "WYTT_C41_V06_0045_C41_S0045_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "“Me?",
+      "spoken_text": "“Me?",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0046",
+      "scene_id": "C41_S0046",
+      "filename": "WYTT_C41_V06_0046_C41_S0046_SAM.wav",
+      "speaker_id": "sam",
+      "speaker_raw": "Sam",
+      "kind": "dialogue",
+      "display_text": "Really?”",
+      "spoken_text": "Really?”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] cool, dark resonance, dry, grounded (deep alto / low female) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0047",
+      "scene_id": "C41_S0047",
+      "filename": "WYTT_C41_V06_0047_C41_S0047_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Halmoni nods weakly, and Sam rushes to her side,\n\nMom walks over to me.",
+      "spoken_text": "Halmoni nods weakly, and Sam rushes to her side, Mom walks over to me.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0048",
+      "scene_id": "C41_S0048",
+      "filename": "WYTT_C41_V06_0048_C41_S0048_MOM.wav",
+      "speaker_id": "mom",
+      "speaker_raw": "Joan / Mom",
+      "kind": "dialogue",
+      "display_text": "“Come on.",
+      "spoken_text": "“Come on.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] soft, soothing, maternal warmth (warm mezzo-soprano) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0049",
+      "scene_id": "C41_S0049",
+      "filename": "WYTT_C41_V06_0049_C41_S0049_MOM.wav",
+      "speaker_id": "mom",
+      "speaker_raw": "Joan / Mom",
+      "kind": "dialogue",
+      "display_text": "Let's get some snacks from the vending machine.”",
+      "spoken_text": "Let's get some snacks from the vending machine.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] soft, soothing, maternal warmth (warm mezzo-soprano) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 180,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": "sfx_hospital_monitor_soft_beep",
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0050",
+      "scene_id": "C41_S0050",
+      "filename": "WYTT_C41_V06_0050_C41_S0050_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I follow her out, but the bright lights and the smell of the hospital make me dizzy.",
+      "spoken_text": "I follow her out, but the bright lights and the smell of the hospital make me dizzy.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0051",
+      "scene_id": "C41_S0051",
+      "filename": "WYTT_C41_V06_0051_C41_S0051_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I don’t want to be in the place where Halmoni will die.",
+      "spoken_text": "I don’t want to be in the place where Halmoni will die.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0052",
+      "scene_id": "C41_S0052",
+      "filename": "WYTT_C41_V06_0052_C41_S0052_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Mom walks ahead, assuming that I'm following, but I turn myself invisible and walk the opposite way, away from Mom and Halmoni, down the winding halls, until I'm back outside the sliding doors, until I can breathe.",
+      "spoken_text": "Mom walks ahead, assuming that I'm following, but I turn myself invisible and walk the opposite way, away from Mom and Halmoni, down the winding halls, until I'm back outside the sliding doors, until I can breathe.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0053",
+      "scene_id": "C41_S0053",
+      "filename": "WYTT_C41_V06_0053_C41_S0053_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I'stand under the canopy outside the hospital entrance.",
+      "spoken_text": "I'stand under the canopy outside the hospital entrance.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0054",
+      "scene_id": "C41_S0054",
+      "filename": "WYTT_C41_V06_0054_C41_S0054_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "In front of me, the tiger is sitting in the rain, like I knew she would be.",
+      "spoken_text": "In front of me, the tiger is sitting in the rain, like I knew she would be.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0055",
+      "scene_id": "C41_S0055",
+      "filename": "WYTT_C41_V06_0055_C41_S0055_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "An invisible girl and an invisible tiger.",
+      "spoken_text": "An invisible girl and an invisible tiger.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0056",
+      "scene_id": "C41_S0056",
+      "filename": "WYTT_C41_V06_0056_C41_S0056_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "We match.",
+      "spoken_text": "We match.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0057",
+      "scene_id": "C41_S0057",
+      "filename": "WYTT_C41_V06_0057_C41_S0057_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“I think I know how the stories changed me,”",
+      "spoken_text": "“I think I know how the stories changed me,”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0058",
+      "scene_id": "C41_S0058",
+      "filename": "WYTT_C41_V06_0058_C41_S0058_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I tell her.",
+      "spoken_text": "I tell her.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0059",
+      "scene_id": "C41_S0059",
+      "filename": "WYTT_C41_V06_0059_C41_S0059_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Her ears twitch.",
+      "spoken_text": "Her ears twitch.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0060",
+      "scene_id": "C41_S0060",
+      "filename": "WYTT_C41_V06_0060_C41_S0060_TIGER.wav",
+      "speaker_id": "tiger",
+      "speaker_raw": "Female tiger",
+      "kind": "dialogue",
+      "display_text": "“How?”",
+      "spoken_text": "“How?”",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] velvet-smooth, silky, hypnotic, eerie ancient presence (deep resonant low register) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": true
+      }
+    },
+    {
+      "id": "C41_0061",
+      "scene_id": "C41_S0061",
+      "filename": "WYTT_C41_V06_0061_C41_S0061_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I inhale.",
+      "spoken_text": "I inhale.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0062",
+      "scene_id": "C41_S0062",
+      "filename": "WYTT_C41_V06_0062_C41_S0062_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“They made me want all these opposite things at the same time.",
+      "spoken_text": "“They made me want all these opposite things at the same time.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0063",
+      "scene_id": "C41_S0063",
+      "filename": "WYTT_C41_V06_0063_C41_S0063_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "I don’t know how I can feel so many things at once.",
+      "spoken_text": "I don’t know how I can feel so many things at once.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0064",
+      "scene_id": "C41_S0064",
+      "filename": "WYTT_C41_V06_0064_C41_S0064_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "And I don’t know which feelings and which wants are right.”",
+      "spoken_text": "And I don’t know which feelings and which wants are right.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0065",
+      "scene_id": "C41_S0065",
+      "filename": "WYTT_C41_V06_0065_C41_S0065_TIGER.wav",
+      "speaker_id": "tiger",
+      "speaker_raw": "Female tiger",
+      "kind": "dialogue",
+      "display_text": "“What do you want, Lily?”",
+      "spoken_text": "“What do you want, Lily?”",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] velvet-smooth, silky, hypnotic, eerie ancient presence (deep resonant low register) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": true
+      }
+    },
+    {
+      "id": "C41_0066",
+      "scene_id": "C41_S0066",
+      "filename": "WYTT_C41_V06_0066_C41_S0066_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "My heart beats.",
+      "spoken_text": "My heart beats.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0067",
+      "scene_id": "C41_S0067",
+      "filename": "WYTT_C41_V06_0067_C41_S0067_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I get that filled-up, bursting feeling again.",
+      "spoken_text": "I get that filled-up, bursting feeling again.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0068",
+      "scene_id": "C41_S0068",
+      "filename": "WYTT_C41_V06_0068_C41_S0068_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "And then I say,",
+      "spoken_text": "And then I say,",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0069",
+      "scene_id": "C41_S0069",
+      "filename": "WYTT_C41_V06_0069_C41_S0069_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“I want Halmoni to live longer, but I also don’t want her to hurt longer.",
+      "spoken_text": "“I want Halmoni to live longer, but I also don’t want her to hurt longer.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0070",
+      "scene_id": "C41_S0070",
+      "filename": "WYTT_C41_V06_0070_C41_S0070_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“And I want—\"",
+      "spoken_text": "“And I want—\"",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: hesitant breath pause; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0071",
+      "scene_id": "C41_S0071",
+      "filename": "WYTT_C41_V06_0071_C41_S0071_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "My voice cracks, and I don’t think I can keep going, but I do.",
+      "spoken_text": "My voice cracks, and I don’t think I can keep going, but I do.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0072",
+      "scene_id": "C41_S0072",
+      "filename": "WYTT_C41_V06_0072_C41_S0072_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“I want to go back into that room, to be with Halmoni and my family, but I also want to run very far away.”",
+      "spoken_text": "“I want to go back into that room, to be with Halmoni and my family, but I also want to run very far away.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0073",
+      "scene_id": "C41_S0073",
+      "filename": "WYTT_C41_V06_0073_C41_S0073_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I take a breath.",
+      "spoken_text": "I take a breath.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0074",
+      "scene_id": "C41_S0074",
+      "filename": "WYTT_C41_V06_0074_C41_S0074_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "The rain falls.",
+      "spoken_text": "The rain falls.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0075",
+      "scene_id": "C41_S0075",
+      "filename": "WYTT_C41_V06_0075_C41_S0075_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Itell her,",
+      "spoken_text": "Itell her,",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0076",
+      "scene_id": "C41_S0076",
+      "filename": "WYTT_C41_V06_0076_C41_S0076_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“I hate all this wanting.",
+      "spoken_text": "“I hate all this wanting.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0077",
+      "scene_id": "C41_S0077",
+      "filename": "WYTT_C41_V06_0077_C41_S0077_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "I get why the tiger-girl begged for a cure.",
+      "spoken_text": "I get why the tiger-girl begged for a cure.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0078",
+      "scene_id": "C41_S0078",
+      "filename": "WYTT_C41_V06_0078_C41_S0078_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "It’s terrible to feel so much.”",
+      "spoken_text": "It’s terrible to feel so much.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0079",
+      "scene_id": "C41_S0079",
+      "filename": "WYTT_C41_V06_0079_C41_S0079_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "She shifts her weight, and her stripes glow.",
+      "spoken_text": "She shifts her weight, and her stripes glow.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0080",
+      "scene_id": "C41_S0080",
+      "filename": "WYTT_C41_V06_0080_C41_S0080_TIGER.wav",
+      "speaker_id": "tiger",
+      "speaker_raw": "Female tiger",
+      "kind": "dialogue",
+      "display_text": "“The tigergirl was wrong, Lily.",
+      "spoken_text": "“The tigergirl was wrong, Lily.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] velvet-smooth, silky, hypnotic, eerie ancient presence (deep resonant low register) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": true
+      }
+    },
+    {
+      "id": "C41_0081",
+      "scene_id": "C41_S0081",
+      "filename": "WYTT_C41_V06_0081_C41_S0081_TIGER.wav",
+      "speaker_id": "tiger",
+      "speaker_raw": "Female tiger",
+      "kind": "dialogue",
+      "display_text": "As it turns out, she quite likes her tiger form.",
+      "spoken_text": "As it turns out, she quite likes her tiger form.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] velvet-smooth, silky, hypnotic, eerie ancient presence (deep resonant low register) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": true
+      }
+    },
+    {
+      "id": "C41_0082",
+      "scene_id": "C41_S0082",
+      "filename": "WYTT_C41_V06_0082_C41_S0082_TIGER.wav",
+      "speaker_id": "tiger",
+      "speaker_raw": "Female tiger",
+      "kind": "dialogue",
+      "display_text": "And she knows, now, that you can be more than one thing.",
+      "spoken_text": "And she knows, now, that you can be more than one thing.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] velvet-smooth, silky, hypnotic, eerie ancient presence (deep resonant low register) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": true
+      }
+    },
+    {
+      "id": "C41_0083",
+      "scene_id": "C41_S0083",
+      "filename": "WYTT_C41_V06_0083_C41_S0083_TIGER.wav",
+      "speaker_id": "tiger",
+      "speaker_raw": "Female tiger",
+      "kind": "dialogue",
+      "display_text": "If you are strong, you can hold more than one truth in your heart.”",
+      "spoken_text": "If you are strong, you can hold more than one truth in your heart.”",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] velvet-smooth, silky, hypnotic, eerie ancient presence (deep resonant low register) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": true
+      }
+    },
+    {
+      "id": "C41_0084",
+      "scene_id": "C41_S0084",
+      "filename": "WYTT_C41_V06_0084_C41_S0084_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I shake my head.",
+      "spoken_text": "I shake my head.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0085",
+      "scene_id": "C41_S0085",
+      "filename": "WYTT_C41_V06_0085_C41_S0085_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“Well, I'm not strong.",
+      "spoken_text": "“Well, I'm not strong.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0086",
+      "scene_id": "C41_S0086",
+      "filename": "WYTT_C41_V06_0086_C41_S0086_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "I'm not ready\n\nfor the end of Halmoni’s story.",
+      "spoken_text": "I'm not ready for the end of Halmoni’s story.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0087",
+      "scene_id": "C41_S0087",
+      "filename": "WYTT_C41_V06_0087_C41_S0087_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "I can’t face it.”",
+      "spoken_text": "I can’t face it.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0088",
+      "scene_id": "C41_S0088",
+      "filename": "WYTT_C41_V06_0088_C41_S0088_TIGER.wav",
+      "speaker_id": "tiger",
+      "speaker_raw": "Female tiger",
+      "kind": "dialogue",
+      "display_text": "“Lily, I told you I would heal my Ae-Cha, but heal-\n\ning is not always about curing illness.",
+      "spoken_text": "“Lily, I told you I would heal my Ae-Cha, but heal- ing is not always about curing illness.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] velvet-smooth, silky, hypnotic, eerie ancient presence (deep resonant low register) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": true
+      }
+    },
+    {
+      "id": "C41_0089",
+      "scene_id": "C41_S0089",
+      "filename": "WYTT_C41_V06_0089_C41_S0089_TIGER.wav",
+      "speaker_id": "tiger",
+      "speaker_raw": "Female tiger",
+      "kind": "dialogue",
+      "display_text": "Often, it is about\n\nunderstanding.",
+      "spoken_text": "Often, it is about understanding.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] velvet-smooth, silky, hypnotic, eerie ancient presence (deep resonant low register) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": true
+      }
+    },
+    {
+      "id": "C41_0090",
+      "scene_id": "C41_S0090",
+      "filename": "WYTT_C41_V06_0090_C41_S0090_TIGER.wav",
+      "speaker_id": "tiger",
+      "speaker_raw": "Female tiger",
+      "kind": "dialogue",
+      "display_text": "And when you face your whole story, you\n\ncan understand your whole heart.”",
+      "spoken_text": "And when you face your whole story, you can understand your whole heart.”",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] velvet-smooth, silky, hypnotic, eerie ancient presence (deep resonant low register) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": true
+      }
+    },
+    {
+      "id": "C41_0091",
+      "scene_id": "C41_S0091",
+      "filename": "WYTT_C41_V06_0091_C41_S0091_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "My whole heart hurts.",
+      "spoken_text": "My whole heart hurts.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0092",
+      "scene_id": "C41_S0092",
+      "filename": "WYTT_C41_V06_0092_C41_S0092_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“I messed it up.",
+      "spoken_text": "“I messed it up.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0093",
+      "scene_id": "C41_S0093",
+      "filename": "WYTT_C41_V06_0093_C41_S0093_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "I didn’t know\n\nif it was real or not, and I was angry, and I broke the jar.",
+      "spoken_text": "I didn’t know if it was real or not, and I was angry, and I broke the jar.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0094",
+      "scene_id": "C41_S0094",
+      "filename": "WYTT_C41_V06_0094_C41_S0094_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "The final story is gone, and now Halmoni won't even\n\nhave that.”",
+      "spoken_text": "The final story is gone, and now Halmoni won't even have that.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0095",
+      "scene_id": "C41_S0095",
+      "filename": "WYTT_C41_V06_0095_C41_S0095_TIGER.wav",
+      "speaker_id": "tiger",
+      "speaker_raw": "Female tiger",
+      "kind": "dialogue",
+      "display_text": "“It’s not gone,”",
+      "spoken_text": "“It’s not gone,”",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] velvet-smooth, silky, hypnotic, eerie ancient presence (deep resonant low register) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": true
+      }
+    },
+    {
+      "id": "C41_0096",
+      "scene_id": "C41_S0096",
+      "filename": "WYTT_C41_V06_0096_C41_S0096_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "she says.",
+      "spoken_text": "she says.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0097",
+      "scene_id": "C41_S0097",
+      "filename": "WYTT_C41_V06_0097_C41_S0097_TIGER.wav",
+      "speaker_id": "tiger",
+      "speaker_raw": "Female tiger",
+      "kind": "dialogue",
+      "display_text": "“You released it.",
+      "spoken_text": "“You released it.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] velvet-smooth, silky, hypnotic, eerie ancient presence (deep resonant low register) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": true
+      }
+    },
+    {
+      "id": "C41_0098",
+      "scene_id": "C41_S0098",
+      "filename": "WYTT_C41_V06_0098_C41_S0098_TIGER.wav",
+      "speaker_id": "tiger",
+      "speaker_raw": "Female tiger",
+      "kind": "dialogue",
+      "display_text": "And I cannot tell it to you, but you know more than you realize, These are the stories of our family, after all.”",
+      "spoken_text": "And I cannot tell it to you, but you know more than you realize, These are the stories of our family, after all.”",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] velvet-smooth, silky, hypnotic, eerie ancient presence (deep resonant low register) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": true
+      }
+    },
+    {
+      "id": "C41_0099",
+      "scene_id": "C41_S0099",
+      "filename": "WYTT_C41_V06_0099_C41_S0099_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I pause, turning her words over.",
+      "spoken_text": "I pause, turning her words over.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0100",
+      "scene_id": "C41_S0100",
+      "filename": "WYTT_C41_V06_0100_C41_S0100_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "My Ae-Cha.",
+      "spoken_text": "My Ae-Cha.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0101",
+      "scene_id": "C41_S0101",
+      "filename": "WYTT_C41_V06_0101_C41_S0101_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Our family.",
+      "spoken_text": "Our family.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0102",
+      "scene_id": "C41_S0102",
+      "filename": "WYTT_C41_V06_0102_C41_S0102_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "My family, and hers.",
+      "spoken_text": "My family, and hers.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0103",
+      "scene_id": "C41_S0103",
+      "filename": "WYTT_C41_V06_0103_C41_S0103_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "“Are you . . .",
+      "spoken_text": "“Are you . . .",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: hesitant breath pause; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0104",
+      "scene_id": "C41_S0104",
+      "filename": "WYTT_C41_V06_0104_C41_S0104_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "Halmoni’s mom?",
+      "spoken_text": "Halmoni’s mom?",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0105",
+      "scene_id": "C41_S0105",
+      "filename": "WYTT_C41_V06_0105_C41_S0105_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "dialogue",
+      "display_text": "Am I . . .?”",
+      "spoken_text": "Am I . . .?”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering spoken dialogue; pacing: slow, lingering; vocal cues: hesitant breath pause; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0106",
+      "scene_id": "C41_S0106",
+      "filename": "WYTT_C41_V06_0106_C41_S0106_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I don’t say a tiger-girl, because I don’t have to.",
+      "spoken_text": "I don’t say a tiger-girl, because I don’t have to.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0107",
+      "scene_id": "C41_S0107",
+      "filename": "WYTT_C41_V06_0107_C41_S0107_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I already know.",
+      "spoken_text": "I already know.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0108",
+      "scene_id": "C41_S0108",
+      "filename": "WYTT_C41_V06_0108_C41_S0108_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "She doesn’t answer my questions.",
+      "spoken_text": "She doesn’t answer my questions.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0109",
+      "scene_id": "C41_S0109",
+      "filename": "WYTT_C41_V06_0109_C41_S0109_TIGER.wav",
+      "speaker_id": "tiger",
+      "speaker_raw": "Female tiger",
+      "kind": "dialogue",
+      "display_text": "“Take your history, understand where you came from and who you are— then find your own story.",
+      "spoken_text": "“Take your history, understand where you came from and who you are— then find your own story.",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "act4_direction": "[mythical_solemn] velvet-smooth, silky, hypnotic, eerie ancient presence (deep resonant low register) delivering spoken dialogue; pacing: slow, lingering; vocal cues: hesitant breath pause; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": true
+      }
+    },
+    {
+      "id": "C41_0110",
+      "scene_id": "C41_S0110",
+      "filename": "WYTT_C41_V06_0110_C41_S0110_TIGER.wav",
+      "speaker_id": "tiger",
+      "speaker_raw": "Female tiger",
+      "kind": "dialogue",
+      "display_text": "Create the story of who you are yet to be.”",
+      "spoken_text": "Create the story of who you are yet to be.”",
+      "emotion_preset": "mythical_solemn",
+      "paralinguistic": [],
+      "act4_direction": "[mythical_solemn] velvet-smooth, silky, hypnotic, eerie ancient presence (deep resonant low register) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 620,
+        "energy": 2
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": true
+      }
+    },
+    {
+      "id": "C41_0111",
+      "scene_id": "C41_S0111",
+      "filename": "WYTT_C41_V06_0111_C41_S0111_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "Before I can respond, the doors slide open.",
+      "spoken_text": "Before I can respond, the doors slide open.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0112",
+      "scene_id": "C41_S0112",
+      "filename": "WYTT_C41_V06_0112_C41_S0112_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I turn to see an Asian nurse with pink scrubs and orange lipstick.",
+      "spoken_text": "I turn to see an Asian nurse with pink scrubs and orange lipstick.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 420,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0113",
+      "scene_id": "C41_S0113",
+      "filename": "WYTT_C41_V06_0113_C41_S0113_NURSE.wav",
+      "speaker_id": "hospital_nurse",
+      "speaker_raw": "Hospital nurse",
+      "kind": "dialogue",
+      "display_text": "“There you are!”",
+      "spoken_text": "“There you are!”",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [
+        {
+          "type": "urgent_projection",
+          "position": "inline",
+          "intensity": 0.75,
+          "note": "Elevated vocal projection and sharp urgency"
+        }
+      ],
+      "act4_direction": "[tense_urgent] crisp, attentive, polite, quiet clinical poise (clear mid-range) delivering spoken dialogue; pacing: brisk, urgent; vocal cues: urgent projection; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 3
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0114",
+      "scene_id": "C41_S0114",
+      "filename": "WYTT_C41_V06_0114_C41_S0114_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "she says.",
+      "spoken_text": "she says.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 520,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0115",
+      "scene_id": "C41_S0115",
+      "filename": "WYTT_C41_V06_0115_C41_S0115_NURSE.wav",
+      "speaker_id": "hospital_nurse",
+      "speaker_raw": "Hospital nurse",
+      "kind": "dialogue",
+      "display_text": "“Your mother is in a panic over you.",
+      "spoken_text": "“Your mother is in a panic over you.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] crisp, attentive, polite, quiet clinical poise (clear mid-range) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0116",
+      "scene_id": "C41_S0116",
+      "filename": "WYTT_C41_V06_0116_C41_S0116_NURSE.wav",
+      "speaker_id": "hospital_nurse",
+      "speaker_raw": "Hospital nurse",
+      "kind": "dialogue",
+      "display_text": "Come on now.”",
+      "spoken_text": "Come on now.”",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] crisp, attentive, polite, quiet clinical poise (clear mid-range) delivering spoken dialogue; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 320,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    },
+    {
+      "id": "C41_0117",
+      "scene_id": "C41_S0117",
+      "filename": "WYTT_C41_V06_0117_C41_S0117_LILY.wav",
+      "speaker_id": "lily",
+      "speaker_raw": "Lily / first-person narrator",
+      "kind": "narration",
+      "display_text": "I look back to my tiger, but she’s gone, like I knew she would be.",
+      "spoken_text": "I look back to my tiger, but she’s gone, like I knew she would be.",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "act4_direction": "[whisper_tender] delicate, slightly breathy, intimate (mid-high youthful) delivering 1st-person narration; pacing: slow, lingering; vocal cues: clean natural breath; scene context: Hospital corridors in the rain — Tiger guides Lily to Halmoni before vanishing; Hospital Nurse welcomes Lily.",
+      "pacing": {
+        "pause_before_ms": 0,
+        "pause_after_ms": 1800,
+        "energy": 1
+      },
+      "sound_design": {
+        "ambience_id": "amb_hospital_hallway_rain",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      }
+    }
+  ]
+}
