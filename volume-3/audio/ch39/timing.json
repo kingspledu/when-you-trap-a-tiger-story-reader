@@ -34,24 +34,24 @@
           "sentence": "remaining-chapter-039-p0001-s1",
           "word": 0,
           "start": 0.0,
-          "end": 0.259
+          "end": 0.273
         },
         {
           "sentence": "remaining-chapter-039-p0001-s1",
           "word": 1,
-          "start": 0.259,
-          "end": 0.605
+          "start": 0.273,
+          "end": 0.637
         },
         {
           "sentence": "remaining-chapter-039-p0001-s1",
           "word": 2,
-          "start": 0.605,
-          "end": 0.778
+          "start": 0.637,
+          "end": 0.819
         },
         {
           "sentence": "remaining-chapter-039-p0001-s1",
           "word": 3,
-          "start": 0.778,
+          "start": 0.819,
           "end": 1.728
         }
       ]
@@ -84,120 +84,120 @@
           "sentence": "remaining-chapter-039-p0001-s2",
           "word": 0,
           "start": 0.0,
-          "end": 0.16
+          "end": 0.168
         },
         {
           "sentence": "remaining-chapter-039-p0001-s2",
           "word": 1,
-          "start": 0.16,
-          "end": 0.399
+          "start": 0.168,
+          "end": 0.419
         },
         {
           "sentence": "remaining-chapter-039-p0001-s2",
           "word": 2,
-          "start": 0.399,
-          "end": 0.877
+          "start": 0.419,
+          "end": 0.923
         },
         {
           "sentence": "remaining-chapter-039-p0001-s2",
           "word": 3,
-          "start": 0.877,
-          "end": 1.117
+          "start": 0.923,
+          "end": 1.174
         },
         {
           "sentence": "remaining-chapter-039-p0001-s2",
           "word": 4,
-          "start": 1.117,
-          "end": 1.356
+          "start": 1.174,
+          "end": 1.426
         },
         {
           "sentence": "remaining-chapter-039-p0001-s2",
           "word": 5,
-          "start": 1.356,
-          "end": 1.755
+          "start": 1.426,
+          "end": 1.761
         },
         {
           "sentence": "remaining-chapter-039-p0001-s2",
           "word": 6,
-          "start": 1.755,
-          "end": 1.994
+          "start": 1.761,
+          "end": 2.013
         },
         {
           "sentence": "remaining-chapter-039-p0001-s2",
           "word": 7,
-          "start": 1.994,
-          "end": 2.473
+          "start": 2.013,
+          "end": 2.516
         },
         {
           "sentence": "remaining-chapter-039-p0001-s2",
           "word": 8,
-          "start": 2.473,
-          "end": 3.031
+          "start": 2.516,
+          "end": 3.02
         },
         {
           "sentence": "remaining-chapter-039-p0001-s2",
           "word": 9,
-          "start": 3.031,
-          "end": 3.589
+          "start": 3.02,
+          "end": 3.607
         },
         {
           "sentence": "remaining-chapter-039-p0001-s2",
           "word": 10,
-          "start": 3.589,
-          "end": 4.228
+          "start": 3.607,
+          "end": 4.194
         },
         {
           "sentence": "remaining-chapter-039-p0001-s2",
           "word": 11,
-          "start": 4.228,
-          "end": 4.866
+          "start": 4.194,
+          "end": 4.865
         },
         {
           "sentence": "remaining-chapter-039-p0001-s2",
           "word": 12,
-          "start": 4.866,
-          "end": 5.105
+          "start": 4.865,
+          "end": 5.116
         },
         {
           "sentence": "remaining-chapter-039-p0001-s2",
           "word": 13,
-          "start": 5.105,
-          "end": 5.743
+          "start": 5.116,
+          "end": 5.787
         },
         {
           "sentence": "remaining-chapter-039-p0001-s2",
           "word": 14,
-          "start": 5.743,
-          "end": 6.222
+          "start": 5.787,
+          "end": 6.207
         },
         {
           "sentence": "remaining-chapter-039-p0001-s2",
           "word": 15,
-          "start": 6.222,
-          "end": 6.94
+          "start": 6.207,
+          "end": 6.962
         },
         {
           "sentence": "remaining-chapter-039-p0001-s2",
           "word": 16,
-          "start": 6.94,
-          "end": 7.099
+          "start": 6.962,
+          "end": 7.129
         },
         {
           "sentence": "remaining-chapter-039-p0001-s2",
           "word": 17,
-          "start": 7.099,
-          "end": 7.338
+          "start": 7.129,
+          "end": 7.381
         },
         {
           "sentence": "remaining-chapter-039-p0001-s2",
           "word": 18,
-          "start": 7.338,
-          "end": 7.657
+          "start": 7.381,
+          "end": 7.717
         },
         {
           "sentence": "remaining-chapter-039-p0001-s2",
           "word": 19,
-          "start": 7.657,
+          "start": 7.717,
           "end": 8.136
         }
       ]
@@ -237,36 +237,42 @@
           "sentence": "remaining-chapter-039-p0001-s3",
           "word": 0,
           "start": 0.0,
-          "end": 0.168
+          "end": 0.178
         },
         {
           "sentence": "remaining-chapter-039-p0001-s3",
           "word": 1,
-          "start": 0.168,
-          "end": 0.504
+          "start": 0.178,
+          "end": 0.534
         },
         {
           "sentence": "remaining-chapter-039-p0001-s3",
           "word": 2,
-          "start": 0.504,
-          "end": 1.596
+          "start": 0.534,
+          "end": 1.156
         },
         {
           "sentence": "remaining-chapter-039-p0001-s3",
           "word": 3,
-          "start": 1.596,
-          "end": 1.848
+          "start": 1.156,
+          "end": 1.601
         },
         {
           "sentence": "remaining-chapter-039-p0001-s3",
           "word": 4,
-          "start": 1.848,
-          "end": 2.352
+          "start": 1.601,
+          "end": 1.868
         },
         {
           "sentence": "remaining-chapter-039-p0001-s3",
           "word": 5,
-          "start": 2.352,
+          "start": 1.868,
+          "end": 2.401
+        },
+        {
+          "sentence": "remaining-chapter-039-p0001-s3",
+          "word": 6,
+          "start": 2.401,
           "end": 3.024
         }
       ]
@@ -299,78 +305,78 @@
           "sentence": "remaining-chapter-039-p0001-s4",
           "word": 0,
           "start": 0.0,
-          "end": 0.227
+          "end": 0.232
         },
         {
           "sentence": "remaining-chapter-039-p0001-s4",
           "word": 1,
-          "start": 0.227,
-          "end": 0.606
+          "start": 0.232,
+          "end": 0.62
         },
         {
           "sentence": "remaining-chapter-039-p0001-s4",
           "word": 2,
-          "start": 0.606,
-          "end": 0.833
+          "start": 0.62,
+          "end": 0.852
         },
         {
           "sentence": "remaining-chapter-039-p0001-s4",
           "word": 3,
-          "start": 0.833,
-          "end": 1.06
+          "start": 0.852,
+          "end": 1.084
         },
         {
           "sentence": "remaining-chapter-039-p0001-s4",
           "word": 4,
-          "start": 1.06,
-          "end": 1.363
+          "start": 1.084,
+          "end": 1.394
         },
         {
           "sentence": "remaining-chapter-039-p0001-s4",
           "word": 5,
-          "start": 1.363,
-          "end": 1.515
+          "start": 1.394,
+          "end": 1.549
         },
         {
           "sentence": "remaining-chapter-039-p0001-s4",
           "word": 6,
-          "start": 1.515,
-          "end": 1.742
+          "start": 1.549,
+          "end": 1.781
         },
         {
           "sentence": "remaining-chapter-039-p0001-s4",
           "word": 7,
-          "start": 1.742,
-          "end": 2.045
+          "start": 1.781,
+          "end": 2.091
         },
         {
           "sentence": "remaining-chapter-039-p0001-s4",
           "word": 8,
-          "start": 2.045,
-          "end": 2.196
+          "start": 2.091,
+          "end": 2.246
         },
         {
           "sentence": "remaining-chapter-039-p0001-s4",
           "word": 9,
-          "start": 2.196,
-          "end": 2.423
+          "start": 2.246,
+          "end": 2.479
         },
         {
           "sentence": "remaining-chapter-039-p0001-s4",
           "word": 10,
-          "start": 2.423,
-          "end": 2.726
+          "start": 2.479,
+          "end": 2.788
         },
         {
           "sentence": "remaining-chapter-039-p0001-s4",
           "word": 11,
-          "start": 2.726,
-          "end": 2.954
+          "start": 2.788,
+          "end": 3.021
         },
         {
           "sentence": "remaining-chapter-039-p0001-s4",
           "word": 12,
-          "start": 2.954,
+          "start": 3.021,
           "end": 3.408
         }
       ]
@@ -403,30 +409,30 @@
           "sentence": "remaining-chapter-039-p0002-s1",
           "word": 0,
           "start": 0.0,
-          "end": 0.195
+          "end": 0.207
         },
         {
           "sentence": "remaining-chapter-039-p0002-s1",
           "word": 1,
-          "start": 0.195,
-          "end": 0.682
+          "start": 0.207,
+          "end": 0.724
         },
         {
           "sentence": "remaining-chapter-039-p0002-s1",
           "word": 2,
-          "start": 0.682,
-          "end": 1.072
+          "start": 0.724,
+          "end": 1.138
         },
         {
           "sentence": "remaining-chapter-039-p0002-s1",
           "word": 3,
-          "start": 1.072,
-          "end": 1.266
+          "start": 1.138,
+          "end": 1.345
         },
         {
           "sentence": "remaining-chapter-039-p0002-s1",
           "word": 4,
-          "start": 1.266,
+          "start": 1.345,
           "end": 1.656
         }
       ]
@@ -459,72 +465,72 @@
           "sentence": "remaining-chapter-039-p0002-s2",
           "word": 0,
           "start": 0.0,
-          "end": 0.341
+          "end": 0.353
         },
         {
           "sentence": "remaining-chapter-039-p0002-s2",
           "word": 1,
-          "start": 0.341,
-          "end": 0.614
+          "start": 0.353,
+          "end": 0.636
         },
         {
           "sentence": "remaining-chapter-039-p0002-s2",
           "word": 2,
-          "start": 0.614,
-          "end": 0.819
+          "start": 0.636,
+          "end": 0.848
         },
         {
           "sentence": "remaining-chapter-039-p0002-s2",
           "word": 3,
-          "start": 0.819,
-          "end": 0.955
+          "start": 0.848,
+          "end": 0.99
         },
         {
           "sentence": "remaining-chapter-039-p0002-s2",
           "word": 4,
-          "start": 0.955,
-          "end": 1.569
+          "start": 0.99,
+          "end": 1.626
         },
         {
           "sentence": "remaining-chapter-039-p0002-s2",
           "word": 5,
-          "start": 1.569,
-          "end": 2.183
+          "start": 1.626,
+          "end": 2.191
         },
         {
           "sentence": "remaining-chapter-039-p0002-s2",
           "word": 6,
-          "start": 2.183,
-          "end": 2.524
+          "start": 2.191,
+          "end": 2.545
         },
         {
           "sentence": "remaining-chapter-039-p0002-s2",
           "word": 7,
-          "start": 2.524,
-          "end": 2.66
+          "start": 2.545,
+          "end": 2.686
         },
         {
           "sentence": "remaining-chapter-039-p0002-s2",
           "word": 8,
-          "start": 2.66,
-          "end": 3.001
+          "start": 2.686,
+          "end": 3.04
         },
         {
           "sentence": "remaining-chapter-039-p0002-s2",
           "word": 9,
-          "start": 3.001,
-          "end": 3.138
+          "start": 3.04,
+          "end": 3.181
         },
         {
           "sentence": "remaining-chapter-039-p0002-s2",
           "word": 10,
-          "start": 3.138,
-          "end": 3.342
+          "start": 3.181,
+          "end": 3.393
         },
         {
           "sentence": "remaining-chapter-039-p0002-s2",
           "word": 11,
-          "start": 3.342,
+          "start": 3.393,
           "end": 3.888
         }
       ]
@@ -595,12 +601,12 @@
           "sentence": "remaining-chapter-039-p0003-s1",
           "word": 2,
           "start": 0.0,
-          "end": 0.173
+          "end": 0.216
         },
         {
           "sentence": "remaining-chapter-039-p0003-s1",
           "word": 3,
-          "start": 0.173,
+          "start": 0.216,
           "end": 0.864
         }
       ]
@@ -633,18 +639,18 @@
           "sentence": "remaining-chapter-039-p0004-s1",
           "word": 0,
           "start": 0.0,
-          "end": 0.413
+          "end": 0.438
         },
         {
           "sentence": "remaining-chapter-039-p0004-s1",
           "word": 1,
-          "start": 0.413,
-          "end": 0.827
+          "start": 0.438,
+          "end": 0.875
         },
         {
           "sentence": "remaining-chapter-039-p0004-s1",
           "word": 2,
-          "start": 0.827,
+          "start": 0.875,
           "end": 1.488
         }
       ]
@@ -679,132 +685,132 @@
           "sentence": "remaining-chapter-039-p0004-s2",
           "word": 0,
           "start": 0.0,
-          "end": 0.161
+          "end": 0.086
         },
         {
           "sentence": "remaining-chapter-039-p0004-s2",
           "word": 1,
-          "start": 0.161,
-          "end": 0.484
+          "start": 0.086,
+          "end": 0.432
         },
         {
           "sentence": "remaining-chapter-039-p0004-s2",
           "word": 2,
-          "start": 0.484,
-          "end": 0.727
+          "start": 0.432,
+          "end": 0.691
         },
         {
           "sentence": "remaining-chapter-039-p0004-s2",
           "word": 3,
-          "start": 0.727,
-          "end": 1.049
+          "start": 0.691,
+          "end": 1.036
         },
         {
           "sentence": "remaining-chapter-039-p0004-s2",
           "word": 4,
-          "start": 1.049,
-          "end": 1.292
+          "start": 1.036,
+          "end": 1.295
         },
         {
           "sentence": "remaining-chapter-039-p0004-s2",
           "word": 5,
-          "start": 1.292,
-          "end": 1.453
+          "start": 1.295,
+          "end": 1.468
         },
         {
           "sentence": "remaining-chapter-039-p0004-s2",
           "word": 6,
-          "start": 1.453,
-          "end": 1.615
+          "start": 1.468,
+          "end": 1.64
         },
         {
           "sentence": "remaining-chapter-039-p0004-s2",
           "word": 7,
-          "start": 1.615,
-          "end": 2.018
+          "start": 1.64,
+          "end": 2.072
         },
         {
           "sentence": "remaining-chapter-039-p0005-s1",
           "word": 0,
-          "start": 2.018,
-          "end": 2.26
+          "start": 2.072,
+          "end": 2.331
         },
         {
           "sentence": "remaining-chapter-039-p0005-s1",
           "word": 1,
-          "start": 2.26,
-          "end": 2.906
+          "start": 2.331,
+          "end": 2.935
         },
         {
           "sentence": "remaining-chapter-039-p0005-s1",
           "word": 2,
-          "start": 2.906,
-          "end": 3.148
+          "start": 2.935,
+          "end": 3.194
         },
         {
           "sentence": "remaining-chapter-039-p0005-s1",
           "word": 3,
-          "start": 3.148,
-          "end": 3.552
+          "start": 3.194,
+          "end": 3.626
         },
         {
           "sentence": "remaining-chapter-039-p0005-s1",
           "word": 4,
-          "start": 3.552,
-          "end": 3.875
+          "start": 3.626,
+          "end": 3.971
         },
         {
           "sentence": "remaining-chapter-039-p0005-s1",
           "word": 5,
-          "start": 3.875,
-          "end": 3.956
+          "start": 3.971,
+          "end": 4.058
         },
         {
           "sentence": "remaining-chapter-039-p0005-s1",
           "word": 6,
-          "start": 3.956,
-          "end": 4.198
+          "start": 4.058,
+          "end": 4.317
         },
         {
           "sentence": "remaining-chapter-039-p0005-s1",
           "word": 7,
-          "start": 4.198,
-          "end": 4.359
+          "start": 4.317,
+          "end": 4.489
         },
         {
           "sentence": "remaining-chapter-039-p0005-s1",
           "word": 8,
-          "start": 4.359,
-          "end": 4.601
+          "start": 4.489,
+          "end": 4.748
         },
         {
           "sentence": "remaining-chapter-039-p0005-s1",
           "word": 9,
-          "start": 4.601,
-          "end": 4.924
+          "start": 4.748,
+          "end": 5.007
         },
         {
           "sentence": "remaining-chapter-039-p0005-s1",
           "word": 10,
-          "start": 4.924,
-          "end": 5.005
+          "start": 5.007,
+          "end": 5.094
         },
         {
           "sentence": "remaining-chapter-039-p0005-s1",
           "word": 11,
-          "start": 5.005,
-          "end": 5.409
+          "start": 5.094,
+          "end": 5.525
         },
         {
           "sentence": "remaining-chapter-039-p0005-s1",
           "word": 12,
-          "start": 5.409,
-          "end": 5.812
+          "start": 5.525,
+          "end": 5.957
         },
         {
           "sentence": "remaining-chapter-039-p0006-s1",
           "word": 0,
-          "start": 5.812,
+          "start": 5.957,
           "end": 6.216
         }
       ]
@@ -837,54 +843,54 @@
           "sentence": "remaining-chapter-039-p0007-s1",
           "word": 0,
           "start": 0.0,
-          "end": 0.192
+          "end": 0.204
         },
         {
           "sentence": "remaining-chapter-039-p0007-s1",
           "word": 1,
-          "start": 0.192,
-          "end": 0.576
+          "start": 0.204,
+          "end": 0.613
         },
         {
           "sentence": "remaining-chapter-039-p0007-s1",
           "word": 2,
-          "start": 0.576,
-          "end": 0.768
+          "start": 0.613,
+          "end": 0.818
         },
         {
           "sentence": "remaining-chapter-039-p0007-s1",
           "word": 3,
-          "start": 0.768,
-          "end": 1.056
+          "start": 0.818,
+          "end": 1.124
         },
         {
           "sentence": "remaining-chapter-039-p0007-s1",
           "word": 4,
-          "start": 1.056,
-          "end": 1.248
+          "start": 1.124,
+          "end": 1.329
         },
         {
           "sentence": "remaining-chapter-039-p0007-s1",
           "word": 5,
-          "start": 1.248,
-          "end": 1.536
+          "start": 1.329,
+          "end": 1.635
         },
         {
           "sentence": "remaining-chapter-039-p0007-s1",
           "word": 6,
-          "start": 1.536,
-          "end": 2.4
+          "start": 1.635,
+          "end": 2.453
         },
         {
           "sentence": "remaining-chapter-039-p0007-s1",
           "word": 7,
-          "start": 2.4,
-          "end": 2.688
+          "start": 2.453,
+          "end": 2.759
         },
         {
           "sentence": "remaining-chapter-039-p0007-s1",
           "word": 8,
-          "start": 2.688,
+          "start": 2.759,
           "end": 3.168
         }
       ]
@@ -918,60 +924,60 @@
           "sentence": "remaining-chapter-039-p0007-s2",
           "word": 0,
           "start": 0.0,
-          "end": 0.245
+          "end": 0.259
         },
         {
           "sentence": "remaining-chapter-039-p0007-s2",
           "word": 1,
-          "start": 0.245,
-          "end": 0.49
+          "start": 0.259,
+          "end": 0.518
         },
         {
           "sentence": "remaining-chapter-039-p0007-s2",
           "word": 2,
-          "start": 0.49,
-          "end": 0.899
+          "start": 0.518,
+          "end": 0.95
         },
         {
           "sentence": "remaining-chapter-039-p0008-s1",
           "word": 0,
-          "start": 0.899,
-          "end": 1.389
+          "start": 0.95,
+          "end": 1.382
         },
         {
           "sentence": "remaining-chapter-039-p0008-s1",
           "word": 1,
-          "start": 1.389,
-          "end": 1.635
+          "start": 1.382,
+          "end": 1.642
         },
         {
           "sentence": "remaining-chapter-039-p0008-s1",
           "word": 2,
-          "start": 1.635,
-          "end": 1.716
+          "start": 1.642,
+          "end": 1.728
         },
         {
           "sentence": "remaining-chapter-039-p0008-s1",
           "word": 3,
-          "start": 1.716,
-          "end": 2.125
+          "start": 1.728,
+          "end": 2.16
         },
         {
           "sentence": "remaining-chapter-039-p0008-s1",
           "word": 4,
-          "start": 2.125,
-          "end": 2.534
+          "start": 2.16,
+          "end": 2.592
         },
         {
           "sentence": "remaining-chapter-039-p0008-s1",
           "word": 5,
-          "start": 2.534,
-          "end": 2.779
+          "start": 2.592,
+          "end": 2.851
         },
         {
           "sentence": "remaining-chapter-039-p0008-s1",
           "word": 6,
-          "start": 2.779,
+          "start": 2.851,
           "end": 3.024
         }
       ]
@@ -1011,54 +1017,54 @@
           "sentence": "remaining-chapter-039-p0009-s1",
           "word": 0,
           "start": 0.0,
-          "end": 0.786
+          "end": 0.739
         },
         {
           "sentence": "remaining-chapter-039-p0009-s1",
           "word": 1,
-          "start": 0.786,
-          "end": 1.01
+          "start": 0.739,
+          "end": 0.985
         },
         {
           "sentence": "remaining-chapter-039-p0009-s1",
           "word": 2,
-          "start": 1.01,
-          "end": 1.122
+          "start": 0.985,
+          "end": 1.108
         },
         {
           "sentence": "remaining-chapter-039-p0009-s1",
           "word": 3,
-          "start": 1.122,
-          "end": 1.459
+          "start": 1.108,
+          "end": 1.477
         },
         {
           "sentence": "remaining-chapter-039-p0009-s1",
           "word": 4,
-          "start": 1.459,
-          "end": 2.132
+          "start": 1.477,
+          "end": 2.216
         },
         {
           "sentence": "remaining-chapter-039-p0009-s1",
           "word": 5,
-          "start": 2.132,
-          "end": 2.581
+          "start": 2.216,
+          "end": 2.708
         },
         {
           "sentence": "remaining-chapter-039-p0009-s1",
           "word": 6,
-          "start": 2.581,
-          "end": 2.918
+          "start": 2.708,
+          "end": 2.954
         },
         {
           "sentence": "remaining-chapter-039-p0009-s1",
           "word": 7,
-          "start": 2.918,
-          "end": 3.255
+          "start": 2.954,
+          "end": 3.324
         },
         {
           "sentence": "remaining-chapter-039-p0009-s1",
           "word": 8,
-          "start": 3.255,
+          "start": 3.324,
           "end": 3.816
         }
       ]
@@ -1091,36 +1097,36 @@
           "sentence": "remaining-chapter-039-p0009-s1",
           "word": 9,
           "start": 0.0,
-          "end": 0.133
+          "end": 0.072
         },
         {
           "sentence": "remaining-chapter-039-p0009-s1",
           "word": 10,
-          "start": 0.133,
-          "end": 0.465
+          "start": 0.072,
+          "end": 0.432
         },
         {
           "sentence": "remaining-chapter-039-p0009-s1",
           "word": 11,
-          "start": 0.465,
-          "end": 0.598
+          "start": 0.432,
+          "end": 0.576
         },
         {
           "sentence": "remaining-chapter-039-p0009-s1",
           "word": 12,
-          "start": 0.598,
-          "end": 1.063
+          "start": 0.576,
+          "end": 1.08
         },
         {
           "sentence": "remaining-chapter-039-p0009-s1",
           "word": 13,
-          "start": 1.063,
-          "end": 1.329
+          "start": 1.08,
+          "end": 1.368
         },
         {
           "sentence": "remaining-chapter-039-p0009-s1",
           "word": 14,
-          "start": 1.329,
+          "start": 1.368,
           "end": 1.728
         }
       ]
@@ -1153,150 +1159,150 @@
           "sentence": "remaining-chapter-039-p0009-s2",
           "word": 0,
           "start": 0.0,
-          "end": 0.428
+          "end": 0.444
         },
         {
           "sentence": "remaining-chapter-039-p0009-s2",
           "word": 1,
-          "start": 0.428,
-          "end": 0.856
+          "start": 0.444,
+          "end": 0.887
         },
         {
           "sentence": "remaining-chapter-039-p0009-s2",
           "word": 2,
-          "start": 0.856,
-          "end": 1.071
+          "start": 0.887,
+          "end": 1.109
         },
         {
           "sentence": "remaining-chapter-039-p0009-s2",
           "word": 3,
-          "start": 1.071,
-          "end": 1.57
+          "start": 1.109,
+          "end": 1.627
         },
         {
           "sentence": "remaining-chapter-039-p0009-s2",
           "word": 4,
-          "start": 1.57,
-          "end": 1.927
+          "start": 1.627,
+          "end": 1.997
         },
         {
           "sentence": "remaining-chapter-039-p0009-s2",
           "word": 5,
-          "start": 1.927,
-          "end": 2.07
+          "start": 1.997,
+          "end": 2.144
         },
         {
           "sentence": "remaining-chapter-039-p0009-s2",
           "word": 6,
-          "start": 2.07,
-          "end": 2.213
+          "start": 2.144,
+          "end": 2.292
         },
         {
           "sentence": "remaining-chapter-039-p0009-s2",
           "word": 7,
-          "start": 2.213,
-          "end": 2.498
+          "start": 2.292,
+          "end": 2.588
         },
         {
           "sentence": "remaining-chapter-039-p0009-s2",
           "word": 8,
-          "start": 2.498,
-          "end": 2.998
+          "start": 2.588,
+          "end": 3.032
         },
         {
           "sentence": "remaining-chapter-039-p0009-s2",
           "word": 9,
-          "start": 2.998,
-          "end": 3.212
+          "start": 3.032,
+          "end": 3.254
         },
         {
           "sentence": "remaining-chapter-039-p0009-s2",
           "word": 10,
-          "start": 3.212,
-          "end": 3.355
+          "start": 3.254,
+          "end": 3.402
         },
         {
           "sentence": "remaining-chapter-039-p0009-s2",
           "word": 11,
-          "start": 3.355,
-          "end": 3.711
+          "start": 3.402,
+          "end": 3.771
         },
         {
           "sentence": "remaining-chapter-039-p0009-s2",
           "word": 12,
-          "start": 3.711,
-          "end": 4.282
+          "start": 3.771,
+          "end": 4.363
         },
         {
           "sentence": "remaining-chapter-039-p0009-s2",
           "word": 13,
-          "start": 4.282,
-          "end": 5.068
+          "start": 4.363,
+          "end": 5.102
         },
         {
           "sentence": "remaining-chapter-039-p0009-s2",
           "word": 14,
-          "start": 5.068,
-          "end": 5.282
+          "start": 5.102,
+          "end": 5.324
         },
         {
           "sentence": "remaining-chapter-039-p0009-s2",
           "word": 15,
-          "start": 5.282,
-          "end": 5.424
+          "start": 5.324,
+          "end": 5.472
         },
         {
           "sentence": "remaining-chapter-039-p0009-s2",
           "word": 16,
-          "start": 5.424,
-          "end": 5.567
+          "start": 5.472,
+          "end": 5.62
         },
         {
           "sentence": "remaining-chapter-039-p0009-s2",
           "word": 17,
-          "start": 5.567,
-          "end": 5.924
+          "start": 5.62,
+          "end": 5.99
         },
         {
           "sentence": "remaining-chapter-039-p0009-s2",
           "word": 18,
-          "start": 5.924,
-          "end": 6.21
+          "start": 5.99,
+          "end": 6.285
         },
         {
           "sentence": "remaining-chapter-039-p0009-s2",
           "word": 19,
-          "start": 6.21,
-          "end": 6.424
+          "start": 6.285,
+          "end": 6.507
         },
         {
           "sentence": "remaining-chapter-039-p0009-s2",
           "word": 20,
-          "start": 6.424,
-          "end": 6.852
+          "start": 6.507,
+          "end": 6.951
         },
         {
           "sentence": "remaining-chapter-039-p0009-s2",
           "word": 21,
-          "start": 6.852,
-          "end": 7.28
+          "start": 6.951,
+          "end": 7.321
         },
         {
           "sentence": "remaining-chapter-039-p0009-s2",
           "word": 22,
-          "start": 7.28,
-          "end": 7.566
+          "start": 7.321,
+          "end": 7.616
         },
         {
           "sentence": "remaining-chapter-039-p0009-s2",
           "word": 23,
-          "start": 7.566,
-          "end": 7.994
+          "start": 7.616,
+          "end": 8.06
         },
         {
           "sentence": "remaining-chapter-039-p0009-s2",
           "word": 24,
-          "start": 7.994,
+          "start": 8.06,
           "end": 8.208
         }
       ]
@@ -1329,36 +1335,36 @@
           "sentence": "remaining-chapter-039-p0009-s3",
           "word": 0,
           "start": 0.0,
-          "end": 0.285
+          "end": 0.31
         },
         {
           "sentence": "remaining-chapter-039-p0009-s3",
           "word": 1,
-          "start": 0.285,
-          "end": 0.855
+          "start": 0.31,
+          "end": 0.93
         },
         {
           "sentence": "remaining-chapter-039-p0009-s3",
           "word": 2,
-          "start": 0.855,
-          "end": 1.14
+          "start": 0.93,
+          "end": 1.24
         },
         {
           "sentence": "remaining-chapter-039-p0009-s3",
           "word": 3,
-          "start": 1.14,
-          "end": 1.616
+          "start": 1.24,
+          "end": 1.756
         },
         {
           "sentence": "remaining-chapter-039-p0009-s3",
           "word": 4,
-          "start": 1.616,
-          "end": 1.806
+          "start": 1.756,
+          "end": 1.963
         },
         {
           "sentence": "remaining-chapter-039-p0009-s3",
           "word": 5,
-          "start": 1.806,
+          "start": 1.963,
           "end": 2.376
         }
       ]
@@ -1398,180 +1404,186 @@
           "sentence": "remaining-chapter-039-p0010-s1",
           "word": 0,
           "start": 0.0,
-          "end": 0.339
+          "end": 0.356
         },
         {
           "sentence": "remaining-chapter-039-p0010-s1",
           "word": 1,
-          "start": 0.339,
-          "end": 0.509
+          "start": 0.356,
+          "end": 0.534
         },
         {
           "sentence": "remaining-chapter-039-p0010-s1",
           "word": 2,
-          "start": 0.509,
-          "end": 0.849
+          "start": 0.534,
+          "end": 0.891
         },
         {
           "sentence": "remaining-chapter-039-p0010-s1",
           "word": 3,
-          "start": 0.849,
-          "end": 1.018
+          "start": 0.891,
+          "end": 1.069
         },
         {
           "sentence": "remaining-chapter-039-p0010-s1",
           "word": 4,
-          "start": 1.018,
-          "end": 1.612
+          "start": 1.069,
+          "end": 1.692
         },
         {
           "sentence": "remaining-chapter-039-p0010-s1",
           "word": 5,
-          "start": 1.612,
-          "end": 1.952
+          "start": 1.692,
+          "end": 2.048
         },
         {
           "sentence": "remaining-chapter-039-p0010-s1",
           "word": 6,
-          "start": 1.952,
-          "end": 2.206
+          "start": 2.048,
+          "end": 2.316
         },
         {
           "sentence": "remaining-chapter-039-p0010-s1",
           "word": 7,
-          "start": 2.206,
-          "end": 2.885
+          "start": 2.316,
+          "end": 3.028
         },
         {
           "sentence": "remaining-chapter-039-p0010-s1",
           "word": 8,
-          "start": 2.885,
-          "end": 3.309
+          "start": 3.028,
+          "end": 3.384
         },
         {
           "sentence": "remaining-chapter-039-p0010-s1",
           "word": 10,
-          "start": 3.309,
-          "end": 3.564
+          "start": 3.384,
+          "end": 3.651
         },
         {
           "sentence": "remaining-chapter-039-p0010-s1",
           "word": 11,
-          "start": 3.564,
-          "end": 3.988
+          "start": 3.651,
+          "end": 4.097
         },
         {
           "sentence": "remaining-chapter-039-p0010-s1",
           "word": 12,
-          "start": 3.988,
-          "end": 4.073
+          "start": 4.097,
+          "end": 4.186
         },
         {
           "sentence": "remaining-chapter-039-p0010-s1",
           "word": 13,
-          "start": 4.073,
-          "end": 4.752
+          "start": 4.186,
+          "end": 4.809
         },
         {
           "sentence": "remaining-chapter-039-p0010-s1",
           "word": 14,
-          "start": 4.752,
-          "end": 4.921
+          "start": 4.809,
+          "end": 4.987
         },
         {
           "sentence": "remaining-chapter-039-p0010-s1",
           "word": 15,
-          "start": 4.921,
-          "end": 5.006
+          "start": 4.987,
+          "end": 5.076
         },
         {
           "sentence": "remaining-chapter-039-p0010-s1",
           "word": 16,
-          "start": 5.006,
-          "end": 5.346
+          "start": 5.076,
+          "end": 5.343
         },
         {
           "sentence": "remaining-chapter-039-p0010-s1",
           "word": 17,
-          "start": 5.346,
-          "end": 5.515
+          "start": 5.343,
+          "end": 5.522
         },
         {
           "sentence": "remaining-chapter-039-p0010-s1",
           "word": 18,
-          "start": 5.515,
-          "end": 5.855
+          "start": 5.522,
+          "end": 5.878
         },
         {
           "sentence": "remaining-chapter-039-p0010-s1",
           "word": 19,
-          "start": 5.855,
-          "end": 6.364
+          "start": 5.878,
+          "end": 6.323
         },
         {
           "sentence": "remaining-chapter-039-p0010-s1",
           "word": 20,
-          "start": 6.364,
-          "end": 6.703
+          "start": 6.323,
+          "end": 6.679
         },
         {
           "sentence": "remaining-chapter-039-p0010-s1",
           "word": 21,
-          "start": 6.703,
-          "end": 7.127
+          "start": 6.679,
+          "end": 7.125
         },
         {
           "sentence": "remaining-chapter-039-p0010-s1",
           "word": 22,
-          "start": 7.127,
-          "end": 7.382
+          "start": 7.125,
+          "end": 7.392
         },
         {
           "sentence": "remaining-chapter-039-p0010-s1",
           "word": 23,
-          "start": 7.382,
-          "end": 7.891
+          "start": 7.392,
+          "end": 7.926
         },
         {
           "sentence": "remaining-chapter-039-p0010-s1",
           "word": 24,
-          "start": 7.891,
-          "end": 8.146
+          "start": 7.926,
+          "end": 8.193
         },
         {
           "sentence": "remaining-chapter-039-p0010-s1",
           "word": 25,
-          "start": 8.146,
-          "end": 9.164
+          "start": 8.193,
+          "end": 8.817
         },
         {
           "sentence": "remaining-chapter-039-p0010-s1",
           "word": 26,
-          "start": 9.164,
-          "end": 9.334
+          "start": 8.817,
+          "end": 9.173
         },
         {
           "sentence": "remaining-chapter-039-p0010-s1",
           "word": 27,
-          "start": 9.334,
-          "end": 9.588
+          "start": 9.173,
+          "end": 9.351
         },
         {
           "sentence": "remaining-chapter-039-p0010-s1",
           "word": 28,
-          "start": 9.588,
-          "end": 10.012
+          "start": 9.351,
+          "end": 9.618
         },
         {
           "sentence": "remaining-chapter-039-p0010-s1",
           "word": 29,
-          "start": 10.012,
-          "end": 10.352
+          "start": 9.618,
+          "end": 10.064
         },
         {
           "sentence": "remaining-chapter-039-p0010-s1",
           "word": 30,
-          "start": 10.352,
+          "start": 10.064,
+          "end": 10.42
+        },
+        {
+          "sentence": "remaining-chapter-039-p0010-s1",
+          "word": 31,
+          "start": 10.42,
           "end": 10.776
         }
       ]
@@ -1604,18 +1616,18 @@
           "sentence": "remaining-chapter-039-p0010-s2",
           "word": 1,
           "start": 0.0,
-          "end": 0.64
+          "end": 0.72
         },
         {
           "sentence": "remaining-chapter-039-p0010-s2",
           "word": 2,
-          "start": 0.64,
-          "end": 1.664
+          "start": 0.72,
+          "end": 1.872
         },
         {
           "sentence": "remaining-chapter-039-p0010-s2",
           "word": 3,
-          "start": 1.664,
+          "start": 1.872,
           "end": 2.304
         }
       ]
@@ -1648,18 +1660,18 @@
           "sentence": "remaining-chapter-039-p0010-s2",
           "word": 4,
           "start": 0.0,
-          "end": 0.096
+          "end": 0.108
         },
         {
           "sentence": "remaining-chapter-039-p0010-s2",
           "word": 5,
-          "start": 0.096,
-          "end": 0.48
+          "start": 0.108,
+          "end": 0.54
         },
         {
           "sentence": "remaining-chapter-039-p0010-s2",
           "word": 6,
-          "start": 0.48,
+          "start": 0.54,
           "end": 0.864
         }
       ]
@@ -1692,30 +1704,30 @@
           "sentence": "remaining-chapter-039-p0011-s1",
           "word": 0,
           "start": 0.0,
-          "end": 0.342
+          "end": 0.281
         },
         {
           "sentence": "remaining-chapter-039-p0011-s1",
           "word": 1,
-          "start": 0.342,
-          "end": 0.856
+          "start": 0.281,
+          "end": 0.843
         },
         {
           "sentence": "remaining-chapter-039-p0011-s1",
           "word": 2,
-          "start": 0.856,
-          "end": 1.112
+          "start": 0.843,
+          "end": 1.125
         },
         {
           "sentence": "remaining-chapter-039-p0011-s1",
           "word": 3,
-          "start": 1.112,
-          "end": 1.455
+          "start": 1.125,
+          "end": 1.499
         },
         {
           "sentence": "remaining-chapter-039-p0011-s1",
           "word": 4,
-          "start": 1.455,
+          "start": 1.499,
           "end": 1.968
         }
       ]
@@ -1748,78 +1760,78 @@
           "sentence": "remaining-chapter-039-p0011-s2",
           "word": 0,
           "start": 0.0,
-          "end": 0.225
+          "end": 0.239
         },
         {
           "sentence": "remaining-chapter-039-p0011-s2",
           "word": 1,
-          "start": 0.225,
-          "end": 0.451
+          "start": 0.239,
+          "end": 0.477
         },
         {
           "sentence": "remaining-chapter-039-p0011-s2",
           "word": 2,
-          "start": 0.451,
-          "end": 0.676
+          "start": 0.477,
+          "end": 0.716
         },
         {
           "sentence": "remaining-chapter-039-p0011-s2",
           "word": 3,
-          "start": 0.676,
-          "end": 0.901
+          "start": 0.716,
+          "end": 0.954
         },
         {
           "sentence": "remaining-chapter-039-p0011-s2",
           "word": 4,
-          "start": 0.901,
-          "end": 1.427
+          "start": 0.954,
+          "end": 1.432
         },
         {
           "sentence": "remaining-chapter-039-p0011-s2",
           "word": 5,
-          "start": 1.427,
-          "end": 1.953
+          "start": 1.432,
+          "end": 1.988
         },
         {
           "sentence": "remaining-chapter-039-p0011-s2",
           "word": 6,
-          "start": 1.953,
-          "end": 2.028
+          "start": 1.988,
+          "end": 2.068
         },
         {
           "sentence": "remaining-chapter-039-p0011-s2",
           "word": 7,
-          "start": 2.028,
-          "end": 2.253
+          "start": 2.068,
+          "end": 2.306
         },
         {
           "sentence": "remaining-chapter-039-p0011-s2",
           "word": 8,
-          "start": 2.253,
-          "end": 2.479
+          "start": 2.306,
+          "end": 2.545
         },
         {
           "sentence": "remaining-chapter-039-p0011-s2",
           "word": 9,
-          "start": 2.479,
-          "end": 2.929
+          "start": 2.545,
+          "end": 3.022
         },
         {
           "sentence": "remaining-chapter-039-p0011-s2",
           "word": 10,
-          "start": 2.929,
-          "end": 3.08
+          "start": 3.022,
+          "end": 3.181
         },
         {
           "sentence": "remaining-chapter-039-p0011-s2",
           "word": 11,
-          "start": 3.08,
-          "end": 3.68
+          "start": 3.181,
+          "end": 3.817
         },
         {
           "sentence": "remaining-chapter-039-p0011-s2",
           "word": 12,
-          "start": 3.68,
+          "start": 3.817,
           "end": 4.056
         }
       ]
@@ -1852,30 +1864,30 @@
           "sentence": "remaining-chapter-039-p0011-s2",
           "word": 13,
           "start": 0.0,
-          "end": 0.237
+          "end": 0.248
         },
         {
           "sentence": "remaining-chapter-039-p0011-s2",
           "word": 14,
-          "start": 0.237,
-          "end": 0.631
+          "start": 0.248,
+          "end": 0.662
         },
         {
           "sentence": "remaining-chapter-039-p0011-s2",
           "word": 15,
-          "start": 0.631,
-          "end": 0.71
+          "start": 0.662,
+          "end": 0.745
         },
         {
           "sentence": "remaining-chapter-039-p0011-s2",
           "word": 16,
-          "start": 0.71,
-          "end": 1.104
+          "start": 0.745,
+          "end": 1.159
         },
         {
           "sentence": "remaining-chapter-039-p0011-s2",
           "word": 17,
-          "start": 1.104,
+          "start": 1.159,
           "end": 1.656
         }
       ]
@@ -1908,72 +1920,72 @@
           "sentence": "remaining-chapter-039-p0011-s3",
           "word": 0,
           "start": 0.0,
-          "end": 0.407
+          "end": 0.348
         },
         {
           "sentence": "remaining-chapter-039-p0011-s3",
           "word": 1,
-          "start": 0.407,
-          "end": 0.651
+          "start": 0.348,
+          "end": 0.609
         },
         {
           "sentence": "remaining-chapter-039-p0011-s3",
           "word": 2,
-          "start": 0.651,
-          "end": 1.058
+          "start": 0.609,
+          "end": 0.958
         },
         {
           "sentence": "remaining-chapter-039-p0011-s3",
           "word": 3,
-          "start": 1.058,
-          "end": 1.139
+          "start": 0.958,
+          "end": 1.045
         },
         {
           "sentence": "remaining-chapter-039-p0011-s3",
           "word": 4,
-          "start": 1.139,
-          "end": 1.465
+          "start": 1.045,
+          "end": 1.393
         },
         {
           "sentence": "remaining-chapter-039-p0011-s3",
           "word": 5,
-          "start": 1.465,
-          "end": 1.546
+          "start": 1.393,
+          "end": 1.48
         },
         {
           "sentence": "remaining-chapter-039-p0011-s3",
           "word": 6,
-          "start": 1.546,
-          "end": 1.872
+          "start": 1.48,
+          "end": 1.828
         },
         {
           "sentence": "remaining-chapter-039-p0011-s3",
           "word": 7,
-          "start": 1.872,
-          "end": 2.198
+          "start": 1.828,
+          "end": 2.177
         },
         {
           "sentence": "remaining-chapter-039-p0011-s3",
           "word": 8,
-          "start": 2.198,
-          "end": 2.279
+          "start": 2.177,
+          "end": 2.264
         },
         {
           "sentence": "remaining-chapter-039-p0011-s3",
           "word": 9,
-          "start": 2.279,
-          "end": 2.849
+          "start": 2.264,
+          "end": 2.873
         },
         {
           "sentence": "remaining-chapter-039-p0011-s3",
           "word": 10,
-          "start": 2.849,
-          "end": 3.256
+          "start": 2.873,
+          "end": 3.309
         },
         {
           "sentence": "remaining-chapter-039-p0011-s3",
           "word": 11,
-          "start": 3.256,
+          "start": 3.309,
           "end": 3.744
         }
       ]
@@ -2006,42 +2018,42 @@
           "sentence": "remaining-chapter-039-p0011-s4",
           "word": 0,
           "start": 0.0,
-          "end": 0.216
+          "end": 0.23
         },
         {
           "sentence": "remaining-chapter-039-p0011-s4",
           "word": 1,
-          "start": 0.216,
-          "end": 0.648
+          "start": 0.23,
+          "end": 0.691
         },
         {
           "sentence": "remaining-chapter-039-p0011-s4",
           "word": 2,
-          "start": 0.648,
-          "end": 1.08
+          "start": 0.691,
+          "end": 1.152
         },
         {
           "sentence": "remaining-chapter-039-p0011-s4",
           "word": 3,
-          "start": 1.08,
-          "end": 1.44
+          "start": 1.152,
+          "end": 1.536
         },
         {
           "sentence": "remaining-chapter-039-p0011-s4",
           "word": 4,
-          "start": 1.44,
-          "end": 1.728
+          "start": 1.536,
+          "end": 1.766
         },
         {
           "sentence": "remaining-chapter-039-p0011-s4",
           "word": 5,
-          "start": 1.728,
-          "end": 1.944
+          "start": 1.766,
+          "end": 1.997
         },
         {
           "sentence": "remaining-chapter-039-p0011-s4",
           "word": 6,
-          "start": 1.944,
+          "start": 1.997,
           "end": 2.304
         }
       ]
@@ -2074,36 +2086,36 @@
           "sentence": "remaining-chapter-039-p0012-s1",
           "word": 0,
           "start": 0.0,
-          "end": 0.553
+          "end": 0.401
         },
         {
           "sentence": "remaining-chapter-039-p0012-s1",
           "word": 1,
-          "start": 0.553,
-          "end": 0.737
+          "start": 0.401,
+          "end": 0.601
         },
         {
           "sentence": "remaining-chapter-039-p0012-s1",
           "word": 2,
-          "start": 0.737,
-          "end": 1.382
+          "start": 0.601,
+          "end": 1.303
         },
         {
           "sentence": "remaining-chapter-039-p0012-s1",
           "word": 3,
-          "start": 1.382,
-          "end": 1.658
+          "start": 1.303,
+          "end": 1.604
         },
         {
           "sentence": "remaining-chapter-039-p0012-s1",
           "word": 4,
-          "start": 1.658,
-          "end": 2.395
+          "start": 1.604,
+          "end": 2.406
         },
         {
           "sentence": "remaining-chapter-039-p0012-s1",
           "word": 5,
-          "start": 2.395,
+          "start": 2.406,
           "end": 3.408
         }
       ]
@@ -2136,84 +2148,84 @@
           "sentence": "remaining-chapter-039-p0012-s2",
           "word": 0,
           "start": 0.0,
-          "end": 0.239
+          "end": 0.247
         },
         {
           "sentence": "remaining-chapter-039-p0012-s2",
           "word": 1,
-          "start": 0.239,
-          "end": 0.557
+          "start": 0.247,
+          "end": 0.576
         },
         {
           "sentence": "remaining-chapter-039-p0012-s2",
           "word": 2,
-          "start": 0.557,
-          "end": 1.115
+          "start": 0.576,
+          "end": 1.151
         },
         {
           "sentence": "remaining-chapter-039-p0012-s2",
           "word": 3,
-          "start": 1.115,
-          "end": 1.752
+          "start": 1.151,
+          "end": 1.809
         },
         {
           "sentence": "remaining-chapter-039-p0012-s2",
           "word": 4,
-          "start": 1.752,
-          "end": 1.911
+          "start": 1.809,
+          "end": 1.974
         },
         {
           "sentence": "remaining-chapter-039-p0012-s2",
           "word": 5,
-          "start": 1.911,
-          "end": 2.15
+          "start": 1.974,
+          "end": 2.22
         },
         {
           "sentence": "remaining-chapter-039-p0012-s2",
           "word": 6,
-          "start": 2.15,
-          "end": 2.707
+          "start": 2.22,
+          "end": 2.714
         },
         {
           "sentence": "remaining-chapter-039-p0012-s2",
           "word": 7,
-          "start": 2.707,
-          "end": 2.946
+          "start": 2.714,
+          "end": 2.96
         },
         {
           "sentence": "remaining-chapter-039-p0012-s2",
           "word": 8,
-          "start": 2.946,
-          "end": 3.105
+          "start": 2.96,
+          "end": 3.125
         },
         {
           "sentence": "remaining-chapter-039-p0012-s2",
           "word": 9,
-          "start": 3.105,
-          "end": 3.503
+          "start": 3.125,
+          "end": 3.536
         },
         {
           "sentence": "remaining-chapter-039-p0012-s2",
           "word": 10,
-          "start": 3.503,
-          "end": 4.14
+          "start": 3.536,
+          "end": 4.194
         },
         {
           "sentence": "remaining-chapter-039-p0012-s2",
           "word": 11,
-          "start": 4.14,
-          "end": 4.299
+          "start": 4.194,
+          "end": 4.358
         },
         {
           "sentence": "remaining-chapter-039-p0012-s2",
           "word": 12,
-          "start": 4.299,
-          "end": 4.777
+          "start": 4.358,
+          "end": 4.852
         },
         {
           "sentence": "remaining-chapter-039-p0012-s2",
           "word": 13,
-          "start": 4.777,
+          "start": 4.852,
           "end": 5.016
         }
       ]
@@ -2246,114 +2258,114 @@
           "sentence": "remaining-chapter-039-p0012-s3",
           "word": 0,
           "start": 0.0,
-          "end": 0.137
+          "end": 0.142
         },
         {
           "sentence": "remaining-chapter-039-p0012-s3",
           "word": 1,
-          "start": 0.137,
-          "end": 0.41
+          "start": 0.142,
+          "end": 0.426
         },
         {
           "sentence": "remaining-chapter-039-p0012-s3",
           "word": 2,
-          "start": 0.41,
-          "end": 0.546
+          "start": 0.426,
+          "end": 0.568
         },
         {
           "sentence": "remaining-chapter-039-p0012-s3",
           "word": 3,
-          "start": 0.546,
-          "end": 0.751
+          "start": 0.568,
+          "end": 0.781
         },
         {
           "sentence": "remaining-chapter-039-p0012-s3",
           "word": 4,
-          "start": 0.751,
-          "end": 1.298
+          "start": 0.781,
+          "end": 1.35
         },
         {
           "sentence": "remaining-chapter-039-p0012-s3",
           "word": 5,
-          "start": 1.298,
-          "end": 1.776
+          "start": 1.35,
+          "end": 1.847
         },
         {
           "sentence": "remaining-chapter-039-p0012-s3",
           "word": 6,
-          "start": 1.776,
-          "end": 2.118
+          "start": 1.847,
+          "end": 2.202
         },
         {
           "sentence": "remaining-chapter-039-p0012-s3",
           "word": 7,
-          "start": 2.118,
-          "end": 2.459
+          "start": 2.202,
+          "end": 2.557
         },
         {
           "sentence": "remaining-chapter-039-p0012-s3",
           "word": 8,
-          "start": 2.459,
-          "end": 2.801
+          "start": 2.557,
+          "end": 2.913
         },
         {
           "sentence": "remaining-chapter-039-p0012-s3",
           "word": 9,
-          "start": 2.801,
-          "end": 3.21
+          "start": 2.913,
+          "end": 3.339
         },
         {
           "sentence": "remaining-chapter-039-p0012-s3",
           "word": 10,
-          "start": 3.21,
-          "end": 3.484
+          "start": 3.339,
+          "end": 3.552
         },
         {
           "sentence": "remaining-chapter-039-p0012-s3",
           "word": 11,
-          "start": 3.484,
-          "end": 3.757
+          "start": 3.552,
+          "end": 3.836
         },
         {
           "sentence": "remaining-chapter-039-p0012-s3",
           "word": 12,
-          "start": 3.757,
-          "end": 4.03
+          "start": 3.836,
+          "end": 4.12
         },
         {
           "sentence": "remaining-chapter-039-p0012-s3",
           "word": 13,
-          "start": 4.03,
-          "end": 4.098
+          "start": 4.12,
+          "end": 4.191
         },
         {
           "sentence": "remaining-chapter-039-p0012-s3",
           "word": 14,
-          "start": 4.098,
-          "end": 4.303
+          "start": 4.191,
+          "end": 4.404
         },
         {
           "sentence": "remaining-chapter-039-p0012-s3",
           "word": 15,
-          "start": 4.303,
-          "end": 4.508
+          "start": 4.404,
+          "end": 4.618
         },
         {
           "sentence": "remaining-chapter-039-p0012-s3",
           "word": 16,
-          "start": 4.508,
-          "end": 4.713
+          "start": 4.618,
+          "end": 4.831
         },
         {
           "sentence": "remaining-chapter-039-p0012-s3",
           "word": 17,
-          "start": 4.713,
-          "end": 4.918
+          "start": 4.831,
+          "end": 5.044
         },
         {
           "sentence": "remaining-chapter-039-p0012-s3",
           "word": 18,
-          "start": 4.918,
+          "start": 5.044,
           "end": 5.328
         }
       ]
@@ -2386,24 +2398,24 @@
           "sentence": "remaining-chapter-039-p0013-s1",
           "word": 0,
           "start": 0.0,
-          "end": 0.124
+          "end": 0.135
         },
         {
           "sentence": "remaining-chapter-039-p0013-s1",
           "word": 1,
-          "start": 0.124,
-          "end": 0.744
+          "start": 0.135,
+          "end": 0.812
         },
         {
           "sentence": "remaining-chapter-039-p0013-s1",
           "word": 2,
-          "start": 0.744,
-          "end": 0.992
+          "start": 0.812,
+          "end": 1.082
         },
         {
           "sentence": "remaining-chapter-039-p0013-s1",
           "word": 3,
-          "start": 0.992,
+          "start": 1.082,
           "end": 1.488
         }
       ]
@@ -2436,36 +2448,36 @@
           "sentence": "remaining-chapter-039-p0013-s2",
           "word": 0,
           "start": 0.0,
-          "end": 0.427
+          "end": 0.443
         },
         {
           "sentence": "remaining-chapter-039-p0013-s2",
           "word": 1,
-          "start": 0.427,
-          "end": 0.853
+          "start": 0.443,
+          "end": 0.886
         },
         {
           "sentence": "remaining-chapter-039-p0013-s2",
           "word": 2,
-          "start": 0.853,
-          "end": 1.195
+          "start": 0.886,
+          "end": 1.241
         },
         {
           "sentence": "remaining-chapter-039-p0013-s2",
           "word": 3,
-          "start": 1.195,
-          "end": 1.365
+          "start": 1.241,
+          "end": 1.418
         },
         {
           "sentence": "remaining-chapter-039-p0013-s2",
           "word": 4,
-          "start": 1.365,
-          "end": 1.707
+          "start": 1.418,
+          "end": 1.772
         },
         {
           "sentence": "remaining-chapter-039-p0013-s2",
           "word": 5,
-          "start": 1.707,
+          "start": 1.772,
           "end": 2.304
         }
       ]
@@ -2505,102 +2517,108 @@
           "sentence": "remaining-chapter-039-p0013-s3",
           "word": 0,
           "start": 0.0,
-          "end": 0.239
+          "end": 0.246
         },
         {
           "sentence": "remaining-chapter-039-p0013-s3",
           "word": 1,
-          "start": 0.239,
-          "end": 0.319
+          "start": 0.246,
+          "end": 0.328
         },
         {
           "sentence": "remaining-chapter-039-p0013-s3",
           "word": 2,
-          "start": 0.319,
-          "end": 0.637
+          "start": 0.328,
+          "end": 0.656
         },
         {
           "sentence": "remaining-chapter-039-p0013-s3",
           "word": 3,
-          "start": 0.637,
-          "end": 0.717
+          "start": 0.656,
+          "end": 0.737
         },
         {
           "sentence": "remaining-chapter-039-p0013-s3",
           "word": 4,
-          "start": 0.717,
-          "end": 1.275
+          "start": 0.737,
+          "end": 1.311
         },
         {
           "sentence": "remaining-chapter-039-p0013-s3",
           "word": 5,
-          "start": 1.275,
-          "end": 1.434
+          "start": 1.311,
+          "end": 1.475
         },
         {
           "sentence": "remaining-chapter-039-p0013-s3",
           "word": 6,
-          "start": 1.434,
-          "end": 2.31
+          "start": 1.475,
+          "end": 2.376
         },
         {
           "sentence": "remaining-chapter-039-p0013-s3",
           "word": 7,
-          "start": 2.31,
-          "end": 2.47
+          "start": 2.376,
+          "end": 2.54
         },
         {
           "sentence": "remaining-chapter-039-p0013-s3",
           "word": 8,
-          "start": 2.47,
-          "end": 2.629
+          "start": 2.54,
+          "end": 2.704
         },
         {
           "sentence": "remaining-chapter-039-p0013-s3",
           "word": 9,
-          "start": 2.629,
-          "end": 3.426
+          "start": 2.704,
+          "end": 3.114
         },
         {
           "sentence": "remaining-chapter-039-p0013-s3",
           "word": 10,
-          "start": 3.426,
-          "end": 3.505
+          "start": 3.114,
+          "end": 3.442
         },
         {
           "sentence": "remaining-chapter-039-p0013-s3",
           "word": 11,
-          "start": 3.505,
-          "end": 3.904
+          "start": 3.442,
+          "end": 3.524
         },
         {
           "sentence": "remaining-chapter-039-p0013-s3",
           "word": 12,
-          "start": 3.904,
-          "end": 4.461
+          "start": 3.524,
+          "end": 3.933
         },
         {
           "sentence": "remaining-chapter-039-p0013-s3",
           "word": 13,
-          "start": 4.461,
-          "end": 4.7
+          "start": 3.933,
+          "end": 4.507
         },
         {
           "sentence": "remaining-chapter-039-p0013-s3",
           "word": 14,
-          "start": 4.7,
-          "end": 5.019
+          "start": 4.507,
+          "end": 4.753
         },
         {
           "sentence": "remaining-chapter-039-p0013-s3",
           "word": 15,
-          "start": 5.019,
-          "end": 5.497
+          "start": 4.753,
+          "end": 5.08
         },
         {
           "sentence": "remaining-chapter-039-p0013-s3",
           "word": 16,
-          "start": 5.497,
+          "start": 5.08,
+          "end": 5.572
+        },
+        {
+          "sentence": "remaining-chapter-039-p0013-s3",
+          "word": 17,
+          "start": 5.572,
           "end": 5.736
         }
       ]
@@ -2640,114 +2658,120 @@
           "sentence": "remaining-chapter-039-p0013-s4",
           "word": 0,
           "start": 0.0,
-          "end": 0.075
+          "end": 0.079
         },
         {
           "sentence": "remaining-chapter-039-p0013-s4",
           "word": 1,
-          "start": 0.075,
-          "end": 0.674
+          "start": 0.079,
+          "end": 0.708
         },
         {
           "sentence": "remaining-chapter-039-p0013-s4",
           "word": 2,
-          "start": 0.674,
-          "end": 0.899
+          "start": 0.708,
+          "end": 0.944
         },
         {
           "sentence": "remaining-chapter-039-p0013-s4",
           "word": 3,
-          "start": 0.899,
-          "end": 1.423
+          "start": 0.944,
+          "end": 1.495
         },
         {
           "sentence": "remaining-chapter-039-p0013-s4",
           "word": 4,
-          "start": 1.423,
-          "end": 1.573
+          "start": 1.495,
+          "end": 1.652
         },
         {
           "sentence": "remaining-chapter-039-p0013-s4",
           "word": 5,
-          "start": 1.573,
-          "end": 1.947
+          "start": 1.652,
+          "end": 1.81
         },
         {
           "sentence": "remaining-chapter-039-p0013-s4",
           "word": 6,
-          "start": 1.947,
-          "end": 2.172
+          "start": 1.81,
+          "end": 1.967
         },
         {
           "sentence": "remaining-chapter-039-p0013-s4",
           "word": 7,
-          "start": 2.172,
-          "end": 2.471
+          "start": 1.967,
+          "end": 2.203
         },
         {
           "sentence": "remaining-chapter-039-p0013-s4",
           "word": 8,
-          "start": 2.471,
-          "end": 2.546
+          "start": 2.203,
+          "end": 2.518
         },
         {
           "sentence": "remaining-chapter-039-p0013-s4",
           "word": 9,
-          "start": 2.546,
-          "end": 2.921
+          "start": 2.518,
+          "end": 2.597
         },
         {
           "sentence": "remaining-chapter-039-p0013-s4",
           "word": 10,
-          "start": 2.921,
-          "end": 2.996
+          "start": 2.597,
+          "end": 2.99
         },
         {
           "sentence": "remaining-chapter-039-p0013-s4",
           "word": 11,
-          "start": 2.996,
-          "end": 3.52
+          "start": 2.99,
+          "end": 3.069
         },
         {
           "sentence": "remaining-chapter-039-p0013-s4",
           "word": 12,
-          "start": 3.52,
-          "end": 3.894
+          "start": 3.069,
+          "end": 3.541
         },
         {
           "sentence": "remaining-chapter-039-p0013-s4",
           "word": 13,
-          "start": 3.894,
-          "end": 4.119
+          "start": 3.541,
+          "end": 3.934
         },
         {
           "sentence": "remaining-chapter-039-p0013-s4",
           "word": 14,
-          "start": 4.119,
-          "end": 4.419
+          "start": 3.934,
+          "end": 4.17
         },
         {
           "sentence": "remaining-chapter-039-p0013-s4",
           "word": 15,
-          "start": 4.419,
-          "end": 4.868
+          "start": 4.17,
+          "end": 4.485
         },
         {
           "sentence": "remaining-chapter-039-p0013-s4",
           "word": 16,
-          "start": 4.868,
-          "end": 5.168
+          "start": 4.485,
+          "end": 4.957
         },
         {
           "sentence": "remaining-chapter-039-p0013-s4",
           "word": 17,
-          "start": 5.168,
-          "end": 5.842
+          "start": 4.957,
+          "end": 5.193
         },
         {
           "sentence": "remaining-chapter-039-p0013-s4",
           "word": 18,
-          "start": 5.842,
+          "start": 5.193,
+          "end": 5.901
+        },
+        {
+          "sentence": "remaining-chapter-039-p0013-s4",
+          "word": 19,
+          "start": 5.901,
           "end": 6.216
         }
       ]
@@ -2780,84 +2804,84 @@
           "sentence": "remaining-chapter-039-p0014-s1",
           "word": 0,
           "start": 0.0,
-          "end": 0.086
+          "end": 0.091
         },
         {
           "sentence": "remaining-chapter-039-p0014-s1",
           "word": 1,
-          "start": 0.086,
-          "end": 0.431
+          "start": 0.091,
+          "end": 0.454
         },
         {
           "sentence": "remaining-chapter-039-p0014-s1",
           "word": 2,
-          "start": 0.431,
-          "end": 0.69
+          "start": 0.454,
+          "end": 0.727
         },
         {
           "sentence": "remaining-chapter-039-p0014-s1",
           "word": 3,
-          "start": 0.69,
-          "end": 1.035
+          "start": 0.727,
+          "end": 1.09
         },
         {
           "sentence": "remaining-chapter-039-p0014-s1",
           "word": 4,
-          "start": 1.035,
-          "end": 1.207
+          "start": 1.09,
+          "end": 1.272
         },
         {
           "sentence": "remaining-chapter-039-p0014-s1",
           "word": 5,
-          "start": 1.207,
-          "end": 1.466
+          "start": 1.272,
+          "end": 1.545
         },
         {
           "sentence": "remaining-chapter-039-p0014-s1",
           "word": 6,
-          "start": 1.466,
-          "end": 1.983
+          "start": 1.545,
+          "end": 1.999
         },
         {
           "sentence": "remaining-chapter-039-p0014-s1",
           "word": 7,
-          "start": 1.983,
-          "end": 2.415
+          "start": 1.999,
+          "end": 2.453
         },
         {
           "sentence": "remaining-chapter-039-p0014-s1",
           "word": 8,
-          "start": 2.415,
-          "end": 2.76
+          "start": 2.453,
+          "end": 2.817
         },
         {
           "sentence": "remaining-chapter-039-p0014-s1",
           "word": 9,
-          "start": 2.76,
-          "end": 3.708
+          "start": 2.817,
+          "end": 3.725
         },
         {
           "sentence": "remaining-chapter-039-p0014-s1",
           "word": 10,
-          "start": 3.708,
-          "end": 4.226
+          "start": 3.725,
+          "end": 4.27
         },
         {
           "sentence": "remaining-chapter-039-p0014-s1",
           "word": 11,
-          "start": 4.226,
-          "end": 4.398
+          "start": 4.27,
+          "end": 4.452
         },
         {
           "sentence": "remaining-chapter-039-p0014-s1",
           "word": 12,
-          "start": 4.398,
-          "end": 4.571
+          "start": 4.452,
+          "end": 4.634
         },
         {
           "sentence": "remaining-chapter-039-p0014-s1",
           "word": 13,
-          "start": 4.571,
+          "start": 4.634,
           "end": 5.088
         }
       ]
@@ -2890,18 +2914,18 @@
           "sentence": "remaining-chapter-039-p0014-s2",
           "word": 0,
           "start": 0.0,
-          "end": 0.507
+          "end": 0.57
         },
         {
           "sentence": "remaining-chapter-039-p0014-s2",
           "word": 1,
-          "start": 0.507,
-          "end": 1.115
+          "start": 0.57,
+          "end": 1.14
         },
         {
           "sentence": "remaining-chapter-039-p0014-s2",
           "word": 2,
-          "start": 1.115,
+          "start": 1.14,
           "end": 1.824
         }
       ]
@@ -2934,42 +2958,42 @@
           "sentence": "remaining-chapter-039-p0015-s1",
           "word": 0,
           "start": 0.0,
-          "end": 0.159
+          "end": 0.087
         },
         {
           "sentence": "remaining-chapter-039-p0015-s1",
           "word": 1,
-          "start": 0.159,
-          "end": 0.397
+          "start": 0.087,
+          "end": 0.346
         },
         {
           "sentence": "remaining-chapter-039-p0015-s1",
           "word": 2,
-          "start": 0.397,
-          "end": 0.555
+          "start": 0.346,
+          "end": 0.519
         },
         {
           "sentence": "remaining-chapter-039-p0015-s1",
           "word": 3,
-          "start": 0.555,
-          "end": 1.031
+          "start": 0.519,
+          "end": 1.039
         },
         {
           "sentence": "remaining-chapter-039-p0015-s1",
           "word": 4,
-          "start": 1.031,
-          "end": 1.19
+          "start": 1.039,
+          "end": 1.212
         },
         {
           "sentence": "remaining-chapter-039-p0015-s1",
           "word": 5,
-          "start": 1.19,
-          "end": 1.983
+          "start": 1.212,
+          "end": 2.077
         },
         {
           "sentence": "remaining-chapter-039-p0015-s1",
           "word": 6,
-          "start": 1.983,
+          "start": 2.077,
           "end": 2.856
         }
       ]
@@ -3002,24 +3026,24 @@
           "sentence": "remaining-chapter-039-p0015-s1",
           "word": 7,
           "start": 0.0,
-          "end": 0.301
+          "end": 0.331
         },
         {
           "sentence": "remaining-chapter-039-p0015-s1",
           "word": 8,
-          "start": 0.301,
-          "end": 0.803
+          "start": 0.331,
+          "end": 0.773
         },
         {
           "sentence": "remaining-chapter-039-p0015-s1",
           "word": 9,
-          "start": 0.803,
-          "end": 1.305
+          "start": 0.773,
+          "end": 1.325
         },
         {
           "sentence": "remaining-chapter-039-p0015-s1",
           "word": 10,
-          "start": 1.305,
+          "start": 1.325,
           "end": 2.208
         }
       ]
@@ -3052,30 +3076,30 @@
           "sentence": "remaining-chapter-039-p0015-s2",
           "word": 0,
           "start": 0.0,
-          "end": 0.384
+          "end": 0.324
         },
         {
           "sentence": "remaining-chapter-039-p0015-s2",
           "word": 1,
-          "start": 0.384,
-          "end": 0.576
+          "start": 0.324,
+          "end": 0.54
         },
         {
           "sentence": "remaining-chapter-039-p0015-s2",
           "word": 2,
-          "start": 0.576,
-          "end": 1.152
+          "start": 0.54,
+          "end": 1.188
         },
         {
           "sentence": "remaining-chapter-039-p0015-s2",
           "word": 3,
-          "start": 1.152,
-          "end": 1.248
+          "start": 1.188,
+          "end": 1.296
         },
         {
           "sentence": "remaining-chapter-039-p0015-s2",
           "word": 4,
-          "start": 1.248,
+          "start": 1.296,
           "end": 1.728
         }
       ]
@@ -3108,24 +3132,24 @@
           "sentence": "remaining-chapter-039-p0015-s3",
           "word": 0,
           "start": 0.0,
-          "end": 0.118
+          "end": 0.142
         },
         {
           "sentence": "remaining-chapter-039-p0015-s3",
           "word": 1,
-          "start": 0.118,
-          "end": 0.59
-        },
-        {
-          "sentence": "remaining-chapter-039-p0015-s3",
-          "word": 2,
-          "start": 0.59,
+          "start": 0.142,
           "end": 0.708
         },
         {
           "sentence": "remaining-chapter-039-p0015-s3",
-          "word": 3,
+          "word": 2,
           "start": 0.708,
+          "end": 0.85
+        },
+        {
+          "sentence": "remaining-chapter-039-p0015-s3",
+          "word": 3,
+          "start": 0.85,
           "end": 1.416
         }
       ]
@@ -3158,30 +3182,30 @@
           "sentence": "remaining-chapter-039-p0016-s1",
           "word": 0,
           "start": 0.0,
-          "end": 0.379
+          "end": 0.316
         },
         {
           "sentence": "remaining-chapter-039-p0016-s1",
           "word": 1,
-          "start": 0.379,
+          "start": 0.316,
           "end": 0.948
         },
         {
           "sentence": "remaining-chapter-039-p0016-s1",
           "word": 2,
           "start": 0.948,
-          "end": 1.232
+          "end": 1.264
         },
         {
           "sentence": "remaining-chapter-039-p0016-s1",
           "word": 3,
-          "start": 1.232,
-          "end": 1.612
+          "start": 1.264,
+          "end": 1.685
         },
         {
           "sentence": "remaining-chapter-039-p0016-s1",
           "word": 4,
-          "start": 1.612,
+          "start": 1.685,
           "end": 1.896
         }
       ]
@@ -3214,36 +3238,36 @@
           "sentence": "remaining-chapter-039-p0016-s2",
           "word": 0,
           "start": 0.0,
-          "end": 0.219
+          "end": 0.237
         },
         {
           "sentence": "remaining-chapter-039-p0016-s2",
           "word": 1,
-          "start": 0.219,
-          "end": 0.656
+          "start": 0.237,
+          "end": 0.711
         },
         {
           "sentence": "remaining-chapter-039-p0016-s2",
           "word": 2,
-          "start": 0.656,
-          "end": 0.875
+          "start": 0.711,
+          "end": 0.948
         },
         {
           "sentence": "remaining-chapter-039-p0016-s2",
           "word": 3,
-          "start": 0.875,
-          "end": 1.24
+          "start": 0.948,
+          "end": 1.343
         },
         {
           "sentence": "remaining-chapter-039-p0016-s2",
           "word": 4,
-          "start": 1.24,
-          "end": 1.458
+          "start": 1.343,
+          "end": 1.58
         },
         {
           "sentence": "remaining-chapter-039-p0016-s2",
           "word": 5,
-          "start": 1.458,
+          "start": 1.58,
           "end": 1.896
         }
       ]
@@ -3276,48 +3300,48 @@
           "sentence": "remaining-chapter-039-p0016-s2",
           "word": 6,
           "start": 0.0,
-          "end": 0.398
+          "end": 0.422
         },
         {
           "sentence": "remaining-chapter-039-p0016-s2",
           "word": 7,
-          "start": 0.398,
-          "end": 0.477
+          "start": 0.422,
+          "end": 0.506
         },
         {
           "sentence": "remaining-chapter-039-p0016-s2",
           "word": 8,
-          "start": 0.477,
-          "end": 0.875
+          "start": 0.506,
+          "end": 0.928
         },
         {
           "sentence": "remaining-chapter-039-p0016-s2",
           "word": 9,
-          "start": 0.875,
-          "end": 1.193
+          "start": 0.928,
+          "end": 1.265
         },
         {
           "sentence": "remaining-chapter-039-p0016-s2",
           "word": 10,
-          "start": 1.193,
-          "end": 1.591
+          "start": 1.265,
+          "end": 1.687
         },
         {
           "sentence": "remaining-chapter-039-p0016-s2",
           "word": 11,
-          "start": 1.591,
-          "end": 1.909
+          "start": 1.687,
+          "end": 1.94
         },
         {
           "sentence": "remaining-chapter-039-p0016-s2",
           "word": 12,
-          "start": 1.909,
-          "end": 2.466
+          "start": 1.94,
+          "end": 2.531
         },
         {
           "sentence": "remaining-chapter-039-p0016-s2",
           "word": 13,
-          "start": 2.466,
+          "start": 2.531,
           "end": 2.784
         }
       ]
@@ -3350,42 +3374,42 @@
           "sentence": "remaining-chapter-039-p0016-s3",
           "word": 0,
           "start": 0.0,
-          "end": 0.059
+          "end": 0.061
         },
         {
           "sentence": "remaining-chapter-039-p0016-s3",
           "word": 1,
-          "start": 0.059,
-          "end": 0.353
+          "start": 0.061,
+          "end": 0.365
         },
         {
           "sentence": "remaining-chapter-039-p0016-s3",
           "word": 2,
-          "start": 0.353,
-          "end": 0.588
+          "start": 0.365,
+          "end": 0.608
         },
         {
           "sentence": "remaining-chapter-039-p0016-s3",
           "word": 3,
-          "start": 0.588,
-          "end": 0.941
+          "start": 0.608,
+          "end": 0.973
         },
         {
           "sentence": "remaining-chapter-039-p0016-s3",
           "word": 4,
-          "start": 0.941,
-          "end": 1.118
+          "start": 0.973,
+          "end": 1.155
         },
         {
           "sentence": "remaining-chapter-039-p0016-s3",
           "word": 5,
-          "start": 1.118,
-          "end": 1.589
+          "start": 1.155,
+          "end": 1.642
         },
         {
           "sentence": "remaining-chapter-039-p0016-s3",
           "word": 6,
-          "start": 1.589,
+          "start": 1.642,
           "end": 1.824
         }
       ]
@@ -3431,96 +3455,102 @@
           "sentence": "remaining-chapter-039-p0017-s1",
           "word": 0,
           "start": 0.0,
-          "end": 0.389
+          "end": 0.41
         },
         {
           "sentence": "remaining-chapter-039-p0017-s1",
           "word": 1,
-          "start": 0.389,
-          "end": 0.778
+          "start": 0.41,
+          "end": 0.717
         },
         {
           "sentence": "remaining-chapter-039-p0017-s1",
           "word": 2,
-          "start": 0.778,
-          "end": 0.972
+          "start": 0.717,
+          "end": 0.922
         },
         {
           "sentence": "remaining-chapter-039-p0017-s1",
           "word": 3,
-          "start": 0.972,
-          "end": 1.75
+          "start": 0.922,
+          "end": 1.742
         },
         {
           "sentence": "remaining-chapter-039-p0017-s1",
           "word": 4,
-          "start": 1.75,
-          "end": 2.431
+          "start": 1.742,
+          "end": 2.357
         },
         {
           "sentence": "remaining-chapter-039-p0017-s1",
           "word": 5,
-          "start": 2.431,
-          "end": 2.625
+          "start": 2.357,
+          "end": 2.562
         },
         {
           "sentence": "remaining-chapter-039-p0017-s1",
           "word": 6,
-          "start": 2.625,
-          "end": 3.209
+          "start": 2.562,
+          "end": 3.177
         },
         {
           "sentence": "remaining-chapter-039-p0017-s1",
           "word": 7,
-          "start": 3.209,
-          "end": 3.598
+          "start": 3.177,
+          "end": 3.587
         },
         {
           "sentence": "remaining-chapter-039-p0017-s1",
           "word": 8,
-          "start": 3.598,
-          "end": 3.889
+          "start": 3.587,
+          "end": 3.894
         },
         {
           "sentence": "remaining-chapter-039-p0017-s1",
           "word": 9,
-          "start": 3.889,
-          "end": 4.375
+          "start": 3.894,
+          "end": 4.407
         },
         {
           "sentence": "remaining-chapter-039-p0017-s1",
           "word": 10,
-          "start": 4.375,
-          "end": 4.862
+          "start": 4.407,
+          "end": 4.919
         },
         {
           "sentence": "remaining-chapter-039-p0017-s1",
           "word": 11,
-          "start": 4.862,
-          "end": 5.153
+          "start": 4.919,
+          "end": 5.227
         },
         {
           "sentence": "remaining-chapter-039-p0017-s1",
           "word": 12,
-          "start": 5.153,
-          "end": 5.834
+          "start": 5.227,
+          "end": 5.944
         },
         {
           "sentence": "remaining-chapter-039-p0017-s1",
           "word": 13,
-          "start": 5.834,
-          "end": 7.001
+          "start": 5.944,
+          "end": 6.457
         },
         {
           "sentence": "remaining-chapter-039-p0017-s1",
           "word": 14,
-          "start": 7.001,
-          "end": 7.195
+          "start": 6.457,
+          "end": 7.072
         },
         {
           "sentence": "remaining-chapter-039-p0017-s1",
           "word": 15,
-          "start": 7.195,
+          "start": 7.072,
+          "end": 7.277
+        },
+        {
+          "sentence": "remaining-chapter-039-p0017-s1",
+          "word": 16,
+          "start": 7.277,
           "end": 7.584
         }
       ]
@@ -3553,42 +3583,42 @@
           "sentence": "remaining-chapter-039-p0017-s2",
           "word": 0,
           "start": 0.0,
-          "end": 0.454
+          "end": 0.505
         },
         {
           "sentence": "remaining-chapter-039-p0017-s2",
           "word": 1,
-          "start": 0.454,
+          "start": 0.505,
           "end": 1.136
         },
         {
           "sentence": "remaining-chapter-039-p0017-s2",
           "word": 2,
           "start": 1.136,
-          "end": 1.25
+          "end": 1.262
         },
         {
           "sentence": "remaining-chapter-039-p0017-s2",
           "word": 3,
-          "start": 1.25,
-          "end": 2.158
+          "start": 1.262,
+          "end": 2.146
         },
         {
           "sentence": "remaining-chapter-039-p0017-s2",
           "word": 4,
-          "start": 2.158,
-          "end": 2.613
+          "start": 2.146,
+          "end": 2.651
         },
         {
           "sentence": "remaining-chapter-039-p0017-s2",
           "word": 5,
-          "start": 2.613,
-          "end": 2.726
+          "start": 2.651,
+          "end": 2.777
         },
         {
           "sentence": "remaining-chapter-039-p0017-s2",
           "word": 6,
-          "start": 2.726,
+          "start": 2.777,
           "end": 3.408
         }
       ]
@@ -3621,30 +3651,30 @@
           "sentence": "remaining-chapter-039-p0017-s3",
           "word": 0,
           "start": 0.0,
-          "end": 0.173
+          "end": 0.096
         },
         {
           "sentence": "remaining-chapter-039-p0017-s3",
           "word": 1,
-          "start": 0.173,
-          "end": 0.691
+          "start": 0.096,
+          "end": 0.672
         },
         {
           "sentence": "remaining-chapter-039-p0017-s3",
           "word": 2,
-          "start": 0.691,
-          "end": 1.037
+          "start": 0.672,
+          "end": 1.056
         },
         {
           "sentence": "remaining-chapter-039-p0017-s3",
           "word": 3,
-          "start": 1.037,
-          "end": 1.21
+          "start": 1.056,
+          "end": 1.248
         },
         {
           "sentence": "remaining-chapter-039-p0017-s3",
           "word": 4,
-          "start": 1.21,
+          "start": 1.248,
           "end": 1.728
         }
       ]
@@ -3670,69 +3700,73 @@
       "offset": 147.48,
       "timing_coverage": 1.0,
       "sentences": [
-        "remaining-chapter-039-p0017-s4",
-        "remaining-chapter-039-p0018-s1",
-        "remaining-chapter-039-p0018-s2"
+        "remaining-chapter-039-p0017-s4"
       ],
       "words": [
         {
           "sentence": "remaining-chapter-039-p0017-s4",
           "word": 0,
           "start": 0.0,
-          "end": 0.438
+          "end": 0.38
         },
         {
           "sentence": "remaining-chapter-039-p0017-s4",
           "word": 1,
-          "start": 0.438,
-          "end": 0.613
+          "start": 0.38,
+          "end": 0.57
         },
         {
           "sentence": "remaining-chapter-039-p0017-s4",
           "word": 2,
-          "start": 0.613,
-          "end": 0.7
+          "start": 0.57,
+          "end": 0.665
         },
         {
           "sentence": "remaining-chapter-039-p0017-s4",
           "word": 3,
-          "start": 0.7,
-          "end": 1.05
+          "start": 0.665,
+          "end": 1.045
         },
         {
           "sentence": "remaining-chapter-039-p0017-s4",
           "word": 4,
-          "start": 1.05,
-          "end": 1.313
+          "start": 1.045,
+          "end": 1.33
         },
         {
           "sentence": "remaining-chapter-039-p0017-s4",
           "word": 5,
-          "start": 1.313,
-          "end": 1.576
+          "start": 1.33,
+          "end": 1.615
         },
         {
           "sentence": "remaining-chapter-039-p0017-s4",
           "word": 6,
-          "start": 1.576,
-          "end": 2.013
+          "start": 1.615,
+          "end": 2.09
         },
         {
           "sentence": "remaining-chapter-039-p0017-s4",
           "word": 7,
-          "start": 2.013,
-          "end": 3.064
+          "start": 2.09,
+          "end": 2.374
         },
         {
-          "sentence": "remaining-chapter-039-p0018-s1",
-          "word": 0,
-          "start": 3.064,
-          "end": 3.764
+          "sentence": "remaining-chapter-039-p0017-s4",
+          "word": 8,
+          "start": 2.374,
+          "end": 3.039
         },
         {
-          "sentence": "remaining-chapter-039-p0018-s2",
-          "word": 0,
-          "start": 3.764,
+          "sentence": "remaining-chapter-039-p0017-s4",
+          "word": 9,
+          "start": 3.039,
+          "end": 3.609
+        },
+        {
+          "sentence": "remaining-chapter-039-p0017-s4",
+          "word": 10,
+          "start": 3.609,
           "end": 4.464
         }
       ]
@@ -3758,13 +3792,37 @@
       "offset": 151.944,
       "timing_coverage": 1.0,
       "sentences": [
-        "remaining-chapter-039-p0018-s2"
+        "remaining-chapter-039-p0017-s5"
       ],
       "words": [
         {
-          "sentence": "remaining-chapter-039-p0018-s2",
-          "word": 3,
+          "sentence": "remaining-chapter-039-p0017-s5",
+          "word": 0,
           "start": 0.0,
+          "end": 0.342
+        },
+        {
+          "sentence": "remaining-chapter-039-p0017-s5",
+          "word": 1,
+          "start": 0.342,
+          "end": 1.025
+        },
+        {
+          "sentence": "remaining-chapter-039-p0017-s5",
+          "word": 2,
+          "start": 1.025,
+          "end": 1.196
+        },
+        {
+          "sentence": "remaining-chapter-039-p0017-s5",
+          "word": 3,
+          "start": 1.196,
+          "end": 1.538
+        },
+        {
+          "sentence": "remaining-chapter-039-p0017-s5",
+          "word": 4,
+          "start": 1.538,
           "end": 2.136
         }
       ]
@@ -3790,13 +3848,37 @@
       "offset": 154.08,
       "timing_coverage": 1.0,
       "sentences": [
-        "remaining-chapter-039-p0019-s1"
+        "remaining-chapter-039-p0018-s1"
       ],
       "words": [
         {
-          "sentence": "remaining-chapter-039-p0019-s1",
-          "word": 5,
+          "sentence": "remaining-chapter-039-p0018-s1",
+          "word": 0,
           "start": 0.0,
+          "end": 0.572
+        },
+        {
+          "sentence": "remaining-chapter-039-p0018-s1",
+          "word": 1,
+          "start": 0.572,
+          "end": 0.981
+        },
+        {
+          "sentence": "remaining-chapter-039-p0018-s1",
+          "word": 2,
+          "start": 0.981,
+          "end": 1.472
+        },
+        {
+          "sentence": "remaining-chapter-039-p0018-s1",
+          "word": 3,
+          "start": 1.472,
+          "end": 1.636
+        },
+        {
+          "sentence": "remaining-chapter-039-p0018-s1",
+          "word": 4,
+          "start": 1.636,
           "end": 2.208
         }
       ]
@@ -3822,20 +3904,19 @@
       "offset": 156.288,
       "timing_coverage": 1.0,
       "sentences": [
-        "remaining-chapter-039-p0019-s1",
-        "remaining-chapter-039-p0020-s2"
+        "remaining-chapter-039-p0018-s1"
       ],
       "words": [
         {
-          "sentence": "remaining-chapter-039-p0019-s1",
-          "word": 10,
+          "sentence": "remaining-chapter-039-p0018-s1",
+          "word": 5,
           "start": 0.0,
-          "end": 0.504
+          "end": 0.252
         },
         {
-          "sentence": "remaining-chapter-039-p0020-s2",
-          "word": 4,
-          "start": 0.504,
+          "sentence": "remaining-chapter-039-p0018-s1",
+          "word": 6,
+          "start": 0.252,
           "end": 1.008
         }
       ]
@@ -3861,19 +3942,37 @@
       "offset": 157.296,
       "timing_coverage": 1.0,
       "sentences": [
-        "remaining-chapter-039-p0020-s3"
+        "remaining-chapter-039-p0018-s2"
       ],
       "words": [
         {
-          "sentence": "remaining-chapter-039-p0020-s3",
-          "word": 7,
+          "sentence": "remaining-chapter-039-p0018-s2",
+          "word": 0,
           "start": 0.0,
-          "end": 0.608
+          "end": 0.638
         },
         {
-          "sentence": "remaining-chapter-039-p0020-s3",
-          "word": 11,
-          "start": 0.608,
+          "sentence": "remaining-chapter-039-p0018-s2",
+          "word": 1,
+          "start": 0.638,
+          "end": 1.094
+        },
+        {
+          "sentence": "remaining-chapter-039-p0018-s2",
+          "word": 2,
+          "start": 1.094,
+          "end": 1.277
+        },
+        {
+          "sentence": "remaining-chapter-039-p0018-s2",
+          "word": 3,
+          "start": 1.277,
+          "end": 1.459
+        },
+        {
+          "sentence": "remaining-chapter-039-p0018-s2",
+          "word": 4,
+          "start": 1.459,
           "end": 1.824
         }
       ]
@@ -3906,19 +4005,109 @@
       "offset": 159.12,
       "timing_coverage": 1.0,
       "sentences": [
-        "remaining-chapter-039-p0020-s4"
+        "remaining-chapter-039-p0019-s1"
       ],
       "words": [
         {
-          "sentence": "remaining-chapter-039-p0020-s4",
-          "word": 8,
+          "sentence": "remaining-chapter-039-p0019-s1",
+          "word": 0,
           "start": 0.0,
-          "end": 2.868
+          "end": 0.393
         },
         {
-          "sentence": "remaining-chapter-039-p0020-s4",
+          "sentence": "remaining-chapter-039-p0019-s1",
+          "word": 1,
+          "start": 0.393,
+          "end": 0.707
+        },
+        {
+          "sentence": "remaining-chapter-039-p0019-s1",
+          "word": 2,
+          "start": 0.707,
+          "end": 1.1
+        },
+        {
+          "sentence": "remaining-chapter-039-p0019-s1",
+          "word": 3,
+          "start": 1.1,
+          "end": 1.257
+        },
+        {
+          "sentence": "remaining-chapter-039-p0019-s1",
+          "word": 4,
+          "start": 1.257,
+          "end": 1.572
+        },
+        {
+          "sentence": "remaining-chapter-039-p0019-s1",
+          "word": 5,
+          "start": 1.572,
+          "end": 2.122
+        },
+        {
+          "sentence": "remaining-chapter-039-p0019-s1",
+          "word": 6,
+          "start": 2.122,
+          "end": 2.357
+        },
+        {
+          "sentence": "remaining-chapter-039-p0019-s1",
+          "word": 7,
+          "start": 2.357,
+          "end": 2.75
+        },
+        {
+          "sentence": "remaining-chapter-039-p0019-s1",
+          "word": 8,
+          "start": 2.75,
+          "end": 3.143
+        },
+        {
+          "sentence": "remaining-chapter-039-p0019-s1",
+          "word": 9,
+          "start": 3.143,
+          "end": 3.614
+        },
+        {
+          "sentence": "remaining-chapter-039-p0019-s1",
           "word": 10,
-          "start": 2.868,
+          "start": 3.614,
+          "end": 3.85
+        },
+        {
+          "sentence": "remaining-chapter-039-p0019-s1",
+          "word": 11,
+          "start": 3.85,
+          "end": 4.086
+        },
+        {
+          "sentence": "remaining-chapter-039-p0019-s1",
+          "word": 12,
+          "start": 4.086,
+          "end": 4.557
+        },
+        {
+          "sentence": "remaining-chapter-039-p0019-s1",
+          "word": 13,
+          "start": 4.557,
+          "end": 4.872
+        },
+        {
+          "sentence": "remaining-chapter-039-p0019-s1",
+          "word": 14,
+          "start": 4.872,
+          "end": 5.186
+        },
+        {
+          "sentence": "remaining-chapter-039-p0019-s1",
+          "word": 15,
+          "start": 5.186,
+          "end": 5.5
+        },
+        {
+          "sentence": "remaining-chapter-039-p0019-s1",
+          "word": 16,
+          "start": 5.5,
           "end": 5.736
         }
       ]
@@ -3944,18 +4133,30 @@
       "offset": 164.856,
       "timing_coverage": 1.0,
       "sentences": [
-        "remaining-chapter-039-p0020-s5"
+        "remaining-chapter-039-p0020-s1"
       ],
       "words": [
         {
-          "sentence": "remaining-chapter-039-p0020-s5",
-          "word": 1,
+          "sentence": "remaining-chapter-039-p0020-s1",
+          "word": 0,
           "start": 0.0,
+          "end": 0.084
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s1",
+          "word": 1,
+          "start": 0.084,
+          "end": 0.42
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s1",
+          "word": 2,
+          "start": 0.42,
           "end": 0.504
         },
         {
-          "sentence": "remaining-chapter-039-p0020-s5",
-          "word": 11,
+          "sentence": "remaining-chapter-039-p0020-s1",
+          "word": 3,
           "start": 0.504,
           "end": 1.008
         }
@@ -3982,13 +4183,55 @@
       "offset": 165.864,
       "timing_coverage": 1.0,
       "sentences": [
-        "remaining-chapter-039-p0020-s6"
+        "remaining-chapter-039-p0020-s2"
       ],
       "words": [
         {
-          "sentence": "remaining-chapter-039-p0020-s6",
-          "word": 5,
+          "sentence": "remaining-chapter-039-p0020-s2",
+          "word": 0,
           "start": 0.0,
+          "end": 0.34
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s2",
+          "word": 1,
+          "start": 0.34,
+          "end": 0.51
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s2",
+          "word": 2,
+          "start": 0.51,
+          "end": 0.849
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s2",
+          "word": 3,
+          "start": 0.849,
+          "end": 1.019
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s2",
+          "word": 4,
+          "start": 1.019,
+          "end": 1.274
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s2",
+          "word": 5,
+          "start": 1.274,
+          "end": 1.359
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s2",
+          "word": 6,
+          "start": 1.359,
+          "end": 1.783
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s2",
+          "word": 7,
+          "start": 1.783,
           "end": 2.208
         }
       ]
@@ -4014,19 +4257,109 @@
       "offset": 168.072,
       "timing_coverage": 1.0,
       "sentences": [
-        "remaining-chapter-039-p0020-s6"
+        "remaining-chapter-039-p0020-s3"
       ],
       "words": [
         {
-          "sentence": "remaining-chapter-039-p0020-s6",
-          "word": 8,
+          "sentence": "remaining-chapter-039-p0020-s3",
+          "word": 0,
           "start": 0.0,
-          "end": 1.752
+          "end": 0.089
         },
         {
-          "sentence": "remaining-chapter-039-p0020-s6",
+          "sentence": "remaining-chapter-039-p0020-s3",
+          "word": 1,
+          "start": 0.089,
+          "end": 0.356
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s3",
+          "word": 2,
+          "start": 0.356,
+          "end": 0.713
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s3",
+          "word": 3,
+          "start": 0.713,
+          "end": 1.158
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s3",
+          "word": 4,
+          "start": 1.158,
+          "end": 1.425
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s3",
+          "word": 5,
+          "start": 1.425,
+          "end": 1.693
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s3",
+          "word": 6,
+          "start": 1.693,
+          "end": 2.138
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s3",
+          "word": 7,
+          "start": 2.138,
+          "end": 2.316
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s3",
+          "word": 8,
+          "start": 2.316,
+          "end": 2.494
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s3",
+          "word": 9,
+          "start": 2.494,
+          "end": 2.762
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s3",
+          "word": 10,
+          "start": 2.762,
+          "end": 3.029
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s3",
           "word": 11,
-          "start": 1.752,
+          "start": 3.029,
+          "end": 3.385
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s3",
+          "word": 12,
+          "start": 3.385,
+          "end": 3.563
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s3",
+          "word": 13,
+          "start": 3.563,
+          "end": 3.831
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s3",
+          "word": 14,
+          "start": 3.831,
+          "end": 4.276
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s3",
+          "word": 15,
+          "start": 4.276,
+          "end": 4.632
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s3",
+          "word": 16,
+          "start": 4.632,
           "end": 5.256
         }
       ]
@@ -4052,40 +4385,97 @@
       "offset": 173.328,
       "timing_coverage": 1.0,
       "sentences": [
-        "remaining-chapter-039-p0021-s1",
-        "remaining-chapter-039-p0021-s2",
-        "remaining-chapter-039-p0021-s3",
-        "remaining-chapter-039-p0021-s4"
+        "remaining-chapter-039-p0020-s4"
       ],
       "words": [
         {
-          "sentence": "remaining-chapter-039-p0021-s1",
-          "word": 2,
-          "start": 0.0,
-          "end": 0.898
-        },
-        {
-          "sentence": "remaining-chapter-039-p0021-s2",
-          "word": 7,
-          "start": 0.898,
-          "end": 1.796
-        },
-        {
-          "sentence": "remaining-chapter-039-p0021-s3",
+          "sentence": "remaining-chapter-039-p0020-s4",
           "word": 0,
-          "start": 1.796,
-          "end": 2.095
+          "start": 0.0,
+          "end": 0.083
         },
         {
-          "sentence": "remaining-chapter-039-p0021-s3",
+          "sentence": "remaining-chapter-039-p0020-s4",
+          "word": 1,
+          "start": 0.083,
+          "end": 0.584
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s4",
+          "word": 2,
+          "start": 0.584,
+          "end": 1.251
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s4",
+          "word": 3,
+          "start": 1.251,
+          "end": 1.585
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s4",
           "word": 4,
-          "start": 2.095,
-          "end": 3.292
+          "start": 1.585,
+          "end": 1.835
         },
         {
-          "sentence": "remaining-chapter-039-p0021-s4",
+          "sentence": "remaining-chapter-039-p0020-s4",
+          "word": 5,
+          "start": 1.835,
+          "end": 2.252
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s4",
+          "word": 6,
+          "start": 2.252,
+          "end": 2.502
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s4",
           "word": 7,
-          "start": 3.292,
+          "start": 2.502,
+          "end": 2.836
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s4",
+          "word": 8,
+          "start": 2.836,
+          "end": 3.086
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s4",
+          "word": 9,
+          "start": 3.086,
+          "end": 3.336
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s4",
+          "word": 10,
+          "start": 3.336,
+          "end": 3.587
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s4",
+          "word": 11,
+          "start": 3.587,
+          "end": 4.087
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s4",
+          "word": 12,
+          "start": 4.087,
+          "end": 4.421
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s4",
+          "word": 13,
+          "start": 4.421,
+          "end": 4.588
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s4",
+          "word": 14,
+          "start": 4.588,
           "end": 5.088
         }
       ]
@@ -4111,32 +4501,115 @@
       "offset": 178.416,
       "timing_coverage": 1.0,
       "sentences": [
-        "remaining-chapter-039-p0021-s5",
-        "remaining-chapter-039-p0021-s8"
+        "remaining-chapter-039-p0020-s5"
       ],
       "words": [
         {
-          "sentence": "remaining-chapter-039-p0021-s5",
+          "sentence": "remaining-chapter-039-p0020-s5",
           "word": 0,
           "start": 0.0,
-          "end": 2.62
+          "end": 0.456
         },
         {
-          "sentence": "remaining-chapter-039-p0021-s5",
+          "sentence": "remaining-chapter-039-p0020-s5",
           "word": 1,
-          "start": 2.62,
-          "end": 3.144
+          "start": 0.456,
+          "end": 0.547
         },
         {
-          "sentence": "remaining-chapter-039-p0021-s5",
+          "sentence": "remaining-chapter-039-p0020-s5",
           "word": 2,
-          "start": 3.144,
-          "end": 4.716
+          "start": 0.547,
+          "end": 0.82
         },
         {
-          "sentence": "remaining-chapter-039-p0021-s8",
-          "word": 0,
-          "start": 4.716,
+          "sentence": "remaining-chapter-039-p0020-s5",
+          "word": 3,
+          "start": 0.82,
+          "end": 1.367
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s5",
+          "word": 4,
+          "start": 1.367,
+          "end": 1.64
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s5",
+          "word": 5,
+          "start": 1.64,
+          "end": 2.005
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s5",
+          "word": 6,
+          "start": 2.005,
+          "end": 2.278
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s5",
+          "word": 7,
+          "start": 2.278,
+          "end": 2.461
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s5",
+          "word": 8,
+          "start": 2.461,
+          "end": 2.734
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s5",
+          "word": 9,
+          "start": 2.734,
+          "end": 3.007
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s5",
+          "word": 10,
+          "start": 3.007,
+          "end": 3.372
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s5",
+          "word": 11,
+          "start": 3.372,
+          "end": 3.463
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s5",
+          "word": 12,
+          "start": 3.463,
+          "end": 4.01
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s5",
+          "word": 13,
+          "start": 4.01,
+          "end": 4.557
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s5",
+          "word": 14,
+          "start": 4.557,
+          "end": 5.286
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s5",
+          "word": 15,
+          "start": 5.286,
+          "end": 5.65
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s5",
+          "word": 16,
+          "start": 5.65,
+          "end": 5.923
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s5",
+          "word": 17,
+          "start": 5.923,
           "end": 6.288
         }
       ]
@@ -4162,27 +4635,103 @@
       "offset": 184.704,
       "timing_coverage": 1.0,
       "sentences": [
-        "remaining-chapter-039-p0022-s2",
-        "remaining-chapter-039-p0022-s4",
-        "remaining-chapter-039-p0023-s1"
+        "remaining-chapter-039-p0020-s6"
       ],
       "words": [
         {
-          "sentence": "remaining-chapter-039-p0022-s2",
-          "word": 2,
-          "start": 0.0,
-          "end": 3.072
-        },
-        {
-          "sentence": "remaining-chapter-039-p0022-s4",
-          "word": 1,
-          "start": 3.072,
-          "end": 3.84
-        },
-        {
-          "sentence": "remaining-chapter-039-p0023-s1",
+          "sentence": "remaining-chapter-039-p0020-s6",
           "word": 0,
-          "start": 3.84,
+          "start": 0.0,
+          "end": 0.09
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s6",
+          "word": 1,
+          "start": 0.09,
+          "end": 0.723
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s6",
+          "word": 2,
+          "start": 0.723,
+          "end": 0.813
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s6",
+          "word": 3,
+          "start": 0.813,
+          "end": 1.265
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s6",
+          "word": 4,
+          "start": 1.265,
+          "end": 1.446
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s6",
+          "word": 5,
+          "start": 1.446,
+          "end": 1.536
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s6",
+          "word": 6,
+          "start": 1.536,
+          "end": 1.897
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s6",
+          "word": 7,
+          "start": 1.897,
+          "end": 2.259
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s6",
+          "word": 8,
+          "start": 2.259,
+          "end": 2.349
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s6",
+          "word": 9,
+          "start": 2.349,
+          "end": 2.891
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s6",
+          "word": 10,
+          "start": 2.891,
+          "end": 3.253
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s6",
+          "word": 11,
+          "start": 3.253,
+          "end": 3.433
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s6",
+          "word": 12,
+          "start": 3.433,
+          "end": 3.614
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s6",
+          "word": 13,
+          "start": 3.614,
+          "end": 3.704
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s6",
+          "word": 14,
+          "start": 3.704,
+          "end": 3.976
+        },
+        {
+          "sentence": "remaining-chapter-039-p0020-s6",
+          "word": 15,
+          "start": 3.976,
           "end": 4.608
         }
       ]
@@ -4208,13 +4757,55 @@
       "offset": 189.312,
       "timing_coverage": 1.0,
       "sentences": [
-        "remaining-chapter-039-p0023-s1"
+        "remaining-chapter-039-p0021-s1"
       ],
       "words": [
         {
-          "sentence": "remaining-chapter-039-p0023-s1",
-          "word": 3,
+          "sentence": "remaining-chapter-039-p0021-s1",
+          "word": 0,
           "start": 0.0,
+          "end": 0.231
+        },
+        {
+          "sentence": "remaining-chapter-039-p0021-s1",
+          "word": 1,
+          "start": 0.231,
+          "end": 0.616
+        },
+        {
+          "sentence": "remaining-chapter-039-p0021-s1",
+          "word": 2,
+          "start": 0.616,
+          "end": 0.846
+        },
+        {
+          "sentence": "remaining-chapter-039-p0021-s1",
+          "word": 3,
+          "start": 0.846,
+          "end": 1.231
+        },
+        {
+          "sentence": "remaining-chapter-039-p0021-s1",
+          "word": 4,
+          "start": 1.231,
+          "end": 1.77
+        },
+        {
+          "sentence": "remaining-chapter-039-p0021-s1",
+          "word": 5,
+          "start": 1.77,
+          "end": 2.077
+        },
+        {
+          "sentence": "remaining-chapter-039-p0021-s1",
+          "word": 6,
+          "start": 2.077,
+          "end": 2.308
+        },
+        {
+          "sentence": "remaining-chapter-039-p0021-s1",
+          "word": 7,
+          "start": 2.308,
           "end": 2.616
         }
       ]
@@ -4247,13 +4838,43 @@
       "offset": 191.928,
       "timing_coverage": 1.0,
       "sentences": [
-        "remaining-chapter-039-p0023-s2"
+        "remaining-chapter-039-p0021-s2"
       ],
       "words": [
         {
-          "sentence": "remaining-chapter-039-p0023-s2",
-          "word": 7,
+          "sentence": "remaining-chapter-039-p0021-s2",
+          "word": 0,
           "start": 0.0,
+          "end": 0.357
+        },
+        {
+          "sentence": "remaining-chapter-039-p0021-s2",
+          "word": 1,
+          "start": 0.357,
+          "end": 0.714
+        },
+        {
+          "sentence": "remaining-chapter-039-p0021-s2",
+          "word": 2,
+          "start": 0.714,
+          "end": 1.309
+        },
+        {
+          "sentence": "remaining-chapter-039-p0021-s2",
+          "word": 3,
+          "start": 1.309,
+          "end": 1.785
+        },
+        {
+          "sentence": "remaining-chapter-039-p0021-s2",
+          "word": 4,
+          "start": 1.785,
+          "end": 2.142
+        },
+        {
+          "sentence": "remaining-chapter-039-p0021-s2",
+          "word": 5,
+          "start": 2.142,
           "end": 2.856
         }
       ]
@@ -4279,62 +4900,55 @@
       "offset": 194.784,
       "timing_coverage": 1.0,
       "sentences": [
-        "remaining-chapter-039-p0023-s2",
-        "remaining-chapter-039-p0023-s3"
+        "remaining-chapter-039-p0021-s3"
       ],
       "words": [
         {
-          "sentence": "remaining-chapter-039-p0023-s2",
-          "word": 8,
-          "start": 0.0,
-          "end": 0.272
-        },
-        {
-          "sentence": "remaining-chapter-039-p0023-s2",
-          "word": 9,
-          "start": 0.272,
-          "end": 0.543
-        },
-        {
-          "sentence": "remaining-chapter-039-p0023-s3",
+          "sentence": "remaining-chapter-039-p0021-s3",
           "word": 0,
-          "start": 0.543,
-          "end": 0.815
+          "start": 0.0,
+          "end": 0.066
         },
         {
-          "sentence": "remaining-chapter-039-p0023-s3",
+          "sentence": "remaining-chapter-039-p0021-s3",
           "word": 1,
-          "start": 0.815,
-          "end": 1.018
+          "start": 0.066,
+          "end": 0.66
         },
         {
-          "sentence": "remaining-chapter-039-p0023-s3",
+          "sentence": "remaining-chapter-039-p0021-s3",
           "word": 2,
-          "start": 1.018,
-          "end": 1.358
+          "start": 0.66,
+          "end": 0.924
         },
         {
-          "sentence": "remaining-chapter-039-p0023-s3",
+          "sentence": "remaining-chapter-039-p0021-s3",
           "word": 3,
-          "start": 1.358,
-          "end": 1.697
+          "start": 0.924,
+          "end": 1.122
         },
         {
-          "sentence": "remaining-chapter-039-p0023-s3",
+          "sentence": "remaining-chapter-039-p0021-s3",
           "word": 4,
-          "start": 1.697,
-          "end": 1.833
+          "start": 1.122,
+          "end": 1.386
         },
         {
-          "sentence": "remaining-chapter-039-p0023-s3",
+          "sentence": "remaining-chapter-039-p0021-s3",
           "word": 5,
-          "start": 1.833,
-          "end": 2.037
+          "start": 1.386,
+          "end": 2.046
         },
         {
-          "sentence": "remaining-chapter-039-p0023-s3",
+          "sentence": "remaining-chapter-039-p0021-s3",
           "word": 6,
-          "start": 2.037,
+          "start": 2.046,
+          "end": 2.178
+        },
+        {
+          "sentence": "remaining-chapter-039-p0021-s3",
+          "word": 7,
+          "start": 2.178,
           "end": 2.376
         }
       ]
@@ -4360,13 +4974,61 @@
       "offset": 197.16,
       "timing_coverage": 1.0,
       "sentences": [
-        "remaining-chapter-039-p0023-s3"
+        "remaining-chapter-039-p0021-s4"
       ],
       "words": [
         {
-          "sentence": "remaining-chapter-039-p0023-s3",
-          "word": 7,
+          "sentence": "remaining-chapter-039-p0021-s4",
+          "word": 0,
           "start": 0.0,
+          "end": 0.244
+        },
+        {
+          "sentence": "remaining-chapter-039-p0021-s4",
+          "word": 1,
+          "start": 0.244,
+          "end": 0.325
+        },
+        {
+          "sentence": "remaining-chapter-039-p0021-s4",
+          "word": 2,
+          "start": 0.325,
+          "end": 1.056
+        },
+        {
+          "sentence": "remaining-chapter-039-p0021-s4",
+          "word": 3,
+          "start": 1.056,
+          "end": 1.381
+        },
+        {
+          "sentence": "remaining-chapter-039-p0021-s4",
+          "word": 4,
+          "start": 1.381,
+          "end": 1.706
+        },
+        {
+          "sentence": "remaining-chapter-039-p0021-s4",
+          "word": 5,
+          "start": 1.706,
+          "end": 1.95
+        },
+        {
+          "sentence": "remaining-chapter-039-p0021-s4",
+          "word": 6,
+          "start": 1.95,
+          "end": 2.356
+        },
+        {
+          "sentence": "remaining-chapter-039-p0021-s4",
+          "word": 7,
+          "start": 2.356,
+          "end": 2.843
+        },
+        {
+          "sentence": "remaining-chapter-039-p0021-s4",
+          "word": 8,
+          "start": 2.843,
           "end": 3.168
         }
       ]
@@ -4392,31 +5054,31 @@
       "offset": 200.328,
       "timing_coverage": 1.0,
       "sentences": [
-        "remaining-chapter-039-p0023-s3"
+        "remaining-chapter-039-p0021-s5"
       ],
       "words": [
         {
-          "sentence": "remaining-chapter-039-p0023-s3",
-          "word": 8,
+          "sentence": "remaining-chapter-039-p0021-s5",
+          "word": 0,
           "start": 0.0,
-          "end": 0.411
+          "end": 0.617
         },
         {
-          "sentence": "remaining-chapter-039-p0023-s3",
-          "word": 9,
-          "start": 0.411,
-          "end": 0.905
+          "sentence": "remaining-chapter-039-p0021-s5",
+          "word": 1,
+          "start": 0.617,
+          "end": 0.741
         },
         {
-          "sentence": "remaining-chapter-039-p0023-s3",
-          "word": 10,
-          "start": 0.905,
-          "end": 1.152
+          "sentence": "remaining-chapter-039-p0021-s5",
+          "word": 2,
+          "start": 0.741,
+          "end": 1.111
         },
         {
-          "sentence": "remaining-chapter-039-p0023-s3",
-          "word": 11,
-          "start": 1.152,
+          "sentence": "remaining-chapter-039-p0021-s5",
+          "word": 3,
+          "start": 1.111,
           "end": 1.728
         }
       ]
@@ -4442,13 +5104,37 @@
       "offset": 202.056,
       "timing_coverage": 1.0,
       "sentences": [
-        "remaining-chapter-039-p0023-s3"
+        "remaining-chapter-039-p0021-s6"
       ],
       "words": [
         {
-          "sentence": "remaining-chapter-039-p0023-s3",
-          "word": 12,
+          "sentence": "remaining-chapter-039-p0021-s6",
+          "word": 0,
           "start": 0.0,
+          "end": 0.696
+        },
+        {
+          "sentence": "remaining-chapter-039-p0021-s6",
+          "word": 1,
+          "start": 0.696,
+          "end": 1.67
+        },
+        {
+          "sentence": "remaining-chapter-039-p0021-s6",
+          "word": 2,
+          "start": 1.67,
+          "end": 1.949
+        },
+        {
+          "sentence": "remaining-chapter-039-p0021-s6",
+          "word": 3,
+          "start": 1.949,
+          "end": 2.227
+        },
+        {
+          "sentence": "remaining-chapter-039-p0021-s6",
+          "word": 4,
+          "start": 2.227,
           "end": 2.784
         }
       ]
@@ -4474,13 +5160,37 @@
       "offset": 204.84,
       "timing_coverage": 1.0,
       "sentences": [
-        "remaining-chapter-039-p0023-s3"
+        "remaining-chapter-039-p0021-s7"
       ],
       "words": [
         {
-          "sentence": "remaining-chapter-039-p0023-s3",
-          "word": 18,
+          "sentence": "remaining-chapter-039-p0021-s7",
+          "word": 0,
           "start": 0.0,
+          "end": 0.105
+        },
+        {
+          "sentence": "remaining-chapter-039-p0021-s7",
+          "word": 1,
+          "start": 0.105,
+          "end": 0.527
+        },
+        {
+          "sentence": "remaining-chapter-039-p0021-s7",
+          "word": 2,
+          "start": 0.527,
+          "end": 0.737
+        },
+        {
+          "sentence": "remaining-chapter-039-p0021-s7",
+          "word": 3,
+          "start": 0.737,
+          "end": 1.475
+        },
+        {
+          "sentence": "remaining-chapter-039-p0021-s7",
+          "word": 4,
+          "start": 1.475,
           "end": 1.896
         }
       ]
@@ -4506,45 +5216,43 @@
       "offset": 206.736,
       "timing_coverage": 1.0,
       "sentences": [
-        "remaining-chapter-039-p0023-s3",
-        "remaining-chapter-039-p0024-s1",
-        "remaining-chapter-039-p0024-s2"
+        "remaining-chapter-039-p0021-s8"
       ],
       "words": [
         {
-          "sentence": "remaining-chapter-039-p0023-s3",
-          "word": 19,
+          "sentence": "remaining-chapter-039-p0021-s8",
+          "word": 0,
           "start": 0.0,
-          "end": 0.267
+          "end": 0.279
         },
         {
-          "sentence": "remaining-chapter-039-p0024-s1",
-          "word": 0,
-          "start": 0.267,
-          "end": 0.734
-        },
-        {
-          "sentence": "remaining-chapter-039-p0024-s1",
+          "sentence": "remaining-chapter-039-p0021-s8",
           "word": 1,
-          "start": 0.734,
-          "end": 0.935
+          "start": 0.279,
+          "end": 0.743
         },
         {
-          "sentence": "remaining-chapter-039-p0024-s1",
+          "sentence": "remaining-chapter-039-p0021-s8",
           "word": 2,
-          "start": 0.935,
-          "end": 1.268
+          "start": 0.743,
+          "end": 0.929
         },
         {
-          "sentence": "remaining-chapter-039-p0024-s2",
-          "word": 0,
-          "start": 1.268,
-          "end": 1.869
+          "sentence": "remaining-chapter-039-p0021-s8",
+          "word": 3,
+          "start": 0.929,
+          "end": 1.3
         },
         {
-          "sentence": "remaining-chapter-039-p0024-s2",
-          "word": 1,
-          "start": 1.869,
+          "sentence": "remaining-chapter-039-p0021-s8",
+          "word": 4,
+          "start": 1.3,
+          "end": 1.486
+        },
+        {
+          "sentence": "remaining-chapter-039-p0021-s8",
+          "word": 5,
+          "start": 1.486,
           "end": 2.136
         }
       ]
@@ -4577,37 +5285,37 @@
       "offset": 208.872,
       "timing_coverage": 1.0,
       "sentences": [
-        "remaining-chapter-039-p0024-s2"
+        "remaining-chapter-039-p0022-s1"
       ],
       "words": [
         {
-          "sentence": "remaining-chapter-039-p0024-s2",
-          "word": 2,
+          "sentence": "remaining-chapter-039-p0022-s1",
+          "word": 0,
           "start": 0.0,
-          "end": 0.384
+          "end": 0.301
         },
         {
-          "sentence": "remaining-chapter-039-p0024-s2",
+          "sentence": "remaining-chapter-039-p0022-s1",
+          "word": 1,
+          "start": 0.301,
+          "end": 0.701
+        },
+        {
+          "sentence": "remaining-chapter-039-p0022-s1",
+          "word": 2,
+          "start": 0.701,
+          "end": 1.402
+        },
+        {
+          "sentence": "remaining-chapter-039-p0022-s1",
           "word": 3,
-          "start": 0.384,
-          "end": 1.024
+          "start": 1.402,
+          "end": 1.803
         },
         {
-          "sentence": "remaining-chapter-039-p0024-s2",
+          "sentence": "remaining-chapter-039-p0022-s1",
           "word": 4,
-          "start": 1.024,
-          "end": 1.28
-        },
-        {
-          "sentence": "remaining-chapter-039-p0024-s2",
-          "word": 5,
-          "start": 1.28,
-          "end": 1.92
-        },
-        {
-          "sentence": "remaining-chapter-039-p0024-s2",
-          "word": 6,
-          "start": 1.92,
+          "start": 1.803,
           "end": 2.304
         }
       ]
@@ -4633,20 +5341,49 @@
       "offset": 211.176,
       "timing_coverage": 1.0,
       "sentences": [
-        "remaining-chapter-039-p0024-s3",
-        "remaining-chapter-039-p0026-s1"
+        "remaining-chapter-039-p0022-s2"
       ],
       "words": [
         {
-          "sentence": "remaining-chapter-039-p0024-s3",
-          "word": 2,
+          "sentence": "remaining-chapter-039-p0022-s2",
+          "word": 0,
           "start": 0.0,
-          "end": 0.714
+          "end": 0.49
         },
         {
-          "sentence": "remaining-chapter-039-p0026-s1",
+          "sentence": "remaining-chapter-039-p0022-s2",
+          "word": 1,
+          "start": 0.49,
+          "end": 0.816
+        },
+        {
+          "sentence": "remaining-chapter-039-p0022-s2",
           "word": 2,
-          "start": 0.714,
+          "start": 0.816,
+          "end": 1.142
+        },
+        {
+          "sentence": "remaining-chapter-039-p0022-s2",
+          "word": 3,
+          "start": 1.142,
+          "end": 1.632
+        },
+        {
+          "sentence": "remaining-chapter-039-p0022-s2",
+          "word": 4,
+          "start": 1.632,
+          "end": 2.203
+        },
+        {
+          "sentence": "remaining-chapter-039-p0022-s2",
+          "word": 5,
+          "start": 2.203,
+          "end": 2.611
+        },
+        {
+          "sentence": "remaining-chapter-039-p0022-s2",
+          "word": 6,
+          "start": 2.611,
           "end": 2.856
         }
       ]
@@ -4672,13 +5409,43 @@
       "offset": 214.032,
       "timing_coverage": 1.0,
       "sentences": [
-        "remaining-chapter-039-p0026-s1"
+        "remaining-chapter-039-p0022-s3"
       ],
       "words": [
         {
-          "sentence": "remaining-chapter-039-p0026-s1",
-          "word": 10,
+          "sentence": "remaining-chapter-039-p0022-s3",
+          "word": 0,
           "start": 0.0,
+          "end": 0.281
+        },
+        {
+          "sentence": "remaining-chapter-039-p0022-s3",
+          "word": 1,
+          "start": 0.281,
+          "end": 0.75
+        },
+        {
+          "sentence": "remaining-chapter-039-p0022-s3",
+          "word": 2,
+          "start": 0.75,
+          "end": 1.125
+        },
+        {
+          "sentence": "remaining-chapter-039-p0022-s3",
+          "word": 3,
+          "start": 1.125,
+          "end": 1.312
+        },
+        {
+          "sentence": "remaining-chapter-039-p0022-s3",
+          "word": 4,
+          "start": 1.312,
+          "end": 1.499
+        },
+        {
+          "sentence": "remaining-chapter-039-p0022-s3",
+          "word": 5,
+          "start": 1.499,
           "end": 1.968
         }
       ]
@@ -4704,33 +5471,55 @@
       "offset": 216.0,
       "timing_coverage": 1.0,
       "sentences": [
-        "remaining-chapter-039-p0026-s1",
-        "remaining-chapter-039-p0026-s2",
-        "remaining-chapter-039-p0027-s2"
+        "remaining-chapter-039-p0022-s4"
       ],
       "words": [
         {
-          "sentence": "remaining-chapter-039-p0026-s1",
-          "word": 14,
-          "start": 0.0,
-          "end": 0.509
-        },
-        {
-          "sentence": "remaining-chapter-039-p0026-s2",
+          "sentence": "remaining-chapter-039-p0022-s4",
           "word": 0,
-          "start": 0.509,
-          "end": 1.188
+          "start": 0.0,
+          "end": 0.31
         },
         {
-          "sentence": "remaining-chapter-039-p0026-s2",
+          "sentence": "remaining-chapter-039-p0022-s4",
+          "word": 1,
+          "start": 0.31,
+          "end": 0.413
+        },
+        {
+          "sentence": "remaining-chapter-039-p0022-s4",
+          "word": 2,
+          "start": 0.413,
+          "end": 0.723
+        },
+        {
+          "sentence": "remaining-chapter-039-p0022-s4",
           "word": 3,
-          "start": 1.188,
-          "end": 2.037
+          "start": 0.723,
+          "end": 1.24
         },
         {
-          "sentence": "remaining-chapter-039-p0027-s2",
-          "word": 8,
-          "start": 2.037,
+          "sentence": "remaining-chapter-039-p0022-s4",
+          "word": 4,
+          "start": 1.24,
+          "end": 1.446
+        },
+        {
+          "sentence": "remaining-chapter-039-p0022-s4",
+          "word": 5,
+          "start": 1.446,
+          "end": 1.859
+        },
+        {
+          "sentence": "remaining-chapter-039-p0022-s4",
+          "word": 6,
+          "start": 1.859,
+          "end": 2.169
+        },
+        {
+          "sentence": "remaining-chapter-039-p0022-s4",
+          "word": 7,
+          "start": 2.169,
           "end": 2.376
         }
       ]
@@ -4756,13 +5545,37 @@
       "offset": 218.376,
       "timing_coverage": 1.0,
       "sentences": [
-        "remaining-chapter-039-p0027-s3"
+        "remaining-chapter-039-p0023-s1"
       ],
       "words": [
         {
-          "sentence": "remaining-chapter-039-p0027-s3",
-          "word": 4,
+          "sentence": "remaining-chapter-039-p0023-s1",
+          "word": 0,
           "start": 0.0,
+          "end": 0.064
+        },
+        {
+          "sentence": "remaining-chapter-039-p0023-s1",
+          "word": 1,
+          "start": 0.064,
+          "end": 0.386
+        },
+        {
+          "sentence": "remaining-chapter-039-p0023-s1",
+          "word": 2,
+          "start": 0.386,
+          "end": 0.579
+        },
+        {
+          "sentence": "remaining-chapter-039-p0023-s1",
+          "word": 3,
+          "start": 0.579,
+          "end": 0.772
+        },
+        {
+          "sentence": "remaining-chapter-039-p0023-s1",
+          "word": 4,
+          "start": 0.772,
           "end": 1.416
         }
       ]
@@ -4788,13 +5601,67 @@
       "offset": 219.792,
       "timing_coverage": 1.0,
       "sentences": [
-        "remaining-chapter-039-p0028-s2"
+        "remaining-chapter-039-p0023-s2"
       ],
       "words": [
         {
-          "sentence": "remaining-chapter-039-p0028-s2",
-          "word": 4,
+          "sentence": "remaining-chapter-039-p0023-s2",
+          "word": 0,
           "start": 0.0,
+          "end": 0.412
+        },
+        {
+          "sentence": "remaining-chapter-039-p0023-s2",
+          "word": 1,
+          "start": 0.412,
+          "end": 0.928
+        },
+        {
+          "sentence": "remaining-chapter-039-p0023-s2",
+          "word": 2,
+          "start": 0.928,
+          "end": 1.134
+        },
+        {
+          "sentence": "remaining-chapter-039-p0023-s2",
+          "word": 3,
+          "start": 1.134,
+          "end": 1.546
+        },
+        {
+          "sentence": "remaining-chapter-039-p0023-s2",
+          "word": 4,
+          "start": 1.546,
+          "end": 1.958
+        },
+        {
+          "sentence": "remaining-chapter-039-p0023-s2",
+          "word": 5,
+          "start": 1.958,
+          "end": 2.267
+        },
+        {
+          "sentence": "remaining-chapter-039-p0023-s2",
+          "word": 6,
+          "start": 2.267,
+          "end": 2.473
+        },
+        {
+          "sentence": "remaining-chapter-039-p0023-s2",
+          "word": 7,
+          "start": 2.473,
+          "end": 2.783
+        },
+        {
+          "sentence": "remaining-chapter-039-p0023-s2",
+          "word": 8,
+          "start": 2.783,
+          "end": 3.195
+        },
+        {
+          "sentence": "remaining-chapter-039-p0023-s2",
+          "word": 9,
+          "start": 3.195,
           "end": 3.504
         }
       ]
@@ -4820,20 +5687,127 @@
       "offset": 223.296,
       "timing_coverage": 1.0,
       "sentences": [
-        "remaining-chapter-039-p0028-s3",
-        "remaining-chapter-039-p0029-s1"
+        "remaining-chapter-039-p0023-s3"
       ],
       "words": [
         {
-          "sentence": "remaining-chapter-039-p0028-s3",
-          "word": 5,
+          "sentence": "remaining-chapter-039-p0023-s3",
+          "word": 0,
           "start": 0.0,
-          "end": 4.903
+          "end": 0.376
         },
         {
-          "sentence": "remaining-chapter-039-p0029-s1",
+          "sentence": "remaining-chapter-039-p0023-s3",
+          "word": 1,
+          "start": 0.376,
+          "end": 0.658
+        },
+        {
+          "sentence": "remaining-chapter-039-p0023-s3",
+          "word": 2,
+          "start": 0.658,
+          "end": 1.128
+        },
+        {
+          "sentence": "remaining-chapter-039-p0023-s3",
+          "word": 3,
+          "start": 1.128,
+          "end": 1.598
+        },
+        {
+          "sentence": "remaining-chapter-039-p0023-s3",
+          "word": 4,
+          "start": 1.598,
+          "end": 1.787
+        },
+        {
+          "sentence": "remaining-chapter-039-p0023-s3",
+          "word": 5,
+          "start": 1.787,
+          "end": 2.069
+        },
+        {
+          "sentence": "remaining-chapter-039-p0023-s3",
+          "word": 6,
+          "start": 2.069,
+          "end": 2.445
+        },
+        {
+          "sentence": "remaining-chapter-039-p0023-s3",
           "word": 7,
-          "start": 4.903,
+          "start": 2.445,
+          "end": 2.727
+        },
+        {
+          "sentence": "remaining-chapter-039-p0023-s3",
+          "word": 8,
+          "start": 2.727,
+          "end": 3.197
+        },
+        {
+          "sentence": "remaining-chapter-039-p0023-s3",
+          "word": 9,
+          "start": 3.197,
+          "end": 3.667
+        },
+        {
+          "sentence": "remaining-chapter-039-p0023-s3",
+          "word": 10,
+          "start": 3.667,
+          "end": 3.949
+        },
+        {
+          "sentence": "remaining-chapter-039-p0023-s3",
+          "word": 11,
+          "start": 3.949,
+          "end": 4.607
+        },
+        {
+          "sentence": "remaining-chapter-039-p0023-s3",
+          "word": 12,
+          "start": 4.607,
+          "end": 4.795
+        },
+        {
+          "sentence": "remaining-chapter-039-p0023-s3",
+          "word": 13,
+          "start": 4.795,
+          "end": 5.266
+        },
+        {
+          "sentence": "remaining-chapter-039-p0023-s3",
+          "word": 14,
+          "start": 5.266,
+          "end": 5.548
+        },
+        {
+          "sentence": "remaining-chapter-039-p0023-s3",
+          "word": 15,
+          "start": 5.548,
+          "end": 5.736
+        },
+        {
+          "sentence": "remaining-chapter-039-p0023-s3",
+          "word": 16,
+          "start": 5.736,
+          "end": 6.112
+        },
+        {
+          "sentence": "remaining-chapter-039-p0023-s3",
+          "word": 17,
+          "start": 6.112,
+          "end": 6.394
+        },
+        {
+          "sentence": "remaining-chapter-039-p0023-s3",
+          "word": 18,
+          "start": 6.394,
+          "end": 6.582
+        },
+        {
+          "sentence": "remaining-chapter-039-p0023-s3",
+          "word": 19,
+          "start": 6.582,
           "end": 6.864
         }
       ]
@@ -4859,12 +5833,12 @@
       "offset": 230.16,
       "timing_coverage": 1.0,
       "sentences": [
-        "remaining-chapter-039-p0029-s1"
+        "remaining-chapter-039-p0024-s1"
       ],
       "words": [
         {
-          "sentence": "remaining-chapter-039-p0029-s1",
-          "word": 8,
+          "sentence": "remaining-chapter-039-p0024-s1",
+          "word": 0,
           "start": 0.0,
           "end": 0.864
         }
@@ -4891,20 +5865,19 @@
       "offset": 231.024,
       "timing_coverage": 1.0,
       "sentences": [
-        "remaining-chapter-039-p0029-s1",
-        "remaining-chapter-039-p0030-s1"
+        "remaining-chapter-039-p0024-s1"
       ],
       "words": [
         {
-          "sentence": "remaining-chapter-039-p0029-s1",
-          "word": 9,
+          "sentence": "remaining-chapter-039-p0024-s1",
+          "word": 1,
           "start": 0.0,
-          "end": 0.966
+          "end": 0.473
         },
         {
-          "sentence": "remaining-chapter-039-p0030-s1",
-          "word": 0,
-          "start": 0.966,
+          "sentence": "remaining-chapter-039-p0024-s1",
+          "word": 2,
+          "start": 0.473,
           "end": 1.104
         }
       ]
@@ -4930,25 +5903,61 @@
       "offset": 232.128,
       "timing_coverage": 1.0,
       "sentences": [
-        "remaining-chapter-039-p0030-s1"
+        "remaining-chapter-039-p0024-s2"
       ],
       "words": [
         {
-          "sentence": "remaining-chapter-039-p0030-s1",
-          "word": 1,
+          "sentence": "remaining-chapter-039-p0024-s2",
+          "word": 0,
           "start": 0.0,
-          "end": 1.152
+          "end": 0.634
         },
         {
-          "sentence": "remaining-chapter-039-p0030-s1",
+          "sentence": "remaining-chapter-039-p0024-s2",
+          "word": 1,
+          "start": 0.634,
+          "end": 0.95
+        },
+        {
+          "sentence": "remaining-chapter-039-p0024-s2",
           "word": 2,
-          "start": 1.152,
-          "end": 1.728
+          "start": 0.95,
+          "end": 1.188
         },
         {
-          "sentence": "remaining-chapter-039-p0030-s1",
+          "sentence": "remaining-chapter-039-p0024-s2",
           "word": 3,
-          "start": 1.728,
+          "start": 1.188,
+          "end": 1.584
+        },
+        {
+          "sentence": "remaining-chapter-039-p0024-s2",
+          "word": 4,
+          "start": 1.584,
+          "end": 1.742
+        },
+        {
+          "sentence": "remaining-chapter-039-p0024-s2",
+          "word": 5,
+          "start": 1.742,
+          "end": 2.138
+        },
+        {
+          "sentence": "remaining-chapter-039-p0024-s2",
+          "word": 6,
+          "start": 2.138,
+          "end": 2.376
+        },
+        {
+          "sentence": "remaining-chapter-039-p0024-s2",
+          "word": 7,
+          "start": 2.376,
+          "end": 2.772
+        },
+        {
+          "sentence": "remaining-chapter-039-p0024-s2",
+          "word": 8,
+          "start": 2.772,
           "end": 3.168
         }
       ]
@@ -4974,13 +5983,37 @@
       "offset": 235.296,
       "timing_coverage": 1.0,
       "sentences": [
-        "remaining-chapter-039-p0030-s1"
+        "remaining-chapter-039-p0024-s3"
       ],
       "words": [
         {
-          "sentence": "remaining-chapter-039-p0030-s1",
-          "word": 3,
+          "sentence": "remaining-chapter-039-p0024-s3",
+          "word": 0,
           "start": 0.0,
+          "end": 0.469
+        },
+        {
+          "sentence": "remaining-chapter-039-p0024-s3",
+          "word": 1,
+          "start": 0.469,
+          "end": 1.125
+        },
+        {
+          "sentence": "remaining-chapter-039-p0024-s3",
+          "word": 2,
+          "start": 1.125,
+          "end": 1.218
+        },
+        {
+          "sentence": "remaining-chapter-039-p0024-s3",
+          "word": 3,
+          "start": 1.218,
+          "end": 1.687
+        },
+        {
+          "sentence": "remaining-chapter-039-p0024-s3",
+          "word": 4,
+          "start": 1.687,
           "end": 1.968
         }
       ]
@@ -5006,13 +6039,43 @@
       "offset": 237.264,
       "timing_coverage": 1.0,
       "sentences": [
-        "remaining-chapter-039-p0030-s1"
+        "remaining-chapter-039-p0025-s1"
       ],
       "words": [
         {
-          "sentence": "remaining-chapter-039-p0030-s1",
-          "word": 3,
+          "sentence": "remaining-chapter-039-p0025-s1",
+          "word": 0,
           "start": 0.0,
+          "end": 0.105
+        },
+        {
+          "sentence": "remaining-chapter-039-p0025-s1",
+          "word": 1,
+          "start": 0.105,
+          "end": 0.632
+        },
+        {
+          "sentence": "remaining-chapter-039-p0025-s1",
+          "word": 2,
+          "start": 0.632,
+          "end": 0.843
+        },
+        {
+          "sentence": "remaining-chapter-039-p0025-s1",
+          "word": 3,
+          "start": 0.843,
+          "end": 1.264
+        },
+        {
+          "sentence": "remaining-chapter-039-p0025-s1",
+          "word": 4,
+          "start": 1.264,
+          "end": 1.58
+        },
+        {
+          "sentence": "remaining-chapter-039-p0025-s1",
+          "word": 5,
+          "start": 1.58,
           "end": 1.896
         }
       ]
@@ -5045,13 +6108,127 @@
       "offset": 239.16,
       "timing_coverage": 1.0,
       "sentences": [
-        "remaining-chapter-039-p0030-s1"
+        "remaining-chapter-039-p0026-s1"
       ],
       "words": [
         {
-          "sentence": "remaining-chapter-039-p0030-s1",
-          "word": 3,
+          "sentence": "remaining-chapter-039-p0026-s1",
+          "word": 0,
           "start": 0.0,
+          "end": 0.093
+        },
+        {
+          "sentence": "remaining-chapter-039-p0026-s1",
+          "word": 1,
+          "start": 0.093,
+          "end": 0.464
+        },
+        {
+          "sentence": "remaining-chapter-039-p0026-s1",
+          "word": 2,
+          "start": 0.464,
+          "end": 0.742
+        },
+        {
+          "sentence": "remaining-chapter-039-p0026-s1",
+          "word": 3,
+          "start": 0.742,
+          "end": 0.927
+        },
+        {
+          "sentence": "remaining-chapter-039-p0026-s1",
+          "word": 4,
+          "start": 0.927,
+          "end": 1.298
+        },
+        {
+          "sentence": "remaining-chapter-039-p0026-s1",
+          "word": 5,
+          "start": 1.298,
+          "end": 2.04
+        },
+        {
+          "sentence": "remaining-chapter-039-p0026-s1",
+          "word": 6,
+          "start": 2.04,
+          "end": 2.225
+        },
+        {
+          "sentence": "remaining-chapter-039-p0026-s1",
+          "word": 7,
+          "start": 2.225,
+          "end": 2.689
+        },
+        {
+          "sentence": "remaining-chapter-039-p0026-s1",
+          "word": 8,
+          "start": 2.689,
+          "end": 2.967
+        },
+        {
+          "sentence": "remaining-chapter-039-p0026-s1",
+          "word": 9,
+          "start": 2.967,
+          "end": 3.708
+        },
+        {
+          "sentence": "remaining-chapter-039-p0026-s1",
+          "word": 10,
+          "start": 3.708,
+          "end": 3.987
+        },
+        {
+          "sentence": "remaining-chapter-039-p0026-s1",
+          "word": 11,
+          "start": 3.987,
+          "end": 4.357
+        },
+        {
+          "sentence": "remaining-chapter-039-p0026-s1",
+          "word": 12,
+          "start": 4.357,
+          "end": 4.543
+        },
+        {
+          "sentence": "remaining-chapter-039-p0026-s1",
+          "word": 13,
+          "start": 4.543,
+          "end": 5.006
+        },
+        {
+          "sentence": "remaining-chapter-039-p0026-s1",
+          "word": 14,
+          "start": 5.006,
+          "end": 5.285
+        },
+        {
+          "sentence": "remaining-chapter-039-p0026-s1",
+          "word": 15,
+          "start": 5.285,
+          "end": 5.655
+        },
+        {
+          "sentence": "remaining-chapter-039-p0026-s1",
+          "word": 16,
+          "start": 5.655,
+          "end": 5.841
+        },
+        {
+          "sentence": "remaining-chapter-039-p0026-s1",
+          "word": 17,
+          "start": 5.841,
+          "end": 6.212
+        },
+        {
+          "sentence": "remaining-chapter-039-p0026-s1",
+          "word": 18,
+          "start": 6.212,
+          "end": 6.397
+        },
+        {
+          "sentence": "remaining-chapter-039-p0026-s1",
+          "word": 19,
+          "start": 6.397,
           "end": 6.768
         }
       ]
@@ -5077,13 +6254,25 @@
       "offset": 245.928,
       "timing_coverage": 1.0,
       "sentences": [
-        "remaining-chapter-039-p0030-s1"
+        "remaining-chapter-039-p0026-s2"
       ],
       "words": [
         {
-          "sentence": "remaining-chapter-039-p0030-s1",
-          "word": 3,
+          "sentence": "remaining-chapter-039-p0026-s2",
+          "word": 0,
           "start": 0.0,
+          "end": 0.602
+        },
+        {
+          "sentence": "remaining-chapter-039-p0026-s2",
+          "word": 2,
+          "start": 0.602,
+          "end": 1.204
+        },
+        {
+          "sentence": "remaining-chapter-039-p0026-s2",
+          "word": 3,
+          "start": 1.204,
           "end": 1.656
         }
       ]
@@ -5109,13 +6298,43 @@
       "offset": 247.584,
       "timing_coverage": 1.0,
       "sentences": [
-        "remaining-chapter-039-p0030-s1"
+        "remaining-chapter-039-p0027-s1"
       ],
       "words": [
         {
-          "sentence": "remaining-chapter-039-p0030-s1",
-          "word": 3,
+          "sentence": "remaining-chapter-039-p0027-s1",
+          "word": 0,
           "start": 0.0,
+          "end": 0.082
+        },
+        {
+          "sentence": "remaining-chapter-039-p0027-s1",
+          "word": 1,
+          "start": 0.082,
+          "end": 0.33
+        },
+        {
+          "sentence": "remaining-chapter-039-p0027-s1",
+          "word": 2,
+          "start": 0.33,
+          "end": 0.659
+        },
+        {
+          "sentence": "remaining-chapter-039-p0027-s1",
+          "word": 3,
+          "start": 0.659,
+          "end": 1.154
+        },
+        {
+          "sentence": "remaining-chapter-039-p0027-s1",
+          "word": 4,
+          "start": 1.154,
+          "end": 1.319
+        },
+        {
+          "sentence": "remaining-chapter-039-p0027-s1",
+          "word": 5,
+          "start": 1.319,
           "end": 1.896
         }
       ]
@@ -5141,13 +6360,73 @@
       "offset": 249.48,
       "timing_coverage": 1.0,
       "sentences": [
-        "remaining-chapter-039-p0030-s1"
+        "remaining-chapter-039-p0027-s2"
       ],
       "words": [
         {
-          "sentence": "remaining-chapter-039-p0030-s1",
-          "word": 3,
+          "sentence": "remaining-chapter-039-p0027-s2",
+          "word": 0,
           "start": 0.0,
+          "end": 0.195
+        },
+        {
+          "sentence": "remaining-chapter-039-p0027-s2",
+          "word": 1,
+          "start": 0.195,
+          "end": 0.487
+        },
+        {
+          "sentence": "remaining-chapter-039-p0027-s2",
+          "word": 2,
+          "start": 0.487,
+          "end": 0.779
+        },
+        {
+          "sentence": "remaining-chapter-039-p0027-s2",
+          "word": 3,
+          "start": 0.779,
+          "end": 1.071
+        },
+        {
+          "sentence": "remaining-chapter-039-p0027-s2",
+          "word": 4,
+          "start": 1.071,
+          "end": 1.363
+        },
+        {
+          "sentence": "remaining-chapter-039-p0027-s2",
+          "word": 5,
+          "start": 1.363,
+          "end": 1.655
+        },
+        {
+          "sentence": "remaining-chapter-039-p0027-s2",
+          "word": 6,
+          "start": 1.655,
+          "end": 2.045
+        },
+        {
+          "sentence": "remaining-chapter-039-p0027-s2",
+          "word": 7,
+          "start": 2.045,
+          "end": 2.532
+        },
+        {
+          "sentence": "remaining-chapter-039-p0027-s2",
+          "word": 8,
+          "start": 2.532,
+          "end": 2.726
+        },
+        {
+          "sentence": "remaining-chapter-039-p0027-s2",
+          "word": 9,
+          "start": 2.726,
+          "end": 2.921
+        },
+        {
+          "sentence": "remaining-chapter-039-p0027-s2",
+          "word": 10,
+          "start": 2.921,
           "end": 3.408
         }
       ]
@@ -5173,13 +6452,61 @@
       "offset": 252.888,
       "timing_coverage": 1.0,
       "sentences": [
-        "remaining-chapter-039-p0030-s1"
+        "remaining-chapter-039-p0027-s3"
       ],
       "words": [
         {
-          "sentence": "remaining-chapter-039-p0030-s1",
-          "word": 3,
+          "sentence": "remaining-chapter-039-p0027-s3",
+          "word": 0,
           "start": 0.0,
+          "end": 0.233
+        },
+        {
+          "sentence": "remaining-chapter-039-p0027-s3",
+          "word": 1,
+          "start": 0.233,
+          "end": 0.931
+        },
+        {
+          "sentence": "remaining-chapter-039-p0027-s3",
+          "word": 2,
+          "start": 0.931,
+          "end": 1.629
+        },
+        {
+          "sentence": "remaining-chapter-039-p0027-s3",
+          "word": 3,
+          "start": 1.629,
+          "end": 1.784
+        },
+        {
+          "sentence": "remaining-chapter-039-p0027-s3",
+          "word": 4,
+          "start": 1.784,
+          "end": 2.017
+        },
+        {
+          "sentence": "remaining-chapter-039-p0027-s3",
+          "word": 5,
+          "start": 2.017,
+          "end": 2.56
+        },
+        {
+          "sentence": "remaining-chapter-039-p0027-s3",
+          "word": 6,
+          "start": 2.56,
+          "end": 2.948
+        },
+        {
+          "sentence": "remaining-chapter-039-p0027-s3",
+          "word": 7,
+          "start": 2.948,
+          "end": 3.103
+        },
+        {
+          "sentence": "remaining-chapter-039-p0027-s3",
+          "word": 8,
+          "start": 3.103,
           "end": 3.336
         }
       ]
@@ -5205,13 +6532,37 @@
       "offset": 256.224,
       "timing_coverage": 1.0,
       "sentences": [
-        "remaining-chapter-039-p0030-s1"
+        "remaining-chapter-039-p0028-s1"
       ],
       "words": [
         {
-          "sentence": "remaining-chapter-039-p0030-s1",
-          "word": 3,
+          "sentence": "remaining-chapter-039-p0028-s1",
+          "word": 0,
           "start": 0.0,
+          "end": 0.223
+        },
+        {
+          "sentence": "remaining-chapter-039-p0028-s1",
+          "word": 1,
+          "start": 0.223,
+          "end": 0.521
+        },
+        {
+          "sentence": "remaining-chapter-039-p0028-s1",
+          "word": 2,
+          "start": 0.521,
+          "end": 0.67
+        },
+        {
+          "sentence": "remaining-chapter-039-p0028-s1",
+          "word": 3,
+          "start": 0.67,
+          "end": 0.967
+        },
+        {
+          "sentence": "remaining-chapter-039-p0028-s1",
+          "word": 4,
+          "start": 0.967,
           "end": 1.488
         }
       ]
@@ -5237,13 +6588,61 @@
       "offset": 257.712,
       "timing_coverage": 1.0,
       "sentences": [
-        "remaining-chapter-039-p0030-s1"
+        "remaining-chapter-039-p0028-s2"
       ],
       "words": [
         {
-          "sentence": "remaining-chapter-039-p0030-s1",
-          "word": 3,
+          "sentence": "remaining-chapter-039-p0028-s2",
+          "word": 0,
           "start": 0.0,
+          "end": 0.237
+        },
+        {
+          "sentence": "remaining-chapter-039-p0028-s2",
+          "word": 1,
+          "start": 0.237,
+          "end": 0.632
+        },
+        {
+          "sentence": "remaining-chapter-039-p0028-s2",
+          "word": 2,
+          "start": 0.632,
+          "end": 1.028
+        },
+        {
+          "sentence": "remaining-chapter-039-p0028-s2",
+          "word": 3,
+          "start": 1.028,
+          "end": 1.186
+        },
+        {
+          "sentence": "remaining-chapter-039-p0028-s2",
+          "word": 4,
+          "start": 1.186,
+          "end": 1.423
+        },
+        {
+          "sentence": "remaining-chapter-039-p0028-s2",
+          "word": 5,
+          "start": 1.423,
+          "end": 1.739
+        },
+        {
+          "sentence": "remaining-chapter-039-p0028-s2",
+          "word": 6,
+          "start": 1.739,
+          "end": 1.897
+        },
+        {
+          "sentence": "remaining-chapter-039-p0028-s2",
+          "word": 7,
+          "start": 1.897,
+          "end": 2.293
+        },
+        {
+          "sentence": "remaining-chapter-039-p0028-s2",
+          "word": 8,
+          "start": 2.293,
           "end": 2.688
         }
       ]
@@ -5269,13 +6668,61 @@
       "offset": 260.4,
       "timing_coverage": 1.0,
       "sentences": [
-        "remaining-chapter-039-p0030-s1"
+        "remaining-chapter-039-p0028-s3"
       ],
       "words": [
         {
-          "sentence": "remaining-chapter-039-p0030-s1",
-          "word": 3,
+          "sentence": "remaining-chapter-039-p0028-s3",
+          "word": 0,
           "start": 0.0,
+          "end": 0.625
+        },
+        {
+          "sentence": "remaining-chapter-039-p0028-s3",
+          "word": 1,
+          "start": 0.625,
+          "end": 0.803
+        },
+        {
+          "sentence": "remaining-chapter-039-p0028-s3",
+          "word": 2,
+          "start": 0.803,
+          "end": 1.249
+        },
+        {
+          "sentence": "remaining-chapter-039-p0028-s3",
+          "word": 3,
+          "start": 1.249,
+          "end": 1.517
+        },
+        {
+          "sentence": "remaining-chapter-039-p0028-s3",
+          "word": 4,
+          "start": 1.517,
+          "end": 1.696
+        },
+        {
+          "sentence": "remaining-chapter-039-p0028-s3",
+          "word": 5,
+          "start": 1.696,
+          "end": 2.142
+        },
+        {
+          "sentence": "remaining-chapter-039-p0028-s3",
+          "word": 6,
+          "start": 2.142,
+          "end": 2.41
+        },
+        {
+          "sentence": "remaining-chapter-039-p0028-s3",
+          "word": 7,
+          "start": 2.41,
+          "end": 2.588
+        },
+        {
+          "sentence": "remaining-chapter-039-p0028-s3",
+          "word": 8,
+          "start": 2.588,
           "end": 2.856
         }
       ]
@@ -5301,13 +6748,67 @@
       "offset": 263.256,
       "timing_coverage": 1.0,
       "sentences": [
-        "remaining-chapter-039-p0030-s1"
+        "remaining-chapter-039-p0029-s1"
       ],
       "words": [
         {
-          "sentence": "remaining-chapter-039-p0030-s1",
-          "word": 3,
+          "sentence": "remaining-chapter-039-p0029-s1",
+          "word": 0,
           "start": 0.0,
+          "end": 0.303
+        },
+        {
+          "sentence": "remaining-chapter-039-p0029-s1",
+          "word": 1,
+          "start": 0.303,
+          "end": 0.807
+        },
+        {
+          "sentence": "remaining-chapter-039-p0029-s1",
+          "word": 2,
+          "start": 0.807,
+          "end": 1.513
+        },
+        {
+          "sentence": "remaining-chapter-039-p0029-s1",
+          "word": 3,
+          "start": 1.513,
+          "end": 1.816
+        },
+        {
+          "sentence": "remaining-chapter-039-p0029-s1",
+          "word": 4,
+          "start": 1.816,
+          "end": 2.22
+        },
+        {
+          "sentence": "remaining-chapter-039-p0029-s1",
+          "word": 5,
+          "start": 2.22,
+          "end": 3.128
+        },
+        {
+          "sentence": "remaining-chapter-039-p0029-s1",
+          "word": 6,
+          "start": 3.128,
+          "end": 3.935
+        },
+        {
+          "sentence": "remaining-chapter-039-p0029-s1",
+          "word": 7,
+          "start": 3.935,
+          "end": 4.137
+        },
+        {
+          "sentence": "remaining-chapter-039-p0029-s1",
+          "word": 8,
+          "start": 4.137,
+          "end": 4.339
+        },
+        {
+          "sentence": "remaining-chapter-039-p0029-s1",
+          "word": 9,
+          "start": 4.339,
           "end": 4.944
         }
       ]
@@ -5338,8 +6839,26 @@
       "words": [
         {
           "sentence": "remaining-chapter-039-p0030-s1",
-          "word": 3,
+          "word": 0,
           "start": 0.0,
+          "end": 0.129
+        },
+        {
+          "sentence": "remaining-chapter-039-p0030-s1",
+          "word": 1,
+          "start": 0.129,
+          "end": 0.644
+        },
+        {
+          "sentence": "remaining-chapter-039-p0030-s1",
+          "word": 2,
+          "start": 0.644,
+          "end": 0.901
+        },
+        {
+          "sentence": "remaining-chapter-039-p0030-s1",
+          "word": 3,
+          "start": 0.901,
           "end": 1.416
         }
       ]
