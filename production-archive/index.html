@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>제작 아카이브 &amp; 100% 재현 가이드 · When You Trap a Tiger Qwen3-TTS</title>
+  <style>
+    :root {
+      --bg: #0f1713;
+      --panel: #15211b;
+      --panel-2: #1c2c24;
+      --border: #2c4337;
+      --text: #eef3ef;
+      --muted: #9eb3a7;
+      --accent: #e5a93c;
+      --ok: #34d399;
+      --info: #38bdf8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Pretendard", "Segoe UI", system-ui, sans-serif;
+      background: radial-gradient(circle at top right, #1f3328, var(--bg) 58%);
+      color: var(--text);
+      min-height: 100vh;
+      padding-bottom: 72px;
+    }
+    .container { max-width: 1140px; margin: 0 auto; padding: 26px 20px; }
+    .nav-bar {
+      display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between;
+      margin-bottom: 22px; padding-bottom: 14px; border-bottom: 1px solid var(--border);
+    }
+    .nav-links { display: flex; flex-wrap: wrap; gap: 8px; }
+    .nav-links a {
+      text-decoration: none; color: var(--text); background: var(--panel-2);
+      border: 1px solid var(--border); padding: 7px 13px; border-radius: 999px; font-size: 0.84rem; font-weight: 600;
+    }
+    .nav-links a.active { background: var(--accent); color: #121a15; border-color: transparent; }
+    h1 { margin: 0 0 8px; font-size: 1.6rem; letter-spacing: -0.02em; }
+    .sub { margin: 0; color: var(--muted); font-size: 0.92rem; line-height: 1.55; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0 24px; }
+    a.btn, button.btn {
+      text-decoration: none; border: 1px solid var(--border); background: var(--panel-2); color: var(--text);
+      padding: 10px 15px; border-radius: 10px; font-size: 0.86rem; font-weight: 700; cursor: pointer;
+      display: inline-flex; align-items: center; gap: 7px;
+    }
+    a.btn.primary, button.btn.primary { background: var(--accent); color: #121a15; border-color: transparent; }
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin-bottom: 22px; }
+    .kpi {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 14px; padding: 15px 16px;
+    }
+    .kpi .num { font-size: 1.55rem; font-weight: 800; color: #fde68a; }
+    .kpi .lbl { font-size: 0.8rem; color: var(--muted); margin-top: 4px; }
+    .card {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 16px;
+      padding: 18px 20px; margin-bottom: 18px;
+    }
+    .card h2 { margin: 0 0 12px; font-size: 1.1rem; color: #fde68a; }
+    .res-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 12px; }
+    .res-item {
+      background: var(--panel-2); border: 1px solid var(--border); border-radius: 12px; padding: 13px 14px;
+      display: flex; flex-direction: column; gap: 6px;
+    }
+    .res-item a { color: var(--info); font-weight: 700; text-decoration: none; font-size: 0.9rem; }
+    .res-item a:hover { text-decoration: underline; }
+    .res-item p { margin: 0; font-size: 0.8rem; color: var(--muted); line-height: 1.45; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.84rem; }
+    th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--border); }
+    th { color: #fde68a; font-size: 0.78rem; text-transform: uppercase; }
+    .lesson {
+      background: var(--panel-2); border-left: 3px solid var(--ok); border-radius: 8px;
+      padding: 11px 13px; margin-bottom: 10px; font-size: 0.84rem; line-height: 1.5;
+    }
+    .lesson b { color: #6ee7b7; display: block; margin-bottom: 3px; }
+    pre {
+      background: #09100c; border: 1px solid var(--border); border-radius: 10px;
+      padding: 13px 15px; overflow-x: auto; font-size: 0.8rem; color: #a7f3d0; line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav class="nav-bar" aria-label="리더 이동">
+      <div class="nav-links">
+        <a href="../volume-1/">📖 1–10장</a>
+        <a href="../volume-2/">📖 11–20장</a>
+        <a href="../volume-3/">📖 21–46장</a>
+        <a href="../voice-consistency/">🎙️ 성우 일관성 바이블</a>
+        <a href="../director-scripts/">🎬 연출 대본 (Ch 35–46)</a>
+        <a class="active" href="./">📦 제작 아카이브 · 재현</a>
+      </div>
+      <div class="nav-links">
+        <a href="./reproduce.json" target="_blank">🤖 reproduce.json</a>
+      </div>
+    </nav>
+
+    <header>
+      <h1>📦 제작 아카이브 &amp; 100% 재현 포털 (Qwen3-TTS Full-Cast Audio Drama)</h1>
+      <p class="sub"><code>When You Trap a Tiger</code> 전권 46개 챕터(Ch 35–46 풀캐스트 재제작 포함)의 모든 리소스 · 8인 성우 마스터 음원 · 1,006발화 연출 대본 · Colab 실행 노트북 · DOM 단어 싱크 스크립트를 공개 배포한 단일 재현 아카이브입니다.</p>
+    </header>
+
+    <div class="hero-actions">
+      <a class="btn primary" href="https://colab.research.google.com/github/kingspledu/when-you-trap-a-tiger-story-reader/blob/main/production-archive/WYTT_Qwen3_Full_Pipeline.ipynb" target="_blank">🚀 Google Colab에서 바로 재현 실행</a>
+      <a class="btn" href="./integrate_and_align.py" download>🐍 integrate_and_align.py 다운로드</a>
+      <a class="btn" href="./reproduce.json" target="_blank">🤖 AI 참조용 reproduce.json</a>
+      <button class="btn" id="copyReproBtn">📋 재현 매니페스트 복사</button>
+    </div>
+
+    <div class="kpi-grid">
+      <div class="kpi"><div class="num">46 / 46</div><div class="lbl">전권 챕터 오디오 완성 (missing: 0)</div></div>
+      <div class="kpi"><div class="num">1,006 클립</div><div class="lbl">Ch 35–46 Qwen3-TTS 생성 (약 55분)</div></div>
+      <div class="kpi"><div class="num">8 / 8 LOCKED</div><div class="lbl">확정 성우 마스터 레퍼런스 WAV</div></div>
+      <div class="kpi"><div class="num">99.9%</div><div class="lbl">리딩 화면 DOM 문장·단어 싱크율</div></div>
+    </div>
+
+    <section class="card">
+      <h2>🗂️ 전체 공개 리소스 디렉토리 (클릭하여 바로 열기)</h2>
+      <div class="res-grid">
+        <div class="res-item">
+          <a href="../volume-3/">📖 Volume 3 리딩 웹사이트 (Ch 21–46)</a>
+          <p>실제 오디오 재생 + 문장·단어 하이라이트 + BGM 덕킹이 통합된 완성형 리더</p>
+        </div>
+        <div class="res-item">
+          <a href="../voice-consistency/">🎙️ 성우 일관성 바이블 (8인 전원)</a>
+          <p>확정 8인 마스터 WAV(`refs/*.wav`), `ref_text`, `voice_design_prompt`, 호랑이 리버브 버스 규격</p>
+        </div>
+        <div class="res-item">
+          <a href="../director-scripts/">🎬 V07 Director's Cut 연출 대본 (Ch 35–46)</a>
+          <p>1,006발화 전체의 화자 배정, 감정 프리셋, 준언어(웃음·한숨·울먹임 129건), SFX 큐 28건</p>
+        </div>
+        <div class="res-item">
+          <a href="./WYTT_Qwen3_Full_Pipeline.ipynb" download>📓 WYTT_Qwen3_Full_Pipeline.ipynb</a>
+          <p>Colab T4/L4/A100에서 8인 Voice Bible 로드 → 챕터 배치 생성 → AudioLDM 2 SFX까지 1클릭 재현</p>
+        </div>
+        <div class="res-item">
+          <a href="./integrate_and_align.py" target="_blank">🐍 integrate_and_align.py</a>
+          <p>Colab ZIP을 `volume-3/audio/chXX/`에 통합하고 `audiobook.js` 정규식과 100% 일치하는 단어 싱크 생성</p>
+        </div>
+        <div class="res-item">
+          <a href="https://kingspledu.github.io/qwen3-audiobook-studio/" target="_blank">🎛️ Web Audio 실시간 마스터링 스튜디오</a>
+          <p>보이스 + 공간 앰비언스 + SFX 스템을 브라우저에서 실시간 Auto-Ducking · EQ · 컴프레서 믹싱</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>🔁 3단계 100% 재현 절차 (누구나 / 어느 AI나 동일 재현 가능)</h2>
+      <pre># 1) Colab에서 WYTT_Qwen3_Full_Pipeline.ipynb 열기 (T4 GPU 선택)
+#    -> 셀 1(설치) -> 셀 2(8인 Voice Bible 로드) -> 셀 3(TARGET_CHAPTER 지정 후 ZIP 다운로드)
+
+# 2) 로컬 저장소 클론
+git clone https://github.com/kingspledu/when-you-trap-a-tiger-story-reader.git
+cd when-you-trap-a-tiger-story-reader
+
+# 3) 다운로드한 chXX_xvec_audio.zip을 리딩 웹사이트에 통합 + DOM 단어 싱크 자동 생성
+python production-archive/integrate_and_align.py --downloads ~/Downloads 35 36 40 41
+
+# 4) GitHub Pages 배포
+git add volume-3/audio
+git commit -m "Update Qwen3-TTS chapter audio with DOM sync"
+git push origin main</pre>
+    </section>
+
+    <section class="card">
+      <h2>🛠️ 실전 검증된 트러블슈팅 &amp; 핵심 기술 노하우</h2>
+      <div id="lessonsBox">로딩 중...</div>
+    </section>
+
+    <section class="card">
+      <h2>📊 Ch 35–46 제작 완료 로그 (12개 챕터 · 1,006클립)</h2>
+      <table>
+        <thead>
+          <tr><th>챕터</th><th>클립 수</th><th>길이</th><th>DOM 문장 싱크</th><th>생성 모드</th><th>커밋</th></tr>
+        </thead>
+        <tbody id="logTable"></tbody>
+      </table>
+    </section>
+  </div>
+
+  <script>
+    let reproData = null;
+    fetch("./reproduce.json").then(r => r.json()).then(d => {
+      reproData = d;
+      const lBox = document.getElementById("lessonsBox");
+      lBox.innerHTML = "";
+      for (const item of d.verified_troubleshooting_and_lessons) {
+        const div = document.createElement("div");
+        div.className = "lesson";
+        div.innerHTML = `<b>⚠️ 문제: ${item.issue}</b>✅ 해결: ${item.solution}`;
+        lBox.appendChild(div);
+      }
+      const tb = document.getElementById("logTable");
+      for (const row of d.chapters_production_log) {
+        const tr = document.createElement("tr");
+        tr.innerHTML = `<td><b>Chapter ${row.chapter}</b></td><td>${row.clips}</td><td>${row.duration_s.toFixed(1)}s</td><td style="color:#6ee7b7;font-weight:700;">${row.dom_sync}</td><td>${row.mode}</td><td><code>${row.commit}</code></td>`;
+        tb.appendChild(tr);
+      }
+    });
+    document.getElementById("copyReproBtn").addEventListener("click", async () => {
+      if (!reproData) return;
+      await navigator.clipboard.writeText(JSON.stringify(reproData, null, 2));
+      alert("reproduce.json 전체가 클립보드에 복사되었습니다!");
+    });
+  </script>
+</body>
+</html>

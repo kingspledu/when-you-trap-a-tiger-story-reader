@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-12T10:52:00+09:00",
+  "project": "When You Trap a Tiger — Full-Cast Qwen3-TTS Audio Drama & Reproducibility Archive",
+  "summary": {
+    "book_chapters_total": 46,
+    "completed_chapters": 46,
+    "missing_chapters": [],
+    "regenerated_chapters_range": [35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46],
+    "regenerated_utterances_total": 1006,
+    "regenerated_duration_seconds": 3297.9,
+    "locked_voice_actors": 8
+  },
+  "public_urls": {
+    "production_archive_portal": "https://kingspledu.github.io/when-you-trap-a-tiger-story-reader/production-archive/",
+    "reproduce_manifest_json": "https://kingspledu.github.io/when-you-trap-a-tiger-story-reader/production-archive/reproduce.json",
+    "colab_open_pipeline": "https://colab.research.google.com/github/kingspledu/when-you-trap-a-tiger-story-reader/blob/main/production-archive/WYTT_Qwen3_Full_Pipeline.ipynb",
+    "integrate_and_align_script": "https://kingspledu.github.io/when-you-trap-a-tiger-story-reader/production-archive/integrate_and_align.py",
+    "story_reader_volume_1": "https://kingspledu.github.io/when-you-trap-a-tiger-story-reader/volume-1/",
+    "story_reader_volume_2": "https://kingspledu.github.io/when-you-trap-a-tiger-story-reader/volume-2/",
+    "story_reader_volume_3": "https://kingspledu.github.io/when-you-trap-a-tiger-story-reader/volume-3/",
+    "voice_consistency_bible_page": "https://kingspledu.github.io/when-you-trap-a-tiger-story-reader/voice-consistency/",
+    "voice_bible_json": "https://kingspledu.github.io/when-you-trap-a-tiger-story-reader/voice-consistency/voice_bible.json",
+    "director_scripts_page": "https://kingspledu.github.io/when-you-trap-a-tiger-story-reader/director-scripts/",
+    "director_scripts_manifest_json": "https://kingspledu.github.io/when-you-trap-a-tiger-story-reader/director-scripts/manifest.json",
+    "volume_3_audio_catalog_json": "https://kingspledu.github.io/when-you-trap-a-tiger-story-reader/volume-3/audio/catalog.json",
+    "web_audio_mastering_studio_demo": "https://kingspledu.github.io/qwen3-audiobook-studio/",
+    "audition_studio_repo": "https://kingspledu.github.io/tiger-vol1-audiodrama/"
+  },
+  "environment_and_models": {
+    "tts_cloning_model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+    "tts_audition_model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "sfx_ambience_model": "cvssp/audioldm2-large",
+    "python_packages": {
+      "qwen-tts": "latest",
+      "transformers": "4.57.3 (STRICT PIN required by qwen-tts)",
+      "diffusers": ">=0.30.0",
+      "soundfile": "latest",
+      "pydub": "latest",
+      "accelerate": "latest"
+    },
+    "system_packages": ["sox", "libsox-fmt-all", "ffmpeg"],
+    "gpu_settings": {
+      "colab_free_t4_sm75": { "dtype": "torch.float16", "attn_implementation": "sdpa" },
+      "colab_pro_l4_a100_sm80_plus": { "dtype": "torch.bfloat16", "attn_implementation": "flash_attention_2" }
+    }
+  },
+  "verified_troubleshooting_and_lessons": [
+    {
+      "issue": "ImportError in qwen-tts with newer transformers >= 5.x + missing sox",
+      "solution": "Install system packages `sox libsox-fmt-all ffmpeg`, install `qwen-tts` with dependencies, then explicitly pin `transformers==4.57.3`."
+    },
+    {
+      "issue": "AudioLDM 2 AttributeError: 'GPT2Model' object has no attribute '_update_model_kwargs_for_generation'",
+      "solution": "Dynamically mix `transformers.generation.GenerationMixin` into `sfx_pipe.language_model.__class__` after loading `cvssp/audioldm2-large`."
+    },
+    {
+      "issue": "VoiceDesign drifts speaker identity per sentence vs Base ICL (x_vector_only_mode=False) copies flat reference prosody",
+      "solution": "Use `Qwen3-TTS-12Hz-1.7B-Base` with `create_voice_clone_prompt(..., x_vector_only_mode=True)` against the 8 locked Voice Bible WAVs. This locks 100% of each actor's timbre while allowing natural expressive intonation."
+    },
+    {
+      "issue": "Volume-3 reader playback & word highlighting require `sentences` and `words` in timing.json matching audiobook.js tokenizer",
+      "solution": "Run `production-archive/integrate_and_align.py` which uses the exact regex `[A-Za-z0-9]+(?:['’][A-Za-z0-9]+)*` from `volume-3/audiobook.js` to achieve 99.9% DOM sentence & word sync."
+    },
+    {
+      "issue": "16kHz AI Foley creak artifacts (e.g. door creak)",
+      "solution": "Use AI (AudioLDM 2) for atmospheric room-tone ambience and Public Domain / CC0 44.1kHz recordings for crisp point Foley SFX, plus a 6.5kHz Low-Pass filter in Web Audio mastering."
+    }
+  ],
+  "chapters_production_log": [
+    { "chapter": 35, "clips": 162, "duration_s": 506.64, "dom_sync": "152/152", "mode": "Base x_vector_only_mode=True", "commit": "f2d7c33" },
+    { "chapter": 36, "clips": 79,  "duration_s": 258.864, "dom_sync": "74/74", "mode": "Base x_vector_only_mode=True", "commit": "177d32a" },
+    { "chapter": 37, "clips": 26,  "duration_s": 87.168, "dom_sync": "27/27", "mode": "Base Voice Bible", "commit": "b34d3d4" },
+    { "chapter": 38, "clips": 89,  "duration_s": 252.264, "dom_sync": "82/83", "mode": "Base Voice Bible", "commit": "65d86ac" },
+    { "chapter": 39, "clips": 86,  "duration_s": 269.616, "dom_sync": "81/81", "mode": "Base Voice Bible (Full Replace)", "commit": "a2d3bc9" },
+    { "chapter": 40, "clips": 113, "duration_s": 385.296, "dom_sync": "101/101", "mode": "Base x_vector_only_mode=True", "commit": "e9b6641" },
+    { "chapter": 41, "clips": 118, "duration_s": 393.048, "dom_sync": "118/118", "mode": "Base x_vector_only_mode=True", "commit": "e9b6641" },
+    { "chapter": 42, "clips": 71,  "duration_s": 246.36, "dom_sync": "70/70", "mode": "Base x_vector_only_mode=True", "commit": "177d32a" },
+    { "chapter": 43, "clips": 54,  "duration_s": 231.144, "dom_sync": "60/60", "mode": "Base Voice Bible", "commit": "a2d3bc9" },
+    { "chapter": 44, "clips": 47,  "duration_s": 134.808, "dom_sync": "41/41", "mode": "Base Voice Bible", "commit": "0d25ccd" },
+    { "chapter": 45, "clips": 65,  "duration_s": 201.216, "dom_sync": "62/62", "mode": "Base Voice Bible", "commit": "0d25ccd" },
+    { "chapter": 46, "clips": 96,  "duration_s": 351.864, "dom_sync": "87/87", "mode": "Base x_vector_only_mode=True", "commit": "f2d7c33" }
+  ]
+}
