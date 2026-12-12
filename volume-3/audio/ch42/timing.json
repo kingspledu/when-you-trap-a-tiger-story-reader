@@ -1,0 +1,5578 @@
+{
+  "chapter": 42,
+  "duration": 246.36,
+  "engine": "Qwen/Qwen3-TTS-12Hz-1.7B-Base (x_vector_only_mode=True V07)",
+  "method": "Locked 8-actor x-vector speaker embedding (100% consistent cast + natural expressive prosody); 96kbps MP3s",
+  "timing_coverage": 1.0,
+  "revision": "20261212-qwen3-v07-aligned",
+  "segments": [
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0000_C42_S0000_LILY.mp3",
+      "order": 0,
+      "id": "C42_0000",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": "sfx_footsteps_hallway",
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 5.904,
+      "trim_start": 0.0,
+      "trim_end": 5.904,
+      "duration": 5.904,
+      "offset": 0.0,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0001-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0001-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.253
+        },
+        {
+          "sentence": "remaining-chapter-042-p0001-s1",
+          "word": 1,
+          "start": 0.253,
+          "end": 0.675
+        },
+        {
+          "sentence": "remaining-chapter-042-p0001-s1",
+          "word": 2,
+          "start": 0.675,
+          "end": 1.096
+        },
+        {
+          "sentence": "remaining-chapter-042-p0001-s1",
+          "word": 3,
+          "start": 1.096,
+          "end": 1.265
+        },
+        {
+          "sentence": "remaining-chapter-042-p0001-s1",
+          "word": 4,
+          "start": 1.265,
+          "end": 1.603
+        },
+        {
+          "sentence": "remaining-chapter-042-p0001-s1",
+          "word": 5,
+          "start": 1.603,
+          "end": 1.856
+        },
+        {
+          "sentence": "remaining-chapter-042-p0001-s1",
+          "word": 6,
+          "start": 1.856,
+          "end": 2.277
+        },
+        {
+          "sentence": "remaining-chapter-042-p0001-s1",
+          "word": 7,
+          "start": 2.277,
+          "end": 2.952
+        },
+        {
+          "sentence": "remaining-chapter-042-p0001-s1",
+          "word": 8,
+          "start": 2.952,
+          "end": 3.374
+        },
+        {
+          "sentence": "remaining-chapter-042-p0001-s1",
+          "word": 9,
+          "start": 3.374,
+          "end": 3.627
+        },
+        {
+          "sentence": "remaining-chapter-042-p0001-s1",
+          "word": 10,
+          "start": 3.627,
+          "end": 3.711
+        },
+        {
+          "sentence": "remaining-chapter-042-p0001-s1",
+          "word": 11,
+          "start": 3.711,
+          "end": 4.048
+        },
+        {
+          "sentence": "remaining-chapter-042-p0001-s1",
+          "word": 12,
+          "start": 4.048,
+          "end": 4.217
+        },
+        {
+          "sentence": "remaining-chapter-042-p0001-s1",
+          "word": 13,
+          "start": 4.217,
+          "end": 4.639
+        },
+        {
+          "sentence": "remaining-chapter-042-p0001-s1",
+          "word": 14,
+          "start": 4.639,
+          "end": 4.808
+        },
+        {
+          "sentence": "remaining-chapter-042-p0001-s1",
+          "word": 15,
+          "start": 4.808,
+          "end": 5.145
+        },
+        {
+          "sentence": "remaining-chapter-042-p0001-s1",
+          "word": 16,
+          "start": 5.145,
+          "end": 5.314
+        },
+        {
+          "sentence": "remaining-chapter-042-p0001-s1",
+          "word": 17,
+          "start": 5.314,
+          "end": 5.651
+        },
+        {
+          "sentence": "remaining-chapter-042-p0001-s1",
+          "word": 18,
+          "start": 5.651,
+          "end": 5.904
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0001_C42_S0001_NURSE.mp3",
+      "order": 1,
+      "id": "C42_0001",
+      "speaker": "Hospital nurse",
+      "speaker_id": "hospital_nurse",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.968,
+      "trim_start": 0.0,
+      "trim_end": 1.968,
+      "duration": 1.968,
+      "offset": 5.904,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0001-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0001-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.422
+        },
+        {
+          "sentence": "remaining-chapter-042-p0001-s2",
+          "word": 1,
+          "start": 0.422,
+          "end": 1.265
+        },
+        {
+          "sentence": "remaining-chapter-042-p0001-s2",
+          "word": 2,
+          "start": 1.265,
+          "end": 1.968
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0002_C42_S0002_LILY.mp3",
+      "order": 2,
+      "id": "C42_0002",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.304,
+      "trim_start": 0.0,
+      "trim_end": 2.304,
+      "duration": 2.304,
+      "offset": 7.872,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0001-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0001-s2",
+          "word": 3,
+          "start": 0.0,
+          "end": 0.276
+        },
+        {
+          "sentence": "remaining-chapter-042-p0001-s2",
+          "word": 4,
+          "start": 0.276,
+          "end": 0.645
+        },
+        {
+          "sentence": "remaining-chapter-042-p0001-s2",
+          "word": 5,
+          "start": 0.645,
+          "end": 1.014
+        },
+        {
+          "sentence": "remaining-chapter-042-p0001-s2",
+          "word": 6,
+          "start": 1.014,
+          "end": 1.198
+        },
+        {
+          "sentence": "remaining-chapter-042-p0001-s2",
+          "word": 7,
+          "start": 1.198,
+          "end": 1.659
+        },
+        {
+          "sentence": "remaining-chapter-042-p0001-s2",
+          "word": 8,
+          "start": 1.659,
+          "end": 1.935
+        },
+        {
+          "sentence": "remaining-chapter-042-p0001-s2",
+          "word": 9,
+          "start": 1.935,
+          "end": 2.304
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0003_C42_S0003_NURSE.mp3",
+      "order": 3,
+      "id": "C42_0003",
+      "speaker": "Hospital nurse",
+      "speaker_id": "hospital_nurse",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 3.744,
+      "trim_start": 0.0,
+      "trim_end": 3.744,
+      "duration": 3.744,
+      "offset": 10.176,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0001-s3"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0001-s3",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.083
+        },
+        {
+          "sentence": "remaining-chapter-042-p0001-s3",
+          "word": 1,
+          "start": 0.083,
+          "end": 0.499
+        },
+        {
+          "sentence": "remaining-chapter-042-p0001-s3",
+          "word": 2,
+          "start": 0.499,
+          "end": 1.165
+        },
+        {
+          "sentence": "remaining-chapter-042-p0001-s3",
+          "word": 3,
+          "start": 1.165,
+          "end": 1.498
+        },
+        {
+          "sentence": "remaining-chapter-042-p0001-s3",
+          "word": 4,
+          "start": 1.498,
+          "end": 1.581
+        },
+        {
+          "sentence": "remaining-chapter-042-p0001-s3",
+          "word": 5,
+          "start": 1.581,
+          "end": 1.914
+        },
+        {
+          "sentence": "remaining-chapter-042-p0001-s3",
+          "word": 6,
+          "start": 1.914,
+          "end": 2.496
+        },
+        {
+          "sentence": "remaining-chapter-042-p0001-s3",
+          "word": 7,
+          "start": 2.496,
+          "end": 2.662
+        },
+        {
+          "sentence": "remaining-chapter-042-p0001-s3",
+          "word": 8,
+          "start": 2.662,
+          "end": 2.829
+        },
+        {
+          "sentence": "remaining-chapter-042-p0001-s3",
+          "word": 9,
+          "start": 2.829,
+          "end": 3.744
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0004_C42_S0004_NURSE.mp3",
+      "order": 4,
+      "id": "C42_0004",
+      "speaker": "Hospital nurse",
+      "speaker_id": "hospital_nurse",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.488,
+      "trim_start": 0.0,
+      "trim_end": 1.488,
+      "duration": 1.488,
+      "offset": 13.92,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0001-s4"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0001-s4",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.595
+        },
+        {
+          "sentence": "remaining-chapter-042-p0001-s4",
+          "word": 1,
+          "start": 0.595,
+          "end": 0.893
+        },
+        {
+          "sentence": "remaining-chapter-042-p0001-s4",
+          "word": 2,
+          "start": 0.893,
+          "end": 1.488
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0005_C42_S0005_NURSE.mp3",
+      "order": 5,
+      "id": "C42_0005",
+      "speaker": "Hospital nurse",
+      "speaker_id": "hospital_nurse",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.064,
+      "trim_start": 0.0,
+      "trim_end": 2.064,
+      "duration": 2.064,
+      "offset": 15.408,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0001-s5"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0001-s5",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.258
+        },
+        {
+          "sentence": "remaining-chapter-042-p0001-s5",
+          "word": 1,
+          "start": 0.258,
+          "end": 0.516
+        },
+        {
+          "sentence": "remaining-chapter-042-p0001-s5",
+          "word": 2,
+          "start": 0.516,
+          "end": 1.118
+        },
+        {
+          "sentence": "remaining-chapter-042-p0001-s5",
+          "word": 3,
+          "start": 1.118,
+          "end": 1.376
+        },
+        {
+          "sentence": "remaining-chapter-042-p0001-s5",
+          "word": 4,
+          "start": 1.376,
+          "end": 1.634
+        },
+        {
+          "sentence": "remaining-chapter-042-p0001-s5",
+          "word": 5,
+          "start": 1.634,
+          "end": 2.064
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0006_C42_S0006_LILY.mp3",
+      "order": 6,
+      "id": "C42_0006",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 3.024,
+      "trim_start": 0.0,
+      "trim_end": 3.024,
+      "duration": 3.024,
+      "offset": 17.472,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0001-s5",
+        "remaining-chapter-042-p0002-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0001-s5",
+          "word": 6,
+          "start": 0.0,
+          "end": 0.144
+        },
+        {
+          "sentence": "remaining-chapter-042-p0002-s1",
+          "word": 0,
+          "start": 0.144,
+          "end": 0.576
+        },
+        {
+          "sentence": "remaining-chapter-042-p0002-s1",
+          "word": 1,
+          "start": 0.576,
+          "end": 1.152
+        },
+        {
+          "sentence": "remaining-chapter-042-p0002-s1",
+          "word": 2,
+          "start": 1.152,
+          "end": 1.44
+        },
+        {
+          "sentence": "remaining-chapter-042-p0002-s1",
+          "word": 3,
+          "start": 1.44,
+          "end": 1.872
+        },
+        {
+          "sentence": "remaining-chapter-042-p0002-s1",
+          "word": 4,
+          "start": 1.872,
+          "end": 2.448
+        },
+        {
+          "sentence": "remaining-chapter-042-p0002-s1",
+          "word": 5,
+          "start": 2.448,
+          "end": 3.024
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0007_C42_S0007_MOM.mp3",
+      "order": 7,
+      "id": "C42_0007",
+      "speaker": "Joan / Mom",
+      "speaker_id": "mom",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.248,
+      "trim_start": 0.0,
+      "trim_end": 1.248,
+      "duration": 1.248,
+      "offset": 20.496,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0002-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0002-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 1.248
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0008_C42_S0008_MOM.mp3",
+      "order": 8,
+      "id": "C42_0008",
+      "speaker": "Joan / Mom",
+      "speaker_id": "mom",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [
+        {
+          "type": "urgent_projection",
+          "position": "inline",
+          "intensity": 0.75,
+          "note": "Elevated vocal projection and sharp urgency"
+        }
+      ],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.104,
+      "trim_start": 0.0,
+      "trim_end": 1.104,
+      "duration": 1.104,
+      "offset": 21.744,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0002-s3"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0002-s3",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.301
+        },
+        {
+          "sentence": "remaining-chapter-042-p0002-s3",
+          "word": 1,
+          "start": 0.301,
+          "end": 0.903
+        },
+        {
+          "sentence": "remaining-chapter-042-p0002-s3",
+          "word": 2,
+          "start": 0.903,
+          "end": 1.104
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0009_C42_S0009_MOM.mp3",
+      "order": 9,
+      "id": "C42_0009",
+      "speaker": "Joan / Mom",
+      "speaker_id": "mom",
+      "emotion_preset": "tense_urgent",
+      "paralinguistic": [
+        {
+          "type": "urgent_projection",
+          "position": "inline",
+          "intensity": 0.75,
+          "note": "Elevated vocal projection and sharp urgency"
+        }
+      ],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.488,
+      "trim_start": 0.0,
+      "trim_end": 1.488,
+      "duration": 1.488,
+      "offset": 22.848,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0002-s4"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0002-s4",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.203
+        },
+        {
+          "sentence": "remaining-chapter-042-p0002-s4",
+          "word": 1,
+          "start": 0.203,
+          "end": 0.541
+        },
+        {
+          "sentence": "remaining-chapter-042-p0002-s4",
+          "word": 2,
+          "start": 0.541,
+          "end": 0.744
+        },
+        {
+          "sentence": "remaining-chapter-042-p0002-s4",
+          "word": 3,
+          "start": 0.744,
+          "end": 0.947
+        },
+        {
+          "sentence": "remaining-chapter-042-p0002-s4",
+          "word": 4,
+          "start": 0.947,
+          "end": 1.217
+        },
+        {
+          "sentence": "remaining-chapter-042-p0002-s4",
+          "word": 5,
+          "start": 1.217,
+          "end": 1.488
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0010_C42_S0010_MOM.mp3",
+      "order": 10,
+      "id": "C42_0010",
+      "speaker": "Joan / Mom",
+      "speaker_id": "mom",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.584,
+      "trim_start": 0.0,
+      "trim_end": 1.584,
+      "duration": 1.584,
+      "offset": 24.336,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0002-s5"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0002-s5",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.99
+        },
+        {
+          "sentence": "remaining-chapter-042-p0002-s5",
+          "word": 1,
+          "start": 0.99,
+          "end": 1.287
+        },
+        {
+          "sentence": "remaining-chapter-042-p0002-s5",
+          "word": 2,
+          "start": 1.287,
+          "end": 1.584
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0011_C42_S0011_LILY.mp3",
+      "order": 11,
+      "id": "C42_0011",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 3.408,
+      "trim_start": 0.0,
+      "trim_end": 3.408,
+      "duration": 3.408,
+      "offset": 25.92,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0002-s5"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0002-s5",
+          "word": 3,
+          "start": 0.0,
+          "end": 0.269
+        },
+        {
+          "sentence": "remaining-chapter-042-p0002-s5",
+          "word": 4,
+          "start": 0.269,
+          "end": 0.717
+        },
+        {
+          "sentence": "remaining-chapter-042-p0002-s5",
+          "word": 5,
+          "start": 0.717,
+          "end": 0.897
+        },
+        {
+          "sentence": "remaining-chapter-042-p0002-s5",
+          "word": 6,
+          "start": 0.897,
+          "end": 1.256
+        },
+        {
+          "sentence": "remaining-chapter-042-p0002-s5",
+          "word": 7,
+          "start": 1.256,
+          "end": 1.794
+        },
+        {
+          "sentence": "remaining-chapter-042-p0002-s5",
+          "word": 8,
+          "start": 1.794,
+          "end": 2.063
+        },
+        {
+          "sentence": "remaining-chapter-042-p0002-s5",
+          "word": 9,
+          "start": 2.063,
+          "end": 2.332
+        },
+        {
+          "sentence": "remaining-chapter-042-p0002-s5",
+          "word": 10,
+          "start": 2.332,
+          "end": 3.049
+        },
+        {
+          "sentence": "remaining-chapter-042-p0002-s5",
+          "word": 11,
+          "start": 3.049,
+          "end": 3.229
+        },
+        {
+          "sentence": "remaining-chapter-042-p0002-s5",
+          "word": 12,
+          "start": 3.229,
+          "end": 3.408
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0012_C42_S0012_MOM.mp3",
+      "order": 12,
+      "id": "C42_0012",
+      "speaker": "Joan / Mom",
+      "speaker_id": "mom",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 0.696,
+      "trim_start": 0.0,
+      "trim_end": 0.696,
+      "duration": 0.696,
+      "offset": 29.328,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0002-s6"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0002-s6",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.696
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0013_C42_S0013_MOM.mp3",
+      "order": 13,
+      "id": "C42_0013",
+      "speaker": "Joan / Mom",
+      "speaker_id": "mom",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.376,
+      "trim_start": 0.0,
+      "trim_end": 2.376,
+      "duration": 2.376,
+      "offset": 30.024,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0002-s7"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0002-s7",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.723
+        },
+        {
+          "sentence": "remaining-chapter-042-p0002-s7",
+          "word": 1,
+          "start": 0.723,
+          "end": 1.24
+        },
+        {
+          "sentence": "remaining-chapter-042-p0002-s7",
+          "word": 2,
+          "start": 1.24,
+          "end": 1.446
+        },
+        {
+          "sentence": "remaining-chapter-042-p0002-s7",
+          "word": 3,
+          "start": 1.446,
+          "end": 1.859
+        },
+        {
+          "sentence": "remaining-chapter-042-p0002-s7",
+          "word": 4,
+          "start": 1.859,
+          "end": 2.066
+        },
+        {
+          "sentence": "remaining-chapter-042-p0002-s7",
+          "word": 5,
+          "start": 2.066,
+          "end": 2.376
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0014_C42_S0014_LILY.mp3",
+      "order": 14,
+      "id": "C42_0014",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.856,
+      "trim_start": 0.0,
+      "trim_end": 2.856,
+      "duration": 2.856,
+      "offset": 32.4,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0003-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0003-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.184
+        },
+        {
+          "sentence": "remaining-chapter-042-p0003-s1",
+          "word": 1,
+          "start": 0.184,
+          "end": 0.553
+        },
+        {
+          "sentence": "remaining-chapter-042-p0003-s1",
+          "word": 2,
+          "start": 0.553,
+          "end": 1.106
+        },
+        {
+          "sentence": "remaining-chapter-042-p0003-s1",
+          "word": 3,
+          "start": 1.106,
+          "end": 1.474
+        },
+        {
+          "sentence": "remaining-chapter-042-p0003-s1",
+          "word": 4,
+          "start": 1.474,
+          "end": 1.75
+        },
+        {
+          "sentence": "remaining-chapter-042-p0003-s1",
+          "word": 5,
+          "start": 1.75,
+          "end": 2.395
+        },
+        {
+          "sentence": "remaining-chapter-042-p0003-s1",
+          "word": 6,
+          "start": 2.395,
+          "end": 2.856
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0015_C42_S0015_LILY.mp3",
+      "order": 15,
+      "id": "C42_0015",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 4.776,
+      "trim_start": 0.0,
+      "trim_end": 4.776,
+      "duration": 4.776,
+      "offset": 35.256,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0004-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0004-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.122
+        },
+        {
+          "sentence": "remaining-chapter-042-p0004-s1",
+          "word": 1,
+          "start": 0.122,
+          "end": 0.612
+        },
+        {
+          "sentence": "remaining-chapter-042-p0004-s1",
+          "word": 2,
+          "start": 0.612,
+          "end": 0.735
+        },
+        {
+          "sentence": "remaining-chapter-042-p0004-s1",
+          "word": 3,
+          "start": 0.735,
+          "end": 1.47
+        },
+        {
+          "sentence": "remaining-chapter-042-p0004-s1",
+          "word": 4,
+          "start": 1.47,
+          "end": 1.837
+        },
+        {
+          "sentence": "remaining-chapter-042-p0004-s1",
+          "word": 5,
+          "start": 1.837,
+          "end": 1.959
+        },
+        {
+          "sentence": "remaining-chapter-042-p0004-s1",
+          "word": 6,
+          "start": 1.959,
+          "end": 2.449
+        },
+        {
+          "sentence": "remaining-chapter-042-p0004-s1",
+          "word": 7,
+          "start": 2.449,
+          "end": 3.184
+        },
+        {
+          "sentence": "remaining-chapter-042-p0004-s1",
+          "word": 8,
+          "start": 3.184,
+          "end": 3.919
+        },
+        {
+          "sentence": "remaining-chapter-042-p0004-s1",
+          "word": 9,
+          "start": 3.919,
+          "end": 4.776
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0016_C42_S0016_LILY.mp3",
+      "order": 16,
+      "id": "C42_0016",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.728,
+      "trim_start": 0.0,
+      "trim_end": 1.728,
+      "duration": 1.728,
+      "offset": 40.032,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0005-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0005-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.576
+        },
+        {
+          "sentence": "remaining-chapter-042-p0005-s1",
+          "word": 1,
+          "start": 0.576,
+          "end": 1.728
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0017_C42_S0017_LILY.mp3",
+      "order": 17,
+      "id": "C42_0017",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "tearful_soft",
+      "paralinguistic": [
+        {
+          "type": "tearful_tremble",
+          "position": "inline",
+          "intensity": 0.55,
+          "note": "Subtle vocal fragility and moisture; restrained emotion rather than loud sobbing"
+        }
+      ],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 6.528,
+      "trim_start": 0.0,
+      "trim_end": 6.528,
+      "duration": 6.528,
+      "offset": 41.76,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0005-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0005-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.268
+        },
+        {
+          "sentence": "remaining-chapter-042-p0005-s2",
+          "word": 1,
+          "start": 0.268,
+          "end": 0.894
+        },
+        {
+          "sentence": "remaining-chapter-042-p0005-s2",
+          "word": 2,
+          "start": 0.894,
+          "end": 1.431
+        },
+        {
+          "sentence": "remaining-chapter-042-p0005-s2",
+          "word": 3,
+          "start": 1.431,
+          "end": 1.967
+        },
+        {
+          "sentence": "remaining-chapter-042-p0005-s2",
+          "word": 4,
+          "start": 1.967,
+          "end": 2.325
+        },
+        {
+          "sentence": "remaining-chapter-042-p0005-s2",
+          "word": 5,
+          "start": 2.325,
+          "end": 2.772
+        },
+        {
+          "sentence": "remaining-chapter-042-p0005-s2",
+          "word": 6,
+          "start": 2.772,
+          "end": 3.04
+        },
+        {
+          "sentence": "remaining-chapter-042-p0005-s2",
+          "word": 7,
+          "start": 3.04,
+          "end": 3.309
+        },
+        {
+          "sentence": "remaining-chapter-042-p0005-s2",
+          "word": 8,
+          "start": 3.309,
+          "end": 3.666
+        },
+        {
+          "sentence": "remaining-chapter-042-p0005-s2",
+          "word": 9,
+          "start": 3.666,
+          "end": 3.845
+        },
+        {
+          "sentence": "remaining-chapter-042-p0005-s2",
+          "word": 10,
+          "start": 3.845,
+          "end": 4.114
+        },
+        {
+          "sentence": "remaining-chapter-042-p0005-s2",
+          "word": 11,
+          "start": 4.114,
+          "end": 4.292
+        },
+        {
+          "sentence": "remaining-chapter-042-p0005-s2",
+          "word": 12,
+          "start": 4.292,
+          "end": 4.561
+        },
+        {
+          "sentence": "remaining-chapter-042-p0005-s2",
+          "word": 13,
+          "start": 4.561,
+          "end": 5.097
+        },
+        {
+          "sentence": "remaining-chapter-042-p0005-s2",
+          "word": 14,
+          "start": 5.097,
+          "end": 5.365
+        },
+        {
+          "sentence": "remaining-chapter-042-p0005-s2",
+          "word": 15,
+          "start": 5.365,
+          "end": 5.902
+        },
+        {
+          "sentence": "remaining-chapter-042-p0005-s2",
+          "word": 16,
+          "start": 5.902,
+          "end": 6.17
+        },
+        {
+          "sentence": "remaining-chapter-042-p0005-s2",
+          "word": 17,
+          "start": 6.17,
+          "end": 6.528
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0018_C42_S0018_LILY.mp3",
+      "order": 18,
+      "id": "C42_0018",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": "sfx_hospital_monitor_soft_beep",
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 5.184,
+      "trim_start": 0.0,
+      "trim_end": 5.184,
+      "duration": 5.184,
+      "offset": 48.288,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0005-s3"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0005-s3",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.34
+        },
+        {
+          "sentence": "remaining-chapter-042-p0005-s3",
+          "word": 1,
+          "start": 0.34,
+          "end": 0.68
+        },
+        {
+          "sentence": "remaining-chapter-042-p0005-s3",
+          "word": 2,
+          "start": 0.68,
+          "end": 1.02
+        },
+        {
+          "sentence": "remaining-chapter-042-p0005-s3",
+          "word": 3,
+          "start": 1.02,
+          "end": 1.19
+        },
+        {
+          "sentence": "remaining-chapter-042-p0005-s3",
+          "word": 4,
+          "start": 1.19,
+          "end": 1.445
+        },
+        {
+          "sentence": "remaining-chapter-042-p0005-s3",
+          "word": 5,
+          "start": 1.445,
+          "end": 2.04
+        },
+        {
+          "sentence": "remaining-chapter-042-p0005-s3",
+          "word": 6,
+          "start": 2.04,
+          "end": 2.295
+        },
+        {
+          "sentence": "remaining-chapter-042-p0005-s3",
+          "word": 7,
+          "start": 2.295,
+          "end": 2.55
+        },
+        {
+          "sentence": "remaining-chapter-042-p0005-s3",
+          "word": 8,
+          "start": 2.55,
+          "end": 3.229
+        },
+        {
+          "sentence": "remaining-chapter-042-p0005-s3",
+          "word": 9,
+          "start": 3.229,
+          "end": 3.909
+        },
+        {
+          "sentence": "remaining-chapter-042-p0005-s3",
+          "word": 10,
+          "start": 3.909,
+          "end": 4.504
+        },
+        {
+          "sentence": "remaining-chapter-042-p0005-s3",
+          "word": 11,
+          "start": 4.504,
+          "end": 4.844
+        },
+        {
+          "sentence": "remaining-chapter-042-p0005-s3",
+          "word": 12,
+          "start": 4.844,
+          "end": 5.014
+        },
+        {
+          "sentence": "remaining-chapter-042-p0005-s3",
+          "word": 13,
+          "start": 5.014,
+          "end": 5.184
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0019_C42_S0019_LILY.mp3",
+      "order": 19,
+      "id": "C42_0019",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 6.768,
+      "trim_start": 0.0,
+      "trim_end": 6.768,
+      "duration": 6.768,
+      "offset": 53.472,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0006-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0006-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.091
+        },
+        {
+          "sentence": "remaining-chapter-042-p0006-s1",
+          "word": 1,
+          "start": 0.091,
+          "end": 0.457
+        },
+        {
+          "sentence": "remaining-chapter-042-p0006-s1",
+          "word": 2,
+          "start": 0.457,
+          "end": 0.823
+        },
+        {
+          "sentence": "remaining-chapter-042-p0006-s1",
+          "word": 3,
+          "start": 0.823,
+          "end": 1.006
+        },
+        {
+          "sentence": "remaining-chapter-042-p0006-s1",
+          "word": 4,
+          "start": 1.006,
+          "end": 1.463
+        },
+        {
+          "sentence": "remaining-chapter-042-p0006-s1",
+          "word": 5,
+          "start": 1.463,
+          "end": 1.829
+        },
+        {
+          "sentence": "remaining-chapter-042-p0006-s1",
+          "word": 6,
+          "start": 1.829,
+          "end": 2.012
+        },
+        {
+          "sentence": "remaining-chapter-042-p0006-s1",
+          "word": 7,
+          "start": 2.012,
+          "end": 3.018
+        },
+        {
+          "sentence": "remaining-chapter-042-p0006-s1",
+          "word": 8,
+          "start": 3.018,
+          "end": 3.293
+        },
+        {
+          "sentence": "remaining-chapter-042-p0006-s1",
+          "word": 9,
+          "start": 3.293,
+          "end": 3.384
+        },
+        {
+          "sentence": "remaining-chapter-042-p0006-s1",
+          "word": 10,
+          "start": 3.384,
+          "end": 3.658
+        },
+        {
+          "sentence": "remaining-chapter-042-p0006-s1",
+          "word": 11,
+          "start": 3.658,
+          "end": 3.841
+        },
+        {
+          "sentence": "remaining-chapter-042-p0006-s1",
+          "word": 12,
+          "start": 3.841,
+          "end": 4.116
+        },
+        {
+          "sentence": "remaining-chapter-042-p0006-s1",
+          "word": 13,
+          "start": 4.116,
+          "end": 4.482
+        },
+        {
+          "sentence": "remaining-chapter-042-p0006-s1",
+          "word": 14,
+          "start": 4.482,
+          "end": 5.213
+        },
+        {
+          "sentence": "remaining-chapter-042-p0006-s1",
+          "word": 15,
+          "start": 5.213,
+          "end": 5.67
+        },
+        {
+          "sentence": "remaining-chapter-042-p0006-s1",
+          "word": 16,
+          "start": 5.67,
+          "end": 6.219
+        },
+        {
+          "sentence": "remaining-chapter-042-p0006-s1",
+          "word": 17,
+          "start": 6.219,
+          "end": 6.494
+        },
+        {
+          "sentence": "remaining-chapter-042-p0006-s1",
+          "word": 18,
+          "start": 6.494,
+          "end": 6.768
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0020_C42_S0020_LILY.mp3",
+      "order": 20,
+      "id": "C42_0020",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 5.328,
+      "trim_start": 0.0,
+      "trim_end": 5.328,
+      "duration": 5.328,
+      "offset": 60.24,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0006-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0006-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.387
+        },
+        {
+          "sentence": "remaining-chapter-042-p0006-s2",
+          "word": 1,
+          "start": 0.387,
+          "end": 1.162
+        },
+        {
+          "sentence": "remaining-chapter-042-p0006-s2",
+          "word": 2,
+          "start": 1.162,
+          "end": 1.453
+        },
+        {
+          "sentence": "remaining-chapter-042-p0006-s2",
+          "word": 3,
+          "start": 1.453,
+          "end": 1.744
+        },
+        {
+          "sentence": "remaining-chapter-042-p0006-s2",
+          "word": 4,
+          "start": 1.744,
+          "end": 2.325
+        },
+        {
+          "sentence": "remaining-chapter-042-p0006-s2",
+          "word": 5,
+          "start": 2.325,
+          "end": 3.003
+        },
+        {
+          "sentence": "remaining-chapter-042-p0006-s2",
+          "word": 6,
+          "start": 3.003,
+          "end": 3.875
+        },
+        {
+          "sentence": "remaining-chapter-042-p0006-s2",
+          "word": 7,
+          "start": 3.875,
+          "end": 4.553
+        },
+        {
+          "sentence": "remaining-chapter-042-p0006-s2",
+          "word": 8,
+          "start": 4.553,
+          "end": 4.747
+        },
+        {
+          "sentence": "remaining-chapter-042-p0006-s2",
+          "word": 9,
+          "start": 4.747,
+          "end": 5.328
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0021_C42_S0021_HALMONI.mp3",
+      "order": 21,
+      "id": "C42_0021",
+      "speaker": "Ae-Cha / Halmoni",
+      "speaker_id": "halmoni",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.488,
+      "trim_start": 0.0,
+      "trim_end": 1.488,
+      "duration": 1.488,
+      "offset": 65.568,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0007-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0007-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.744
+        },
+        {
+          "sentence": "remaining-chapter-042-p0007-s1",
+          "word": 1,
+          "start": 0.744,
+          "end": 1.488
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0022_C42_S0022_LILY.mp3",
+      "order": 22,
+      "id": "C42_0022",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 4.848,
+      "trim_start": 0.0,
+      "trim_end": 4.848,
+      "duration": 4.848,
+      "offset": 67.056,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0007-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0007-s1",
+          "word": 2,
+          "start": 0.0,
+          "end": 0.89
+        },
+        {
+          "sentence": "remaining-chapter-042-p0007-s1",
+          "word": 3,
+          "start": 0.89,
+          "end": 1.286
+        },
+        {
+          "sentence": "remaining-chapter-042-p0007-s1",
+          "word": 4,
+          "start": 1.286,
+          "end": 2.078
+        },
+        {
+          "sentence": "remaining-chapter-042-p0007-s1",
+          "word": 5,
+          "start": 2.078,
+          "end": 2.276
+        },
+        {
+          "sentence": "remaining-chapter-042-p0007-s1",
+          "word": 6,
+          "start": 2.276,
+          "end": 2.375
+        },
+        {
+          "sentence": "remaining-chapter-042-p0007-s1",
+          "word": 7,
+          "start": 2.375,
+          "end": 2.671
+        },
+        {
+          "sentence": "remaining-chapter-042-p0007-s1",
+          "word": 8,
+          "start": 2.671,
+          "end": 3.067
+        },
+        {
+          "sentence": "remaining-chapter-042-p0007-s1",
+          "word": 9,
+          "start": 3.067,
+          "end": 3.562
+        },
+        {
+          "sentence": "remaining-chapter-042-p0007-s1",
+          "word": 10,
+          "start": 3.562,
+          "end": 4.155
+        },
+        {
+          "sentence": "remaining-chapter-042-p0007-s1",
+          "word": 11,
+          "start": 4.155,
+          "end": 4.848
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0023_C42_S0023_LILY.mp3",
+      "order": 23,
+      "id": "C42_0023",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.824,
+      "trim_start": 0.0,
+      "trim_end": 1.824,
+      "duration": 1.824,
+      "offset": 71.904,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0007-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0007-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.521
+        },
+        {
+          "sentence": "remaining-chapter-042-p0007-s2",
+          "word": 1,
+          "start": 0.521,
+          "end": 1.173
+        },
+        {
+          "sentence": "remaining-chapter-042-p0007-s2",
+          "word": 2,
+          "start": 1.173,
+          "end": 1.824
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0024_C42_S0024_LILY.mp3",
+      "order": 24,
+      "id": "C42_0024",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 4.608,
+      "trim_start": 0.0,
+      "trim_end": 4.608,
+      "duration": 4.608,
+      "offset": 73.728,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0007-s3"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0007-s3",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.301
+        },
+        {
+          "sentence": "remaining-chapter-042-p0007-s3",
+          "word": 1,
+          "start": 0.301,
+          "end": 0.601
+        },
+        {
+          "sentence": "remaining-chapter-042-p0007-s3",
+          "word": 2,
+          "start": 0.601,
+          "end": 1.202
+        },
+        {
+          "sentence": "remaining-chapter-042-p0007-s3",
+          "word": 3,
+          "start": 1.202,
+          "end": 1.503
+        },
+        {
+          "sentence": "remaining-chapter-042-p0007-s3",
+          "word": 4,
+          "start": 1.503,
+          "end": 1.803
+        },
+        {
+          "sentence": "remaining-chapter-042-p0007-s3",
+          "word": 5,
+          "start": 1.803,
+          "end": 2.104
+        },
+        {
+          "sentence": "remaining-chapter-042-p0007-s3",
+          "word": 6,
+          "start": 2.104,
+          "end": 2.204
+        },
+        {
+          "sentence": "remaining-chapter-042-p0007-s3",
+          "word": 7,
+          "start": 2.204,
+          "end": 2.705
+        },
+        {
+          "sentence": "remaining-chapter-042-p0007-s3",
+          "word": 8,
+          "start": 2.705,
+          "end": 2.905
+        },
+        {
+          "sentence": "remaining-chapter-042-p0007-s3",
+          "word": 9,
+          "start": 2.905,
+          "end": 3.105
+        },
+        {
+          "sentence": "remaining-chapter-042-p0007-s3",
+          "word": 10,
+          "start": 3.105,
+          "end": 3.606
+        },
+        {
+          "sentence": "remaining-chapter-042-p0007-s3",
+          "word": 11,
+          "start": 3.606,
+          "end": 3.807
+        },
+        {
+          "sentence": "remaining-chapter-042-p0007-s3",
+          "word": 12,
+          "start": 3.807,
+          "end": 4.207
+        },
+        {
+          "sentence": "remaining-chapter-042-p0007-s3",
+          "word": 13,
+          "start": 4.207,
+          "end": 4.608
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0025_C42_S0025_LILY.mp3",
+      "order": 25,
+      "id": "C42_0025",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 9.264,
+      "trim_start": 0.0,
+      "trim_end": 9.264,
+      "duration": 9.264,
+      "offset": 78.336,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0007-s4"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0007-s4",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.257
+        },
+        {
+          "sentence": "remaining-chapter-042-p0007-s4",
+          "word": 1,
+          "start": 0.257,
+          "end": 0.343
+        },
+        {
+          "sentence": "remaining-chapter-042-p0007-s4",
+          "word": 2,
+          "start": 0.343,
+          "end": 0.686
+        },
+        {
+          "sentence": "remaining-chapter-042-p0007-s4",
+          "word": 3,
+          "start": 0.686,
+          "end": 0.944
+        },
+        {
+          "sentence": "remaining-chapter-042-p0007-s4",
+          "word": 4,
+          "start": 0.944,
+          "end": 1.287
+        },
+        {
+          "sentence": "remaining-chapter-042-p0007-s4",
+          "word": 5,
+          "start": 1.287,
+          "end": 1.544
+        },
+        {
+          "sentence": "remaining-chapter-042-p0007-s4",
+          "word": 6,
+          "start": 1.544,
+          "end": 1.973
+        },
+        {
+          "sentence": "remaining-chapter-042-p0007-s4",
+          "word": 7,
+          "start": 1.973,
+          "end": 2.659
+        },
+        {
+          "sentence": "remaining-chapter-042-p0007-s4",
+          "word": 8,
+          "start": 2.659,
+          "end": 3.088
+        },
+        {
+          "sentence": "remaining-chapter-042-p0007-s4",
+          "word": 9,
+          "start": 3.088,
+          "end": 3.86
+        },
+        {
+          "sentence": "remaining-chapter-042-p0007-s4",
+          "word": 10,
+          "start": 3.86,
+          "end": 4.117
+        },
+        {
+          "sentence": "remaining-chapter-042-p0007-s4",
+          "word": 11,
+          "start": 4.117,
+          "end": 4.203
+        },
+        {
+          "sentence": "remaining-chapter-042-p0007-s4",
+          "word": 12,
+          "start": 4.203,
+          "end": 4.804
+        },
+        {
+          "sentence": "remaining-chapter-042-p0007-s4",
+          "word": 13,
+          "start": 4.804,
+          "end": 5.404
+        },
+        {
+          "sentence": "remaining-chapter-042-p0007-s4",
+          "word": 14,
+          "start": 5.404,
+          "end": 5.747
+        },
+        {
+          "sentence": "remaining-chapter-042-p0007-s4",
+          "word": 15,
+          "start": 5.747,
+          "end": 6.176
+        },
+        {
+          "sentence": "remaining-chapter-042-p0007-s4",
+          "word": 16,
+          "start": 6.176,
+          "end": 6.433
+        },
+        {
+          "sentence": "remaining-chapter-042-p0007-s4",
+          "word": 17,
+          "start": 6.433,
+          "end": 6.691
+        },
+        {
+          "sentence": "remaining-chapter-042-p0007-s4",
+          "word": 18,
+          "start": 6.691,
+          "end": 7.205
+        },
+        {
+          "sentence": "remaining-chapter-042-p0007-s4",
+          "word": 19,
+          "start": 7.205,
+          "end": 7.892
+        },
+        {
+          "sentence": "remaining-chapter-042-p0007-s4",
+          "word": 20,
+          "start": 7.892,
+          "end": 8.235
+        },
+        {
+          "sentence": "remaining-chapter-042-p0007-s4",
+          "word": 21,
+          "start": 8.235,
+          "end": 8.921
+        },
+        {
+          "sentence": "remaining-chapter-042-p0007-s4",
+          "word": 22,
+          "start": 8.921,
+          "end": 9.264
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0026_C42_S0026_HALMONI.mp3",
+      "order": 26,
+      "id": "C42_0026",
+      "speaker": "Ae-Cha / Halmoni",
+      "speaker_id": "halmoni",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.448,
+      "trim_start": 0.0,
+      "trim_end": 2.448,
+      "duration": 2.448,
+      "offset": 87.6,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0008-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0008-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.144
+        },
+        {
+          "sentence": "remaining-chapter-042-p0008-s1",
+          "word": 1,
+          "start": 0.144,
+          "end": 0.432
+        },
+        {
+          "sentence": "remaining-chapter-042-p0008-s1",
+          "word": 2,
+          "start": 0.432,
+          "end": 1.296
+        },
+        {
+          "sentence": "remaining-chapter-042-p0008-s1",
+          "word": 3,
+          "start": 1.296,
+          "end": 1.728
+        },
+        {
+          "sentence": "remaining-chapter-042-p0008-s1",
+          "word": 4,
+          "start": 1.728,
+          "end": 2.448
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0027_C42_S0027_LILY.mp3",
+      "order": 27,
+      "id": "C42_0027",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.064,
+      "trim_start": 0.0,
+      "trim_end": 2.064,
+      "duration": 2.064,
+      "offset": 90.048,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0008-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0008-s1",
+          "word": 5,
+          "start": 0.0,
+          "end": 1.313
+        },
+        {
+          "sentence": "remaining-chapter-042-p0008-s1",
+          "word": 6,
+          "start": 1.313,
+          "end": 2.064
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0028_C42_S0028_HALMONI.mp3",
+      "order": 28,
+      "id": "C42_0028",
+      "speaker": "Ae-Cha / Halmoni",
+      "speaker_id": "halmoni",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.488,
+      "trim_start": 0.0,
+      "trim_end": 1.488,
+      "duration": 1.488,
+      "offset": 92.112,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0008-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0008-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.124
+        },
+        {
+          "sentence": "remaining-chapter-042-p0008-s2",
+          "word": 1,
+          "start": 0.124,
+          "end": 0.496
+        },
+        {
+          "sentence": "remaining-chapter-042-p0008-s2",
+          "word": 2,
+          "start": 0.496,
+          "end": 0.744
+        },
+        {
+          "sentence": "remaining-chapter-042-p0008-s2",
+          "word": 3,
+          "start": 0.744,
+          "end": 1.488
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0029_C42_S0029_HALMONI.mp3",
+      "order": 29,
+      "id": "C42_0029",
+      "speaker": "Ae-Cha / Halmoni",
+      "speaker_id": "halmoni",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.656,
+      "trim_start": 0.0,
+      "trim_end": 1.656,
+      "duration": 1.656,
+      "offset": 93.6,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0008-s3"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0008-s3",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.552
+        },
+        {
+          "sentence": "remaining-chapter-042-p0008-s3",
+          "word": 1,
+          "start": 0.552,
+          "end": 1.656
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0030_C42_S0030_HALMONI.mp3",
+      "order": 30,
+      "id": "C42_0030",
+      "speaker": "Ae-Cha / Halmoni",
+      "speaker_id": "halmoni",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.584,
+      "trim_start": 0.0,
+      "trim_end": 1.584,
+      "duration": 1.584,
+      "offset": 95.256,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0008-s4"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0008-s4",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.297
+        },
+        {
+          "sentence": "remaining-chapter-042-p0008-s4",
+          "word": 1,
+          "start": 0.297,
+          "end": 0.99
+        },
+        {
+          "sentence": "remaining-chapter-042-p0008-s4",
+          "word": 2,
+          "start": 0.99,
+          "end": 1.386
+        },
+        {
+          "sentence": "remaining-chapter-042-p0008-s4",
+          "word": 3,
+          "start": 1.386,
+          "end": 1.584
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0031_C42_S0031_LILY.mp3",
+      "order": 31,
+      "id": "C42_0031",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.488,
+      "trim_start": 0.0,
+      "trim_end": 1.488,
+      "duration": 1.488,
+      "offset": 96.84,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0009-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0009-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 1.488
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0032_C42_S0032_LILY.mp3",
+      "order": 32,
+      "id": "C42_0032",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
+        {
+          "type": "hushed_whisper",
+          "position": "inline",
+          "intensity": 0.6,
+          "note": "Close-mic hushed delivery, gentle breathiness"
+        }
+      ],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.416,
+      "trim_start": 0.0,
+      "trim_end": 1.416,
+      "duration": 1.416,
+      "offset": 98.328,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0009-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0009-s1",
+          "word": 1,
+          "start": 0.0,
+          "end": 0.177
+        },
+        {
+          "sentence": "remaining-chapter-042-p0009-s1",
+          "word": 2,
+          "start": 0.177,
+          "end": 1.416
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0033_C42_S0033_LILY.mp3",
+      "order": 33,
+      "id": "C42_0033",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
+        {
+          "type": "hushed_whisper",
+          "position": "inline",
+          "intensity": 0.6,
+          "note": "Close-mic hushed delivery, gentle breathiness"
+        }
+      ],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.136,
+      "trim_start": 0.0,
+      "trim_end": 2.136,
+      "duration": 2.136,
+      "offset": 99.744,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0009-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0009-s1",
+          "word": 3,
+          "start": 0.0,
+          "end": 0.134
+        },
+        {
+          "sentence": "remaining-chapter-042-p0009-s1",
+          "word": 4,
+          "start": 0.134,
+          "end": 0.801
+        },
+        {
+          "sentence": "remaining-chapter-042-p0009-s1",
+          "word": 5,
+          "start": 0.801,
+          "end": 0.934
+        },
+        {
+          "sentence": "remaining-chapter-042-p0009-s1",
+          "word": 6,
+          "start": 0.934,
+          "end": 1.335
+        },
+        {
+          "sentence": "remaining-chapter-042-p0009-s1",
+          "word": 7,
+          "start": 1.335,
+          "end": 1.736
+        },
+        {
+          "sentence": "remaining-chapter-042-p0009-s1",
+          "word": 8,
+          "start": 1.736,
+          "end": 2.136
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0034_C42_S0034_LILY.mp3",
+      "order": 34,
+      "id": "C42_0034",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.824,
+      "trim_start": 0.0,
+      "trim_end": 1.824,
+      "duration": 1.824,
+      "offset": 101.88,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0010-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0010-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.982
+        },
+        {
+          "sentence": "remaining-chapter-042-p0010-s1",
+          "word": 1,
+          "start": 0.982,
+          "end": 1.824
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0035_C42_S0035_HALMONI.mp3",
+      "order": 35,
+      "id": "C42_0035",
+      "speaker": "Ae-Cha / Halmoni",
+      "speaker_id": "halmoni",
+      "emotion_preset": "warm_chuckle",
+      "paralinguistic": [
+        {
+          "type": "smiling_voice",
+          "position": "before",
+          "intensity": 0.35,
+          "note": "Warm smile carried into the start of the spoken line"
+        }
+      ],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.304,
+      "trim_start": 0.0,
+      "trim_end": 2.304,
+      "duration": 2.304,
+      "offset": 103.704,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0010-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0010-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.329
+        },
+        {
+          "sentence": "remaining-chapter-042-p0010-s2",
+          "word": 1,
+          "start": 0.329,
+          "end": 0.987
+        },
+        {
+          "sentence": "remaining-chapter-042-p0010-s2",
+          "word": 2,
+          "start": 0.987,
+          "end": 1.317
+        },
+        {
+          "sentence": "remaining-chapter-042-p0010-s2",
+          "word": 3,
+          "start": 1.317,
+          "end": 1.975
+        },
+        {
+          "sentence": "remaining-chapter-042-p0010-s2",
+          "word": 4,
+          "start": 1.975,
+          "end": 2.304
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0036_C42_S0036_HALMONI.mp3",
+      "order": 36,
+      "id": "C42_0036",
+      "speaker": "Ae-Cha / Halmoni",
+      "speaker_id": "halmoni",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.968,
+      "trim_start": 0.0,
+      "trim_end": 1.968,
+      "duration": 1.968,
+      "offset": 106.008,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0010-s3"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0010-s3",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.562
+        },
+        {
+          "sentence": "remaining-chapter-042-p0010-s3",
+          "word": 1,
+          "start": 0.562,
+          "end": 0.843
+        },
+        {
+          "sentence": "remaining-chapter-042-p0010-s3",
+          "word": 2,
+          "start": 0.843,
+          "end": 1.265
+        },
+        {
+          "sentence": "remaining-chapter-042-p0010-s3",
+          "word": 3,
+          "start": 1.265,
+          "end": 1.968
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0037_C42_S0037_LILY.mp3",
+      "order": 37,
+      "id": "C42_0037",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 5.904,
+      "trim_start": 0.0,
+      "trim_end": 5.904,
+      "duration": 5.904,
+      "offset": 107.976,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0011-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0011-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.2
+        },
+        {
+          "sentence": "remaining-chapter-042-p0011-s1",
+          "word": 1,
+          "start": 0.2,
+          "end": 0.7
+        },
+        {
+          "sentence": "remaining-chapter-042-p0011-s1",
+          "word": 2,
+          "start": 0.7,
+          "end": 1.201
+        },
+        {
+          "sentence": "remaining-chapter-042-p0011-s1",
+          "word": 3,
+          "start": 1.201,
+          "end": 1.501
+        },
+        {
+          "sentence": "remaining-chapter-042-p0011-s1",
+          "word": 4,
+          "start": 1.501,
+          "end": 1.601
+        },
+        {
+          "sentence": "remaining-chapter-042-p0011-s1",
+          "word": 5,
+          "start": 1.601,
+          "end": 2.302
+        },
+        {
+          "sentence": "remaining-chapter-042-p0011-s1",
+          "word": 6,
+          "start": 2.302,
+          "end": 2.602
+        },
+        {
+          "sentence": "remaining-chapter-042-p0011-s1",
+          "word": 7,
+          "start": 2.602,
+          "end": 3.002
+        },
+        {
+          "sentence": "remaining-chapter-042-p0011-s1",
+          "word": 8,
+          "start": 3.002,
+          "end": 3.703
+        },
+        {
+          "sentence": "remaining-chapter-042-p0011-s1",
+          "word": 9,
+          "start": 3.703,
+          "end": 4.003
+        },
+        {
+          "sentence": "remaining-chapter-042-p0011-s1",
+          "word": 10,
+          "start": 4.003,
+          "end": 4.403
+        },
+        {
+          "sentence": "remaining-chapter-042-p0011-s1",
+          "word": 11,
+          "start": 4.403,
+          "end": 4.803
+        },
+        {
+          "sentence": "remaining-chapter-042-p0011-s1",
+          "word": 12,
+          "start": 4.803,
+          "end": 5.204
+        },
+        {
+          "sentence": "remaining-chapter-042-p0011-s1",
+          "word": 13,
+          "start": 5.204,
+          "end": 5.404
+        },
+        {
+          "sentence": "remaining-chapter-042-p0011-s1",
+          "word": 14,
+          "start": 5.404,
+          "end": 5.904
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0038_C42_S0038_HALMONI.mp3",
+      "order": 38,
+      "id": "C42_0038",
+      "speaker": "Ae-Cha / Halmoni",
+      "speaker_id": "halmoni",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 7.416,
+      "trim_start": 0.0,
+      "trim_end": 7.416,
+      "duration": 7.416,
+      "offset": 113.88,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0012-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0012-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.445
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s1",
+          "word": 1,
+          "start": 0.445,
+          "end": 0.742
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s1",
+          "word": 2,
+          "start": 0.742,
+          "end": 1.335
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s1",
+          "word": 3,
+          "start": 1.335,
+          "end": 1.483
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s1",
+          "word": 4,
+          "start": 1.483,
+          "end": 2.225
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s1",
+          "word": 5,
+          "start": 2.225,
+          "end": 2.521
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s1",
+          "word": 6,
+          "start": 2.521,
+          "end": 3.115
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s1",
+          "word": 7,
+          "start": 3.115,
+          "end": 3.708
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s1",
+          "word": 8,
+          "start": 3.708,
+          "end": 4.005
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s1",
+          "word": 9,
+          "start": 4.005,
+          "end": 4.598
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s1",
+          "word": 10,
+          "start": 4.598,
+          "end": 5.488
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s1",
+          "word": 11,
+          "start": 5.488,
+          "end": 6.378
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s1",
+          "word": 12,
+          "start": 6.378,
+          "end": 6.674
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s1",
+          "word": 13,
+          "start": 6.674,
+          "end": 7.416
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0039_C42_S0039_HALMONI.mp3",
+      "order": 39,
+      "id": "C42_0039",
+      "speaker": "Ae-Cha / Halmoni",
+      "speaker_id": "halmoni",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.584,
+      "trim_start": 0.0,
+      "trim_end": 1.584,
+      "duration": 1.584,
+      "offset": 121.296,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0012-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0012-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.099
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s2",
+          "word": 1,
+          "start": 0.099,
+          "end": 0.297
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s2",
+          "word": 2,
+          "start": 0.297,
+          "end": 0.792
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s2",
+          "word": 3,
+          "start": 0.792,
+          "end": 0.99
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s2",
+          "word": 4,
+          "start": 0.99,
+          "end": 1.584
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0040_C42_S0040_HALMONI.mp3",
+      "order": 40,
+      "id": "C42_0040",
+      "speaker": "Ae-Cha / Halmoni",
+      "speaker_id": "halmoni",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 4.056,
+      "trim_start": 0.0,
+      "trim_end": 4.056,
+      "duration": 4.056,
+      "offset": 122.88,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0012-s3"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0012-s3",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.42
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s3",
+          "word": 1,
+          "start": 0.42,
+          "end": 0.979
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s3",
+          "word": 2,
+          "start": 0.979,
+          "end": 1.119
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s3",
+          "word": 3,
+          "start": 1.119,
+          "end": 1.399
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s3",
+          "word": 4,
+          "start": 1.399,
+          "end": 2.098
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s3",
+          "word": 5,
+          "start": 2.098,
+          "end": 2.378
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s3",
+          "word": 6,
+          "start": 2.378,
+          "end": 2.797
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s3",
+          "word": 7,
+          "start": 2.797,
+          "end": 3.497
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s3",
+          "word": 8,
+          "start": 3.497,
+          "end": 3.776
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s3",
+          "word": 9,
+          "start": 3.776,
+          "end": 4.056
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0041_C42_S0041_LILY.mp3",
+      "order": 41,
+      "id": "C42_0041",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.176,
+      "trim_start": 0.0,
+      "trim_end": 1.176,
+      "duration": 1.176,
+      "offset": 126.936,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0012-s3"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0012-s3",
+          "word": 10,
+          "start": 0.0,
+          "end": 0.504
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s3",
+          "word": 11,
+          "start": 0.504,
+          "end": 1.176
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0042_C42_S0042_HALMONI.mp3",
+      "order": 42,
+      "id": "C42_0042",
+      "speaker": "Ae-Cha / Halmoni",
+      "speaker_id": "halmoni",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 5.088,
+      "trim_start": 0.0,
+      "trim_end": 5.088,
+      "duration": 5.088,
+      "offset": 128.112,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0012-s4"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0012-s4",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.1
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s4",
+          "word": 1,
+          "start": 0.1,
+          "end": 0.798
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s4",
+          "word": 2,
+          "start": 0.798,
+          "end": 0.898
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s4",
+          "word": 3,
+          "start": 0.898,
+          "end": 1.297
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s4",
+          "word": 4,
+          "start": 1.297,
+          "end": 1.496
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s4",
+          "word": 5,
+          "start": 1.496,
+          "end": 1.896
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s4",
+          "word": 6,
+          "start": 1.896,
+          "end": 2.095
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s4",
+          "word": 7,
+          "start": 2.095,
+          "end": 2.594
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s4",
+          "word": 8,
+          "start": 2.594,
+          "end": 3.292
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s4",
+          "word": 9,
+          "start": 3.292,
+          "end": 3.492
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s4",
+          "word": 10,
+          "start": 3.492,
+          "end": 4.19
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s4",
+          "word": 11,
+          "start": 4.19,
+          "end": 4.489
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s4",
+          "word": 12,
+          "start": 4.489,
+          "end": 4.689
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s4",
+          "word": 13,
+          "start": 4.689,
+          "end": 5.088
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0043_C42_S0043_HALMONI.mp3",
+      "order": 43,
+      "id": "C42_0043",
+      "speaker": "Ae-Cha / Halmoni",
+      "speaker_id": "halmoni",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 3.984,
+      "trim_start": 0.0,
+      "trim_end": 3.984,
+      "duration": 3.984,
+      "offset": 133.2,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0012-s5"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0012-s5",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.089
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s5",
+          "word": 1,
+          "start": 0.089,
+          "end": 0.708
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s5",
+          "word": 2,
+          "start": 0.708,
+          "end": 0.797
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s5",
+          "word": 3,
+          "start": 0.797,
+          "end": 1.151
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s5",
+          "word": 4,
+          "start": 1.151,
+          "end": 1.328
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s5",
+          "word": 5,
+          "start": 1.328,
+          "end": 1.682
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s5",
+          "word": 6,
+          "start": 1.682,
+          "end": 1.859
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s5",
+          "word": 7,
+          "start": 1.859,
+          "end": 2.302
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s5",
+          "word": 8,
+          "start": 2.302,
+          "end": 2.922
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s5",
+          "word": 9,
+          "start": 2.922,
+          "end": 3.01
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s5",
+          "word": 10,
+          "start": 3.01,
+          "end": 3.364
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s5",
+          "word": 11,
+          "start": 3.364,
+          "end": 3.63
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s5",
+          "word": 12,
+          "start": 3.63,
+          "end": 3.984
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0044_C42_S0044_HALMONI.mp3",
+      "order": 44,
+      "id": "C42_0044",
+      "speaker": "Ae-Cha / Halmoni",
+      "speaker_id": "halmoni",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 7.584,
+      "trim_start": 0.0,
+      "trim_end": 7.584,
+      "duration": 7.584,
+      "offset": 137.184,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0012-s6"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0012-s6",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.335
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s6",
+          "word": 1,
+          "start": 0.335,
+          "end": 0.446
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s6",
+          "word": 2,
+          "start": 0.446,
+          "end": 1.227
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s6",
+          "word": 3,
+          "start": 1.227,
+          "end": 1.338
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s6",
+          "word": 4,
+          "start": 1.338,
+          "end": 1.784
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s6",
+          "word": 5,
+          "start": 1.784,
+          "end": 2.008
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s6",
+          "word": 6,
+          "start": 2.008,
+          "end": 2.454
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s6",
+          "word": 7,
+          "start": 2.454,
+          "end": 2.677
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s6",
+          "word": 8,
+          "start": 2.677,
+          "end": 3.234
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s6",
+          "word": 9,
+          "start": 3.234,
+          "end": 4.015
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s6",
+          "word": 10,
+          "start": 4.015,
+          "end": 4.127
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s6",
+          "word": 11,
+          "start": 4.127,
+          "end": 4.684
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s6",
+          "word": 12,
+          "start": 4.684,
+          "end": 4.907
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s6",
+          "word": 13,
+          "start": 4.907,
+          "end": 5.019
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s6",
+          "word": 14,
+          "start": 5.019,
+          "end": 5.465
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s6",
+          "word": 15,
+          "start": 5.465,
+          "end": 5.688
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s6",
+          "word": 16,
+          "start": 5.688,
+          "end": 5.911
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s6",
+          "word": 17,
+          "start": 5.911,
+          "end": 6.134
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s6",
+          "word": 18,
+          "start": 6.134,
+          "end": 6.469
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s6",
+          "word": 19,
+          "start": 6.469,
+          "end": 6.58
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s6",
+          "word": 20,
+          "start": 6.58,
+          "end": 6.803
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s6",
+          "word": 21,
+          "start": 6.803,
+          "end": 7.584
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0045_C42_S0045_LILY.mp3",
+      "order": 45,
+      "id": "C42_0045",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.448,
+      "trim_start": 0.0,
+      "trim_end": 2.448,
+      "duration": 2.448,
+      "offset": 144.768,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0012-s6"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0012-s6",
+          "word": 22,
+          "start": 0.0,
+          "end": 0.334
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s6",
+          "word": 23,
+          "start": 0.334,
+          "end": 0.89
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s6",
+          "word": 24,
+          "start": 0.89,
+          "end": 1.001
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s6",
+          "word": 25,
+          "start": 1.001,
+          "end": 1.78
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s6",
+          "word": 26,
+          "start": 1.78,
+          "end": 2.448
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0046_C42_S0046_HALMONI.mp3",
+      "order": 46,
+      "id": "C42_0046",
+      "speaker": "Ae-Cha / Halmoni",
+      "speaker_id": "halmoni",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 3.504,
+      "trim_start": 0.0,
+      "trim_end": 3.504,
+      "duration": 3.504,
+      "offset": 147.216,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0012-s7"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0012-s7",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.319
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s7",
+          "word": 1,
+          "start": 0.319,
+          "end": 0.743
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s7",
+          "word": 2,
+          "start": 0.743,
+          "end": 0.849
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s7",
+          "word": 3,
+          "start": 0.849,
+          "end": 1.274
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s7",
+          "word": 4,
+          "start": 1.274,
+          "end": 1.487
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s7",
+          "word": 5,
+          "start": 1.487,
+          "end": 2.017
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s7",
+          "word": 6,
+          "start": 2.017,
+          "end": 2.548
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s7",
+          "word": 7,
+          "start": 2.548,
+          "end": 2.761
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s7",
+          "word": 8,
+          "start": 2.761,
+          "end": 3.079
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s7",
+          "word": 9,
+          "start": 3.079,
+          "end": 3.292
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s7",
+          "word": 10,
+          "start": 3.292,
+          "end": 3.504
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0047_C42_S0047_HALMONI.mp3",
+      "order": 47,
+      "id": "C42_0047",
+      "speaker": "Ae-Cha / Halmoni",
+      "speaker_id": "halmoni",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.448,
+      "trim_start": 0.0,
+      "trim_end": 2.448,
+      "duration": 2.448,
+      "offset": 150.72,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0012-s8"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0012-s8",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.091
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s8",
+          "word": 1,
+          "start": 0.091,
+          "end": 0.544
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s8",
+          "word": 2,
+          "start": 0.544,
+          "end": 0.816
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s8",
+          "word": 3,
+          "start": 0.816,
+          "end": 1.088
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s8",
+          "word": 4,
+          "start": 1.088,
+          "end": 1.451
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s8",
+          "word": 5,
+          "start": 1.451,
+          "end": 1.723
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s8",
+          "word": 6,
+          "start": 1.723,
+          "end": 2.267
+        },
+        {
+          "sentence": "remaining-chapter-042-p0012-s8",
+          "word": 7,
+          "start": 2.267,
+          "end": 2.448
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0048_C42_S0048_LILY.mp3",
+      "order": 48,
+      "id": "C42_0048",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 4.296,
+      "trim_start": 0.0,
+      "trim_end": 4.296,
+      "duration": 4.296,
+      "offset": 153.168,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0013-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0013-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.441
+        },
+        {
+          "sentence": "remaining-chapter-042-p0013-s1",
+          "word": 1,
+          "start": 0.441,
+          "end": 0.991
+        },
+        {
+          "sentence": "remaining-chapter-042-p0013-s1",
+          "word": 2,
+          "start": 0.991,
+          "end": 1.652
+        },
+        {
+          "sentence": "remaining-chapter-042-p0013-s1",
+          "word": 3,
+          "start": 1.652,
+          "end": 1.873
+        },
+        {
+          "sentence": "remaining-chapter-042-p0013-s1",
+          "word": 4,
+          "start": 1.873,
+          "end": 2.313
+        },
+        {
+          "sentence": "remaining-chapter-042-p0013-s1",
+          "word": 5,
+          "start": 2.313,
+          "end": 2.974
+        },
+        {
+          "sentence": "remaining-chapter-042-p0013-s1",
+          "word": 6,
+          "start": 2.974,
+          "end": 3.084
+        },
+        {
+          "sentence": "remaining-chapter-042-p0013-s1",
+          "word": 7,
+          "start": 3.084,
+          "end": 3.415
+        },
+        {
+          "sentence": "remaining-chapter-042-p0013-s1",
+          "word": 8,
+          "start": 3.415,
+          "end": 3.635
+        },
+        {
+          "sentence": "remaining-chapter-042-p0013-s1",
+          "word": 9,
+          "start": 3.635,
+          "end": 4.076
+        },
+        {
+          "sentence": "remaining-chapter-042-p0013-s1",
+          "word": 10,
+          "start": 4.076,
+          "end": 4.296
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0049_C42_S0049_LILY.mp3",
+      "order": 49,
+      "id": "C42_0049",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.544,
+      "trim_start": 0.0,
+      "trim_end": 2.544,
+      "duration": 2.544,
+      "offset": 157.464,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0013-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0013-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.328
+        },
+        {
+          "sentence": "remaining-chapter-042-p0013-s2",
+          "word": 1,
+          "start": 0.328,
+          "end": 0.821
+        },
+        {
+          "sentence": "remaining-chapter-042-p0013-s2",
+          "word": 2,
+          "start": 0.821,
+          "end": 0.903
+        },
+        {
+          "sentence": "remaining-chapter-042-p0013-s2",
+          "word": 3,
+          "start": 0.903,
+          "end": 1.231
+        },
+        {
+          "sentence": "remaining-chapter-042-p0013-s2",
+          "word": 4,
+          "start": 1.231,
+          "end": 1.477
+        },
+        {
+          "sentence": "remaining-chapter-042-p0013-s2",
+          "word": 5,
+          "start": 1.477,
+          "end": 2.216
+        },
+        {
+          "sentence": "remaining-chapter-042-p0013-s2",
+          "word": 6,
+          "start": 2.216,
+          "end": 2.38
+        },
+        {
+          "sentence": "remaining-chapter-042-p0013-s2",
+          "word": 7,
+          "start": 2.38,
+          "end": 2.544
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0050_C42_S0050_LILY.mp3",
+      "order": 50,
+      "id": "C42_0050",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 4.296,
+      "trim_start": 0.0,
+      "trim_end": 4.296,
+      "duration": 4.296,
+      "offset": 160.008,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0013-s3"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0013-s3",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.477
+        },
+        {
+          "sentence": "remaining-chapter-042-p0013-s3",
+          "word": 1,
+          "start": 0.477,
+          "end": 1.432
+        },
+        {
+          "sentence": "remaining-chapter-042-p0013-s3",
+          "word": 2,
+          "start": 1.432,
+          "end": 1.718
+        },
+        {
+          "sentence": "remaining-chapter-042-p0013-s3",
+          "word": 3,
+          "start": 1.718,
+          "end": 1.909
+        },
+        {
+          "sentence": "remaining-chapter-042-p0013-s3",
+          "word": 4,
+          "start": 1.909,
+          "end": 2.291
+        },
+        {
+          "sentence": "remaining-chapter-042-p0013-s3",
+          "word": 5,
+          "start": 2.291,
+          "end": 2.578
+        },
+        {
+          "sentence": "remaining-chapter-042-p0013-s3",
+          "word": 6,
+          "start": 2.578,
+          "end": 2.959
+        },
+        {
+          "sentence": "remaining-chapter-042-p0013-s3",
+          "word": 7,
+          "start": 2.959,
+          "end": 3.246
+        },
+        {
+          "sentence": "remaining-chapter-042-p0013-s3",
+          "word": 8,
+          "start": 3.246,
+          "end": 3.914
+        },
+        {
+          "sentence": "remaining-chapter-042-p0013-s3",
+          "word": 9,
+          "start": 3.914,
+          "end": 4.296
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0051_C42_S0051_LILY.mp3",
+      "order": 51,
+      "id": "C42_0051",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.896,
+      "trim_start": 0.0,
+      "trim_end": 1.896,
+      "duration": 1.896,
+      "offset": 164.304,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0013-s4"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0013-s4",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.438
+        },
+        {
+          "sentence": "remaining-chapter-042-p0013-s4",
+          "word": 1,
+          "start": 0.438,
+          "end": 0.875
+        },
+        {
+          "sentence": "remaining-chapter-042-p0013-s4",
+          "word": 2,
+          "start": 0.875,
+          "end": 1.458
+        },
+        {
+          "sentence": "remaining-chapter-042-p0013-s4",
+          "word": 3,
+          "start": 1.458,
+          "end": 1.896
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0052_C42_S0052_HALMONI.mp3",
+      "order": 52,
+      "id": "C42_0052",
+      "speaker": "Ae-Cha / Halmoni",
+      "speaker_id": "halmoni",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.416,
+      "trim_start": 0.0,
+      "trim_end": 1.416,
+      "duration": 1.416,
+      "offset": 166.2,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0014-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0014-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.129
+        },
+        {
+          "sentence": "remaining-chapter-042-p0014-s1",
+          "word": 1,
+          "start": 0.129,
+          "end": 0.386
+        },
+        {
+          "sentence": "remaining-chapter-042-p0014-s1",
+          "word": 2,
+          "start": 0.386,
+          "end": 1.03
+        },
+        {
+          "sentence": "remaining-chapter-042-p0014-s1",
+          "word": 3,
+          "start": 1.03,
+          "end": 1.416
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0053_C42_S0053_LILY.mp3",
+      "order": 53,
+      "id": "C42_0053",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.616,
+      "trim_start": 0.0,
+      "trim_end": 2.616,
+      "duration": 2.616,
+      "offset": 167.616,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0015-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0015-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.218
+        },
+        {
+          "sentence": "remaining-chapter-042-p0015-s1",
+          "word": 1,
+          "start": 0.218,
+          "end": 0.872
+        },
+        {
+          "sentence": "remaining-chapter-042-p0015-s1",
+          "word": 2,
+          "start": 0.872,
+          "end": 1.417
+        },
+        {
+          "sentence": "remaining-chapter-042-p0015-s1",
+          "word": 3,
+          "start": 1.417,
+          "end": 2.18
+        },
+        {
+          "sentence": "remaining-chapter-042-p0015-s1",
+          "word": 4,
+          "start": 2.18,
+          "end": 2.616
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0054_C42_S0054_LILY.mp3",
+      "order": 54,
+      "id": "C42_0054",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.176,
+      "trim_start": 0.0,
+      "trim_end": 1.176,
+      "duration": 1.176,
+      "offset": 170.232,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0015-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0015-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.588
+        },
+        {
+          "sentence": "remaining-chapter-042-p0015-s2",
+          "word": 1,
+          "start": 0.588,
+          "end": 1.176
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0055_C42_S0055_LILY.mp3",
+      "order": 55,
+      "id": "C42_0055",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.064,
+      "trim_start": 0.0,
+      "trim_end": 2.064,
+      "duration": 2.064,
+      "offset": 171.408,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0016-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0016-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.387
+        },
+        {
+          "sentence": "remaining-chapter-042-p0016-s1",
+          "word": 1,
+          "start": 0.387,
+          "end": 1.161
+        },
+        {
+          "sentence": "remaining-chapter-042-p0016-s1",
+          "word": 2,
+          "start": 1.161,
+          "end": 1.548
+        },
+        {
+          "sentence": "remaining-chapter-042-p0016-s1",
+          "word": 3,
+          "start": 1.548,
+          "end": 2.064
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0056_C42_S0056_HALMONI.mp3",
+      "order": 56,
+      "id": "C42_0056",
+      "speaker": "Ae-Cha / Halmoni",
+      "speaker_id": "halmoni",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 4.128,
+      "trim_start": 0.0,
+      "trim_end": 4.128,
+      "duration": 4.128,
+      "offset": 173.472,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0016-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0016-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.826
+        },
+        {
+          "sentence": "remaining-chapter-042-p0016-s2",
+          "word": 1,
+          "start": 0.826,
+          "end": 1.135
+        },
+        {
+          "sentence": "remaining-chapter-042-p0016-s2",
+          "word": 2,
+          "start": 1.135,
+          "end": 2.064
+        },
+        {
+          "sentence": "remaining-chapter-042-p0016-s2",
+          "word": 3,
+          "start": 2.064,
+          "end": 2.58
+        },
+        {
+          "sentence": "remaining-chapter-042-p0016-s2",
+          "word": 4,
+          "start": 2.58,
+          "end": 2.786
+        },
+        {
+          "sentence": "remaining-chapter-042-p0016-s2",
+          "word": 5,
+          "start": 2.786,
+          "end": 2.993
+        },
+        {
+          "sentence": "remaining-chapter-042-p0016-s2",
+          "word": 6,
+          "start": 2.993,
+          "end": 3.406
+        },
+        {
+          "sentence": "remaining-chapter-042-p0016-s2",
+          "word": 7,
+          "start": 3.406,
+          "end": 4.128
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0057_C42_S0057_HALMONI.mp3",
+      "order": 57,
+      "id": "C42_0057",
+      "speaker": "Ae-Cha / Halmoni",
+      "speaker_id": "halmoni",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 3.576,
+      "trim_start": 0.0,
+      "trim_end": 3.576,
+      "duration": 3.576,
+      "offset": 177.6,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0016-s3"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0016-s3",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.286
+        },
+        {
+          "sentence": "remaining-chapter-042-p0016-s3",
+          "word": 1,
+          "start": 0.286,
+          "end": 0.715
+        },
+        {
+          "sentence": "remaining-chapter-042-p0016-s3",
+          "word": 2,
+          "start": 0.715,
+          "end": 0.858
+        },
+        {
+          "sentence": "remaining-chapter-042-p0016-s3",
+          "word": 3,
+          "start": 0.858,
+          "end": 1.144
+        },
+        {
+          "sentence": "remaining-chapter-042-p0016-s3",
+          "word": 4,
+          "start": 1.144,
+          "end": 1.573
+        },
+        {
+          "sentence": "remaining-chapter-042-p0016-s3",
+          "word": 5,
+          "start": 1.573,
+          "end": 2.432
+        },
+        {
+          "sentence": "remaining-chapter-042-p0016-s3",
+          "word": 6,
+          "start": 2.432,
+          "end": 2.718
+        },
+        {
+          "sentence": "remaining-chapter-042-p0016-s3",
+          "word": 7,
+          "start": 2.718,
+          "end": 3.576
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0058_C42_S0058_HALMONI.mp3",
+      "order": 58,
+      "id": "C42_0058",
+      "speaker": "Ae-Cha / Halmoni",
+      "speaker_id": "halmoni",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.376,
+      "trim_start": 0.0,
+      "trim_end": 2.376,
+      "duration": 2.376,
+      "offset": 181.176,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0016-s4"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0016-s4",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.14
+        },
+        {
+          "sentence": "remaining-chapter-042-p0016-s4",
+          "word": 1,
+          "start": 0.14,
+          "end": 0.419
+        },
+        {
+          "sentence": "remaining-chapter-042-p0016-s4",
+          "word": 2,
+          "start": 0.419,
+          "end": 0.839
+        },
+        {
+          "sentence": "remaining-chapter-042-p0016-s4",
+          "word": 3,
+          "start": 0.839,
+          "end": 1.677
+        },
+        {
+          "sentence": "remaining-chapter-042-p0016-s4",
+          "word": 4,
+          "start": 1.677,
+          "end": 1.957
+        },
+        {
+          "sentence": "remaining-chapter-042-p0016-s4",
+          "word": 5,
+          "start": 1.957,
+          "end": 2.376
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0059_C42_S0059_LILY.mp3",
+      "order": 59,
+      "id": "C42_0059",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.824,
+      "trim_start": 0.0,
+      "trim_end": 1.824,
+      "duration": 1.824,
+      "offset": 183.552,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0017-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0017-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.391
+        },
+        {
+          "sentence": "remaining-chapter-042-p0017-s1",
+          "word": 1,
+          "start": 0.391,
+          "end": 0.782
+        },
+        {
+          "sentence": "remaining-chapter-042-p0017-s1",
+          "word": 2,
+          "start": 0.782,
+          "end": 1.042
+        },
+        {
+          "sentence": "remaining-chapter-042-p0017-s1",
+          "word": 3,
+          "start": 1.042,
+          "end": 1.824
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0060_C42_S0060_LILY.mp3",
+      "order": 60,
+      "id": "C42_0060",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 10.128,
+      "trim_start": 0.0,
+      "trim_end": 10.128,
+      "duration": 10.128,
+      "offset": 185.376,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0018-s1",
+        "remaining-chapter-042-p0019-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0018-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.279
+        },
+        {
+          "sentence": "remaining-chapter-042-p0018-s1",
+          "word": 1,
+          "start": 0.279,
+          "end": 0.372
+        },
+        {
+          "sentence": "remaining-chapter-042-p0018-s1",
+          "word": 2,
+          "start": 0.372,
+          "end": 1.115
+        },
+        {
+          "sentence": "remaining-chapter-042-p0018-s1",
+          "word": 3,
+          "start": 1.115,
+          "end": 1.301
+        },
+        {
+          "sentence": "remaining-chapter-042-p0018-s1",
+          "word": 4,
+          "start": 1.301,
+          "end": 1.394
+        },
+        {
+          "sentence": "remaining-chapter-042-p0018-s1",
+          "word": 5,
+          "start": 1.394,
+          "end": 1.951
+        },
+        {
+          "sentence": "remaining-chapter-042-p0018-s1",
+          "word": 6,
+          "start": 1.951,
+          "end": 2.044
+        },
+        {
+          "sentence": "remaining-chapter-042-p0018-s1",
+          "word": 7,
+          "start": 2.044,
+          "end": 2.323
+        },
+        {
+          "sentence": "remaining-chapter-042-p0018-s1",
+          "word": 8,
+          "start": 2.323,
+          "end": 2.416
+        },
+        {
+          "sentence": "remaining-chapter-042-p0018-s1",
+          "word": 9,
+          "start": 2.416,
+          "end": 2.88
+        },
+        {
+          "sentence": "remaining-chapter-042-p0018-s1",
+          "word": 10,
+          "start": 2.88,
+          "end": 3.066
+        },
+        {
+          "sentence": "remaining-chapter-042-p0018-s1",
+          "word": 11,
+          "start": 3.066,
+          "end": 3.159
+        },
+        {
+          "sentence": "remaining-chapter-042-p0018-s1",
+          "word": 12,
+          "start": 3.159,
+          "end": 3.81
+        },
+        {
+          "sentence": "remaining-chapter-042-p0018-s1",
+          "word": 13,
+          "start": 3.81,
+          "end": 4.181
+        },
+        {
+          "sentence": "remaining-chapter-042-p0018-s1",
+          "word": 14,
+          "start": 4.181,
+          "end": 4.832
+        },
+        {
+          "sentence": "remaining-chapter-042-p0018-s1",
+          "word": 15,
+          "start": 4.832,
+          "end": 5.11
+        },
+        {
+          "sentence": "remaining-chapter-042-p0018-s1",
+          "word": 16,
+          "start": 5.11,
+          "end": 6.04
+        },
+        {
+          "sentence": "remaining-chapter-042-p0019-s1",
+          "word": 0,
+          "start": 6.04,
+          "end": 6.411
+        },
+        {
+          "sentence": "remaining-chapter-042-p0019-s1",
+          "word": 1,
+          "start": 6.411,
+          "end": 6.783
+        },
+        {
+          "sentence": "remaining-chapter-042-p0019-s1",
+          "word": 2,
+          "start": 6.783,
+          "end": 7.34
+        },
+        {
+          "sentence": "remaining-chapter-042-p0019-s1",
+          "word": 3,
+          "start": 7.34,
+          "end": 7.526
+        },
+        {
+          "sentence": "remaining-chapter-042-p0019-s1",
+          "word": 4,
+          "start": 7.526,
+          "end": 7.898
+        },
+        {
+          "sentence": "remaining-chapter-042-p0019-s1",
+          "word": 5,
+          "start": 7.898,
+          "end": 8.084
+        },
+        {
+          "sentence": "remaining-chapter-042-p0019-s1",
+          "word": 6,
+          "start": 8.084,
+          "end": 8.177
+        },
+        {
+          "sentence": "remaining-chapter-042-p0019-s1",
+          "word": 7,
+          "start": 8.177,
+          "end": 8.455
+        },
+        {
+          "sentence": "remaining-chapter-042-p0019-s1",
+          "word": 8,
+          "start": 8.455,
+          "end": 8.641
+        },
+        {
+          "sentence": "remaining-chapter-042-p0019-s1",
+          "word": 9,
+          "start": 8.641,
+          "end": 8.92
+        },
+        {
+          "sentence": "remaining-chapter-042-p0019-s1",
+          "word": 10,
+          "start": 8.92,
+          "end": 9.013
+        },
+        {
+          "sentence": "remaining-chapter-042-p0019-s1",
+          "word": 11,
+          "start": 9.013,
+          "end": 9.385
+        },
+        {
+          "sentence": "remaining-chapter-042-p0019-s1",
+          "word": 12,
+          "start": 9.385,
+          "end": 9.756
+        },
+        {
+          "sentence": "remaining-chapter-042-p0019-s1",
+          "word": 13,
+          "start": 9.756,
+          "end": 9.849
+        },
+        {
+          "sentence": "remaining-chapter-042-p0019-s1",
+          "word": 14,
+          "start": 9.849,
+          "end": 10.128
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0061_C42_S0061_LILY.mp3",
+      "order": 61,
+      "id": "C42_0061",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 6.456,
+      "trim_start": 0.0,
+      "trim_end": 6.456,
+      "duration": 6.456,
+      "offset": 195.504,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0019-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0019-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.359
+        },
+        {
+          "sentence": "remaining-chapter-042-p0019-s2",
+          "word": 1,
+          "start": 0.359,
+          "end": 0.628
+        },
+        {
+          "sentence": "remaining-chapter-042-p0019-s2",
+          "word": 2,
+          "start": 0.628,
+          "end": 1.524
+        },
+        {
+          "sentence": "remaining-chapter-042-p0019-s2",
+          "word": 3,
+          "start": 1.524,
+          "end": 1.704
+        },
+        {
+          "sentence": "remaining-chapter-042-p0019-s2",
+          "word": 4,
+          "start": 1.704,
+          "end": 1.973
+        },
+        {
+          "sentence": "remaining-chapter-042-p0019-s2",
+          "word": 5,
+          "start": 1.973,
+          "end": 2.242
+        },
+        {
+          "sentence": "remaining-chapter-042-p0019-s2",
+          "word": 6,
+          "start": 2.242,
+          "end": 2.869
+        },
+        {
+          "sentence": "remaining-chapter-042-p0019-s2",
+          "word": 7,
+          "start": 2.869,
+          "end": 3.407
+        },
+        {
+          "sentence": "remaining-chapter-042-p0019-s2",
+          "word": 8,
+          "start": 3.407,
+          "end": 3.766
+        },
+        {
+          "sentence": "remaining-chapter-042-p0019-s2",
+          "word": 9,
+          "start": 3.766,
+          "end": 3.945
+        },
+        {
+          "sentence": "remaining-chapter-042-p0019-s2",
+          "word": 10,
+          "start": 3.945,
+          "end": 4.214
+        },
+        {
+          "sentence": "remaining-chapter-042-p0019-s2",
+          "word": 11,
+          "start": 4.214,
+          "end": 4.573
+        },
+        {
+          "sentence": "remaining-chapter-042-p0019-s2",
+          "word": 12,
+          "start": 4.573,
+          "end": 5.201
+        },
+        {
+          "sentence": "remaining-chapter-042-p0019-s2",
+          "word": 13,
+          "start": 5.201,
+          "end": 5.47
+        },
+        {
+          "sentence": "remaining-chapter-042-p0019-s2",
+          "word": 14,
+          "start": 5.47,
+          "end": 5.828
+        },
+        {
+          "sentence": "remaining-chapter-042-p0019-s2",
+          "word": 15,
+          "start": 5.828,
+          "end": 6.008
+        },
+        {
+          "sentence": "remaining-chapter-042-p0019-s2",
+          "word": 16,
+          "start": 6.008,
+          "end": 6.456
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0062_C42_S0062_LILY.mp3",
+      "order": 62,
+      "id": "C42_0062",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 6.768,
+      "trim_start": 0.0,
+      "trim_end": 6.768,
+      "duration": 6.768,
+      "offset": 201.96,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0020-s1",
+        "remaining-chapter-042-p0021-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0020-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.257
+        },
+        {
+          "sentence": "remaining-chapter-042-p0020-s1",
+          "word": 1,
+          "start": 0.257,
+          "end": 0.514
+        },
+        {
+          "sentence": "remaining-chapter-042-p0020-s1",
+          "word": 2,
+          "start": 0.514,
+          "end": 0.771
+        },
+        {
+          "sentence": "remaining-chapter-042-p0020-s1",
+          "word": 3,
+          "start": 0.771,
+          "end": 1.114
+        },
+        {
+          "sentence": "remaining-chapter-042-p0020-s1",
+          "word": 4,
+          "start": 1.114,
+          "end": 1.456
+        },
+        {
+          "sentence": "remaining-chapter-042-p0020-s1",
+          "word": 5,
+          "start": 1.456,
+          "end": 1.799
+        },
+        {
+          "sentence": "remaining-chapter-042-p0020-s1",
+          "word": 6,
+          "start": 1.799,
+          "end": 2.056
+        },
+        {
+          "sentence": "remaining-chapter-042-p0020-s1",
+          "word": 7,
+          "start": 2.056,
+          "end": 2.313
+        },
+        {
+          "sentence": "remaining-chapter-042-p0020-s1",
+          "word": 8,
+          "start": 2.313,
+          "end": 2.656
+        },
+        {
+          "sentence": "remaining-chapter-042-p0020-s1",
+          "word": 9,
+          "start": 2.656,
+          "end": 2.827
+        },
+        {
+          "sentence": "remaining-chapter-042-p0020-s1",
+          "word": 10,
+          "start": 2.827,
+          "end": 3.084
+        },
+        {
+          "sentence": "remaining-chapter-042-p0021-s1",
+          "word": 0,
+          "start": 3.084,
+          "end": 3.513
+        },
+        {
+          "sentence": "remaining-chapter-042-p0021-s1",
+          "word": 1,
+          "start": 3.513,
+          "end": 3.855
+        },
+        {
+          "sentence": "remaining-chapter-042-p0021-s1",
+          "word": 2,
+          "start": 3.855,
+          "end": 4.027
+        },
+        {
+          "sentence": "remaining-chapter-042-p0021-s1",
+          "word": 3,
+          "start": 4.027,
+          "end": 4.284
+        },
+        {
+          "sentence": "remaining-chapter-042-p0021-s1",
+          "word": 4,
+          "start": 4.284,
+          "end": 4.541
+        },
+        {
+          "sentence": "remaining-chapter-042-p0021-s1",
+          "word": 5,
+          "start": 4.541,
+          "end": 4.798
+        },
+        {
+          "sentence": "remaining-chapter-042-p0021-s1",
+          "word": 6,
+          "start": 4.798,
+          "end": 5.226
+        },
+        {
+          "sentence": "remaining-chapter-042-p0021-s1",
+          "word": 7,
+          "start": 5.226,
+          "end": 5.997
+        },
+        {
+          "sentence": "remaining-chapter-042-p0021-s1",
+          "word": 8,
+          "start": 5.997,
+          "end": 6.425
+        },
+        {
+          "sentence": "remaining-chapter-042-p0021-s1",
+          "word": 9,
+          "start": 6.425,
+          "end": 6.768
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0063_C42_S0063_LILY.mp3",
+      "order": 63,
+      "id": "C42_0063",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 2.616,
+      "trim_start": 0.0,
+      "trim_end": 2.616,
+      "duration": 2.616,
+      "offset": 208.728,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0022-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0022-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.314
+        },
+        {
+          "sentence": "remaining-chapter-042-p0022-s1",
+          "word": 1,
+          "start": 0.314,
+          "end": 0.837
+        },
+        {
+          "sentence": "remaining-chapter-042-p0022-s1",
+          "word": 2,
+          "start": 0.837,
+          "end": 1.256
+        },
+        {
+          "sentence": "remaining-chapter-042-p0022-s1",
+          "word": 3,
+          "start": 1.256,
+          "end": 1.57
+        },
+        {
+          "sentence": "remaining-chapter-042-p0022-s1",
+          "word": 4,
+          "start": 1.57,
+          "end": 1.988
+        },
+        {
+          "sentence": "remaining-chapter-042-p0022-s1",
+          "word": 5,
+          "start": 1.988,
+          "end": 2.197
+        },
+        {
+          "sentence": "remaining-chapter-042-p0022-s1",
+          "word": 6,
+          "start": 2.197,
+          "end": 2.616
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0064_C42_S0064_LILY.mp3",
+      "order": 64,
+      "id": "C42_0064",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
+        {
+          "type": "hushed_whisper",
+          "position": "inline",
+          "intensity": 0.6,
+          "note": "Close-mic hushed delivery, gentle breathiness"
+        }
+      ],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 7.896,
+      "trim_start": 0.0,
+      "trim_end": 7.896,
+      "duration": 7.896,
+      "offset": 211.344,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0023-s1",
+        "remaining-chapter-042-p0024-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0023-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.385
+        },
+        {
+          "sentence": "remaining-chapter-042-p0023-s1",
+          "word": 1,
+          "start": 0.385,
+          "end": 0.674
+        },
+        {
+          "sentence": "remaining-chapter-042-p0023-s1",
+          "word": 2,
+          "start": 0.674,
+          "end": 1.059
+        },
+        {
+          "sentence": "remaining-chapter-042-p0023-s1",
+          "word": 3,
+          "start": 1.059,
+          "end": 1.541
+        },
+        {
+          "sentence": "remaining-chapter-042-p0023-s1",
+          "word": 4,
+          "start": 1.541,
+          "end": 2.118
+        },
+        {
+          "sentence": "remaining-chapter-042-p0023-s1",
+          "word": 5,
+          "start": 2.118,
+          "end": 2.407
+        },
+        {
+          "sentence": "remaining-chapter-042-p0023-s1",
+          "word": 6,
+          "start": 2.407,
+          "end": 2.696
+        },
+        {
+          "sentence": "remaining-chapter-042-p0023-s1",
+          "word": 7,
+          "start": 2.696,
+          "end": 3.081
+        },
+        {
+          "sentence": "remaining-chapter-042-p0023-s1",
+          "word": 8,
+          "start": 3.081,
+          "end": 3.659
+        },
+        {
+          "sentence": "remaining-chapter-042-p0023-s1",
+          "word": 9,
+          "start": 3.659,
+          "end": 4.044
+        },
+        {
+          "sentence": "remaining-chapter-042-p0023-s1",
+          "word": 10,
+          "start": 4.044,
+          "end": 4.333
+        },
+        {
+          "sentence": "remaining-chapter-042-p0024-s1",
+          "word": 0,
+          "start": 4.333,
+          "end": 5.104
+        },
+        {
+          "sentence": "remaining-chapter-042-p0024-s1",
+          "word": 1,
+          "start": 5.104,
+          "end": 5.585
+        },
+        {
+          "sentence": "remaining-chapter-042-p0024-s1",
+          "word": 2,
+          "start": 5.585,
+          "end": 6.259
+        },
+        {
+          "sentence": "remaining-chapter-042-p0024-s1",
+          "word": 3,
+          "start": 6.259,
+          "end": 6.644
+        },
+        {
+          "sentence": "remaining-chapter-042-p0024-s1",
+          "word": 4,
+          "start": 6.644,
+          "end": 7.318
+        },
+        {
+          "sentence": "remaining-chapter-042-p0024-s1",
+          "word": 5,
+          "start": 7.318,
+          "end": 7.896
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0065_C42_S0065_HALMONI.mp3",
+      "order": 65,
+      "id": "C42_0065",
+      "speaker": "Ae-Cha / Halmoni",
+      "speaker_id": "halmoni",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
+        {
+          "type": "smiling_voice",
+          "position": "before",
+          "intensity": 0.35,
+          "note": "Warm smile carried into the start of the spoken line"
+        },
+        {
+          "type": "hushed_whisper",
+          "position": "inline",
+          "intensity": 0.6,
+          "note": "Close-mic hushed delivery, gentle breathiness"
+        }
+      ],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.656,
+      "trim_start": 0.0,
+      "trim_end": 1.656,
+      "duration": 1.656,
+      "offset": 219.24,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0024-s1",
+        "remaining-chapter-042-p0025-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0024-s1",
+          "word": 6,
+          "start": 0.0,
+          "end": 0.552
+        },
+        {
+          "sentence": "remaining-chapter-042-p0024-s1",
+          "word": 7,
+          "start": 0.552,
+          "end": 0.828
+        },
+        {
+          "sentence": "remaining-chapter-042-p0024-s1",
+          "word": 8,
+          "start": 0.828,
+          "end": 0.966
+        },
+        {
+          "sentence": "remaining-chapter-042-p0025-s1",
+          "word": 0,
+          "start": 0.966,
+          "end": 1.656
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0066_C42_S0066_LILY.mp3",
+      "order": 66,
+      "id": "C42_0066",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 4.128,
+      "trim_start": 0.0,
+      "trim_end": 4.128,
+      "duration": 4.128,
+      "offset": 220.896,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0026-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0026-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.354
+        },
+        {
+          "sentence": "remaining-chapter-042-p0026-s1",
+          "word": 1,
+          "start": 0.354,
+          "end": 0.944
+        },
+        {
+          "sentence": "remaining-chapter-042-p0026-s1",
+          "word": 2,
+          "start": 0.944,
+          "end": 1.179
+        },
+        {
+          "sentence": "remaining-chapter-042-p0026-s1",
+          "word": 3,
+          "start": 1.179,
+          "end": 1.415
+        },
+        {
+          "sentence": "remaining-chapter-042-p0026-s1",
+          "word": 4,
+          "start": 1.415,
+          "end": 1.769
+        },
+        {
+          "sentence": "remaining-chapter-042-p0026-s1",
+          "word": 5,
+          "start": 1.769,
+          "end": 2.595
+        },
+        {
+          "sentence": "remaining-chapter-042-p0026-s1",
+          "word": 6,
+          "start": 2.595,
+          "end": 2.831
+        },
+        {
+          "sentence": "remaining-chapter-042-p0026-s1",
+          "word": 7,
+          "start": 2.831,
+          "end": 3.302
+        },
+        {
+          "sentence": "remaining-chapter-042-p0026-s1",
+          "word": 8,
+          "start": 3.302,
+          "end": 3.656
+        },
+        {
+          "sentence": "remaining-chapter-042-p0026-s1",
+          "word": 9,
+          "start": 3.656,
+          "end": 4.128
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0067_C42_S0067_LILY.mp3",
+      "order": 67,
+      "id": "C42_0067",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 6.696,
+      "trim_start": 0.0,
+      "trim_end": 6.696,
+      "duration": 6.696,
+      "offset": 225.024,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0026-s2",
+        "remaining-chapter-042-p0027-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0026-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.279
+        },
+        {
+          "sentence": "remaining-chapter-042-p0026-s2",
+          "word": 1,
+          "start": 0.279,
+          "end": 0.744
+        },
+        {
+          "sentence": "remaining-chapter-042-p0026-s2",
+          "word": 2,
+          "start": 0.744,
+          "end": 0.837
+        },
+        {
+          "sentence": "remaining-chapter-042-p0026-s2",
+          "word": 3,
+          "start": 0.837,
+          "end": 1.581
+        },
+        {
+          "sentence": "remaining-chapter-042-p0026-s2",
+          "word": 4,
+          "start": 1.581,
+          "end": 2.139
+        },
+        {
+          "sentence": "remaining-chapter-042-p0026-s2",
+          "word": 5,
+          "start": 2.139,
+          "end": 2.325
+        },
+        {
+          "sentence": "remaining-chapter-042-p0026-s2",
+          "word": 6,
+          "start": 2.325,
+          "end": 2.511
+        },
+        {
+          "sentence": "remaining-chapter-042-p0026-s2",
+          "word": 7,
+          "start": 2.511,
+          "end": 2.976
+        },
+        {
+          "sentence": "remaining-chapter-042-p0026-s2",
+          "word": 8,
+          "start": 2.976,
+          "end": 3.72
+        },
+        {
+          "sentence": "remaining-chapter-042-p0026-s2",
+          "word": 9,
+          "start": 3.72,
+          "end": 3.813
+        },
+        {
+          "sentence": "remaining-chapter-042-p0026-s2",
+          "word": 10,
+          "start": 3.813,
+          "end": 4.185
+        },
+        {
+          "sentence": "remaining-chapter-042-p0027-s1",
+          "word": 0,
+          "start": 4.185,
+          "end": 4.557
+        },
+        {
+          "sentence": "remaining-chapter-042-p0027-s1",
+          "word": 1,
+          "start": 4.557,
+          "end": 4.836
+        },
+        {
+          "sentence": "remaining-chapter-042-p0027-s1",
+          "word": 2,
+          "start": 4.836,
+          "end": 5.115
+        },
+        {
+          "sentence": "remaining-chapter-042-p0027-s1",
+          "word": 3,
+          "start": 5.115,
+          "end": 5.394
+        },
+        {
+          "sentence": "remaining-chapter-042-p0027-s1",
+          "word": 4,
+          "start": 5.394,
+          "end": 5.859
+        },
+        {
+          "sentence": "remaining-chapter-042-p0027-s1",
+          "word": 5,
+          "start": 5.859,
+          "end": 6.045
+        },
+        {
+          "sentence": "remaining-chapter-042-p0027-s1",
+          "word": 6,
+          "start": 6.045,
+          "end": 6.324
+        },
+        {
+          "sentence": "remaining-chapter-042-p0027-s1",
+          "word": 7,
+          "start": 6.324,
+          "end": 6.51
+        },
+        {
+          "sentence": "remaining-chapter-042-p0027-s1",
+          "word": 8,
+          "start": 6.51,
+          "end": 6.696
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0068_C42_S0068_LILY.mp3",
+      "order": 68,
+      "id": "C42_0068",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 7.488,
+      "trim_start": 0.0,
+      "trim_end": 7.488,
+      "duration": 7.488,
+      "offset": 231.72,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0028-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0028-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.22
+        },
+        {
+          "sentence": "remaining-chapter-042-p0028-s1",
+          "word": 1,
+          "start": 0.22,
+          "end": 0.551
+        },
+        {
+          "sentence": "remaining-chapter-042-p0028-s1",
+          "word": 2,
+          "start": 0.551,
+          "end": 1.101
+        },
+        {
+          "sentence": "remaining-chapter-042-p0028-s1",
+          "word": 3,
+          "start": 1.101,
+          "end": 1.321
+        },
+        {
+          "sentence": "remaining-chapter-042-p0028-s1",
+          "word": 4,
+          "start": 1.321,
+          "end": 1.542
+        },
+        {
+          "sentence": "remaining-chapter-042-p0028-s1",
+          "word": 5,
+          "start": 1.542,
+          "end": 1.982
+        },
+        {
+          "sentence": "remaining-chapter-042-p0028-s1",
+          "word": 6,
+          "start": 1.982,
+          "end": 2.092
+        },
+        {
+          "sentence": "remaining-chapter-042-p0028-s1",
+          "word": 7,
+          "start": 2.092,
+          "end": 2.643
+        },
+        {
+          "sentence": "remaining-chapter-042-p0028-s1",
+          "word": 8,
+          "start": 2.643,
+          "end": 3.304
+        },
+        {
+          "sentence": "remaining-chapter-042-p0028-s1",
+          "word": 9,
+          "start": 3.304,
+          "end": 3.524
+        },
+        {
+          "sentence": "remaining-chapter-042-p0028-s1",
+          "word": 10,
+          "start": 3.524,
+          "end": 3.964
+        },
+        {
+          "sentence": "remaining-chapter-042-p0028-s1",
+          "word": 11,
+          "start": 3.964,
+          "end": 4.184
+        },
+        {
+          "sentence": "remaining-chapter-042-p0028-s1",
+          "word": 12,
+          "start": 4.184,
+          "end": 4.735
+        },
+        {
+          "sentence": "remaining-chapter-042-p0028-s1",
+          "word": 13,
+          "start": 4.735,
+          "end": 5.616
+        },
+        {
+          "sentence": "remaining-chapter-042-p0028-s1",
+          "word": 14,
+          "start": 5.616,
+          "end": 6.056
+        },
+        {
+          "sentence": "remaining-chapter-042-p0028-s1",
+          "word": 15,
+          "start": 6.056,
+          "end": 6.497
+        },
+        {
+          "sentence": "remaining-chapter-042-p0028-s1",
+          "word": 16,
+          "start": 6.497,
+          "end": 6.827
+        },
+        {
+          "sentence": "remaining-chapter-042-p0028-s1",
+          "word": 17,
+          "start": 6.827,
+          "end": 7.488
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0069_C42_S0069_LILY.mp3",
+      "order": 69,
+      "id": "C42_0069",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 1.656,
+      "trim_start": 0.0,
+      "trim_end": 1.656,
+      "duration": 1.656,
+      "offset": 239.208,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0028-s2"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0028-s2",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.276
+        },
+        {
+          "sentence": "remaining-chapter-042-p0028-s2",
+          "word": 1,
+          "start": 0.276,
+          "end": 0.966
+        },
+        {
+          "sentence": "remaining-chapter-042-p0028-s2",
+          "word": 2,
+          "start": 0.966,
+          "end": 1.656
+        }
+      ]
+    },
+    {
+      "src": "audio/ch42/clips/WYTT_C42_V06_0070_C42_S0070_LILY.mp3",
+      "order": 70,
+      "id": "C42_0070",
+      "speaker": "Lily / first-person narrator",
+      "speaker_id": "lily",
+      "emotion_preset": "whisper_tender",
+      "paralinguistic": [
+        {
+          "type": "hesitant_breath_pause",
+          "position": "inline",
+          "intensity": 0.35,
+          "note": "Honor printed em-dash/ellipsis with a natural 180-300ms dramatic breath beat"
+        }
+      ],
+      "sound_design": {
+        "ambience_id": "amb_hospital_room_quiet",
+        "sfx_before": null,
+        "sfx_after": null,
+        "tiger_reverb_bus": false
+      },
+      "original_duration": 5.496,
+      "trim_start": 0.0,
+      "trim_end": 5.496,
+      "duration": 5.496,
+      "offset": 240.864,
+      "timing_coverage": 1.0,
+      "sentences": [
+        "remaining-chapter-042-p0029-s1",
+        "remaining-chapter-042-p0030-s1",
+        "remaining-chapter-042-p0031-s1",
+        "remaining-chapter-042-p0032-s1"
+      ],
+      "words": [
+        {
+          "sentence": "remaining-chapter-042-p0029-s1",
+          "word": 0,
+          "start": 0.0,
+          "end": 0.137
+        },
+        {
+          "sentence": "remaining-chapter-042-p0029-s1",
+          "word": 1,
+          "start": 0.137,
+          "end": 0.824
+        },
+        {
+          "sentence": "remaining-chapter-042-p0029-s1",
+          "word": 2,
+          "start": 0.824,
+          "end": 1.649
+        },
+        {
+          "sentence": "remaining-chapter-042-p0029-s1",
+          "word": 3,
+          "start": 1.649,
+          "end": 2.611
+        },
+        {
+          "sentence": "remaining-chapter-042-p0030-s1",
+          "word": 0,
+          "start": 2.611,
+          "end": 3.435
+        },
+        {
+          "sentence": "remaining-chapter-042-p0031-s1",
+          "word": 0,
+          "start": 3.435,
+          "end": 4.259
+        },
+        {
+          "sentence": "remaining-chapter-042-p0032-s1",
+          "word": 0,
+          "start": 4.259,
+          "end": 4.672
+        },
+        {
+          "sentence": "remaining-chapter-042-p0032-s1",
+          "word": 1,
+          "start": 4.672,
+          "end": 4.809
+        },
+        {
+          "sentence": "remaining-chapter-042-p0032-s1",
+          "word": 2,
+          "start": 4.809,
+          "end": 5.496
+        }
+      ]
+    }
+  ]
+}
